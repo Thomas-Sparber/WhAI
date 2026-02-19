@@ -19,7 +19,8 @@ public:
 		words(),
 		wordIndices(),
 		clusters(),
-		clusterIndicesForWords()
+		clusterIndicesBySignature(),
+		clustersByWordId()
 	{}
 
 	std::vector<std::size_t> getIndices(const std::vector<std::string> &tokens)
@@ -99,11 +100,10 @@ public:
 
 					for(const std::shared_ptr<Cluster> &reference : references)
 					{
-						auto cluster = std::make_shared<Cluster>(wordIndex, reference);
-						const std::string concatenatedReferences = cluster->getConcatenatedReferences();
+						const std::vector<std::size_t> signature = Cluster::createSignature(wordIndex, reference);
 
-						auto it = clusterIndicesForWords.find(concatenatedReferences);
-						if(it == clusterIndicesForWords.end())
+						auto it = clusterIndicesBySignature.find(signature);
+						if(it == clusterIndicesBySignature.end())
 						{
 							for(std::shared_ptr<Cluster> &cluster : createdClusters)
 							{
@@ -126,9 +126,10 @@ public:
 
 		for(std::shared_ptr<Cluster> &cluster : createdClusters)
 		{
-			const std::string concatenatedReferences = cluster->getConcatenatedReferences();
-			clusterIndicesForWords[concatenatedReferences] = clusters.size();
+			const std::vector<std::size_t> signature = cluster->getSignature();
+			clusterIndicesBySignature[signature] = clusters.size();
 			clusters.push_back(cluster);
+			clustersByWordId[cluster->getFirstWord()].push_back(cluster);
 		}
 
 		for(size_t i = 0; i < newClusters.size(); ++i)
@@ -153,18 +154,20 @@ public:
 		return newClusters;
 	}
 
-	std::vector<std::shared_ptr<Cluster> > findClustersForWord(std::size_t word)
+	std::vector<std::shared_ptr<Cluster> > findClustersForWord(std::size_t index)
 	{
 		std::vector<std::shared_ptr<Cluster> > result;
-
-		for(const std::shared_ptr<Cluster> &cluster : clusters)
+		auto it = clustersByWordId.find(index);
+		if(it != clustersByWordId.end())
 		{
-			if(cluster->hasReferenceToWord(word))
+			for(auto &weakCluster : it->second)
 			{
-				result.push_back(cluster);
+				if(auto sharedCluster = weakCluster.lock())
+				{
+					result.push_back(sharedCluster);
+				}
 			}
 		}
-
 		return result;
 	}
 
@@ -174,7 +177,7 @@ public:
 
 		//This map is used to store compare percentage values
 		//to save CPU
-		std::map<std::string,double> percentages;
+		std::map<std::vector<std::size_t>,double> percentages;
 
 		//combineFirstCluster returns true
 		//if it was able to combine two clusters
@@ -210,107 +213,113 @@ private:
 				std::shared_ptr<Cluster> target = clustersToCombine[i];
 				for(auto content = target->getContent().cbegin(); content != target->getContent().cend(); ++content)
 				{
-					//Percentage has to be at least cluster_compare_threashold to continue
-					if(content->percentage < cluster_compare_threshold)continue;
-
-					std::shared_ptr<Cluster> subject;
-					for(auto cl = clustersToCombine.begin(); cl != clustersToCombine.end(); ++cl)
+					if(auto spContent = content->cluster.lock())
 					{
-						if((*cl)->findReference(content->cluster) != (*cl)->getReferences().cend())
+						//Percentage has to be at least cluster_compare_threashold to continue
+						if(content->percentage < cluster_compare_threshold)continue;
+
+						std::shared_ptr<Cluster> subject;
+						for(auto cl = clustersToCombine.begin(); cl != clustersToCombine.end(); ++cl)
 						{
-							subject = *cl;
-							break;
-						}
-					}
-
-					if(!subject)continue;		//No cluster for current content
-					if(target == subject)continue;	//Not inserting in its own
-
-					//Calculating average percentage value of subject's references
-					double averagePercentage = 0;
-					for(auto reference = subject->getReferences().cbegin(); reference != subject->getReferences().cend(); ++reference)
-					{
-						auto c = target->findContent(*reference);
-						if(c != target->getContent().cend())averagePercentage = c->percentage;
-						else averagePercentage += 0.0;
-					}
-					averagePercentage /= subject->getReferences().size();
-
-					//Average percentage has to be at least cluster_compare_threashold to continue
-					if(averagePercentage < cluster_compare_threshold)continue;
-
-					//This is used 
-					averagePercentage *= target->getReferenceFrequency();
-
-					bool shouldInsert = true;
-					auto combination = sortedPercentages.begin();
-					for(; combination != sortedPercentages.end(); ++combination)
-					{
-						//Combination needs to be inserted before current element
-						if(averagePercentage > combination->percentage)break;
-
-						//Cluster to be inserted is already inserted into another one
-						if(subject == combination->subject)
-						{
-							shouldInsert = false;
-							break;
-						}
-
-						//Cluster to be inserted is already target of another cluster
-						if(subject == combination->target)
-						{
-							shouldInsert = false;
-							break;
-						}
-
-						//Current target was already inserted into another one
-						if(target == combination->subject)
-						{
-							shouldInsert = false;
-							break;
-						}
-
-						//Current target was already inserted into another one
-						if(target == combination->target)
-						{
-							shouldInsert = false;
-							break;
-						}
-					}
-
-					if(shouldInsert)
-					{
-						sortedPercentages.insert(combination, ClusterCombination(subject, target, averagePercentage));
-						if(combination != sortedPercentages.end())
-						{
-							for(; combination != sortedPercentages.end(); ++combination)
+							if((*cl)->findReference(spContent) != (*cl)->getReferences().cend())
 							{
-								//Cluster to be inserted is already inserted into another one
-								if(subject == combination->subject)
-								{
-									auto temp = combination--;
-									sortedPercentages.erase(temp);
-								}
+								subject = *cl;
+								break;
+							}
+						}
 
-								//Cluster to be inserted is already target of another cluster
-								if(subject == combination->target)
-								{
-									auto temp = combination--;
-									sortedPercentages.erase(temp);
-								}
+						if(!subject)continue;		//No cluster for current content
+						if(target == subject)continue;	//Not inserting in its own
 
-								//Current target was already inserted into another one
-								if(target == combination->subject)
-								{
-									auto temp = combination--;
-									sortedPercentages.erase(temp);
-								}
+						//Calculating average percentage value of subject's references
+						double averagePercentage = 0;
+						for(auto reference = subject->getReferences().cbegin(); reference != subject->getReferences().cend(); ++reference)
+						{
+							if(auto spReference = reference->lock())
+							{
+								auto c = target->findContent(spReference);
+								if(c != target->getContent().cend())averagePercentage = c->percentage;
+								else averagePercentage += 0.0;
+							}
+						}
+						averagePercentage /= subject->getReferences().size();
 
-								//Current target was already inserted into another one
-								if(target == combination->target)
+						//Average percentage has to be at least cluster_compare_threashold to continue
+						if(averagePercentage < cluster_compare_threshold)continue;
+
+						//This is used 
+						averagePercentage *= target->getReferenceFrequency();
+
+						bool shouldInsert = true;
+						auto combination = sortedPercentages.begin();
+						for(; combination != sortedPercentages.end(); ++combination)
+						{
+							//Combination needs to be inserted before current element
+							if(averagePercentage > combination->percentage)break;
+
+							//Cluster to be inserted is already inserted into another one
+							if(subject == combination->subject)
+							{
+								shouldInsert = false;
+								break;
+							}
+
+							//Cluster to be inserted is already target of another cluster
+							if(subject == combination->target)
+							{
+								shouldInsert = false;
+								break;
+							}
+
+							//Current target was already inserted into another one
+							if(target == combination->subject)
+							{
+								shouldInsert = false;
+								break;
+							}
+
+							//Current target was already inserted into another one
+							if(target == combination->target)
+							{
+								shouldInsert = false;
+								break;
+							}
+						}
+
+						if(shouldInsert)
+						{
+							sortedPercentages.insert(combination, ClusterCombination(subject, target, averagePercentage));
+							if(combination != sortedPercentages.end())
+							{
+								for(; combination != sortedPercentages.end(); ++combination)
 								{
-									auto temp = combination--;
-									sortedPercentages.erase(temp);
+									//Cluster to be inserted is already inserted into another one
+									if(subject == combination->subject)
+									{
+										auto temp = combination--;
+										sortedPercentages.erase(temp);
+									}
+
+									//Cluster to be inserted is already target of another cluster
+									if(subject == combination->target)
+									{
+										auto temp = combination--;
+										sortedPercentages.erase(temp);
+									}
+
+									//Current target was already inserted into another one
+									if(target == combination->subject)
+									{
+										auto temp = combination--;
+										sortedPercentages.erase(temp);
+									}
+
+									//Current target was already inserted into another one
+									if(target == combination->target)
+									{
+										auto temp = combination--;
+										sortedPercentages.erase(temp);
+									}
 								}
 							}
 						}
@@ -335,7 +344,7 @@ private:
 		}
 	}
 
-	bool combineFirstCluster(std::vector<std::shared_ptr<Cluster> > &clustersToCombine, std::map<std::string,double> &percentages)
+	bool combineFirstCluster(std::vector<std::shared_ptr<Cluster> > &clustersToCombine, std::map<std::vector<std::size_t>,double> &percentages)
 	{
 		//Sorting clusters. We assume that always only one cluster changes
 		//So we just have to find tis cluster and swap it with another one that fits.
@@ -377,8 +386,10 @@ private:
 				if(currentMaxId != 0 && clustersToCombine[currentMaxId]->getReferences().size() < clustersToCombine[j]->getReferences().size())continue;
 
 				double percentage;
-				std::string identifier = clustersToCombine[i]->getConcatenatedReferences() + "," + clustersToCombine[j]->getConcatenatedReferences();
-				auto result = percentages.find(identifier);
+				std::vector<std::size_t> signature = clustersToCombine[i]->getSignature();
+				const std::vector<std::size_t> &signatureB = clustersToCombine[j]->getSignature();
+				signature.insert(signature.end(), signatureB.cbegin(), signatureB.cend());
+				auto result = percentages.find(signature);
 
 				//Loading percentage value from buffer to save CPU
 				if(result == percentages.cend())
@@ -387,7 +398,7 @@ private:
 
 					//Apply cluster multiplier
 					percentage -= cluster_compare_multiplier * double(clustersToCombine[i]->getReferences().size()+clustersToCombine[j]->getReferences().size());
-					percentages[identifier] = percentage;
+					percentages[signature] = percentage;
 				}
 				else
 				{
@@ -450,7 +461,9 @@ private:
 	std::map<std::string, std::size_t> wordIndices;
 
 	std::vector<std::shared_ptr<Cluster> > clusters;
-	std::map<std::string, std::size_t> clusterIndicesForWords;
+	std::map<std::vector<std::size_t>, std::size_t> clusterIndicesBySignature;
+
+	std::map<std::size_t, std::vector<std::weak_ptr<Cluster> > > clustersByWordId;
 
 	/**
 	  * The cluster compare multiplier prevents clusters from becoming too big.

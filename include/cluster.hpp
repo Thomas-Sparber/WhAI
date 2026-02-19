@@ -26,7 +26,7 @@ public:
 		words.push_back(word);
 	}
 
-	Cluster(size_t word, std::shared_ptr<Cluster> reference) :
+	Cluster(size_t word, std::weak_ptr<Cluster> reference) :
 		words(),
 		references(),
 		content()
@@ -35,7 +35,7 @@ public:
 		references.push_back(reference);
 	}
 
-	Cluster(size_t word, std::vector<std::shared_ptr<Cluster> > &new_references) :
+	Cluster(size_t word, std::vector<std::weak_ptr<Cluster> > &new_references) :
 		words(),
 		references(new_references),
 		content()
@@ -55,57 +55,59 @@ public:
 			if(referenceWord == word)return true;
 		}
 
-		for(const std::shared_ptr<Cluster> &reference : references)
+		for(const std::weak_ptr<Cluster> &reference : references)
 		{
-			for(const std::size_t &word : reference->words)
+			if(auto sp = reference.lock())
 			{
-				if(referenceWord == word)return true;
+				for(const std::size_t &word : sp->words)
+				{
+					if(referenceWord == word)return true;
+				}
 			}
 		}
 
 		return false;
 	}
 
-	std::string getConcatenatedReferences(const std::string &separator=",") const
+	std::vector<std::size_t> getSignature() const
 	{
-		return Cluster::createConcatenatedReferences(words, references, separator);
+		return Cluster::createSignature(words, references);
 	}
 
-	static std::string createConcatenatedReferences(const std::vector<std::size_t> &words, const std::vector<std::shared_ptr<Cluster> > &references, const std::string &separator=",")
+	static std::vector<std::size_t> createSignature(const std::vector<std::size_t> &words, const std::vector<std::weak_ptr<Cluster> > &references)
 	{
-		std::set<std::size_t> orderedReferences;
-		for(const std::size_t &word : words)
+		std::vector<std::size_t> signature = words;
+		
+		for(const std::weak_ptr<Cluster> &reference : references)
 		{
-			orderedReferences.insert(word);
-		}
-
-		for(const std::shared_ptr<Cluster> &reference : references)
-		{
-			for(const std::size_t &word : reference->words)
+			if(auto sp = reference.lock())
 			{
-				orderedReferences.insert(word);
+				if(!sp->words.empty())
+				{
+					signature.push_back(sp->words[0]);
+				}
 			}
 		}
-			
-		bool first = true;
-		std::stringstream ss;
-		for(const std::size_t &r : orderedReferences)
+		std::sort(signature.begin() + words.size(), signature.end());
+		return signature;
+	}
+
+	static std::vector<std::size_t> createSignature(std::size_t word, std::shared_ptr<Cluster> reference)
+	{
+		std::vector<std::size_t> signature = { word };
+		if(!reference->words.empty())
 		{
-			if(first == true)first = false;
-			else ss<<separator;
-			ss<<r;
+			signature.push_back(reference->words[0]);
 		}
-		return ss.str();
+		std::sort(signature.begin() + 1, signature.end());
+		return signature;
 	}
 
 	std::vector<ConnectedCluster>::const_iterator findContent(const ConnectedCluster &connectedCluster) const
 	{
-		for(auto it = content.cbegin(); it != content.cend(); ++it)
+		if(auto spConnected = connectedCluster.cluster.lock())
 		{
-			if(it->cluster == connectedCluster.cluster)
-			{
-				return it;
-			}
+			return findContent(spConnected);
 		}
 
 		return content.cend();
@@ -115,9 +117,12 @@ public:
 	{
 		for(auto it = content.cbegin(); it != content.cend(); ++it)
 		{
-			if(it->cluster == cluster)
+			if(auto spContent = it->cluster.lock())
 			{
-				return it;
+				if(spContent == cluster)
+				{
+					return it;
+				}
 			}
 		}
 
@@ -128,22 +133,28 @@ public:
 	{
 		for(auto it = content.begin(); it != content.end(); ++it)
 		{
-			if(it->cluster == cluster)
+			if(auto spContent = it->cluster.lock())
 			{
-				return it;
+				if(spContent == cluster)
+				{
+					return it;
+				}
 			}
 		}
 
 		return content.end();
 	}
 
-	std::vector<std::shared_ptr<Cluster> >::const_iterator findReference(const std::shared_ptr<Cluster> &cluster) const
+	std::vector<std::weak_ptr<Cluster> >::const_iterator findReference(const std::shared_ptr<Cluster> &cluster) const
 	{
 		for(auto it = references.cbegin(); it != references.cend(); ++it)
 		{
-			if(*it == cluster)
+			if(auto spReference = it->lock())
 			{
-				return it;
+				if(spReference == cluster)
+				{
+					return it;
+				}
 			}
 		}
 
@@ -205,8 +216,11 @@ public:
 		std::size_t referenceFrequency = 0;
 		for(auto reference = references.cbegin(); reference != references.cend(); ++reference)
 		{
-			auto it = findContent(*reference);
-			referenceFrequency += it->frequency;
+			if(auto spReference = reference->lock())
+			{
+				auto it = findContent(spReference);
+				referenceFrequency += it->frequency;
+			}
 		}
 
 		return referenceFrequency;
@@ -231,7 +245,10 @@ public:
 	{
 		for(const ConnectedCluster &c : newContent)
 		{
-			addContent(c.cluster, c.frequency, c.percentage);
+			if(auto spContent = c.cluster.lock())
+			{
+				addContent(spContent, c.frequency, c.percentage);
+			}
 		}
 	}
 
@@ -243,11 +260,14 @@ public:
 		}
 	}
 
-	void addReferences(const std::vector<std::shared_ptr<Cluster> > &newReferences)
+	void addReferences(const std::vector<std::weak_ptr<Cluster> > &newReferences)
 	{
-		for(const std::shared_ptr<Cluster> &newReference : newReferences)
+		for(const std::weak_ptr<Cluster> &newReference : newReferences)
 		{
-			addReference(newReference);
+			if(auto spReference = newReference.lock())
+			{
+				addReference(spReference);
+			}
 		}
 	}
 
@@ -281,9 +301,14 @@ public:
 		return content;
 	}
 
-	std::vector<std::shared_ptr<Cluster> >& getReferences()
+	std::vector<std::weak_ptr<Cluster> >& getReferences()
 	{
 		return references;
+	}
+
+	size_t getFirstWord() const
+	{
+		return words[0];
 	}
 
 	std::string to_string(const std::vector<std::string> &allWords, int maxLevels=1) const
@@ -302,11 +327,14 @@ public:
 		first = true;
 		if(maxLevels > 0)
 		{
-			for(std::shared_ptr<Cluster> reference : references)
+			for(std::weak_ptr<Cluster> reference : references)
 			{
-				if(first)first = false;
-				else ss<<",";
-				ss<<reference->to_short_string(allWords, maxLevels-1);
+				if(auto spReference = reference.lock())
+				{
+					if(first)first = false;
+					else ss<<",";
+					ss<<spReference->to_short_string(allWords, maxLevels-1);
+				}
 			}
 		}
 		else ss<<"...";
@@ -317,9 +345,12 @@ public:
 		{
 			for(const ConnectedCluster &content : content)
 			{
-				if(first)first = false;
-				else ss<<",";
-				ss<<content.cluster->to_short_string(allWords, maxLevels-1)<<"("<<content.frequency<<"x,"<<content.percentage*100<<"%)";
+				if(auto spContent = content.cluster.lock())
+				{
+					if(first)first = false;
+					else ss<<",";
+					ss<<spContent->to_short_string(allWords, maxLevels-1)<<"("<<content.frequency<<"x,"<<content.percentage*100<<"%)";
+				}
 			}
 		}
 		else ss<<"...";
@@ -341,11 +372,14 @@ public:
 				ss<<"(";
 				if(maxLevels > 0)
 				{
-					for(std::shared_ptr<Cluster> reference : references)
+					for(std::weak_ptr<Cluster> reference : references)
 					{
-						if(first)first = false;
-						else ss<<",";
-						ss<<reference->to_short_string(allWords, maxLevels-1);
+						if(auto spReference = reference.lock())
+						{
+							if(first)first = false;
+							else ss<<",";
+							ss<<spReference->to_short_string(allWords, maxLevels-1);
+						}
 					}
 				}
 				else ss<<"...";
