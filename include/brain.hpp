@@ -49,28 +49,25 @@ public:
 	std::vector<std::shared_ptr<Cluster> > createClusters(const std::vector<std::size_t> &wordIndices)
 	{
 		std::vector<std::shared_ptr<Cluster> > newClusters;
-		newClusters.reserve(wordIndices.size());
-		
-		std::vector<std::shared_ptr<Cluster> > createdClusters;
+		newClusters.reserve(wordIndices.size() * (wordIndices.size() - 1));
 
+		std::vector<std::shared_ptr<Cluster> > baseClusters;
 		for(std::size_t index : wordIndices)
 		{
-			bool found = false;
+			std::vector<std::size_t> baseSig = {index};
 
-			for(const std::shared_ptr<Cluster> &cluster : clusters)
+			auto it = clusterIndicesBySignature.find(baseSig);
+			if(it != clusterIndicesBySignature.end())
 			{
-				if(cluster->hasReferenceToWord(index))
-				{
-					found = true;
-					break;
-				}
+				baseClusters.push_back(clusters[it->second]);
 			}
-
-			if(!found)
+			else
 			{
-				auto cluster = std::make_shared<Cluster>(index);
-				createdClusters.push_back(cluster);
-				//std::cout<<"DEBUG: created temp cluster for word "<<words[index]<<std::endl;
+				std::shared_ptr<Cluster> baseCluster = std::make_shared<Cluster>(index);
+				clusterIndicesBySignature[baseSig] = clusters.size();
+				clusters.push_back(baseCluster);
+				clustersByWordId[index].push_back(baseCluster);
+				baseClusters.push_back(baseCluster);
 			}
 		}
 
@@ -79,57 +76,27 @@ public:
 			for(std::size_t j = 0; j < wordIndices.size(); ++j)
 			{
 				if(i != j)
-					{
+				{
 					std::size_t wordIndex = wordIndices[i];
-					std::size_t referenceIndex = wordIndices[j];
+					std::shared_ptr<Cluster> refBaseCluster = baseClusters[j];
 
-					//std::cout<<"DEBUG: currently processing ("<<words[wordIndex]<<"|"<<words[referenceIndex]<<")"<<std::endl;
-					
-					std::vector<std::shared_ptr<Cluster> > references = findClustersForWord(referenceIndex);
+					const std::vector<std::size_t> signature = Cluster::createSignature(wordIndex, refBaseCluster->getFirstWord());
 
-					for(const std::shared_ptr<Cluster> &cluster : createdClusters)
+					auto it = clusterIndicesBySignature.find(signature);
+					if(it == clusterIndicesBySignature.end())
 					{
-						if(cluster->containsWord(referenceIndex))
-						{
-							references.push_back(cluster);
-						}
+						std::shared_ptr<Cluster> cluster = std::make_shared<Cluster>(wordIndex, refBaseCluster);
+						clusterIndicesBySignature[signature] = clusters.size();
+						clusters.push_back(cluster);
+						clustersByWordId[wordIndex].push_back(cluster);
+						newClusters.push_back(cluster);
 					}
-
-					//std::cout<<"DEBUG: found "<<references.size()<<" reference clusters:"<<std::endl;
-					//for(std::shared_ptr<Cluster> cluster : references)std::cout<<" - "<<cluster->to_string(words)<<std::endl;
-
-					for(const std::shared_ptr<Cluster> &reference : references)
+					else
 					{
-						const std::vector<std::size_t> signature = Cluster::createSignature(wordIndex, reference);
-
-						auto it = clusterIndicesBySignature.find(signature);
-						if(it == clusterIndicesBySignature.end())
-						{
-							for(std::shared_ptr<Cluster> &cluster : createdClusters)
-							{
-								if(cluster->containsWord(wordIndex))
-								{
-									cluster->addReference(reference);
-									newClusters.push_back(cluster);
-								}
-							}
-						}
-						else
-						{
-							clusters[it->second]->addReference(reference);
-							newClusters.push_back(clusters[it->second]);
-						}
+						newClusters.push_back(clusters[it->second]);
 					}
 				}
 			}
-		}
-
-		for(std::shared_ptr<Cluster> &cluster : createdClusters)
-		{
-			const std::vector<std::size_t> signature = cluster->getSignature();
-			clusterIndicesBySignature[signature] = clusters.size();
-			clusters.push_back(cluster);
-			clustersByWordId[cluster->getFirstWord()].push_back(cluster);
 		}
 
 		for(size_t i = 0; i < newClusters.size(); ++i)

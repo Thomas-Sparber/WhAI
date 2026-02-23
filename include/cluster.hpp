@@ -103,6 +103,12 @@ public:
 		return signature;
 	}
 
+	static std::vector<std::size_t> createSignature(std::size_t word, std::size_t reference)
+	{
+		std::vector<std::size_t> signature = { word, reference };
+		return signature;
+	}
+
 	std::vector<ConnectedCluster>::const_iterator findContent(const ConnectedCluster &connectedCluster) const
 	{
 		if(auto spConnected = connectedCluster.cluster.lock())
