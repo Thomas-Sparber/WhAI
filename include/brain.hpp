@@ -49,13 +49,14 @@ public:
 		for(std::size_t i = 0; i < levels.size() - 1; ++i)
 		{
 			Logger::WRITE_TO_LOG(Logger::Debug, "Brain level ",(i+1)," is dreaming...");
-			const std::vector<ClusterIndex> abstractedClusters = levels[i].dream(wc, cc);
+			bool isLevel0 = (i == 0);
+			const std::vector<ClusterIndex> abstractedClusters = levels[i].dream(isLevel0, wc, cc);
 
 			levels[i + 1].insertClusters(abstractedClusters, cc);
 		}
 
 		Logger::WRITE_TO_LOG(Logger::Debug, "Brain level ",levels.size()," is dreaming...");
-		const std::vector<ClusterIndex> abstractedClusters = levels[levels.size() - 1].dream(wc, cc);
+		const std::vector<ClusterIndex> abstractedClusters = levels[levels.size() - 1].dream(false, wc, cc);
 		levels[levels.size() - 1].setClusters(abstractedClusters);
 
 		Logger::WRITE_TO_LOG(Logger::Debug, "Brain finished dreaming. Level 1: ",levels[0].getAllClusters().size()," clusters, Level ",levels.size(),": ",levels[levels.size()-1].getAllClusters().size()," clusters");

@@ -171,6 +171,22 @@ public:
 		return std::find(references.cbegin(), references.cend(), cluster);
 	}
 
+	std::vector<WordIndex> getReferenceWords(const ClusterContainer &cc) const
+	{
+		std::vector<WordIndex> result;
+
+		for(ClusterIndex reference : references)
+		{
+			if(std::shared_ptr<Cluster> cluster = cc[reference])
+			{
+				result.insert(result.end(), cluster->words.begin(), cluster->words.end());
+			}
+			else Logger::WRITE_TO_LOG(Logger::Error, "Ouch. words: reference",reference,", ",words,", references: ",references.size(),", content: ",content.size());
+		}
+
+		return result;
+	}
+
 	float compare(const Cluster &cl) const
 	{
 		/*const Cluster *c1 = (cl.content.size() < this->content.size() ? &cl : this);

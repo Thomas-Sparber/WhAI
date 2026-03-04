@@ -175,7 +175,39 @@ public:
 		Logger::WRITE_TO_LOG(Logger::Debug, "After: ",clusters.size());
 	}
 
-	std::vector<MergeCandidate> calculateMergeCandidates(const std::vector<ClusterIndex> &currentClusters, std::unordered_map<std::vector<std::size_t>,double,vector_hasher> &percentages, std::shared_mutex &percentagesMutex, const ClusterContainer &cc, const WordContainer &/*wc*/)
+	std::size_t findElbowCutoffForFrequencies(const std::vector<std::pair<WordIndex, size_t>> &wordFrequencies)
+	{
+		if(wordFrequencies.size() < 3)return 0;
+
+		double x1 = 0;
+		double y1 = wordFrequencies.front().second;
+		double x2 = wordFrequencies.size() - 1;
+		double y2 = wordFrequencies.back().second;
+
+		double maxDistance = -1.0;
+		size_t bestIndex = 0;
+
+		for(size_t i = 0; i < wordFrequencies.size(); ++i)
+		{
+			double x0 = i;
+			double y0 = wordFrequencies[i].second;
+
+			double numerator = std::abs((y2 - y1) * x0 - (x2 - x1) * y0 + x2 * y1 - y2 * x1);
+			double denominator = std::sqrt(std::pow(y2 - y1, 2) + std::pow(x2 - x1, 2));
+			double distance = numerator / denominator;
+
+			if(distance > maxDistance)
+			{
+				maxDistance = distance;
+				bestIndex = i;
+			}
+		}
+		
+		Logger::WRITE_TO_LOG(Logger::Debug, "Geometric elbow found at: ", wordFrequencies[bestIndex].first, " index: ", bestIndex);
+		return bestIndex;
+	}
+
+	std::vector<MergeCandidate> calculateMergeCandidates(const std::vector<ClusterIndex> &currentClusters, bool findStopWords, std::unordered_map<std::vector<std::size_t>,double,vector_hasher> &percentages, std::shared_mutex &percentagesMutex, const ClusterContainer &cc, const WordContainer &wc)
 	{
 		const std::size_t partitions = 16;
 
@@ -189,7 +221,7 @@ public:
 		std::vector<std::unordered_set<std::pair<std::size_t,std::size_t>,pair_hasher>> checkedSets(partitions);
 		std::vector<std::mutex> checkedSetsMutex(partitions);
 
-		size_t estimatedPairs = 0;
+		/*size_t estimatedPairs = 0;
 		for(auto it = clustersByWordId.begin(); it != clustersByWordId.end(); ++it)
 		{
 			const std::vector<ClusterIndex> &clusterList = it->second;
@@ -204,7 +236,36 @@ public:
 		for(std::size_t i = 0; i < partitions; ++i)
 		{
 			checkedSets[i].reserve(estimatedPairs / partitions);
+		}*/
+
+		std::vector<std::pair<WordIndex, size_t>> wordFrequencies;
+		for(auto const& [wordId, clusterList] : clustersByWordId)
+		{
+			wordFrequencies.push_back({wordId, clusterList.size()});
 		}
+
+		std::sort(wordFrequencies.begin(), wordFrequencies.end(), [](auto &a, auto &b) { return a.second > b.second; });
+
+		//for(const std::pair<WordIndex, size_t> wordFrequency : wordFrequencies)
+		//{
+		//	Logger::WRITE_TO_LOG(Logger::Debug, wc[wordFrequency.first],": ",wordFrequency.second);
+		//}
+
+		std::unordered_set<WordIndex> stopWordSet;
+		if(findStopWords)
+		{
+			size_t stopWordCutoff = findElbowCutoffForFrequencies(wordFrequencies);
+
+			for(std::size_t i = 0; i < stopWordCutoff; ++i)
+			{
+				stopWordSet.insert(wordFrequencies[i].first);
+			}
+		}
+
+		auto isStopWord = [&stopWordSet](WordIndex word)
+		{
+			return stopWordSet.find(word) != stopWordSet.end();
+		};
 
 		unsigned int numThreads = std::thread::hardware_concurrency();
 		if(numThreads == 0)numThreads = 4;
@@ -214,12 +275,18 @@ public:
 		//Compare all clusters with each other
 		for(unsigned int t = 0; t < numThreads; ++t)
 		{
-			futures.push_back(std::async(std::launch::async, [t, numThreads, this, &candidatesMutex, &candidates, &percentages, &percentagesMutex, &checkedSets, &currentClustersSet, &checkedSetsMutex, &cc/*, &wc*/]()
+			futures.push_back(std::async(std::launch::async, [t, numThreads, this, &candidatesMutex, &candidates, &findStopWords, &percentages, &percentagesMutex, &checkedSets, &currentClustersSet, &checkedSetsMutex, &isStopWord, &cc, &wc]()
 			{			
 				std::vector<MergeCandidate> localCandidates;
 				
 				for(auto it = clustersByWordId.begin(); it != clustersByWordId.end(); ++it)
 				{
+					if(findStopWords && isStopWord(it->first))
+					{
+						if(t == 0)Logger::WRITE_TO_LOG(Logger::Debug, "Ignoring stopword ",wc[it->first]);
+						continue;
+					}
+
 					const std::vector<ClusterIndex>& clusterList = it->second;
 					//Logger::WRITE_TO_LOG(Logger::Debug, "Calculating similarity: ",std::setw(10),i,"/",std::setw(10),toCombine.size());
 
@@ -243,6 +310,22 @@ public:
 							continue;
 						}
 
+						if(findStopWords && c1->getReferencesSize() == 1)
+						{
+							//If references > 1 it means that it was already merged previously where it was not classified as stopword
+							bool c1ContainsStopwordReference = false;
+							std::vector<WordIndex> c1References = c1->getReferenceWords(cc);
+							for(WordIndex reference : c1References)
+							{
+								if(isStopWord(reference))
+								{
+									c1ContainsStopwordReference = true;
+									break;
+								}
+							}
+							if(c1ContainsStopwordReference)continue;
+						}
+
 						for(size_t j = i + 1; j < clusterList.size(); ++j)
 						{
 							if(currentClustersSet.count(clusterList[j]) == 0)
@@ -263,6 +346,22 @@ public:
 								{
 									//Skipping base clusters
 									continue;
+								}
+
+								if(c2->getReferencesSize() == 1)
+								{
+									//If references > 1 it means that it was already merged previously where it was not classified as stopword
+									bool c2ContainsStopwordReference = false;
+									std::vector<WordIndex> c2References = c2->getReferenceWords(cc);
+									for(WordIndex reference : c2References)
+									{
+										if(isStopWord(reference))
+										{
+											c2ContainsStopwordReference = true;
+											break;
+										}
+									}
+									if(c2ContainsStopwordReference)continue;
 								}
 
 								std::size_t minId = std::min(clusterList[i].id, clusterList[j].id);
@@ -413,12 +512,12 @@ public:
 		return 0;
 	}
 
-	std::vector<ClusterIndex> dream(const WordContainer &wc, ClusterContainer &cc)
+	std::vector<ClusterIndex> dream(bool findStopWords, const WordContainer &wc, ClusterContainer &cc)
 	{
-		return dream(clusters, wc, cc);
+		return dream(clusters, findStopWords, wc, cc);
 	}
 
-	std::vector<ClusterIndex> dream(const std::vector<ClusterIndex>& toCombine, const WordContainer &wc, ClusterContainer &cc)
+	std::vector<ClusterIndex> dream(const std::vector<ClusterIndex>& toCombine, bool findStopWords, const WordContainer &wc, ClusterContainer &cc)
 	{
 		Logger::WRITE_TO_LOG(Logger::Info, "BrainLevel is dreaming... merging clusters.");
 
@@ -434,7 +533,7 @@ public:
 		{
 			Logger::WRITE_TO_LOG(Logger::Info, "Dreaming epoch ",epochCounter,": ",currentClusters.size()," clusters.");
 
-			std::vector<MergeCandidate> candidates = calculateMergeCandidates(currentClusters, percentages, percentagesMutex, cc, wc);
+			std::vector<MergeCandidate> candidates = calculateMergeCandidates(currentClusters, findStopWords, percentages, percentagesMutex, cc, wc);
 
 			Logger::WRITE_TO_LOG(Logger::Debug, candidates.size()," merge candidates");
 
