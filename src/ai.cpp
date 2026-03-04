@@ -1,5 +1,4 @@
 #include <brain.hpp>
-#include <texttokenizer.hpp>
 
 #include <fstream>
 #include <iostream>
@@ -8,41 +7,78 @@ using std::cout;
 using std::endl;
 using std::ifstream;
 using std::map;
+using std::ofstream;
 using std::shared_ptr;
+using std::sort;
 using std::string;
 using std::vector;
 
 int main(int argc, char *args[])
 {
-	if(argc == 1)
+	if(argc < 3)
 	{
-		cout<<"Usage: "<<args[0]<<" [Text]"<<endl;
+		cout<<"Usage: "<<args[0]<<" [command] [text]"<<endl;
+		cout<<endl;
+		cout<<"Available commands:"<<endl;
+		cout<<" - train"<<endl;
+		cout<<" - get-vector"<<endl;
 		return 1;
 	}
 	
-	Brain brain;
+	Brain brain(5);
 
-	string text(args[1]);
+	ifstream inBrainFile("brainfile", std::ios::binary);
+	if(inBrainFile)brain.load(inBrainFile);
+
+	string command(args[1]);
+	string text(args[2]);
 	ifstream in(text);
 	if(in)
 	{
 		text = string(std::istreambuf_iterator<char>{in}, std::istreambuf_iterator<char>{});
 	}
-	
-	for(const string &sentence : TextTokenizer::tokenizeSentence(text))
+
+	if(command == "train")
 	{
-		vector<string> tokens = TextTokenizer::tokenize(sentence);
-		cout<<tokens.size()<<" tokens"<<endl;
+		brain.train(text);
 
-		vector<std::size_t> indices = brain.getIndices(tokens);
-		vector<shared_ptr<Cluster> > clusters = brain.createClusters(indices);
-
-		//brain.combineAllClusters(clusters);
-		//cout<<"All combined clusters: "<<clusters.size()<<endl;
+		ofstream outBrainFile("brainfile", std::ios::binary);
+		brain.save(outBrainFile);
 	}
+	else if(command == "get-vector")
+	{
+		WordIndex index = brain.getWordIndex(text);
+		vector<WordVectorComponent> wordVector = brain.createVectorForWord(index);
 
-	cout<<"Finished. All clusters:"<<endl;
-	for(shared_ptr<Cluster> cluster : brain.getAllClusters())cout<<" - "<<cluster->to_string(brain.getAllWords())<<endl;
+		bool first = true;
+		cout<<text<<": [";
+		for(const WordVectorComponent &v : wordVector)
+		{
+			if(first)first = false;
+			else cout<<",";
+			cout<<v.length;
+		}
+		cout<<"]"<<endl;
+
+		vector<WordVectorComponent> sortedVector = wordVector;
+		sort(sortedVector.begin(), sortedVector.end(), [](const WordVectorComponent &a, const WordVectorComponent &b)
+		{
+			return a.length > b.length;
+		});
+
+		if(sortedVector.size() >= 3)
+		{
+			cout<<"Peak clusters:"<<endl;
+			for(size_t i = 0; i < 3; ++i)
+			{
+				cout<<" - {"<<sortedVector[i].length<<"} : "<<brain.getCc()[sortedVector[i].cluster]->to_short_string(brain.getWc(), brain.getCc())<<endl;
+			}
+		}
+	}
+	else
+	{
+		cout<<"Unknown command \""<<command<<"\""<<endl;
+	}
 
 	return 0;
 }

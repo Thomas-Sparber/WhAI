@@ -1,0 +1,140 @@
+#include <brain.hpp>
+
+#include <sstream>
+
+using std::shared_ptr;
+using std::string;
+using std::stringstream;
+using std::vector;
+
+int main(int /*argc*/, char */*args*/[])
+{
+	Brain brain1(1);
+
+	vector<string> tokens = TextTokenizer::tokenize("a b c d");
+	vector<WordIndex> indices = brain1.getWordIndices(tokens);
+	vector<ClusterIndex> created = brain1.createClusters(indices);
+
+	stringstream ss;
+	brain1.save(ss);
+
+	Logger::WRITE_TO_LOG(Logger::Info, "Brain size: ",ss.str().size()," bytes");
+
+	Brain brain2(1);
+	brain2.load(ss);
+
+	vector<shared_ptr<Cluster>> clusters1 = brain1.getCc().getClusters();
+	vector<shared_ptr<Cluster>> clusters2 = brain2.getCc().getClusters();
+
+	if(clusters1.size() != clusters2.size())
+	{
+		Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",clusters1.size()," != ",clusters2.size());
+		return 1;
+	}
+
+	for(size_t i = 0; i < clusters1.size(); ++i)
+	{
+		shared_ptr<Cluster> c1 = clusters1[i];
+		shared_ptr<Cluster> c2 = clusters2[i];
+
+		vector<WordIndex> words1 = c1->getWords();
+		vector<WordIndex> words2 = c2->getWords();
+
+		if(words1.size() != words2.size())
+		{
+			Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",words1.size()," != ",words2.size());
+			return 1;
+		}
+
+		for(size_t w = 0; w < words1.size(); ++w)
+		{
+			if(words1[w] != words2[w])
+			{
+				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",words1[w]," != ",words2[w]);
+				return 1;
+			}
+		}
+
+		vector<ClusterIndex> references1 = c1->getReferences();
+		vector<ClusterIndex> references2 = c2->getReferences();
+
+		if(references1.size() != references2.size())
+		{
+			Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",references1.size()," != ",references2.size());
+			return 1;
+		}
+
+		for(size_t w = 0; w < references1.size(); ++w)
+		{
+			if(references1[w] != references2[w])
+			{
+				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",references1[w]," != ",references2[w]);
+				return 1;
+			}
+		}
+
+		vector<ConnectedCluster> content1 = c1->getContent();
+		vector<ConnectedCluster> content2 = c2->getContent();
+
+		if(content1.size() != content2.size())
+		{
+			Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",content1.size()," != ",content2.size());
+			return 1;
+		}
+
+		for(size_t w = 0; w < content1.size(); ++w)
+		{
+			if(content1[w].cluster != content2[w].cluster)
+			{
+				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",content1[w].cluster," != ",content2[w].cluster);
+				return 1;
+			}
+
+			if(content1[w].nextCluster != content2[w].nextCluster)
+			{
+				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",content1[w].nextCluster," != ",content2[w].nextCluster);
+				return 1;
+			}
+
+			if(content1[w].frequency != content2[w].frequency)
+			{
+				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",content1[w].frequency," != ",content2[w].frequency);
+				return 1;
+			}
+		}
+	}
+
+	const std::vector<BrainLevel> levels1 = brain1.getBrainLevels();
+	const std::vector<BrainLevel> levels2 = brain2.getBrainLevels();
+
+	if(levels1.size() != levels2.size())
+	{
+		Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",levels1.size()," != ",levels2.size());
+		return 1;
+	}
+
+	for(size_t i = 0; i < levels1.size(); ++i)
+	{
+		vector<ClusterIndex> levelClusters1 = levels1[i].getAllClusters();
+		vector<ClusterIndex> levelClusters2 = levels2[i].getAllClusters();
+
+		if(levelClusters1.size() != levelClusters2.size())
+		{
+			Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",levelClusters1.size()," != ",levelClusters2.size());
+			return 1;
+		}
+
+		for(size_t w = 0; w < levelClusters1.size(); ++w)
+		{
+			if(levelClusters1[w] != levelClusters2[w])
+			{
+				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",levelClusters1[w]," != ",levelClusters2[w]);
+				return 1;
+			}
+		}
+	}
+
+	Logger::WRITE_TO_LOG(Logger::Status, "Passed");
+
+	return 0;
+}

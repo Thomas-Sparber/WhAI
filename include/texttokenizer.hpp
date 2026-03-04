@@ -41,8 +41,6 @@ public:
 
 		for(char c : input)
 		{
-			currentSentence += c;
-
 			if (delimiters.find(c) != std::string::npos)
 			{
 				std::size_t first = currentSentence.find_first_not_of(" \t\n\r");
@@ -51,6 +49,10 @@ public:
 					sentences.push_back(currentSentence.substr(first));
 				}
 				currentSentence.clear();
+			}
+			else
+			{
+				currentSentence += c;
 			}
 		}
 

@@ -1,44 +1,66 @@
-CXX=g++
+CXX=clang++
+#CXX=g++
 
-CXXFLAGS=-c -std=c++17 -Wall -Wextra -Weffc++ -Wno-psabi -I./include
-CXXFLAGS_DEBUG=-g -O0 -funwind-tables
-CXXFLAGS_RELEASE=-O3 -DNDEBUG
+CXXFLAGS_COMMON=-std=c++17 -Wall -Wextra -Weffc++ -Wno-psabi -g -O3 -funwind-tables -I./include
+CXXFLAGS_CLANG=-fsanitize=address -fno-omit-frame-pointer
+CXXFLAGS_GCC=
+CXXFLAGS=$(CXXFLAGS_COMMON) $(CXXFLAGS_CLANG)
+#CXXFLAGS=$(CXXFLAGS_COMMON) $(CXXFLAGS_GCC)
 
-LDFLAGS=-pthread
-LDFLAGS_DEBUG=
-LDFLAGS_RELEASE=
+LDFLAGS_COMMON=-pthread
+LDFLAGS_CLANG=-fsanitize=address
+LDFLAGS_GCC=
+LDFLAGS=$(LDFLAGS_COMMON) $(LDFLAGS_CLANG)
+#LDFLAGS=$(LDFLAGS_COMMON) $(LDFLAGS_GCC)
 
-SOURCES=\
+SOURCES=
+
+MAIN=\
 	src/ai.cpp
 
-#Main targets
-all: ai_debug ai_release
+ALL_SOURCES=$(SOURCES) $(MAIN)
 
-OBJECTS_DEBUG=$(SOURCES:src/%.cpp=bin/%.cpp.debug.o)
-OBJECTS_RELEASE=$(SOURCES:src/%.cpp=bin/%.cpp.release.o)
-DEPS=$(OBJECTS:%=bin/%.cpp.debug.d)
+#Main targets
+MAIN_TARGET=ai
+TEST_TARGETS=\
+	test_tokenizer \
+	test_referencefrequency \
+	test_create \
+	test_findcontent \
+	test_mergecandidates \
+	test_compare \
+	test_save
+
+all: $(MAIN_TARGET)
+tests: $(TEST_TARGETS)
+
+ALL_SOURCES = $(SOURCES) $(MAIN) $(wildcard $(TEST_DIR)/*.cpp)
+OBJECTS=$(SOURCES:src/%.cpp=bin/%.cpp.o)
+MAIN_OBJECT=$(MAIN:src/%.cpp=bin/%.cpp.o)
+DEPS=$(ALL_SOURCES:src/%.cpp=bin/%.cpp.d)
 -include $(DEPS)
 
-ai_debug: $(OBJECTS_DEBUG)
+ai: $(OBJECTS) $(MAIN_OBJECT)
 	@echo "Linking $@"
-	@$(CXX) $< -o $@ $(LDFLAGS) $(LDFLAGS_DEBUG) $($@_FLAGS)
+	@$(CXX) $^ -o $@ $(LDFLAGS)
 
-ai_release: $(OBJECTS_RELEASE)
+test_%: $(OBJECTS) bin/test_%.cpp.o
 	@echo "Linking $@"
-	@$(CXX) $< -o $@ $(LDFLAGS) $(LDFLAGS_RELEASE) $($@_FLAGS)
+	@$(CXX) $^ -o $@ $(LDFLAGS)
+	./$@
 
-bin/%.cpp.debug.o: src/%.cpp
+bin/%.cpp.o: src/%.cpp
 	@echo "Compiling $@"
-	@$(CXX) -MD $(CXXFLAGS) $(CXXFLAGS_DEBUG) -o $@ $<
-
-bin/%.cpp.release.o: src/%.cpp
-	@echo "Compiling $@"
-	@$(CXX) -MD $(CXXFLAGS) $(CXXFLAGS_RELEASE) -o $@ $<
+	@$(CXX) -c -MD $(CXXFLAGS) -o $@ $<
 
 clean:
-	rm -f \
+	@echo "Cleaning"
+	@rm -f \
 		bin/*.o \
 		bin/*.d \
-		$(all)
+		$(MAIN_TARGET) \
+		$(MAIN_TARGET:%=%.exe) \
+		$(TEST_TARGETS) \
+		$(TEST_TARGETS:%=%.exe)
 
-.PHONY: all debug release clean
+.PHONY: all clean gcc tests
