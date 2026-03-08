@@ -147,9 +147,10 @@ public:
 		return clusters;
 	}
 
-	void setClusters(const std::vector<ClusterIndex> &newClusters)
+	void setClusters(const std::vector<ClusterIndex> &newClusters, const ClusterContainer &cc)
 	{
 		clusters = newClusters;
+		rebuildIndices(cc);
 	}
 
 	void cleanupClusters(const ClusterContainer &cc)

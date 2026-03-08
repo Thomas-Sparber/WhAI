@@ -57,7 +57,7 @@ public:
 
 		Logger::WRITE_TO_LOG(Logger::Debug, "Brain level ",levels.size()," is dreaming...");
 		const std::vector<ClusterIndex> abstractedClusters = levels[levels.size() - 1].dream(false, wc, cc);
-		levels[levels.size() - 1].setClusters(abstractedClusters);
+		levels[levels.size() - 1].setClusters(abstractedClusters, cc);
 
 		Logger::WRITE_TO_LOG(Logger::Debug, "Brain finished dreaming. Level 1: ",levels[0].getAllClusters().size()," clusters, Level ",levels.size(),": ",levels[levels.size()-1].getAllClusters().size()," clusters");
 
@@ -69,7 +69,7 @@ public:
 		return levels[levels.size() - 1].createVectorForWord(word, cc);
 	}
 
-	void train(const std::string &text, size_t batchSize = 10)
+	void train(const std::string &text, size_t batchSize = 20)
 	{
 		const std::vector<std::string> &sentences = TextTokenizer::tokenizeSentence(text);
 		for(size_t i = 0; i < sentences.size(); ++i)

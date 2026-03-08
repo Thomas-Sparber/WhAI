@@ -304,12 +304,12 @@ public:
 		if(compareCounter < 0.0) compareCounter = 0.0;
 
 		float score = static_cast<float>(compareCounter / c1->content.size());
-		float wordsFactor = static_cast<float>(std::min(c1->words.size(), c2->words.size())) / std::max(c1->words.size(), c2->words.size());
-		float referencesFactor = static_cast<float>(std::min(c1->references.size(), c2->references.size())) / std::max(c1->references.size(), c2->references.size());
+		//float wordsFactor = static_cast<float>(std::min(c1->words.size(), c2->words.size())) / std::max(c1->words.size(), c2->words.size());
+		//float referencesFactor = static_cast<float>(std::min(c1->references.size(), c2->references.size())) / std::max(c1->references.size(), c2->references.size());
 		float contentFactor = static_cast<float>(std::min(c1->content.size(), c2->content.size())) / std::max(c1->content.size(), c2->content.size());
 
-		//return score * referencesFactor * contentFactor;
-		return (score * 0.7f) + (wordsFactor * 0.1f) + (referencesFactor * 0.1f) + (contentFactor * 0.1f);
+		return score * /*std::sqrt(*/contentFactor/*)*/;
+		//return (score * 0.7f) + (wordsFactor * 0.1f) + (referencesFactor * 0.1f) + (contentFactor * 0.1f);
 	}
 
 	std::size_t getReferenceFrequency(const ClusterContainer &cc) const
