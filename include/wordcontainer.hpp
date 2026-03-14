@@ -13,12 +13,21 @@ public:
 	WordContainer() :
 		words(),
 		wordIndices()
-	{}
+	{
+		words.push_back("");
+	}
 
 	void clear()
 	{
 		words.clear();
 		wordIndices.clear();
+
+		words.push_back("");
+	}
+
+	WordIndex getEmptyWordIndex() const
+	{
+		return WordIndex(0);
 	}
 
 	WordIndex add(const std::string &word)

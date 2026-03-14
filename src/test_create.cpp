@@ -25,7 +25,7 @@ int main(int /*argc*/, char */*args*/[])
 	{
 		bool used = usedClusters.count(cluster) > 0;
 		if(!used)usedClusters.insert(cluster);
-		cout<<brain.getCc()[cluster]->to_string(brain.getWc(), brain.getCc())<<(used ? " (reused)" : "")<<endl;
+		cout<<brain.getCc()[cluster]->to_string(brain.getWc())<<(used ? " (reused)" : "")<<endl;
 	}
 
 	return 0;

@@ -41,7 +41,7 @@ public:
 
 	std::vector<ClusterIndex> createClusters(const std::vector<WordIndex> &wordIndices)
 	{
-		return levels[0].createClusters(wordIndices, cc);
+		return levels[0].createClusters(wordIndices, cc, wc);
 	}
 
 	void dream()
@@ -56,17 +56,96 @@ public:
 		}
 
 		Logger::WRITE_TO_LOG(Logger::Debug, "Brain level ",levels.size()," is dreaming...");
-		const std::vector<ClusterIndex> abstractedClusters = levels[levels.size() - 1].dream(false, wc, cc);
-		levels[levels.size() - 1].setClusters(abstractedClusters, cc);
+		levels[levels.size() - 1].dream(false, wc, cc);
 
-		Logger::WRITE_TO_LOG(Logger::Debug, "Brain finished dreaming. Level 1: ",levels[0].getAllClusters().size()," clusters, Level ",levels.size(),": ",levels[levels.size()-1].getAllClusters().size()," clusters");
+		Logger::WRITE_TO_LOG(Logger::Debug, "Brain finished dreaming.");
 
-		levels[0].cleanupClusters(cc);
+		for(std::size_t i = 0; i < levels.size(); ++i)
+		{
+			Logger::WRITE_TO_LOG(Logger::Debug, "Level ",i+1,": ",levels[i].getAllClusters().size()," clusters");
+		}
+
+		levels[0].clearClusters(cc);
 	}
 
 	std::vector<WordVectorComponent> createVectorForWord(WordIndex word) const
 	{
 		return levels[levels.size() - 1].createVectorForWord(word, cc);
+	}
+
+	std::string generate(std::string seed, std::size_t length)
+	{
+		WordIndex currentWordIdx = wc.getIndex(seed);
+		if(currentWordIdx == wc.getEmptyWordIndex())return "Seed unknown";
+
+		std::string output = seed;
+
+		std::vector<std::vector<WordVectorComponent>> activations(levels.size());
+
+		for(std::size_t i = 0; i < length; ++i)
+		{
+			std::map<WordIndex, double> totalVotes;
+			bool foundAnyContext = false;
+
+			for(int l = levels.size() - 1; l >= 0; --l)
+			{
+				std::vector<WordVectorComponent> activation = levels[l].createVectorForWord(currentWordIdx, cc);
+
+				if(activations[l].size() != activation.size())
+				{
+					activations[l] = activation;
+				}
+				else
+				{
+					for(std::size_t i = 0; i < activation.size(); ++i)
+					{
+						activations[l][i].length = (activations[l][i].length * 0.8) + activation[i].length;
+					}
+				}
+
+				std::map<WordIndex, double> levelVotes = levels[l].predictNext(currentWordIdx, activations[l], cc);
+
+				if (!levelVotes.empty())
+				{
+					foundAnyContext = true;
+
+					double levelWeight = std::pow(2.0, l); 
+					
+					for(auto const& [nextWord, weight] : levelVotes)
+					{
+						totalVotes[nextWord] += weight * levelWeight;
+					}
+				}
+			}
+
+			if(!foundAnyContext)break;
+
+			currentWordIdx = getBestWord(totalVotes);
+			
+			if(currentWordIdx == wc.getEmptyWordIndex())break;
+			
+			output += " " + wc[currentWordIdx];
+		}
+
+		return output;
+	}
+
+	WordIndex getBestWord(const std::map<WordIndex, double> &totalVotes) const
+	{
+		if(totalVotes.empty())return wc.getEmptyWordIndex();
+
+		double totalWeight = 0;
+		for(auto const& [_, weight] : totalVotes)totalWeight += weight;
+
+		double randomValue = (double)rand() / RAND_MAX * totalWeight;
+		double currentSum = 0;
+
+		for(auto const& [word, weight] : totalVotes)
+		{
+			currentSum += weight;
+			if(currentSum >= randomValue)return word;
+		}
+		return totalVotes.begin()->first;
 	}
 
 	void train(const std::string &text, size_t batchSize = 20)
@@ -90,7 +169,7 @@ public:
 		const std::vector<ClusterIndex> &highestLevelClusters = levels[levels.size()-1].getAllClusters();
 
 		Logger::WRITE_TO_LOG(Logger::Info, "Training finished. All highest level clusters: ",highestLevelClusters.size());
-		for(ClusterIndex cluster : highestLevelClusters)Logger::WRITE_TO_LOG(Logger::Info, " - ",cc[cluster]->to_string(wc, cc));
+		for(ClusterIndex cluster : highestLevelClusters)Logger::WRITE_TO_LOG(Logger::Info, " - ",cc[cluster]->to_string(wc));
 	}
 
 	std::vector<BrainLevel>& getBrainLevels()
@@ -98,8 +177,61 @@ public:
 		return levels;
 	}
 
-	void save(std::ostream &out) const
+	void cleanup()
 	{
+		std::vector<std::shared_ptr<Cluster>> &allClusters = cc.getClusters();
+
+		std::vector<bool> isAlive(allClusters.size(), false);
+
+		for(const BrainLevel &level : levels)
+		{
+			for(ClusterIndex idx : level.getAllClusters())
+			{
+				isAlive[idx.id] = true;
+			}
+		}
+
+		std::unordered_map<ClusterIndex, ClusterIndex> replacements;
+		std::size_t backCounter = allClusters.size() - 1;
+		
+		for(std::size_t i = 0; i < allClusters.size() && i < backCounter; ++i)
+		{
+			if(!isAlive[i])
+			{
+				while(backCounter > i && !isAlive[backCounter])
+				{
+					--backCounter;
+				}
+				
+				if(backCounter > i)
+				{
+					std::swap(allClusters[i], allClusters[backCounter]);
+					replacements[ClusterIndex(backCounter)] = ClusterIndex(i);
+					isAlive[i] = true;
+					isAlive[backCounter] = false;
+					--backCounter;
+				}
+			}
+		}
+
+		Logger::WRITE_TO_LOG(Logger::Debug, "Starting cleanup: ", replacements.size(), " clusters moved.");
+
+		for(BrainLevel &level : levels)
+		{
+			level.cleanup(replacements);
+		}
+
+		while(!allClusters.empty() && !isAlive.back())
+		{
+			allClusters.pop_back();
+			isAlive.pop_back();
+		}
+	}
+
+	void save(std::ostream &out)
+	{
+		cleanup();
+
 		const char magic[4] = {'B', 'R', 'N', '1'};
 		out.write(magic, 4);
 
@@ -165,7 +297,7 @@ public:
 
 		for(std::uint64_t i = 0; i < totalClusters; ++i)
 		{
-			allClusters[i]->load(in, cc);
+			allClusters[i]->load(in);
 		}
 
 		std::uint64_t numLevels;

@@ -45,6 +45,11 @@ public:
 	const std::vector<std::shared_ptr<Cluster>>& getClusters() const
 	{
 		return clusters;
+	}
+
+	std::vector<std::shared_ptr<Cluster>>& getClusters()
+	{
+		return clusters;
 	}	
 
 	void setClusters(const std::vector<std::shared_ptr<Cluster>> &newClusters)

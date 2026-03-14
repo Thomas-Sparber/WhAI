@@ -71,9 +71,14 @@ int main(int argc, char *args[])
 			cout<<"Peak clusters:"<<endl;
 			for(size_t i = 0; i < 3; ++i)
 			{
-				cout<<" - {"<<sortedVector[i].length<<"} : "<<brain.getCc()[sortedVector[i].cluster]->to_short_string(brain.getWc(), brain.getCc())<<endl;
+				cout<<" - {"<<sortedVector[i].length<<"} : "<<brain.getCc()[sortedVector[i].cluster]->to_short_string(brain.getWc())<<endl;
 			}
 		}
+	}
+	else if(command == "generate")
+	{
+		string generated = brain.generate(text, 20);
+		cout<<"Generated: "<<generated<<endl;
 	}
 	else
 	{

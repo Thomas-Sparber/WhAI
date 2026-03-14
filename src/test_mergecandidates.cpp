@@ -36,7 +36,7 @@ int main(int /*argc*/, char */*args*/[])
 	for(ClusterIndex cluster : clusters)
 	{
 		shared_ptr<Cluster> c = brain.getCc()[cluster];
-		vector<ConnectedCluster> content = c->findContent(word, brain.getCc());
+		vector<ConnectedWord> content = c->findContent(word);
 		if(content.size() == 0)
 		{
 			Logger::WRITE_TO_LOG(Logger::Error, "Failed");
@@ -46,7 +46,7 @@ int main(int /*argc*/, char */*args*/[])
 
 	shared_mutex percentagesMutex;
 	unordered_map<vector<std::size_t>,double,vector_hasher> percentages;
-	std::vector<MergeCandidate> mergecandidates = level.calculateMergeCandidates(percentages, percentagesMutex, brain.getCc(), brain.getWc());
+	std::vector<MergeCandidate> mergecandidates = level.calculateMergeCandidates(level.getAllClusters(), false, percentages, percentagesMutex, brain.getCc(), brain.getWc());
 
 	if(mergecandidates.size() != 66)
 	{

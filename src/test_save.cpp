@@ -37,26 +37,8 @@ int main(int /*argc*/, char */*args*/[])
 		shared_ptr<Cluster> c1 = clusters1[i];
 		shared_ptr<Cluster> c2 = clusters2[i];
 
-		vector<WordIndex> words1 = c1->getWords();
-		vector<WordIndex> words2 = c2->getWords();
-
-		if(words1.size() != words2.size())
-		{
-			Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",words1.size()," != ",words2.size());
-			return 1;
-		}
-
-		for(size_t w = 0; w < words1.size(); ++w)
-		{
-			if(words1[w] != words2[w])
-			{
-				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",words1[w]," != ",words2[w]);
-				return 1;
-			}
-		}
-
-		vector<ClusterIndex> references1 = c1->getReferences();
-		vector<ClusterIndex> references2 = c2->getReferences();
+		vector<WordIndex> references1 = c1->getReferences();
+		vector<WordIndex> references2 = c2->getReferences();
 
 		if(references1.size() != references2.size())
 		{
@@ -73,8 +55,8 @@ int main(int /*argc*/, char */*args*/[])
 			}
 		}
 
-		vector<ConnectedCluster> content1 = c1->getContent();
-		vector<ConnectedCluster> content2 = c2->getContent();
+		vector<ConnectedWord> content1 = c1->getContent();
+		vector<ConnectedWord> content2 = c2->getContent();
 
 		if(content1.size() != content2.size())
 		{
@@ -84,15 +66,15 @@ int main(int /*argc*/, char */*args*/[])
 
 		for(size_t w = 0; w < content1.size(); ++w)
 		{
-			if(content1[w].cluster != content2[w].cluster)
+			if(content1[w].word != content2[w].word)
 			{
-				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",content1[w].cluster," != ",content2[w].cluster);
+				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",content1[w].word," != ",content2[w].word);
 				return 1;
 			}
 
-			if(content1[w].nextCluster != content2[w].nextCluster)
+			if(content1[w].nextWord != content2[w].nextWord)
 			{
-				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",content1[w].nextCluster," != ",content2[w].nextCluster);
+				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",content1[w].nextWord," != ",content2[w].nextWord);
 				return 1;
 			}
 

@@ -13,42 +13,31 @@ using std::vector;
 
 int main(int /*argc*/, char */*args*/[])
 {
-	ClusterContainer cc;
-
 	vector<string> words = { "a", "b", "c" };
 
-	shared_ptr<Cluster> clusterA = make_shared<Cluster>(WordIndex(0));
-	shared_ptr<Cluster> clusterB = make_shared<Cluster>(WordIndex(1));
-	shared_ptr<Cluster> clusterC = make_shared<Cluster>(WordIndex(2));
+	shared_ptr<Cluster> combined = make_shared<Cluster>(WordIndex(0), WordIndex(1));
 
-	ClusterIndex indexA = cc.create(clusterA);
-	ClusterIndex indexB = cc.create(clusterB);
-	ClusterIndex indexC = cc.create(clusterC);
+	combined->addContent(WordIndex(1), WordIndex(2), 1, 1);
+	combined->addContent(WordIndex(2), WordIndex(3), 2, 1);
+	combined->addContent(WordIndex(3), WordIndex(0), 3, 1);
 
-	shared_ptr<Cluster> combined = make_shared<Cluster>(WordIndex(0));
-	combined->addReference(indexB);
+	combined->calculatePercentages();
 
-	combined->addContent(indexA, 1, 1);
-	combined->addContent(indexB, 2, 1);
-	combined->addContent(indexC, 3, 1);
-
-	combined->calculatePercentages(cc);
-
-	auto itA = combined->findContent(indexA);
-	if(itA == combined->getContent().end())
+	auto resultA = combined->findContent(WordIndex(1));
+	if(resultA.size() == 0)
 	{
 		Logger::WRITE_TO_LOG(Logger::Error, "Failed");
 		return 1;
 	}
 
-	vector<ConnectedCluster> result = combined->findContent(WordIndex(0), cc);
+	vector<ConnectedWord> result = combined->findContent(WordIndex(1));
 	if(result.size() == 0)
 	{
 		Logger::WRITE_TO_LOG(Logger::Error, "Failed");
 		return 1;
 	}
 
-	if(result[0].cluster != indexA)
+	if(result[0].word != WordIndex(1))
 	{
 		Logger::WRITE_TO_LOG(Logger::Error, "Failed");
 		return 1;

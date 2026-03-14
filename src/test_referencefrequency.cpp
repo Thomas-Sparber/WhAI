@@ -13,27 +13,16 @@ using std::vector;
 
 int main(int /*argc*/, char */*args*/[])
 {
-	ClusterContainer cc;
-
 	vector<string> words = { "a", "b", "c" };
 
-	shared_ptr<Cluster> clusterA = make_shared<Cluster>(WordIndex(0));
-	shared_ptr<Cluster> clusterB = make_shared<Cluster>(WordIndex(1));
-	shared_ptr<Cluster> clusterC = make_shared<Cluster>(WordIndex(2));
+	shared_ptr<Cluster> combined = make_shared<Cluster>(WordIndex(1), WordIndex(2));
 
-	ClusterIndex indexA = cc.create(clusterA);
-	ClusterIndex indexB = cc.create(clusterB);
-	ClusterIndex indexC = cc.create(clusterC);
+	combined->addContent(WordIndex(1), WordIndex(2), 1, 1);
+	combined->addContent(WordIndex(2), WordIndex(3), 2, 1);
+	combined->addContent(WordIndex(3), WordIndex(0), 3, 1);
 
-	shared_ptr<Cluster> combined = make_shared<Cluster>(WordIndex(0));
-	combined->addReference(indexB);
-
-	combined->addContent(indexA, 1, 1);
-	combined->addContent(indexB, 2, 1);
-	combined->addContent(indexC, 3, 1);
-
-	size_t referenceFrequency = combined->getReferenceFrequency(cc);
-	if(referenceFrequency != 2)
+	size_t referenceFrequency = combined->getReferenceFrequency();
+	if(referenceFrequency != 3)
 	{
 		Logger::WRITE_TO_LOG(Logger::Error, "Failed. Reference frequency: ",referenceFrequency);
 		return 1;
