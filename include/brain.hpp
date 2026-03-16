@@ -3,9 +3,10 @@
 #include <brainlevel.hpp>
 #include <clustercontainer.hpp>
 #include <logger.hpp>
-#include <texttokenizer.hpp>
+#include <textfunctions.hpp>
 #include <wordcontainer.hpp>
 
+#include <codecvt>
 #include <cstdint>
 #include <vector>
 
@@ -19,12 +20,12 @@ public:
 		levels(levels)
 	{}
 
-	WordIndex getWordIndex(const std::string &token)
+	WordIndex getWordIndex(const std::wstring &token)
 	{
 		return wc.getIndex(token);
 	}
 
-	std::vector<WordIndex> getWordIndices(const std::vector<std::string> &tokens)
+	std::vector<WordIndex> getWordIndices(const std::vector<std::wstring> &tokens)
 	{
 		return wc.getIndices(tokens);
 	}
@@ -39,9 +40,24 @@ public:
 		return cc;
 	}
 
-	std::vector<ClusterIndex> createClusters(const std::vector<WordIndex> &wordIndices)
+	void createClusters(const std::vector<WordIndex> &wordIndices, std::size_t attentionWindowSize=14, std::size_t chunkSize=1000)
 	{
-		return levels[0].createClusters(wordIndices, cc, wc);
+		for(std::size_t i = 0; i < wordIndices.size(); i += chunkSize)
+		{
+			std::size_t startOffset = (i == 0) ? 0 : (attentionWindowSize / 2);
+			auto startIt = wordIndices.begin() + i - startOffset;
+			auto endIt = wordIndices.begin() + std::min(i + chunkSize, wordIndices.size());
+			
+			std::vector<WordIndex> subset(startIt, endIt);
+
+			levels[0].createClusters(subset, attentionWindowSize, cc, wc);
+
+			if(wordIndices.size() > chunkSize)
+			{
+				Logger::WRITE_TO_LOG(Logger::Debug, "Short nap after ",chunkSize," chunks...");
+				dream();
+			}
+		}
 	}
 
 	void dream()
@@ -73,12 +89,12 @@ public:
 		return levels[levels.size() - 1].createVectorForWord(word, cc);
 	}
 
-	std::string generate(std::string seed, std::size_t length)
+	std::wstring generate(std::wstring seed, std::size_t length)
 	{
 		WordIndex currentWordIdx = wc.getIndex(seed);
-		if(currentWordIdx == wc.getEmptyWordIndex())return "Seed unknown";
+		if(currentWordIdx == wc.getEmptyWordIndex())return L"Seed unknown";
 
-		std::string output = seed;
+		std::wstring output = seed;
 
 		std::vector<std::vector<WordVectorComponent>> activations(levels.size());
 
@@ -124,7 +140,7 @@ public:
 			
 			if(currentWordIdx == wc.getEmptyWordIndex())break;
 			
-			output += " " + wc[currentWordIdx];
+			output += L" " + wc[currentWordIdx];
 		}
 
 		return output;
@@ -148,21 +164,14 @@ public:
 		return totalVotes.begin()->first;
 	}
 
-	void train(const std::string &text, size_t batchSize = 20)
+	void train(const std::wstring &text)
 	{
-		const std::vector<std::string> &sentences = TextTokenizer::tokenizeSentence(text);
-		for(size_t i = 0; i < sentences.size(); ++i)
-		{
-			std::vector<std::string> tokens = TextTokenizer::tokenize(sentences[i]);
-			std::vector<WordIndex> indices = wc.getIndices(tokens);
-			createClusters(indices);
+		std::vector<std::wstring> tokens = tokenizeText(text);
+		Logger::WRITE_TO_LOG(Logger::Debug, tokens.size()," tokens");
 
-			if((i + 1) % batchSize == 0)
-			{
-				Logger::WRITE_TO_LOG(Logger::Info, "Short nap after ", i + 1, " sentences...");
-				dream(); 
-			}
-		}
+		std::vector<WordIndex> indices = wc.getIndices(tokens);
+
+		createClusters(indices);
 
 		dream();
 
@@ -237,11 +246,12 @@ public:
 
 		std::uint64_t numWords = wc.getWords().size();
 		out.write(reinterpret_cast<const char*>(&numWords), sizeof(numWords));
-		for(const std::string& w : wc.getWords())
+		for(const std::wstring &w : wc.getWords())
 		{
-			std::uint64_t len = w.size();
-			out.write(reinterpret_cast<const char*>(&len), sizeof(len));
-			out.write(w.data(), len);
+			std::uint64_t num_chars = w.size();
+			std::uint64_t byte_size = num_chars * sizeof(wchar_t);
+			out.write(reinterpret_cast<const char*>(&num_chars), sizeof(num_chars));
+			out.write(reinterpret_cast<const char*>(w.data()), byte_size);
 		}
 		
 		std::uint64_t totalClusters = cc.getClusters().size();
@@ -279,8 +289,9 @@ public:
 		{
 			std::uint64_t len;
 			in.read(reinterpret_cast<char*>(&len), sizeof(len));
-			std::string w(len, '\0');
-			in.read(&w[0], len);
+			std::wstring w;
+			w.reserve(len);
+			in.read(reinterpret_cast<char*>(&w[0]), len * sizeof(wchar_t));
 			wc.add(w);
 		}
 

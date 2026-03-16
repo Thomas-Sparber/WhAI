@@ -15,7 +15,7 @@ int main(int /*argc*/, char */*args*/[])
 {
 	vector<string> words = { "a", "b", "c" };
 
-	shared_ptr<Cluster> combined = make_shared<Cluster>(WordIndex(0), WordIndex(1));
+	shared_ptr<Cluster> combined = make_shared<Cluster>(WordIndex(1), WordIndex(2));
 
 	combined->addContent(WordIndex(1), WordIndex(2), 1, 1);
 	combined->addContent(WordIndex(2), WordIndex(3), 2, 1);

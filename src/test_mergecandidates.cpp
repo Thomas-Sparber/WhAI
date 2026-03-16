@@ -9,17 +9,17 @@ using std::cout;
 using std::endl;
 using std::shared_mutex;
 using std::shared_ptr;
-using std::string;
 using std::vector;
 using std::unordered_map;
+using std::wstring;
 
 int main(int /*argc*/, char */*args*/[])
 {
 	Brain brain(1);
 
-	vector<string> tokens = TextTokenizer::tokenize("a b c d");
+	vector<wstring> tokens = tokenizeText(L"a b c d");
 	vector<WordIndex> indices = brain.getWordIndices(tokens);
-	vector<ClusterIndex> created = brain.createClusters(indices);
+	brain.createClusters(indices);
 
 	BrainLevel &level = brain.getBrainLevels()[0];
 
@@ -46,7 +46,7 @@ int main(int /*argc*/, char */*args*/[])
 
 	shared_mutex percentagesMutex;
 	unordered_map<vector<std::size_t>,double,vector_hasher> percentages;
-	std::vector<MergeCandidate> mergecandidates = level.calculateMergeCandidates(level.getAllClusters(), false, percentages, percentagesMutex, brain.getCc(), brain.getWc());
+	std::vector<MergeCandidate> mergecandidates = level.calculateMergeCandidates(level.getAllClusters(), {}, percentages, percentagesMutex, brain.getCc(), brain.getWc());
 
 	if(mergecandidates.size() != 66)
 	{

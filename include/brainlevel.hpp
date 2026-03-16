@@ -30,17 +30,20 @@ public:
 		clustersByWordId()
 	{}
 
-	std::vector<ClusterIndex> createClusters(const std::vector<WordIndex> &wordIndices, ClusterContainer &cc, WordContainer &wc)
+	std::vector<ClusterIndex> createClusters(const std::vector<WordIndex> &wordIndices, std::size_t attentionWindowSize, ClusterContainer &cc, WordContainer &wc)
 	{
 		std::vector<ClusterIndex> newClusters;
-		newClusters.reserve(wordIndices.size() * (wordIndices.size() - 1));
+		newClusters.reserve(wordIndices.size() * attentionWindowSize);
 
 		std::size_t amountNewClusters = 0;
 		std::size_t amountReusedClusters = 0;
 
 		for(std::size_t i = 0; i < wordIndices.size(); ++i)
 		{
-			for(std::size_t j = 0; j < wordIndices.size(); ++j)
+			std::size_t attentionWindowStart = (i >= attentionWindowSize/2) ? i - attentionWindowSize/2 : 0;
+			std::size_t attentionWindowEnd = (i + attentionWindowSize/2 + 1 < wordIndices.size()) ? i + attentionWindowSize/2 + 1 : wordIndices.size();
+
+			for(std::size_t j = attentionWindowStart; j < attentionWindowEnd; ++j)
 			{
 				if(i != j)
 				{
@@ -49,10 +52,11 @@ public:
 
 					const std::vector<std::size_t> signature = Cluster::createSignature(wordIndex1, wordIndex2);
 
+					ClusterIndex cluster;
 					auto it = clusterIndicesBySignature.find(signature);
 					if(it == clusterIndicesBySignature.end())
 					{
-						ClusterIndex cluster = cc.create(std::make_shared<Cluster>(wordIndex1, wordIndex2));
+						cluster = cc.create(std::make_shared<Cluster>(wordIndex1, wordIndex2));
 						clusterIndicesBySignature[signature] = clusters.size();
 						clusters.push_back(cluster);
 						newClusters.push_back(cluster);
@@ -61,22 +65,20 @@ public:
 					}
 					else
 					{
-						newClusters.push_back(clusters[it->second]);
+						cluster = clusters[it->second];
+						newClusters.push_back(cluster);
 
 						amountReusedClusters++;
 					}
-				}
-			}
-		}
 
-		for(size_t i = 0; i < newClusters.size(); ++i)
-		{
-			for(std::size_t j = 0; j < wordIndices.size(); ++j)
-			{
-				WordIndex nextCluster = wc.getEmptyWordIndex();
-				if(j+1 < wordIndices.size())nextCluster = wordIndices[j+1];
-				cc[newClusters[i]]->addContent(wordIndices[j], nextCluster, 1, 1);
-				storeClusterByWord(newClusters[i], wordIndices[j]);
+					for(std::size_t k = attentionWindowStart; k < attentionWindowEnd; ++k)
+					{
+						WordIndex nextCluster = wc.getEmptyWordIndex();
+						if(k+1 < wordIndices.size())nextCluster = wordIndices[k+1];
+						cc[cluster]->addContent(wordIndices[k], nextCluster, 1, 1);
+						storeClusterByWord(cluster, wordIndices[k]);
+					}
+				}
 			}
 		}
 
@@ -171,7 +173,7 @@ public:
 		}
 	}
 
-	std::size_t findElbowCutoffForFrequencies(const std::vector<std::pair<WordIndex, size_t>> &wordFrequencies)
+	std::size_t findElbowCutoffForFrequencies(const std::vector<std::pair<WordIndex, size_t>> &wordFrequencies) const
 	{
 		if(wordFrequencies.size() < 3)return 0;
 
@@ -199,11 +201,11 @@ public:
 			}
 		}
 		
-		Logger::WRITE_TO_LOG(Logger::Debug, "Geometric elbow found at: ", wordFrequencies[bestIndex].first, " index: ", bestIndex);
+		Logger::WRITE_TO_LOG(Logger::Debug, "Geometric elbow found at: ",wordFrequencies[bestIndex].first," index: ",bestIndex);
 		return bestIndex;
 	}
 
-	std::vector<MergeCandidate> calculateMergeCandidates(const std::vector<ClusterIndex> &currentClusters, bool findStopWords, std::unordered_map<std::vector<std::size_t>,double,vector_hasher> &percentages, std::shared_mutex &percentagesMutex, const ClusterContainer &cc, const WordContainer &/*wc*/)
+	std::vector<MergeCandidate> calculateMergeCandidates(const std::vector<ClusterIndex> &currentClusters, const std::unordered_set<WordIndex> &stopWordsSet, std::unordered_map<std::vector<std::size_t>,double,vector_hasher> &percentages, std::shared_mutex &percentagesMutex, const ClusterContainer &cc, const WordContainer &/*wc*/)
 	{
 		const std::size_t partitions = 16;
 
@@ -217,33 +219,10 @@ public:
 		std::vector<std::unordered_set<std::pair<std::size_t,std::size_t>,pair_hasher>> checkedSets(partitions);
 		std::vector<std::mutex> checkedSetsMutex(partitions);
 
-		std::vector<std::pair<WordIndex, size_t>> wordFrequencies;
-		for(auto const& [wordId, clusterList] : clustersByWordId)
+		bool findStopWords = (stopWordsSet.size() > 0);
+		auto isStopWord = [&stopWordsSet](WordIndex word)
 		{
-			wordFrequencies.push_back({wordId, clusterList.size()});
-		}
-
-		std::sort(wordFrequencies.begin(), wordFrequencies.end(), [](auto &a, auto &b) { return a.second > b.second; });
-
-		//for(const std::pair<WordIndex, size_t> wordFrequency : wordFrequencies)
-		//{
-		//	Logger::WRITE_TO_LOG(Logger::Debug, wc[wordFrequency.first],": ",wordFrequency.second);
-		//}
-
-		std::unordered_set<WordIndex> stopWordSet;
-		if(findStopWords)
-		{
-			size_t stopWordCutoff = findElbowCutoffForFrequencies(wordFrequencies);
-
-			for(std::size_t i = 0; i < stopWordCutoff; ++i)
-			{
-				stopWordSet.insert(wordFrequencies[i].first);
-			}
-		}
-
-		auto isStopWord = [&stopWordSet](WordIndex word)
-		{
-			return stopWordSet.find(word) != stopWordSet.end();
+			return stopWordsSet.find(word) != stopWordsSet.end();
 		};
 
 		unsigned int numThreads = std::thread::hardware_concurrency();
@@ -470,6 +449,38 @@ public:
 		return 0;
 	}
 
+	std::unordered_set<WordIndex> getStopWords(const WordContainer &wc) const
+	{
+		std::vector<std::pair<WordIndex, size_t>> wordFrequencies;
+		for(auto const& [wordId, clusterList] : clustersByWordId)
+		{
+			wordFrequencies.push_back({wordId, clusterList.size()});
+		}
+
+		std::sort(wordFrequencies.begin(), wordFrequencies.end(), [](auto &a, auto &b) { return a.second > b.second; });
+
+		//for(const std::pair<WordIndex, size_t> wordFrequency : wordFrequencies)
+		//{
+		//	Logger::WRITE_TO_LOG(Logger::Debug, wc[wordFrequency.first],": ",wordFrequency.second);
+		//}
+
+		std::unordered_set<WordIndex> stopWordSet;
+		std::wstring stopWordsString;
+		size_t stopWordCutoff = findElbowCutoffForFrequencies(wordFrequencies);
+
+		for(std::size_t i = 0; i < stopWordCutoff; ++i)
+		{
+			if(i != 0)stopWordsString += L", ";
+			stopWordsString += wc[wordFrequencies[i].first];
+
+			stopWordSet.insert(wordFrequencies[i].first);
+		}
+
+		Logger::WRITE_TO_LOG(Logger::Debug, "Stopwords ",stopWordsString," (",stopWordSet.size(),"/",wordFrequencies.size()," = ",stopWordSet.size()*100/wordFrequencies.size(),"%)");
+
+		return stopWordSet;
+	}
+
 	std::vector<ClusterIndex> dream(bool findStopWords, const WordContainer &wc, ClusterContainer &cc)
 	{
 		Logger::WRITE_TO_LOG(Logger::Info, "BrainLevel is dreaming... merging clusters.");
@@ -483,11 +494,17 @@ public:
 		int keepDreaming = true;
 		int epochCounter = 1;
 
+		std::unordered_set<WordIndex> stopWordsSet;
+		if(findStopWords)
+		{
+			stopWordsSet = getStopWords(wc);
+		}
+
 		while(keepDreaming)
 		{
 			Logger::WRITE_TO_LOG(Logger::Info, "Dreaming epoch ",epochCounter,": ",currentClusters.size()," clusters.");
 
-			std::vector<MergeCandidate> candidates = calculateMergeCandidates(currentClusters, findStopWords, percentages, percentagesMutex, cc, wc);
+			std::vector<MergeCandidate> candidates = calculateMergeCandidates(currentClusters, stopWordsSet, percentages, percentagesMutex, cc, wc);
 
 			if(candidates.size() == 0)
 			{

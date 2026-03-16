@@ -1,9 +1,9 @@
 #include <brain.hpp>
+#include <textfunctions.hpp>
 
 #include <fstream>
 #include <iostream>
 
-using std::cout;
 using std::endl;
 using std::ifstream;
 using std::map;
@@ -12,16 +12,21 @@ using std::shared_ptr;
 using std::sort;
 using std::string;
 using std::vector;
+using std::wcout;
+using std::wstring;
 
 int main(int argc, char *args[])
 {
+	std::locale::global(std::locale(""));
+    //std::wcout.imbue(std::locale());
+
 	if(argc < 3)
 	{
-		cout<<"Usage: "<<args[0]<<" [command] [text]"<<endl;
-		cout<<endl;
-		cout<<"Available commands:"<<endl;
-		cout<<" - train"<<endl;
-		cout<<" - get-vector"<<endl;
+		wcout<<"Usage: "<<args[0]<<" [command] [text]"<<endl;
+		wcout<<endl;
+		wcout<<"Available commands:"<<endl;
+		wcout<<" - train"<<endl;
+		wcout<<" - get-vector"<<endl;
 		return 1;
 	}
 	
@@ -30,35 +35,35 @@ int main(int argc, char *args[])
 	ifstream inBrainFile("brainfile", std::ios::binary);
 	if(inBrainFile)brain.load(inBrainFile);
 
-	string command(args[1]);
-	string text(args[2]);
-	ifstream in(text);
-	if(in)
+	wstring command = to_wstring(args[1]);
+	wstring text = to_wstring(args[2]);
+	wstring temp;
+	if(readUTF8File(args[2], temp))
 	{
-		text = string(std::istreambuf_iterator<char>{in}, std::istreambuf_iterator<char>{});
+		text = temp;
 	}
 
-	if(command == "train")
+	if(command == L"train")
 	{
 		brain.train(text);
 
 		ofstream outBrainFile("brainfile", std::ios::binary);
 		brain.save(outBrainFile);
 	}
-	else if(command == "get-vector")
+	else if(command == L"get-vector")
 	{
 		WordIndex index = brain.getWordIndex(text);
 		vector<WordVectorComponent> wordVector = brain.createVectorForWord(index);
 
 		bool first = true;
-		cout<<text<<": [";
+		wcout<<text<<": [";
 		for(const WordVectorComponent &v : wordVector)
 		{
 			if(first)first = false;
-			else cout<<",";
-			cout<<v.length;
+			else wcout<<",";
+			wcout<<v.length;
 		}
-		cout<<"]"<<endl;
+		wcout<<"]"<<endl;
 
 		vector<WordVectorComponent> sortedVector = wordVector;
 		sort(sortedVector.begin(), sortedVector.end(), [](const WordVectorComponent &a, const WordVectorComponent &b)
@@ -68,21 +73,21 @@ int main(int argc, char *args[])
 
 		if(sortedVector.size() >= 3)
 		{
-			cout<<"Peak clusters:"<<endl;
+			wcout<<"Peak clusters:"<<endl;
 			for(size_t i = 0; i < 3; ++i)
 			{
-				cout<<" - {"<<sortedVector[i].length<<"} : "<<brain.getCc()[sortedVector[i].cluster]->to_short_string(brain.getWc())<<endl;
+				wcout<<" - {"<<sortedVector[i].length<<"} : "<<brain.getCc()[sortedVector[i].cluster]->to_short_string(brain.getWc())<<endl;
 			}
 		}
 	}
-	else if(command == "generate")
+	else if(command == L"generate")
 	{
-		string generated = brain.generate(text, 20);
-		cout<<"Generated: "<<generated<<endl;
+		wstring generated = brain.generate(text, 20);
+		wcout<<"Generated: "<<generated<<endl;
 	}
 	else
 	{
-		cout<<"Unknown command \""<<command<<"\""<<endl;
+		wcout<<"Unknown command \""<<command<<"\""<<endl;
 	}
 
 	return 0;

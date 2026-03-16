@@ -14,7 +14,7 @@ public:
 		words(),
 		wordIndices()
 	{
-		words.push_back("");
+		words.push_back(L"");
 	}
 
 	void clear()
@@ -22,7 +22,7 @@ public:
 		words.clear();
 		wordIndices.clear();
 
-		words.push_back("");
+		words.push_back(L"");
 	}
 
 	WordIndex getEmptyWordIndex() const
@@ -30,7 +30,7 @@ public:
 		return WordIndex(0);
 	}
 
-	WordIndex add(const std::string &word)
+	WordIndex add(const std::wstring &word)
 	{
 		WordIndex result(words.size());
 		words.push_back(word);
@@ -38,7 +38,7 @@ public:
 		return result;
 	}
 
-	WordIndex getIndex(const std::string &token)
+	WordIndex getIndex(const std::wstring &token)
 	{
 		WordIndex result;
 
@@ -57,12 +57,12 @@ public:
 		return result;
 	}
 
-	std::vector<WordIndex> getIndices(const std::vector<std::string> &tokens)
+	std::vector<WordIndex> getIndices(const std::vector<std::wstring> &tokens)
 	{
 		std::vector<WordIndex> indices;
 		indices.reserve(tokens.size());
 
-		for(const std::string &token : tokens)
+		for(const std::wstring &token : tokens)
 		{
 			auto it = wordIndices.find(token);
 			if(it == wordIndices.end())
@@ -81,25 +81,25 @@ public:
 		return indices;
 	}
 
-	const std::string& operator[](WordIndex index) const
+	const std::wstring& operator[](WordIndex index) const
 	{
 		if(index.id >= words.size())Logger::WRITE_TO_LOG(Logger::Error, "Ouch. ",index.id," >= ",words.size());
 		return words[index.id];
 	}
 
-	std::string& operator[](WordIndex index)
+	std::wstring& operator[](WordIndex index)
 	{
 		if(index.id >= words.size())Logger::WRITE_TO_LOG(Logger::Error, "Ouch. ",index.id," >= ",words.size());
 		return words[index.id];
 	}
 
-	const std::vector<std::string>& getWords() const
+	const std::vector<std::wstring>& getWords() const
 	{
 		return words;
 	}
 
 private:
-	std::vector<std::string> words;
-	std::map<std::string, WordIndex> wordIndices;
+	std::vector<std::wstring> words;
+	std::map<std::wstring, WordIndex> wordIndices;
 
 }; //end class WordContainer

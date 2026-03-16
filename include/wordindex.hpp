@@ -30,7 +30,7 @@ struct WordIndex
 
 }; //end struct WordIndex
 
-inline static std::ostream& operator<< (std::ostream &out, const WordIndex &w)
+inline static std::wostream& operator<< (std::wostream &out, const WordIndex &w)
 {
 	out<<w.id;
 	return out;

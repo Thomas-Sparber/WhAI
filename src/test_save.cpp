@@ -3,17 +3,17 @@
 #include <sstream>
 
 using std::shared_ptr;
-using std::string;
 using std::stringstream;
 using std::vector;
+using std::wstring;
 
 int main(int /*argc*/, char */*args*/[])
 {
 	Brain brain1(1);
 
-	vector<string> tokens = TextTokenizer::tokenize("a b c d");
+	vector<wstring> tokens = tokenizeText(L"a b c d");
 	vector<WordIndex> indices = brain1.getWordIndices(tokens);
-	vector<ClusterIndex> created = brain1.createClusters(indices);
+	brain1.createClusters(indices);
 
 	stringstream ss;
 	brain1.save(ss);

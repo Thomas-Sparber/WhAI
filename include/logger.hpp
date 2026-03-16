@@ -49,10 +49,10 @@ namespace Logger
 			lastTime()
 		{}
 
-		std::string description;
-		std::string lastMessage;
-		std::string lastWarning;
-		std::string lastError;
+		std::wstring description;
+		std::wstring lastMessage;
+		std::wstring lastWarning;
+		std::wstring lastError;
 		std::string file;
 		int line;
 		std::chrono::time_point<std::chrono::system_clock> lastTime;
@@ -80,16 +80,16 @@ namespace Logger
 	/**
 	  * Returns the stream where to log files are written to
 	 **/
-	inline static std::ostream*& getLogStream()
+	inline static std::wostream*& getLogStream()
 	{
-		static std::ostream *logStream = &std::cout;
+		static std::wostream *logStream = &std::wcout;
 		return logStream;
 	}
 
 	/**
 	  * This function sets the stream where the logs are written to.
 	 **/
-	inline static void setLogStream(std::ostream *stream)
+	inline static void setLogStream(std::wostream *stream)
 	{
 		getLogStream() = stream;
 	}
@@ -109,7 +109,7 @@ namespace Logger
 	/**
 	  * Registers a thread with a description.
 	 **/
-	inline static void registerThread(const std::string &description)
+	inline static void registerThread(const std::wstring &description)
 	{
 		std::thread::id thisId = std::this_thread::get_id();
 
@@ -132,7 +132,7 @@ namespace Logger
 	/**
 	  * This is the actual log function that priorizes and writes to log.
 	 **/
-	void do_log(MessageType type, const char *file, int line, const std::string &message)
+	void do_log(MessageType type, const char *file, int line, const std::wstring &message)
 	{
 		std::thread::id thisId = std::this_thread::get_id();
 
@@ -201,13 +201,13 @@ namespace Logger
 	}
 
 	template<class T>
-	inline void do_log(MessageType /*type*/, const char */*file*/, int /*line*/, std::stringstream &ss, const T &t)
+	inline void do_log(MessageType /*type*/, const char */*file*/, int /*line*/, std::wstringstream &ss, const T &t)
 	{
 		ss<<t;
 	}
 
 	template<class T>
-	inline void do_log(MessageType /*type*/, const char */*file*/, int /*line*/, std::stringstream &ss, const std::vector<T> &v)
+	inline void do_log(MessageType /*type*/, const char */*file*/, int /*line*/, std::wstringstream &ss, const std::vector<T> &v)
 	{
 		bool first = true;
 		ss<<"[";
@@ -221,7 +221,7 @@ namespace Logger
 	}
 
 	template<class T, class ...U>
-	inline void do_log(MessageType type, const char *file, int line, std::stringstream &ss, const T &t, const U &...u)
+	inline void do_log(MessageType type, const char *file, int line, std::wstringstream &ss, const T &t, const U &...u)
 	{
 		do_log(type, file, line, ss, t);
 		do_log(type, file, line, ss, u...);
@@ -230,7 +230,7 @@ namespace Logger
 	template<class ...U>
 	inline void do_log(MessageType type, const char *file, int line, const U &...u)
 	{
-		std::stringstream ss;
+		std::wstringstream ss;
 		do_log(type, file, line, ss, u...);
 		do_log(type, file, line, ss.str());
 	}
