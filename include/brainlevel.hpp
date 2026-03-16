@@ -45,7 +45,7 @@ public:
 				if(i != j)
 				{
 					WordIndex wordIndex1 = wordIndices[i];
-					WordIndex wordIndex2 = wordIndices[i];
+					WordIndex wordIndex2 = wordIndices[j];
 
 					const std::vector<std::size_t> signature = Cluster::createSignature(wordIndex1, wordIndex2);
 
@@ -363,14 +363,14 @@ public:
 									{
 										similarity = result->second;
 										found = true;
-										//Logger::WRITE_TO_LOG(Logger::Debug, "Compare result (cached): ",similarity,", ",c1->to_short_string(wc, cc)," <=> ",c2->to_short_string(wc, cc));
+										//Logger::WRITE_TO_LOG(Logger::Debug, "Compare result (cached): ",similarity,", ",c1->to_short_string(wc)," <=> ",c2->to_short_string(wc));
 									}
 								}
 
 								if(!found)
 								{
 									similarity = c1->compare(*c2); //Compare clusters
-									//Logger::WRITE_TO_LOG(Logger::Debug, "Compare result (calc): ",similarity,", ",c1->to_short_string(wc, cc)," <=> ",c2->to_short_string(wc, cc));
+									//Logger::WRITE_TO_LOG(Logger::Debug, "Compare result (calc): ",similarity,", ",c1->to_short_string(wc)," <=> ",c2->to_short_string(wc));
 
 									std::unique_lock percentagesLock(percentagesMutex);
 									percentages[signature] = similarity;
