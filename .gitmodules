@@ -1,0 +1,3 @@
+[submodule "libs/tinyhtmlpp"]
+	path = libs/tinyhtmlpp
+	url = https://github.com/Thomas-Sparber/tinyhtmlpp

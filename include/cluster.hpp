@@ -32,41 +32,45 @@ public:
 	{
 		references.push_back(reference1);
 		references.push_back(reference2);
+
+		std::sort(references.begin(), references.end());
 	}
 
 	Cluster(std::vector<WordIndex> &new_references) :
 		references(new_references),
 		content(),
 		totalFrequency()
-	{}
+	{
+		std::sort(references.begin(), references.end());
+	}
 
 	bool containsReference(WordIndex reference) const
 	{
-		return std::find(references.cbegin(), references.cend(), reference) != references.cend();
+		auto it = std::lower_bound(references.begin(), references.end(), reference);
+
+		return (it != references.end() && *it == reference);
 	}
 
-	std::vector<std::size_t> getSignature() const
+	const std::vector<WordIndex>& getSignature() const
 	{
-		return Cluster::createSignature(references);
+		return references;
 	}
 
-	static std::vector<std::size_t> createSignature(const std::vector<WordIndex> &references)
+	static std::vector<WordIndex> createSignature(const std::vector<WordIndex> &references)
 	{
-		std::vector<std::size_t> signature;
-
-		for(WordIndex reference : references)
-		{
-			signature.push_back(reference.id);
-		}
+		std::vector<WordIndex> signature = references;
 
 		std::sort(signature.begin(), signature.end());
 		return signature;
 	}
 
-	static std::vector<std::size_t> createSignature(WordIndex reference1, WordIndex reference2)
+	static std::vector<WordIndex> createSignature(WordIndex reference1, WordIndex reference2)
 	{
-		std::vector<std::size_t> signature = { reference1.id, reference2.id };
-		return signature;
+		if (reference2 < reference1)
+		{
+			return { reference2, reference1 };
+		}
+		return { reference1, reference2 };
 	}
 
 	std::vector<ConnectedWord>::const_iterator findContent(const ConnectedWord &connectedWord) const
@@ -122,7 +126,14 @@ public:
 
 	std::vector<WordIndex>::const_iterator findReference(WordIndex word) const
 	{
-		return std::find(references.cbegin(), references.cend(), word);
+		auto it = std::lower_bound(references.begin(), references.end(), word);
+
+		if(it != references.end() && *it == word)
+		{
+			return it;
+		}
+
+		return references.cend();
 	}
 
 	float compare(const Cluster &cl) const
@@ -243,11 +254,51 @@ public:
 		}
 	}
 
+	void setContent(const std::vector<ConnectedWord> &newContent1, const std::vector<ConnectedWord> &newContent2)
+	{
+		content.clear();
+		addContent(newContent1, newContent2);
+	}
+
+	void addContent(const std::vector<ConnectedWord> &newContent1, const std::vector<ConnectedWord> &newContent2)
+	{
+		content.reserve(content.size() + newContent1.size() + newContent2.size());
+
+		content.insert(content.end(), newContent1.begin(), newContent1.end());
+		content.insert(content.end(), newContent2.begin(), newContent2.end());
+
+		if(content.empty()) return;
+
+		std::sort(content.begin(), content.end());
+
+		std::size_t writeIdx = 0;
+		
+		for(std::size_t readIdx = 1; readIdx < content.size(); ++readIdx)
+		{
+			if(content[writeIdx].word == content[readIdx].word && content[writeIdx].nextWord == content[readIdx].nextWord)
+			{
+				content[writeIdx].frequency += content[readIdx].frequency;
+				content[writeIdx].percentage = (content[writeIdx].percentage + content[readIdx].percentage) / 2.0f;
+			}
+			else
+			{
+				writeIdx++;
+				if(writeIdx != readIdx)
+				{
+					content[writeIdx] = content[readIdx];
+				}
+			}
+		}
+
+		content.resize(writeIdx + 1);
+	}
+
 	void addReference(WordIndex newReference)
 	{
 		if(findReference(newReference) == references.cend())
 		{
 			references.push_back(newReference);
+			std::sort(references.begin(), references.end());
 		}
 	}
 
@@ -255,8 +306,24 @@ public:
 	{
 		for(WordIndex newReference : newReferences)
 		{
-			addReference(newReference);
+			if(findReference(newReference) == references.cend())
+			{
+				references.push_back(newReference);
+			}
 		}
+
+		std::sort(references.begin(), references.end());
+	}
+
+	void setReferences(const std::vector<WordIndex> &newReferences1, const std::vector<WordIndex> &newReferences2)
+	{
+		references.clear();
+		references.reserve(newReferences1.size() + newReferences2.size());
+		references.insert(references.end(), newReferences1.begin(), newReferences1.end());
+		references.insert(references.end(), newReferences2.begin(), newReferences2.end());
+
+		std::sort(references.begin(), references.end());
+		references.erase(std::unique(references.begin(), references.end()), references.end());
 	}
 
 	void calculatePercentages()

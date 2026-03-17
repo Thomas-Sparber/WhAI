@@ -57,6 +57,11 @@ public:
 		clusters = newClusters;
 	}
 
+	std::size_t size() const
+	{
+		return clusters.size();
+	}
+
 private:
 	std::vector<std::shared_ptr<Cluster>> clusters;
 

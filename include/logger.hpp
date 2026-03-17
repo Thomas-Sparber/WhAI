@@ -132,7 +132,7 @@ namespace Logger
 	/**
 	  * This is the actual log function that priorizes and writes to log.
 	 **/
-	void do_log(MessageType type, const char *file, int line, const std::wstring &message)
+	inline void do_log(MessageType type, const char *file, int line, const std::wstring &message)
 	{
 		std::thread::id thisId = std::this_thread::get_id();
 

@@ -57,6 +57,23 @@ public:
 		return result;
 	}
 
+	WordIndex getExistingIndex(const std::wstring &token) const
+	{
+		WordIndex result;
+
+		auto it = wordIndices.find(token);
+		if(it == wordIndices.end())
+		{
+			result = getEmptyWordIndex();
+		}
+		else
+		{
+			result = it->second;
+		}
+
+		return result;
+	}
+
 	std::vector<WordIndex> getIndices(const std::vector<std::wstring> &tokens)
 	{
 		std::vector<WordIndex> indices;

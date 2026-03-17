@@ -5,7 +5,7 @@
 #include <logger.hpp>
 #include <mergecandidate.hpp>
 #include <pair_hasher.hpp>
-#include <vector_hasher.hpp>
+#include <vector_pair_hasher.hpp>
 #include <wordcontainer.hpp>
 #include <wordvectorcomponent.hpp>
 
@@ -50,22 +50,24 @@ public:
 					WordIndex wordIndex1 = wordIndices[i];
 					WordIndex wordIndex2 = wordIndices[j];
 
-					const std::vector<std::size_t> signature = Cluster::createSignature(wordIndex1, wordIndex2);
+					const std::vector<WordIndex> signature = Cluster::createSignature(wordIndex1, wordIndex2);
 
 					ClusterIndex cluster;
 					auto it = clusterIndicesBySignature.find(signature);
 					if(it == clusterIndicesBySignature.end())
 					{
 						cluster = cc.create(std::make_shared<Cluster>(wordIndex1, wordIndex2));
-						clusterIndicesBySignature[signature] = clusters.size();
+						clusterIndicesBySignature[signature] = cluster;
 						clusters.push_back(cluster);
 						newClusters.push_back(cluster);
 
 						amountNewClusters++;
+
+						//Logger::WRITE_TO_LOG(Logger::Debug, "Created new cluster ",cc[cluster]->to_short_string(wc));
 					}
 					else
 					{
-						cluster = clusters[it->second];
+						cluster = it->second;
 						newClusters.push_back(cluster);
 
 						amountReusedClusters++;
@@ -100,7 +102,7 @@ public:
 
 		for(ClusterIndex cluster : newClusters)
 		{
-			std::vector<std::size_t> signature = cc[cluster]->getSignature();
+			const std::vector<WordIndex> &signature = cc[cluster]->getSignature();
 
 			const std::vector<ConnectedWord> &newContent = cc[cluster]->getContent();
 				
@@ -111,14 +113,14 @@ public:
 				newCreated++;
 				ClusterIndex newCluster = cc.create(std::make_shared<Cluster>(*cc[cluster]));
 
-				clusterIndicesBySignature[signature] = clusters.size();
+				clusterIndicesBySignature[signature] = newCluster;
 				clusters.push_back(newCluster);
 
 				storeClusterByWord(newCluster, newContent);
 			}
 			else
 			{
-				ClusterIndex existingClusterId = clusters[it->second];
+				ClusterIndex existingClusterId = it->second;
 				if(existingClusterId == cluster)
 				{
 					skipped++;
@@ -205,16 +207,15 @@ public:
 		return bestIndex;
 	}
 
-	std::vector<MergeCandidate> calculateMergeCandidates(const std::vector<ClusterIndex> &currentClusters, const std::unordered_set<WordIndex> &stopWordsSet, std::unordered_map<std::vector<std::size_t>,double,vector_hasher> &percentages, std::shared_mutex &percentagesMutex, const ClusterContainer &cc, const WordContainer &/*wc*/)
+	std::vector<MergeCandidate> calculateMergeCandidates(const std::vector<ClusterIndex> &currentClusters, const std::unordered_set<WordIndex> &stopWordsSet, std::unordered_map<std::pair<const std::vector<WordIndex>&,const std::vector<WordIndex>&>,double,vector_pair_hasher> &percentages, std::shared_mutex &percentagesMutex, const ClusterContainer &cc, const WordContainer &/*wc*/)
 	{
 		const std::size_t partitions = 16;
 
 		std::vector<MergeCandidate> candidates;
 		std::mutex candidatesMutex;
 
-		std::unordered_set<ClusterIndex> currentClustersSet;
-		currentClustersSet.reserve(currentClusters.size());
-		currentClustersSet.insert(currentClusters.begin(), currentClusters.end());
+		std::vector<bool> isActive(cc.size(), false);
+		for(ClusterIndex cluster : currentClusters)isActive[cluster.id] = true;
 
 		std::vector<std::unordered_set<std::pair<std::size_t,std::size_t>,pair_hasher>> checkedSets(partitions);
 		std::vector<std::mutex> checkedSetsMutex(partitions);
@@ -233,7 +234,7 @@ public:
 		//Compare all clusters with each other
 		for(unsigned int t = 0; t < numThreads; ++t)
 		{
-			futures.push_back(std::async(std::launch::async, [t, numThreads, this, &candidatesMutex, &candidates, &findStopWords, &percentages, &percentagesMutex, &checkedSets, &currentClustersSet, &checkedSetsMutex, &isStopWord, &cc/*, &wc*/]()
+			futures.push_back(std::async(std::launch::async, [t, numThreads, this, &candidatesMutex, &candidates, &findStopWords, &percentages, &percentagesMutex, &checkedSets, &isActive, &checkedSetsMutex, &isStopWord, &cc/*, &wc*/]()
 			{			
 				std::vector<MergeCandidate> localCandidates;
 				
@@ -250,12 +251,12 @@ public:
 
 					for(size_t i = t; i < clusterList.size(); i += numThreads)
 					{
-						if(currentClustersSet.count(clusterList[i]) == 0)
+						if(!isActive[clusterList[i].id])
 						{
 							continue;
 						}
 
-						std::shared_ptr<Cluster> c1 = cc[clusterList[i]];
+						Cluster *c1 = cc[clusterList[i]].get();
 						if(!c1)
 						{
 							Logger::WRITE_TO_LOG(Logger::Error, "Ouch. it->first: ",it->first,", i:",i);
@@ -280,14 +281,14 @@ public:
 
 						for(size_t j = i + 1; j < clusterList.size(); ++j)
 						{
-							if(currentClustersSet.count(clusterList[j]) == 0)
+							if(!isActive[clusterList[j].id])
 							{
 								continue;
 							}
 
 							if(clusterList[i] != clusterList[j])
 							{
-								std::shared_ptr<Cluster> c2 = cc[clusterList[j]];
+								Cluster *c2 = cc[clusterList[j]].get();
 								if(!c2)
 								{
 									Logger::WRITE_TO_LOG(Logger::Error, "Ouch. it->first: ",it->first,", j:",j);
@@ -322,16 +323,15 @@ public:
 									}
 								}
 
-								std::vector<std::size_t> signatureA = c1->getSignature();
-								std::vector<std::size_t> signatureB = c2->getSignature();
+								using SigPair = std::pair<const std::vector<WordIndex>&, const std::vector<WordIndex>&>;
+
+								const std::vector<WordIndex> &signatureA = c1->getSignature();
+								const std::vector<WordIndex> &signatureB = c2->getSignature();
 
 								float similarity;
 								bool found = false;
 
-								if(signatureB < signatureA)std::swap(signatureA, signatureB);
-
-								std::vector<std::size_t> signature = signatureA;
-								signature.insert(signature.end(), signatureB.cbegin(), signatureB.cend());
+								SigPair signature = (signatureB < signatureA) ? SigPair{signatureB,signatureA} : SigPair{signatureA,signatureB};
 
 								{
 									//Loading percentage value from buffer to save CPU
@@ -404,8 +404,9 @@ public:
 		return sqrt(computeVariance(deltas, mean));
 	}
 
-	std::size_t findElbowCutoff(const std::vector<MergeCandidate> &candidates)
+	std::size_t findElbowCutoff(const std::vector<MergeCandidate> &candidates, float minScore, float minMergesPercent=0.05)
 	{
+		std::size_t minMerges = candidates.size() * minMergesPercent;
 		size_t maxAllowedMerges = candidates.size();//std::max<size_t>(1, candidates.size() * 0.5);
 		if(candidates.size() < 2)
 		{
@@ -431,11 +432,17 @@ public:
 		for(size_t i = 0; i < deltas.size(); ++i)
 		{
 			//Logger::WRITE_TO_LOG(Logger::Debug, deltas[i]," > ",threshold);
-			if(deltas[i] > threshold)
+			if(deltas[i] > threshold && i >= minMerges)
 			{
 				cutOffIndex = i + 1;
 				Logger::WRITE_TO_LOG(Logger::Debug, "Natural cut-off found at index ",cutOffIndex," (Delta: ",deltas[i],")");
 				return cutOffIndex;
+			}
+
+			if(candidates[i].score < minScore)
+			{
+				Logger::WRITE_TO_LOG(Logger::Debug, "Min score ",minScore," reached at index ",i);
+				return i;
 			}
 		}
 
@@ -476,7 +483,10 @@ public:
 			stopWordSet.insert(wordFrequencies[i].first);
 		}
 
-		Logger::WRITE_TO_LOG(Logger::Debug, "Stopwords ",stopWordsString," (",stopWordSet.size(),"/",wordFrequencies.size()," = ",stopWordSet.size()*100/wordFrequencies.size(),"%)");
+		if(wordFrequencies.size() != 0)
+		{
+			Logger::WRITE_TO_LOG(Logger::Debug, "Stopwords ",stopWordsString," (",stopWordSet.size(),"/",wordFrequencies.size()," = ",stopWordSet.size()*100/wordFrequencies.size(),"%)");
+		}
 
 		return stopWordSet;
 	}
@@ -486,10 +496,10 @@ public:
 		Logger::WRITE_TO_LOG(Logger::Info, "BrainLevel is dreaming... merging clusters.");
 
 		std::shared_mutex percentagesMutex;
-		std::unordered_map<std::vector<std::size_t>,double,vector_hasher> percentages;
+		std::unordered_map<std::pair<const std::vector<WordIndex>&,const std::vector<WordIndex>&>,double,vector_pair_hasher> percentages;
 
 		std::vector<ClusterIndex> currentClusters = clusters;
-		std::unordered_set<ClusterIndex> touchedClusters;
+		std::vector<bool> touchedClusters;
 
 		int keepDreaming = true;
 		int epochCounter = 1;
@@ -499,6 +509,8 @@ public:
 		{
 			stopWordsSet = getStopWords(wc);
 		}
+
+		const float minScore = 0.3f;
 
 		while(keepDreaming)
 		{
@@ -525,7 +537,7 @@ public:
 				return a.score > b.score;
 			});
 
-			if(candidates[0].score < 0.15f)
+			if(candidates[0].score < minScore)
 			{
 				Logger::WRITE_TO_LOG(Logger::Debug, "Best score too low. Stopping dream.");
 				break;
@@ -533,14 +545,14 @@ public:
 
 			Logger::WRITE_TO_LOG(Logger::Debug, candidates.size()," candidates remaining for searching elbow index, highest score: ",candidates[0].score,", lowest: ",candidates[candidates.size()-1].score);
 
-			size_t elbowIndex = findElbowCutoff(candidates);
+			size_t elbowIndex = findElbowCutoff(candidates, minScore);
 
 			if(elbowIndex == 0)
 			{
 				break;
 			}
 
-			std::unordered_set<ClusterIndex> alreadyMerged;
+			std::vector<bool> alreadyMerged(cc.size() + elbowIndex, false);
 			std::vector<ClusterIndex> epochResult;
 
 			for(size_t i = 0; i < elbowIndex; ++i)
@@ -548,52 +560,58 @@ public:
 				auto& candidate = candidates[i];
 
 				//Check if already combined
-				if(alreadyMerged.count(candidate.c1) || alreadyMerged.count(candidate.c2)) continue;
+				if(alreadyMerged[candidate.c1.id] || alreadyMerged[candidate.c2.id]) continue;
 
 				//Create new cluster instead of merging original clusters
 				auto metaCluster = std::make_shared<Cluster>();
 
-				metaCluster->addReferences(cc[candidate.c1]->getReferences());
-				metaCluster->addReferences(cc[candidate.c2]->getReferences());
+				metaCluster->setReferences(cc[candidate.c1]->getReferences(), cc[candidate.c2]->getReferences());
 
-				const std::vector<std::size_t> &signature = metaCluster->getSignature();
+				const std::vector<WordIndex> &signature = metaCluster->getSignature();
 
 				ClusterIndex metaIndex;
 				auto it = clusterIndicesBySignature.find(signature);
 				if(it == clusterIndicesBySignature.end())
 				{
 					metaIndex = cc.create(metaCluster);
-					clusterIndicesBySignature[signature] = clusters.size();
+					clusterIndicesBySignature[signature] = metaIndex;
 					clusters.push_back(metaIndex);
+
+					//Logger::WRITE_TO_LOG(Logger::Debug, "New merged cluster: ",metaCluster->to_short_string(wc));
 				}
 				else
 				{
-					metaIndex = clusters[it->second];
+					metaIndex = it->second;
 					metaCluster = cc[metaIndex];
+
+					//Logger::WRITE_TO_LOG(Logger::Debug, "Existing merged cluster: ",metaCluster->to_short_string(wc));
 				}
 
-				metaCluster->addContent(cc[candidate.c1]->getContent());
-				metaCluster->addContent(cc[candidate.c2]->getContent());
+				metaCluster->addContent(cc[candidate.c1]->getContent(), cc[candidate.c2]->getContent());
 				storeClusterByWord(metaIndex, metaCluster->getContent());
 				
 				metaCluster->calculatePercentages();
 
 				epochResult.push_back(metaIndex);
 
-				alreadyMerged.insert(metaIndex);
-				alreadyMerged.insert(candidate.c1);
-				alreadyMerged.insert(candidate.c2);
+				alreadyMerged[metaIndex.id] = true;
+				alreadyMerged[candidate.c1.id] = true;
+				alreadyMerged[candidate.c2.id] = true;
 			}
 
 			for(const auto& originalCluster : currentClusters)
 			{
-				if(alreadyMerged.count(originalCluster) == 0)
+				if(!alreadyMerged[originalCluster.id])
 				{
 					epochResult.push_back(originalCluster);
 				}
 			}
 
-			touchedClusters.insert(alreadyMerged.begin(), alreadyMerged.end());
+			if(touchedClusters.size() < cc.size())touchedClusters.resize(cc.size(), false);
+			for(std::size_t i = 0; i < alreadyMerged.size(); ++i)
+			{
+				if(alreadyMerged[i])touchedClusters[i] = true;
+			}
 
 			if(epochResult.size() == currentClusters.size())
 			{
@@ -611,17 +629,19 @@ public:
 
 		currentClusters.erase(
 			std::remove_if(currentClusters.begin(), currentClusters.end(), [&touchedClusters](ClusterIndex cluster) {
-				return (touchedClusters.count(cluster) == 0);
+				return (cluster.id >= touchedClusters.size() || !touchedClusters[cluster.id]);
 			}),
 			currentClusters.end()
 		);
 
 		clusters.erase(
 			std::remove_if(clusters.begin(), clusters.end(), [&touchedClusters](ClusterIndex cluster) {
-				return (touchedClusters.count(cluster) > 0);
+				return (cluster.id < touchedClusters.size() && touchedClusters[cluster.id]);
 			}),
 			clusters.end()
 		);
+
+		rebuildIndices(cc);
 
 		Logger::WRITE_TO_LOG(Logger::Info, "Dreaming finished. Now ",currentClusters.size()," Clusters.");
 
@@ -648,7 +668,7 @@ public:
 		return result;
 	}
 
-	std::map<WordIndex, double> predictNext(WordIndex currentWord, const std::vector<WordVectorComponent> &wordVector, const ClusterContainer& cc)
+	std::map<WordIndex, double> predictNext(WordIndex currentWord, const std::vector<WordVectorComponent> &wordVector, const ClusterContainer& cc) const
 	{
 		std::map<WordIndex, double> predictions;
 
@@ -745,8 +765,8 @@ public:
 
 		for(std::size_t i = 0; i < clusters.size(); ++i)
 		{
-			std::vector<std::size_t> signature = cc[clusters[i]]->getSignature();
-			clusterIndicesBySignature[signature] = i;
+			const std::vector<WordIndex> &signature = cc[clusters[i]]->getSignature();
+			clusterIndicesBySignature[signature] = clusters[i];
 
 			storeClusterByWord(clusters[i], cc[clusters[i]]->getContent());
 		}
@@ -754,7 +774,7 @@ public:
 
 private:
 	std::vector<ClusterIndex> clusters;
-	std::map<std::vector<std::size_t>, std::size_t> clusterIndicesBySignature;
+	std::map<std::vector<WordIndex>, ClusterIndex> clusterIndicesBySignature;
 
 	std::unordered_map<WordIndex, std::vector<ClusterIndex>> clustersByWordId;
 

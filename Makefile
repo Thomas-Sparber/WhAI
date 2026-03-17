@@ -1,19 +1,20 @@
 CXX=clang++
 #CXX=g++
 
-CXXFLAGS_COMMON=-std=c++17 -Wall -Wextra -Weffc++ -Wno-psabi -g -O3 -funwind-tables -I./include
+CXXFLAGS_COMMON=-std=c++17 -Wall -Wextra -Weffc++ -Wno-psabi -g -O3 -funwind-tables -I./include -I./libs/tinyhtmlpp
 CXXFLAGS_CLANG=-fsanitize=address -fno-omit-frame-pointer
 CXXFLAGS_GCC=
 CXXFLAGS=$(CXXFLAGS_COMMON) $(CXXFLAGS_CLANG)
 #CXXFLAGS=$(CXXFLAGS_COMMON) $(CXXFLAGS_GCC)
 
-LDFLAGS_COMMON=-pthread
+LDFLAGS_COMMON=-pthread -L./libs/tinyhtmlpp -ltinyhtml++ -lcurl
 LDFLAGS_CLANG=-fsanitize=address
 LDFLAGS_GCC=
 LDFLAGS=$(LDFLAGS_COMMON) $(LDFLAGS_CLANG)
 #LDFLAGS=$(LDFLAGS_COMMON) $(LDFLAGS_GCC)
 
-SOURCES=
+SOURCES=\
+	src/crawler.cpp
 
 MAIN=\
 	src/ai.cpp
@@ -29,7 +30,10 @@ TEST_TARGETS=\
 	test_findcontent \
 	test_mergecandidates \
 	test_compare \
-	test_save
+	test_save \
+	test_generate \
+	test_crawler_whitelist \
+	test_crawler
 
 all: $(MAIN_TARGET)
 tests: $(TEST_TARGETS)

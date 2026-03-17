@@ -72,7 +72,8 @@ public:
 		}
 
 		Logger::WRITE_TO_LOG(Logger::Debug, "Brain level ",levels.size()," is dreaming...");
-		levels[levels.size() - 1].dream(false, wc, cc);
+		const std::vector<ClusterIndex> abstractedClusters = levels[levels.size() - 1].dream(false, wc, cc);
+		levels[levels.size() - 1].insertClusters(abstractedClusters, cc);
 
 		Logger::WRITE_TO_LOG(Logger::Debug, "Brain finished dreaming.");
 
@@ -81,7 +82,10 @@ public:
 			Logger::WRITE_TO_LOG(Logger::Debug, "Level ",i+1,": ",levels[i].getAllClusters().size()," clusters");
 		}
 
-		levels[0].clearClusters(cc);
+		if(levels.size() > 1)
+		{
+			levels[0].clearClusters(cc);
+		}
 	}
 
 	std::vector<WordVectorComponent> createVectorForWord(WordIndex word) const
@@ -89,9 +93,45 @@ public:
 		return levels[levels.size() - 1].createVectorForWord(word, cc);
 	}
 
-	std::wstring generate(std::wstring seed, std::size_t length)
+	std::map<WordIndex,double> getNextVotes(WordIndex currentWordIdx, std::vector<std::vector<WordVectorComponent>> &activations) const
 	{
-		WordIndex currentWordIdx = wc.getIndex(seed);
+		std::map<WordIndex,double> totalVotes;
+
+		for(int l = levels.size() - 1; l >= 0; --l)
+		{
+			std::vector<WordVectorComponent> activation = levels[l].createVectorForWord(currentWordIdx, cc);
+
+			if(activations[l].size() != activation.size())
+			{
+				activations[l] = activation;
+			}
+			else
+			{
+				for(std::size_t i = 0; i < activation.size(); ++i)
+				{
+					activations[l][i].length = (activations[l][i].length * 0.8) + activation[i].length;
+				}
+			}
+
+			std::map<WordIndex, double> levelVotes = levels[l].predictNext(currentWordIdx, activations[l], cc);
+
+			if (!levelVotes.empty())
+			{
+				double levelWeight = std::pow(2.0, l); 
+				
+				for(auto const& [nextWord, weight] : levelVotes)
+				{
+					totalVotes[nextWord] += weight * levelWeight;
+				}
+			}
+		}
+
+		return totalVotes;
+	}
+
+	std::wstring generate(std::wstring seed, std::size_t length) const
+	{
+		WordIndex currentWordIdx = wc.getExistingIndex(seed);
 		if(currentWordIdx == wc.getEmptyWordIndex())return L"Seed unknown";
 
 		std::wstring output = seed;
@@ -100,41 +140,9 @@ public:
 
 		for(std::size_t i = 0; i < length; ++i)
 		{
-			std::map<WordIndex, double> totalVotes;
-			bool foundAnyContext = false;
+			std::map<WordIndex,double> totalVotes = getNextVotes(currentWordIdx, activations);
 
-			for(int l = levels.size() - 1; l >= 0; --l)
-			{
-				std::vector<WordVectorComponent> activation = levels[l].createVectorForWord(currentWordIdx, cc);
-
-				if(activations[l].size() != activation.size())
-				{
-					activations[l] = activation;
-				}
-				else
-				{
-					for(std::size_t i = 0; i < activation.size(); ++i)
-					{
-						activations[l][i].length = (activations[l][i].length * 0.8) + activation[i].length;
-					}
-				}
-
-				std::map<WordIndex, double> levelVotes = levels[l].predictNext(currentWordIdx, activations[l], cc);
-
-				if (!levelVotes.empty())
-				{
-					foundAnyContext = true;
-
-					double levelWeight = std::pow(2.0, l); 
-					
-					for(auto const& [nextWord, weight] : levelVotes)
-					{
-						totalVotes[nextWord] += weight * levelWeight;
-					}
-				}
-			}
-
-			if(!foundAnyContext)break;
+			if(totalVotes.empty())break;
 
 			currentWordIdx = getBestWord(totalVotes);
 			
