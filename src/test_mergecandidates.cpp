@@ -19,7 +19,8 @@ int main(int /*argc*/, char */*args*/[])
 
 	vector<wstring> tokens = tokenizeText(L"a b c d");
 	vector<WordIndex> indices = brain.getWordIndices(tokens);
-	brain.createClusters(indices);
+	SourceIndex sourceIndex = brain.getSourceIndex(L"test");
+	brain.createClusters(indices, sourceIndex);
 
 	BrainLevel &level = brain.getBrainLevels()[0];
 
@@ -45,10 +46,10 @@ int main(int /*argc*/, char */*args*/[])
 	}
 
 	shared_mutex percentagesMutex;
-	unordered_map<vector<std::size_t>,double,vector_hasher> percentages;
+	std::unordered_map<std::pair<const std::vector<WordIndex>&,const std::vector<WordIndex>&>,double,vector_pair_hasher> percentages;
 	std::vector<MergeCandidate> mergecandidates = level.calculateMergeCandidates(level.getAllClusters(), {}, percentages, percentagesMutex, brain.getCc(), brain.getWc());
 
-	if(mergecandidates.size() != 66)
+	if(mergecandidates.size() != 15)
 	{
 		Logger::WRITE_TO_LOG(Logger::Debug, "Failed, ",mergecandidates.size());
 		return 1;

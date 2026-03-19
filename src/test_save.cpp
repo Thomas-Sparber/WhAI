@@ -13,7 +13,8 @@ int main(int /*argc*/, char */*args*/[])
 
 	vector<wstring> tokens = tokenizeText(L"a b c d");
 	vector<WordIndex> indices = brain1.getWordIndices(tokens);
-	brain1.createClusters(indices);
+	SourceIndex sourceIndex = brain1.getSourceIndex(L"test");
+	brain1.createClusters(indices, sourceIndex);
 
 	stringstream ss;
 	brain1.save(ss);
@@ -81,6 +82,30 @@ int main(int /*argc*/, char */*args*/[])
 			if(content1[w].frequency != content2[w].frequency)
 			{
 				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",content1[w].frequency," != ",content2[w].frequency);
+				return 1;
+			}
+		}
+
+		vector<Source> sources1 = c1->getSources();
+		vector<Source> sources2 = c2->getSources();
+
+		if(sources1.size() != sources2.size())
+		{
+			Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",sources1.size()," != ",sources2.size());
+			return 1;
+		}
+
+		for(size_t w = 0; w < sources1.size(); ++w)
+		{
+			if(sources1[w].source != sources2[w].source)
+			{
+				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",sources1[w].source," != ",sources2[w].source);
+				return 1;
+			}
+
+			if(sources1[w].frequency != sources2[w].frequency)
+			{
+				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",sources1[w].frequency," != ",sources2[w].frequency);
 				return 1;
 			}
 		}

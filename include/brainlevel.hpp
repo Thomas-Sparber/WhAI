@@ -30,7 +30,7 @@ public:
 		clustersByWordId()
 	{}
 
-	std::vector<ClusterIndex> createClusters(const std::vector<WordIndex> &wordIndices, std::size_t attentionWindowSize, ClusterContainer &cc, WordContainer &wc)
+	std::vector<ClusterIndex> createClusters(const std::vector<WordIndex> &wordIndices, SourceIndex source, std::size_t attentionWindowSize, ClusterContainer &cc, WordContainer &wc)
 	{
 		std::vector<ClusterIndex> newClusters;
 		newClusters.reserve(wordIndices.size() * attentionWindowSize);
@@ -43,43 +43,42 @@ public:
 			std::size_t attentionWindowStart = (i >= attentionWindowSize/2) ? i - attentionWindowSize/2 : 0;
 			std::size_t attentionWindowEnd = (i + attentionWindowSize/2 + 1 < wordIndices.size()) ? i + attentionWindowSize/2 + 1 : wordIndices.size();
 
-			for(std::size_t j = attentionWindowStart; j < attentionWindowEnd; ++j)
+			for(std::size_t j = i+1; j < attentionWindowEnd; ++j)
 			{
-				if(i != j)
+				WordIndex wordIndex1 = wordIndices[i];
+				WordIndex wordIndex2 = wordIndices[j];
+
+				const std::vector<WordIndex> signature = Cluster::createSignature(wordIndex1, wordIndex2);
+
+				ClusterIndex cluster;
+				auto it = clusterIndicesBySignature.find(signature);
+				if(it == clusterIndicesBySignature.end())
 				{
-					WordIndex wordIndex1 = wordIndices[i];
-					WordIndex wordIndex2 = wordIndices[j];
+					cluster = cc.create(std::make_shared<Cluster>(wordIndex1, wordIndex2));
+					cc[cluster]->addSource(source, 1);
+					clusterIndicesBySignature[signature] = cluster;
+					clusters.push_back(cluster);
+					newClusters.push_back(cluster);
 
-					const std::vector<WordIndex> signature = Cluster::createSignature(wordIndex1, wordIndex2);
+					amountNewClusters++;
 
-					ClusterIndex cluster;
-					auto it = clusterIndicesBySignature.find(signature);
-					if(it == clusterIndicesBySignature.end())
-					{
-						cluster = cc.create(std::make_shared<Cluster>(wordIndex1, wordIndex2));
-						clusterIndicesBySignature[signature] = cluster;
-						clusters.push_back(cluster);
-						newClusters.push_back(cluster);
+					//Logger::WRITE_TO_LOG(Logger::Debug, "Created new cluster ",cc[cluster]->to_short_string(wc));
+				}
+				else
+				{
+					cluster = it->second;
+					cc[cluster]->addSource(source, 1);
+					newClusters.push_back(cluster);
 
-						amountNewClusters++;
+					amountReusedClusters++;
+				}
 
-						//Logger::WRITE_TO_LOG(Logger::Debug, "Created new cluster ",cc[cluster]->to_short_string(wc));
-					}
-					else
-					{
-						cluster = it->second;
-						newClusters.push_back(cluster);
-
-						amountReusedClusters++;
-					}
-
-					for(std::size_t k = attentionWindowStart; k < attentionWindowEnd; ++k)
-					{
-						WordIndex nextCluster = wc.getEmptyWordIndex();
-						if(k+1 < wordIndices.size())nextCluster = wordIndices[k+1];
-						cc[cluster]->addContent(wordIndices[k], nextCluster, 1, 1);
-						storeClusterByWord(cluster, wordIndices[k]);
-					}
+				for(std::size_t k = attentionWindowStart; k < attentionWindowEnd; ++k)
+				{
+					WordIndex nextCluster = wc.getEmptyWordIndex();
+					if(k+1 < wordIndices.size())nextCluster = wordIndices[k+1];
+					cc[cluster]->addContent(wordIndices[k], nextCluster, 1, 1);
+					storeClusterByWord(cluster, wordIndices[k]);
 				}
 			}
 		}
@@ -132,6 +131,7 @@ public:
 				std::shared_ptr<Cluster> existingCluster = cc[existingClusterId];
 
 				existingCluster->addContent(newContent);
+				existingCluster->addSources(cc[cluster]->getSources());
 				storeClusterByWord(existingClusterId, newContent);
 				
 				existingCluster->calculatePercentages();
@@ -209,9 +209,15 @@ public:
 
 	std::vector<MergeCandidate> calculateMergeCandidates(const std::vector<ClusterIndex> &currentClusters, const std::unordered_set<WordIndex> &stopWordsSet, std::unordered_map<std::pair<const std::vector<WordIndex>&,const std::vector<WordIndex>&>,double,vector_pair_hasher> &percentages, std::shared_mutex &percentagesMutex, const ClusterContainer &cc, const WordContainer &/*wc*/)
 	{
+		std::size_t estimatedCandidates = currentClusters.size() * 100;
+		std::size_t maxPossible = (currentClusters.size() * (currentClusters.size() - 1)) / 2;
+
+		std::size_t candidatesCapacity = std::min(estimatedCandidates, maxPossible);
+
 		const std::size_t partitions = 16;
 
 		std::vector<MergeCandidate> candidates;
+		candidates.reserve(candidatesCapacity);
 		std::mutex candidatesMutex;
 
 		std::vector<bool> isActive(cc.size(), false);
@@ -234,9 +240,10 @@ public:
 		//Compare all clusters with each other
 		for(unsigned int t = 0; t < numThreads; ++t)
 		{
-			futures.push_back(std::async(std::launch::async, [t, numThreads, this, &candidatesMutex, &candidates, &findStopWords, &percentages, &percentagesMutex, &checkedSets, &isActive, &checkedSetsMutex, &isStopWord, &cc/*, &wc*/]()
+			futures.push_back(std::async(std::launch::async, [t, numThreads, this, &candidatesMutex, &candidates, &candidatesCapacity, &findStopWords, &percentages, &percentagesMutex, &checkedSets, &isActive, &checkedSetsMutex, &isStopWord, &cc/*, &wc*/]()
 			{			
 				std::vector<MergeCandidate> localCandidates;
+				localCandidates.reserve(candidatesCapacity / numThreads);
 				
 				for(auto it = clustersByWordId.begin(); it != clustersByWordId.end(); ++it)
 				{
@@ -253,6 +260,7 @@ public:
 					{
 						if(!isActive[clusterList[i].id])
 						{
+							//Logger::WRITE_TO_LOG(Logger::Debug, "Cluster",clusterList[i]," not active");
 							continue;
 						}
 
@@ -283,6 +291,7 @@ public:
 						{
 							if(!isActive[clusterList[j].id])
 							{
+								//Logger::WRITE_TO_LOG(Logger::Debug, "Cluster",clusterList[j]," not active");
 								continue;
 							}
 
@@ -588,6 +597,7 @@ public:
 				}
 
 				metaCluster->addContent(cc[candidate.c1]->getContent(), cc[candidate.c2]->getContent());
+				metaCluster->addSources(cc[candidate.c1]->getSources(), cc[candidate.c2]->getSources());
 				storeClusterByWord(metaIndex, metaCluster->getContent());
 				
 				metaCluster->calculatePercentages();

@@ -3,6 +3,7 @@
 #include <brainlevel.hpp>
 #include <clustercontainer.hpp>
 #include <logger.hpp>
+#include <sourcecontainer.hpp>
 #include <textfunctions.hpp>
 #include <wordcontainer.hpp>
 
@@ -17,6 +18,7 @@ public:
 	Brain(std::size_t levels) :
 		wc(),
 		cc(),
+		sc(),
 		levels(levels)
 	{}
 
@@ -30,6 +32,11 @@ public:
 		return wc.getIndices(tokens);
 	}
 
+	SourceIndex getSourceIndex(const std::wstring &source)
+	{
+		return sc.getIndex(source);
+	}
+
 	const WordContainer& getWc() const
 	{
 		return wc;
@@ -40,7 +47,12 @@ public:
 		return cc;
 	}
 
-	void createClusters(const std::vector<WordIndex> &wordIndices, std::size_t attentionWindowSize=14, std::size_t chunkSize=1000)
+	const SourceContainer& getSc() const
+	{
+		return sc;
+	}
+
+	void createClusters(const std::vector<WordIndex> &wordIndices, SourceIndex source, std::size_t attentionWindowSize=14, std::size_t chunkSize=1000)
 	{
 		for(std::size_t i = 0; i < wordIndices.size(); i += chunkSize)
 		{
@@ -50,7 +62,7 @@ public:
 			
 			std::vector<WordIndex> subset(startIt, endIt);
 
-			levels[0].createClusters(subset, attentionWindowSize, cc, wc);
+			levels[0].createClusters(subset, source, attentionWindowSize, cc, wc);
 
 			if(wordIndices.size() > chunkSize)
 			{
@@ -172,18 +184,27 @@ public:
 		return totalVotes.begin()->first;
 	}
 
-	void train(const std::wstring &text)
+	void train(const std::wstring &text, const std::wstring &source)
 	{
+		auto startTime = std::chrono::steady_clock::now();
+
 		std::vector<std::wstring> tokens = tokenizeText(text);
 		Logger::WRITE_TO_LOG(Logger::Debug, tokens.size()," tokens");
 
 		std::vector<WordIndex> indices = wc.getIndices(tokens);
+		SourceIndex sourceIndex = sc.getIndex(source);
 
-		createClusters(indices);
+		createClusters(indices, sourceIndex);
 
 		dream();
 
+		auto elapsedMs = std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now() - startTime).count();
+		float wps = (tokens.size() * 1000.0f) / elapsedMs;
+		Logger::setKPI(L"Words/sec", wps);
+
 		const std::vector<ClusterIndex> &highestLevelClusters = levels[levels.size()-1].getAllClusters();
+
+		Logger::setKPICounter(L"L" + std::to_wstring(levels.size()) + L"-Clusters", highestLevelClusters.size());
 
 		Logger::WRITE_TO_LOG(Logger::Info, "Training finished. All highest level clusters: ",highestLevelClusters.size());
 		for(ClusterIndex cluster : highestLevelClusters)Logger::WRITE_TO_LOG(Logger::Info, " - ",cc[cluster]->to_string(wc));
@@ -261,6 +282,16 @@ public:
 			out.write(reinterpret_cast<const char*>(&num_chars), sizeof(num_chars));
 			out.write(reinterpret_cast<const char*>(w.data()), byte_size);
 		}
+
+		std::uint64_t numSources = sc.getSources().size();
+		out.write(reinterpret_cast<const char*>(&numSources), sizeof(numSources));
+		for(const std::wstring &w : sc.getSources())
+		{
+			std::uint64_t num_chars = w.size();
+			std::uint64_t byte_size = num_chars * sizeof(wchar_t);
+			out.write(reinterpret_cast<const char*>(&num_chars), sizeof(num_chars));
+			out.write(reinterpret_cast<const char*>(w.data()), byte_size);
+		}
 		
 		std::uint64_t totalClusters = cc.getClusters().size();
 		out.write(reinterpret_cast<const char*>(&totalClusters), sizeof(totalClusters));
@@ -298,9 +329,22 @@ public:
 			std::uint64_t len;
 			in.read(reinterpret_cast<char*>(&len), sizeof(len));
 			std::wstring w;
-			w.reserve(len);
+			w.resize(len);
 			in.read(reinterpret_cast<char*>(&w[0]), len * sizeof(wchar_t));
 			wc.add(w);
+		}
+
+		std::uint64_t numSources;
+		in.read(reinterpret_cast<char*>(&numSources), sizeof(numSources));
+		sc.clear();
+		for(std::uint64_t i = 0; i < numSources; ++i)
+		{
+			std::uint64_t len;
+			in.read(reinterpret_cast<char*>(&len), sizeof(len));
+			std::wstring w;
+			w.resize(len);
+			in.read(reinterpret_cast<char*>(&w[0]), len * sizeof(wchar_t));
+			sc.add(w);
 		}
 
 		std::uint64_t totalClusters;
@@ -336,6 +380,7 @@ public:
 private:
 	WordContainer wc;
 	ClusterContainer cc;
+	SourceContainer sc;
 	std::vector<BrainLevel> levels;
 
 }; //end class Brain

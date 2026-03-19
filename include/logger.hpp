@@ -106,6 +106,65 @@ namespace Logger
 		return threadStatus;
 	}
 
+	inline static std::mutex& getKPIMutex()
+	{
+		static std::mutex kpiMutex;
+		return kpiMutex;
+	}
+
+	inline static std::map<std::wstring, float>& getKPIs()
+	{
+		static std::map<std::wstring, float> kpis;
+		return kpis;
+	}
+
+	inline static std::chrono::time_point<std::chrono::system_clock>& kpisLastPrinted()
+	{
+		static std::chrono::time_point<std::chrono::system_clock> last;
+		return last;
+	}
+
+	inline static void printKPIs()
+	{
+		(*getLogStream())<<"\r";
+
+		std::unique_lock<std::mutex> lock(getKPIMutex());
+
+		bool first = true;
+		for(auto [kpi, value] : getKPIs())
+		{
+			if(first)first = false;
+			else (*getLogStream())<<"\t";
+
+			(*getLogStream())<<kpi<<": "<<value;
+		}
+
+		(*getLogStream())<<std::flush;
+		kpisLastPrinted() = std::chrono::system_clock::now();
+	}
+
+	inline static void setKPI(const std::wstring &name, float value, int averageOverLast=10)
+	{
+		auto it = getKPIs().find(name);
+
+		if(it == getKPIs().end())
+		{
+			it = getKPIs().insert(std::make_pair(name, 0.0f)).first;
+		}
+
+		it->second = (it->second * averageOverLast + value) / (averageOverLast + 1);
+
+		auto elapsed = std::chrono::system_clock::now() - kpisLastPrinted();
+		if(std::chrono::duration_cast<std::chrono::milliseconds>(elapsed).count() >= 1000)
+		{
+			printKPIs();
+		}
+	}
+
+	inline static void setKPICounter(const std::wstring &name, float value) {
+		setKPI(name, value, 0);
+	}
+
 	/**
 	  * Registers a thread with a description.
 	 **/
@@ -158,6 +217,8 @@ namespace Logger
 		//Check severity
 		if(type >= getLogLevel() && type != None)
 		{
+			(*getLogStream())<<"\r";
+
 			if(type == Status)
 			{
 				(*getLogStream())<<message<<std::endl;
@@ -184,6 +245,8 @@ namespace Logger
 					break;
 				}
 			}
+
+			printKPIs();
 		}
 
 		//Save last warnings and errors

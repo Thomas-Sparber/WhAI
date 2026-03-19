@@ -36,16 +36,18 @@ int main(int argc, char *args[])
 	if(inBrainFile)brain.load(inBrainFile);
 
 	wstring command = to_wstring(args[1]);
+	wstring source = L"commandline";
 	wstring text = to_wstring(args[2]);
 	wstring temp;
 	if(readUTF8File(args[2], temp))
 	{
+		source = text;
 		text = temp;
 	}
 
 	if(command == L"train")
 	{
-		brain.train(text);
+		brain.train(text, source);
 
 		ofstream outBrainFile("brainfile", std::ios::binary);
 		brain.save(outBrainFile);

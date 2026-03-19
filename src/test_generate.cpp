@@ -11,7 +11,7 @@ int main(int /*argc*/, char */*args*/[])
 	//std::vector<WordIndex> indices = brain.getWordIndices(tokens);
 	//brain.createClusters(indices);
 
-	brain.train(L"a b c d. a b c d. a b c e");
+	brain.train(L"a b c d. a b c d. a b c e", L"test");
 
 	wstring generated = brain.generate(L"a", 1);
 	if(generated != L"a b")

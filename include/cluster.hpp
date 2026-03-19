@@ -4,6 +4,8 @@
 #include <clusterindex.hpp>
 #include <connectedword.hpp>
 #include <logger.hpp>
+#include <source.hpp>
+#include <sourceindex.hpp>
 #include <wordcontainer.hpp>
 #include <wordindex.hpp>
 
@@ -22,12 +24,14 @@ public:
 	Cluster() :
 		references(),
 		content(),
+		sources(),
 		totalFrequency()
 	{}
 
 	Cluster(WordIndex reference1, WordIndex reference2) :
 		references(),
 		content(),
+		sources(),
 		totalFrequency()
 	{
 		references.push_back(reference1);
@@ -39,6 +43,7 @@ public:
 	Cluster(std::vector<WordIndex> &new_references) :
 		references(new_references),
 		content(),
+		sources(),
 		totalFrequency()
 	{
 		std::sort(references.begin(), references.end());
@@ -293,6 +298,62 @@ public:
 		content.resize(writeIdx + 1);
 	}
 
+	void addSource(SourceIndex source, std::size_t frequency)
+	{
+		auto it = std::lower_bound(sources.begin(), sources.end(), source);
+
+		if(it != sources.end() && source == it->source)
+		{
+			it->frequency += frequency;
+		}
+		else
+		{
+			sources.insert(it, Source(source, frequency));
+		}
+	}
+
+	void addSources(const std::vector<Source> &newSources)
+	{
+		if(&newSources == &sources)return;
+
+		for(const Source &src : newSources)
+		{
+			addSource(src.source, src.frequency);
+		}
+	}
+
+	void addSources(const std::vector<Source> &newSources1, const std::vector<Source> &newSources2)
+	{
+		sources.reserve(sources.size() + newSources1.size() + newSources2.size());
+
+		sources.insert(sources.end(), newSources1.begin(), newSources1.end());
+		sources.insert(sources.end(), newSources2.begin(), newSources2.end());
+
+		if(sources.empty()) return;
+
+		std::sort(sources.begin(), sources.end());
+
+		std::size_t writeIdx = 0;
+		
+		for(std::size_t readIdx = 1; readIdx < sources.size(); ++readIdx)
+		{
+			if(sources[writeIdx].source == sources[readIdx].source)
+			{
+				sources[writeIdx].frequency += sources[readIdx].frequency;
+			}
+			else
+			{
+				writeIdx++;
+				if(writeIdx != readIdx)
+				{
+					sources[writeIdx] = sources[readIdx];
+				}
+			}
+		}
+
+		sources.resize(writeIdx + 1);
+	}
+
 	void addReference(WordIndex newReference)
 	{
 		if(findReference(newReference) == references.cend())
@@ -350,6 +411,11 @@ public:
 	std::vector<ConnectedWord>& getContent()
 	{
 		return content;
+	}
+
+	std::vector<Source>& getSources()
+	{
+		return sources;
 	}
 
 	std::vector<WordIndex>& getReferences()
@@ -451,6 +517,16 @@ public:
 			out.write(reinterpret_cast<const char*>(&frequency), sizeof(frequency));
 			//out.write(reinterpret_cast<const char*>(&percentage), sizeof(percentage));
 		}
+
+		std::uint64_t cNumSources = sources.size();
+		out.write(reinterpret_cast<const char*>(&cNumSources), sizeof(cNumSources));
+		for(const Source &src : sources)
+		{
+			std::uint64_t srcId = src.source.id;
+			std::uint32_t frequency = src.frequency;
+			out.write(reinterpret_cast<const char*>(&srcId), sizeof(srcId));
+			out.write(reinterpret_cast<const char*>(&frequency), sizeof(frequency));
+		}
 	}
 
 	void load(std::istream &in)
@@ -464,6 +540,8 @@ public:
 			in.read(reinterpret_cast<char*>(&refId), sizeof(refId));
 			references[r] = WordIndex(refId);
 		}
+
+		std::sort(references.begin(), references.end());
 
 		std::uint64_t cNumContent;
 		in.read(reinterpret_cast<char*>(&cNumContent), sizeof(cNumContent));
@@ -483,12 +561,27 @@ public:
 
 		std::sort(content.begin(), content.end());
 
+		std::uint64_t cNumSources;
+		in.read(reinterpret_cast<char*>(&cNumSources), sizeof(cNumSources));
+		sources.resize(cNumSources);
+		for(std::uint64_t i = 0; i < cNumSources; ++i)
+		{
+			std::uint64_t srcId;
+			std::uint32_t freq;
+			in.read(reinterpret_cast<char*>(&srcId), sizeof(srcId));
+			in.read(reinterpret_cast<char*>(&freq), sizeof(freq));
+			sources[i] = { SourceIndex(srcId), freq };
+		}
+
+		std::sort(sources.begin(), sources.end());
+
 		calculatePercentages();
 	}
 
 private:
 	std::vector<WordIndex> references;
 	std::vector<ConnectedWord> content;
+	std::vector<Source> sources;
 	unsigned int totalFrequency;
 
 }; //end class Cluster

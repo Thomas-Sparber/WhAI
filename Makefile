@@ -17,12 +17,12 @@ SOURCES=\
 	src/crawler.cpp
 
 MAIN=\
-	src/ai.cpp
+	src/whai.cpp
 
 ALL_SOURCES=$(SOURCES) $(MAIN)
 
 #Main targets
-MAIN_TARGET=ai
+MAIN_TARGET=whai
 TEST_TARGETS=\
 	test_tokenizer \
 	test_referencefrequency \
@@ -44,7 +44,7 @@ MAIN_OBJECT=$(MAIN:src/%.cpp=bin/%.cpp.o)
 DEPS=$(ALL_SOURCES:src/%.cpp=bin/%.cpp.d)
 -include $(DEPS)
 
-ai: $(OBJECTS) $(MAIN_OBJECT)
+whai: $(OBJECTS) $(MAIN_OBJECT)
 	@echo "Linking $@"
 	@$(CXX) $^ -o $@ $(LDFLAGS)
 
