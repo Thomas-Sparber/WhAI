@@ -1,17 +1,17 @@
-CXX=clang++
-#CXX=g++
+#CXX=clang++
+CXX=g++
 
 CXXFLAGS_COMMON=-std=c++17 -Wall -Wextra -Weffc++ -Wno-psabi -g -O3 -funwind-tables -I./include -I./libs/tinyhtmlpp
 CXXFLAGS_CLANG=-fsanitize=address -fno-omit-frame-pointer
 CXXFLAGS_GCC=
-CXXFLAGS=$(CXXFLAGS_COMMON) $(CXXFLAGS_CLANG)
-#CXXFLAGS=$(CXXFLAGS_COMMON) $(CXXFLAGS_GCC)
+#CXXFLAGS=$(CXXFLAGS_COMMON) $(CXXFLAGS_CLANG)
+CXXFLAGS=$(CXXFLAGS_COMMON) $(CXXFLAGS_GCC)
 
-LDFLAGS_COMMON=-pthread -L./libs/tinyhtmlpp -ltinyhtml++ -lcurl
+LDFLAGS_COMMON=-pthread -lcurl
 LDFLAGS_CLANG=-fsanitize=address
 LDFLAGS_GCC=
-LDFLAGS=$(LDFLAGS_COMMON) $(LDFLAGS_CLANG)
-#LDFLAGS=$(LDFLAGS_COMMON) $(LDFLAGS_GCC)
+#LDFLAGS=$(LDFLAGS_COMMON) $(LDFLAGS_CLANG)
+LDFLAGS=$(LDFLAGS_COMMON) $(LDFLAGS_GCC)
 
 SOURCES=\
 	src/crawler.cpp

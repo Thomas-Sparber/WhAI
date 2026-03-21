@@ -207,7 +207,7 @@ public:
 		Logger::setKPICounter(L"L" + std::to_wstring(levels.size()) + L"-Clusters", highestLevelClusters.size());
 
 		Logger::WRITE_TO_LOG(Logger::Info, "Training finished. All highest level clusters: ",highestLevelClusters.size());
-		for(ClusterIndex cluster : highestLevelClusters)Logger::WRITE_TO_LOG(Logger::Info, " - ",cc[cluster]->to_string(wc));
+		//for(ClusterIndex cluster : highestLevelClusters)Logger::WRITE_TO_LOG(Logger::Info, " - ",cc[cluster]->to_string(wc));
 	}
 
 	std::vector<BrainLevel>& getBrainLevels()

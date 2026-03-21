@@ -457,11 +457,11 @@ public:
 
 		if(stdDevDelta < 0.001f && candidates.size() >= maxAllowedMerges && candidates[maxAllowedMerges-1].score > 0.9f)
 		{
-			Logger::WRITE_TO_LOG(Logger::Info, "Perfect matches found. Forced merging of ", maxAllowedMerges, " candidates.");
+			Logger::WRITE_TO_LOG(Logger::Debug, "Perfect matches found. Forced merging of ", maxAllowedMerges, " candidates.");
 			return cutOffIndex;
 		}
 
-		Logger::WRITE_TO_LOG(Logger::Info, "No distinct similarities found. Stopping dream. meanDealta:",meanDelta,", stdDevDelta:",stdDevDelta);
+		Logger::WRITE_TO_LOG(Logger::Debug, "No distinct similarities found. Stopping dream. meanDealta:",meanDelta,", stdDevDelta:",stdDevDelta);
 		return 0;
 	}
 
@@ -502,7 +502,7 @@ public:
 
 	std::vector<ClusterIndex> dream(bool findStopWords, const WordContainer &wc, ClusterContainer &cc)
 	{
-		Logger::WRITE_TO_LOG(Logger::Info, "BrainLevel is dreaming... merging clusters.");
+		Logger::WRITE_TO_LOG(Logger::Debug, "BrainLevel is dreaming... merging clusters.");
 
 		std::shared_mutex percentagesMutex;
 		std::unordered_map<std::pair<const std::vector<WordIndex>&,const std::vector<WordIndex>&>,double,vector_pair_hasher> percentages;
@@ -523,7 +523,7 @@ public:
 
 		while(keepDreaming)
 		{
-			Logger::WRITE_TO_LOG(Logger::Info, "Dreaming epoch ",epochCounter,": ",currentClusters.size()," clusters.");
+			Logger::WRITE_TO_LOG(Logger::Debug, "Dreaming epoch ",epochCounter,": ",currentClusters.size()," clusters.");
 
 			std::vector<MergeCandidate> candidates = calculateMergeCandidates(currentClusters, stopWordsSet, percentages, percentagesMutex, cc, wc);
 
@@ -635,7 +635,7 @@ public:
 			epochCounter++;
 		}
 
-		Logger::WRITE_TO_LOG(Logger::Info, "Epoches finished. Now ",currentClusters.size()," Clusters. Cleaning up orphans.");
+		Logger::WRITE_TO_LOG(Logger::Debug, "Epoches finished. Now ",currentClusters.size()," Clusters. Cleaning up orphans.");
 
 		currentClusters.erase(
 			std::remove_if(currentClusters.begin(), currentClusters.end(), [&touchedClusters](ClusterIndex cluster) {
@@ -653,7 +653,7 @@ public:
 
 		rebuildIndices(cc);
 
-		Logger::WRITE_TO_LOG(Logger::Info, "Dreaming finished. Now ",currentClusters.size()," Clusters.");
+		Logger::WRITE_TO_LOG(Logger::Debug, "Dreaming finished. Now ",currentClusters.size()," Clusters.");
 
 		return currentClusters;
 	}

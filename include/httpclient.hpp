@@ -53,10 +53,11 @@ private:
 
 }; //end struct HTTPInit
 
-inline static size_t writeFunction(void *ptr, size_t size, size_t nmemb, std::string *data)
+inline static size_t writeFunction(char *ptr, size_t size, size_t nmemb, void *userdata)
 {
-	data->append((char*) ptr, size * nmemb);
-	return size * nmemb;
+    std::string *data = static_cast<std::string*>(userdata);
+    data->append(ptr, size * nmemb);
+    return size * nmemb;
 }
 
 inline static HTTPResponse doHTTPRequest(const HTTPRequest &r)
@@ -80,7 +81,7 @@ inline static HTTPResponse doHTTPRequest(const HTTPRequest &r)
 	
 	curl_easy_setopt(curl, CURLOPT_MAXREDIRS, 50L);
 	curl_easy_setopt(curl, CURLOPT_TCP_KEEPALIVE, 1L);
-	curl_easy_setopt(curl, CURLOPT_TIMEOUT, 10L);
+	curl_easy_setopt(curl, CURLOPT_TIMEOUT, 30L);
 	curl_easy_setopt(curl, CURLOPT_FOLLOWLOCATION, 1L);
 	curl_easy_setopt(curl, CURLOPT_MAXREDIRS, 10L);
 	curl_easy_setopt(curl, CURLOPT_COOKIEFILE, "");

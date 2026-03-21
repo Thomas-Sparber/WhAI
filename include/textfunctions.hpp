@@ -36,6 +36,10 @@ inline std::vector<std::wstring> tokenizeText(const std::wstring &input)
 
 inline std::wstring to_wstring(const std::string &str)
 {
+	std::wstring result;
+
+	try{
+
 #if defined(_MSC_VER)
 	#pragma warning(push)
 	#pragma warning(disable: 4996)
@@ -44,14 +48,22 @@ inline std::wstring to_wstring(const std::string &str)
 	#pragma GCC diagnostic ignored "-Wdeprecated-declarations"
 #endif
 
-    std::wstring_convert<std::codecvt_utf8_utf16<wchar_t>> converter;
-    std::wstring result = converter.from_bytes(str);
+		std::wstring_convert<std::codecvt_utf8_utf16<wchar_t>> converter;
+		result = converter.from_bytes(str);
 
 #if defined(_MSC_VER)
 	#pragma warning(pop)
 #elif defined(__GNUC__) || defined(__clang__)
 	#pragma GCC diagnostic pop
 #endif
+
+	}
+	catch (const std::range_error& e) 
+    {
+        Logger::WRITE_TO_LOG(Logger::Warning, L"UTF-8 Conversion failed, using fallback.");
+        std::wstring result;
+        for (unsigned char c : str) result += (wchar_t)c;
+    }
 
 	return result;
 }

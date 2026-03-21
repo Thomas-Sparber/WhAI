@@ -193,73 +193,88 @@ namespace Logger
 	 **/
 	inline void do_log(MessageType type, const char *file, int line, const std::wstring &message)
 	{
-		std::thread::id thisId = std::this_thread::get_id();
+		bool resetRequired = false;
 
-		//Find message map of KPI
-		std::unique_lock<std::mutex> lock(getMessagesMutex());
-		std::map<std::thread::id, ThreadStatus> &threadStatus = getThreadStatus();
-
-		auto it = threadStatus.find(thisId);
-		if(it == threadStatus.cend())
 		{
-			ThreadStatus status;
-			threadStatus[thisId] = status;
-			it = threadStatus.find(thisId);
-		}
+			std::thread::id thisId = std::this_thread::get_id();
 
-		ThreadStatus &status = it->second;
+			//Find message map of KPI
+			std::unique_lock<std::mutex> lock(getMessagesMutex());
+			std::map<std::thread::id, ThreadStatus> &threadStatus = getThreadStatus();
 
-		status.lastTime = std::chrono::system_clock::now();
-		status.lastMessage = message;
-		status.file = file;
-		status.line = line;
-
-		//Check severity
-		if(type >= getLogLevel() && type != None)
-		{
-			(*getLogStream())<<"\r";
-
-			if(type == Status)
+			auto it = threadStatus.find(thisId);
+			if(it == threadStatus.cend())
 			{
-				(*getLogStream())<<message<<std::endl;
+				ThreadStatus status;
+				threadStatus[thisId] = status;
+				it = threadStatus.find(thisId);
 			}
-			else
-			{
-				const std::time_t time = std::chrono::system_clock::to_time_t(status.lastTime);
 
-				switch(type)
+			ThreadStatus &status = it->second;
+
+			status.lastTime = std::chrono::system_clock::now();
+			status.lastMessage = message;
+			status.file = file;
+			status.line = line;
+
+			//Check severity
+			if(type >= getLogLevel() && type != None)
+			{
+				(*getLogStream())<<"\r";
+
+				if(type == Status)
 				{
-				case Debug:
-					(*getLogStream())<<time<<" "<<file<<"("<<line<<") DEBUG: "<<message<<std::endl;
-					break;
-				case Info:
-					(*getLogStream())<<time<<" "<<file<<"("<<line<<") INFO: "<<message<<std::endl;
-					break;
-				case Warning:
-					(*getLogStream())<<time<<" "<<file<<"("<<line<<") WARN: "<<message<<std::endl;
-					break;
-				case Error:
-					(*getLogStream())<<time<<" "<<file<<"("<<line<<") ERR: "<<message<<std::endl;
-					break;
-				default:
-					break;
+					(*getLogStream())<<message<<std::endl;
 				}
+				else
+				{
+					const std::time_t time = std::chrono::system_clock::to_time_t(status.lastTime);
+
+					switch(type)
+					{
+					case Debug:
+						(*getLogStream())<<time<<" "<<file<<"("<<line<<") DEBUG: "<<message<<std::endl;
+						break;
+					case Info:
+						(*getLogStream())<<time<<" "<<file<<"("<<line<<") INFO: "<<message<<std::endl;
+						break;
+					case Warning:
+						(*getLogStream())<<time<<" "<<file<<"("<<line<<") WARN: "<<message<<std::endl;
+						break;
+					case Error:
+						(*getLogStream())<<time<<" "<<file<<"("<<line<<") ERR: "<<message<<std::endl;
+						break;
+					default:
+						break;
+					}
+				}
+
+				if(getLogStream()->fail())
+				{
+					resetRequired = true;
+				}
+
+				printKPIs();
 			}
 
-			printKPIs();
+			//Save last warnings and errors
+			switch(type)
+			{
+			case Warning:
+				status.lastWarning = message;
+				break;
+			case Error:
+				status.lastError = message;
+				break;
+			default:
+				break;
+			}
 		}
-
-		//Save last warnings and errors
-		switch(type)
+		
+		if(resetRequired)
 		{
-		case Warning:
-			status.lastWarning = message;
-			break;
-		case Error:
-			status.lastError = message;
-			break;
-		default:
-			break;
+			getLogStream()->clear();
+			Logger::WRITE_TO_LOG(Logger::Warning, L"Log Stream failed. Resetting...");
 		}
 	}
 

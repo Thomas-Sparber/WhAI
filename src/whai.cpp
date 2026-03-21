@@ -1,8 +1,11 @@
 #include <brain.hpp>
+#include <crawler.hpp>
 #include <textfunctions.hpp>
+#include <workqueue.hpp>
 
 #include <fstream>
 #include <iostream>
+#include <thread>
 
 using std::endl;
 using std::ifstream;
@@ -11,6 +14,7 @@ using std::ofstream;
 using std::shared_ptr;
 using std::sort;
 using std::string;
+using std::thread;
 using std::vector;
 using std::wcout;
 using std::wstring;
@@ -27,6 +31,8 @@ int main(int argc, char *args[])
 		wcout<<"Available commands:"<<endl;
 		wcout<<" - train"<<endl;
 		wcout<<" - get-vector"<<endl;
+		wcout<<" - generate"<<endl;
+		wcout<<" - crawl [optional-max-links]"<<endl;
 		return 1;
 	}
 	
@@ -86,6 +92,65 @@ int main(int argc, char *args[])
 	{
 		wstring generated = brain.generate(text, 20);
 		wcout<<"Generated: "<<generated<<endl;
+	}
+	else if(command == L"crawl")
+	{
+		Logger::setLogLevel(Logger::Info);
+
+		Crawler crawler;
+		WorkQueue<CrawlerResult> workQueue;
+
+		bool hasMaxLimit = false;
+		std::size_t maxLimit = 0;
+		if(argc > 2)
+		{
+			hasMaxLimit = true;
+			maxLimit = atoi(args[2]);
+		}
+
+		{
+			ifstream inCrawlerFile("crawlerfile", std::ios::binary);
+			if(inCrawlerFile)crawler.load(inCrawlerFile);
+		}
+
+		bool running = true;
+		std::size_t pagesParsed = 0;
+		thread t([&crawler,&workQueue,&running]()
+		{
+			while(running)
+			{
+				const CrawlerResult &result = crawler.processNext();
+				workQueue.push(result);
+			}
+		});
+
+		while(!hasMaxLimit || pagesParsed < maxLimit)
+		{
+			CrawlerResult result;
+			if(workQueue.pop(result))
+			{
+				for(const std::wstring &text : result.texts)
+				{
+					if(text.length() > 100)
+					{
+						brain.train(text, result.url);
+					}
+				}
+
+				++pagesParsed;
+				Logger::setKPICounter(L"Pages-parsed", pagesParsed);
+			}
+		}
+
+		workQueue.setFinished();
+		running = false;
+		t.join();
+
+		ofstream outCrawlerFile("crawlerfile", std::ios::binary);
+		crawler.save(outCrawlerFile);
+
+		ofstream outBrainFile("brainfile", std::ios::binary);
+		brain.save(outBrainFile);
 	}
 	else
 	{

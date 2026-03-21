@@ -11,7 +11,7 @@ using std::wstring;
 
 int main(int /*argc*/, char */*args*/[])
 {
-	vector<wstring> tokens = tokenizeText(L"a b c d. a b d e");
+	vector<wstring> tokens = tokenizeText(L"    a\nb c\n\nd.    a b d e");
 	if(tokens.size() != 9)
 	{
 		Logger::WRITE_TO_LOG(Logger::Error, "Failed");
