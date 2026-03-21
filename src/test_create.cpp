@@ -14,9 +14,9 @@ int main(int /*argc*/, char */*args*/[])
 {
 	Brain brain(1);
 
-	std::vector<std::wstring> tokens = tokenizeText(L"a b b c c c");
+	std::vector<std::string> tokens = tokenizeText("a b b c c c");
 	std::vector<WordIndex> indices = brain.getWordIndices(tokens);
-	SourceIndex sourceIndex = brain.getSourceIndex(L"test");
+	SourceIndex sourceIndex = brain.getSourceIndex("test");
 	brain.createClusters(indices, sourceIndex);
 
 	vector<ClusterIndex> created = brain.getBrainLevels()[0].getAllClusters();

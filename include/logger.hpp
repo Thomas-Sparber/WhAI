@@ -29,12 +29,12 @@ namespace Logger
 	 **/
 	enum MessageType
 	{
-		Debug,
-		Info,
-		Warning,
-		Error,
-		Status,
-		None
+		Debug = 1,
+		Info = 2,
+		Warning = 3,
+		Error = 4,
+		Status = 10,
+		None = 99
 	}; // end enum MessageType
 
 	struct ThreadStatus
@@ -49,10 +49,10 @@ namespace Logger
 			lastTime()
 		{}
 
-		std::wstring description;
-		std::wstring lastMessage;
-		std::wstring lastWarning;
-		std::wstring lastError;
+		std::string description;
+		std::string lastMessage;
+		std::string lastWarning;
+		std::string lastError;
 		std::string file;
 		int line;
 		std::chrono::time_point<std::chrono::system_clock> lastTime;
@@ -61,7 +61,7 @@ namespace Logger
 	/**
 	  * Returns current log level
 	 **/
-	inline static MessageType& getLogLevel()
+	inline MessageType& getLogLevel()
 	{
 		static MessageType logLevel = MessageType::Debug;
 		return logLevel;
@@ -72,61 +72,79 @@ namespace Logger
 	  * with lower than the current log level are not
 	  * written to the log stream.
 	 **/
-	inline static void setLogLevel(MessageType logLevel)
+	inline void setLogLevel(MessageType logLevel)
 	{
-		getLogLevel() = logLevel;
+		MessageType &currentLevel = getLogLevel();
+		currentLevel = logLevel;
 	}
 
 	/**
 	  * Returns the stream where to log files are written to
 	 **/
-	inline static std::wostream*& getLogStream()
+	inline std::ostream*& getLogStream()
 	{
-		static std::wostream *logStream = &std::wcout;
+		static std::ostream *logStream = &std::cout;
 		return logStream;
 	}
 
 	/**
 	  * This function sets the stream where the logs are written to.
 	 **/
-	inline static void setLogStream(std::wostream *stream)
+	inline void setLogStream(std::ostream *stream)
 	{
 		getLogStream() = stream;
 	}
 
-	inline static std::mutex& getMessagesMutex()
+	/**
+	  * Returns the stream where to log files are written to
+	 **/
+	inline std::ostream*& getKPIStream()
+	{
+		static std::ostream *kpiStream = &std::cerr;
+		return kpiStream;
+	}
+
+	/**
+	  * This function sets the stream where the logs are written to.
+	 **/
+	inline void setKPIStream(std::ostream *stream)
+	{
+		getKPIStream() = stream;
+	}
+
+	inline std::mutex& getMessagesMutex()
 	{
 		static std::mutex messagesMutex;
 		return messagesMutex;
 	}
 
-	inline static std::map<std::thread::id, ThreadStatus>& getThreadStatus()
+	inline std::map<std::thread::id, ThreadStatus>& getThreadStatus()
 	{
 		static std::map<std::thread::id, ThreadStatus> threadStatus;
 		return threadStatus;
 	}
 
-	inline static std::mutex& getKPIMutex()
+	inline std::mutex& getKPIMutex()
 	{
 		static std::mutex kpiMutex;
 		return kpiMutex;
 	}
 
-	inline static std::map<std::wstring, float>& getKPIs()
+	inline std::map<std::string, float>& getKPIs()
 	{
-		static std::map<std::wstring, float> kpis;
+		static std::map<std::string, float> kpis;
 		return kpis;
 	}
 
-	inline static std::chrono::time_point<std::chrono::system_clock>& kpisLastPrinted()
+	inline std::chrono::time_point<std::chrono::system_clock>& kpisLastPrinted()
 	{
 		static std::chrono::time_point<std::chrono::system_clock> last;
 		return last;
 	}
 
-	inline static void printKPIs()
+	inline void printKPIs()
 	{
-		(*getLogStream())<<"\r";
+		(*getKPIStream())<<"\r";
 
 		std::unique_lock<std::mutex> lock(getKPIMutex());
 
@@ -134,16 +152,16 @@ namespace Logger
 		for(auto [kpi, value] : getKPIs())
 		{
 			if(first)first = false;
-			else (*getLogStream())<<"\t";
+			else (*getKPIStream())<<"\t";
 
-			(*getLogStream())<<kpi<<": "<<value;
+			(*getKPIStream())<<kpi<<": "<<value;
 		}
 
-		(*getLogStream())<<std::flush;
+		(*getKPIStream())<<std::flush;
 		kpisLastPrinted() = std::chrono::system_clock::now();
 	}
 
-	inline static void setKPI(const std::wstring &name, float value, int averageOverLast=10)
+	inline void setKPI(const std::string &name, float value, int averageOverLast=10)
 	{
 		auto it = getKPIs().find(name);
 
@@ -161,14 +179,14 @@ namespace Logger
 		}
 	}
 
-	inline static void setKPICounter(const std::wstring &name, float value) {
+	inline void setKPICounter(const std::string &name, float value) {
 		setKPI(name, value, 0);
 	}
 
 	/**
 	  * Registers a thread with a description.
 	 **/
-	inline static void registerThread(const std::wstring &description)
+	inline void registerThread(const std::string &description)
 	{
 		std::thread::id thisId = std::this_thread::get_id();
 
@@ -191,7 +209,7 @@ namespace Logger
 	/**
 	  * This is the actual log function that priorizes and writes to log.
 	 **/
-	inline void do_log(MessageType type, const char *file, int line, const std::wstring &message)
+	inline void do_log(MessageType type, const char *file, int line, const std::string &message)
 	{
 		bool resetRequired = false;
 
@@ -220,7 +238,7 @@ namespace Logger
 			//Check severity
 			if(type >= getLogLevel() && type != None)
 			{
-				(*getLogStream())<<"\r";
+				(*getKPIStream())<<"\r"<<std::flush;
 
 				if(type == Status)
 				{
@@ -274,18 +292,18 @@ namespace Logger
 		if(resetRequired)
 		{
 			getLogStream()->clear();
-			Logger::WRITE_TO_LOG(Logger::Warning, L"Log Stream failed. Resetting...");
+			Logger::WRITE_TO_LOG(Logger::Warning, "Log Stream failed. Resetting...");
 		}
 	}
 
 	template<class T>
-	inline void do_log(MessageType /*type*/, const char */*file*/, int /*line*/, std::wstringstream &ss, const T &t)
+	inline void do_log(MessageType /*type*/, const char */*file*/, int /*line*/, std::stringstream &ss, const T &t)
 	{
 		ss<<t;
 	}
 
 	template<class T>
-	inline void do_log(MessageType /*type*/, const char */*file*/, int /*line*/, std::wstringstream &ss, const std::vector<T> &v)
+	inline void do_log(MessageType /*type*/, const char */*file*/, int /*line*/, std::stringstream &ss, const std::vector<T> &v)
 	{
 		bool first = true;
 		ss<<"[";
@@ -299,7 +317,7 @@ namespace Logger
 	}
 
 	template<class T, class ...U>
-	inline void do_log(MessageType type, const char *file, int line, std::wstringstream &ss, const T &t, const U &...u)
+	inline void do_log(MessageType type, const char *file, int line, std::stringstream &ss, const T &t, const U &...u)
 	{
 		do_log(type, file, line, ss, t);
 		do_log(type, file, line, ss, u...);
@@ -308,7 +326,7 @@ namespace Logger
 	template<class ...U>
 	inline void do_log(MessageType type, const char *file, int line, const U &...u)
 	{
-		std::wstringstream ss;
+		std::stringstream ss;
 		do_log(type, file, line, ss, u...);
 		do_log(type, file, line, ss.str());
 	}

@@ -7,6 +7,7 @@
 #include <iostream>
 #include <thread>
 
+using std::cout;
 using std::endl;
 using std::ifstream;
 using std::map;
@@ -16,23 +17,18 @@ using std::sort;
 using std::string;
 using std::thread;
 using std::vector;
-using std::wcout;
-using std::wstring;
 
 int main(int argc, char *args[])
 {
-	std::locale::global(std::locale(""));
-    //std::wcout.imbue(std::locale());
-
 	if(argc < 3)
 	{
-		wcout<<"Usage: "<<args[0]<<" [command] [text]"<<endl;
-		wcout<<endl;
-		wcout<<"Available commands:"<<endl;
-		wcout<<" - train"<<endl;
-		wcout<<" - get-vector"<<endl;
-		wcout<<" - generate"<<endl;
-		wcout<<" - crawl [optional-max-links]"<<endl;
+		cout<<"Usage: "<<args[0]<<" [command] [text]"<<endl;
+		cout<<endl;
+		cout<<"Available commands:"<<endl;
+		cout<<" - train"<<endl;
+		cout<<" - get-vector"<<endl;
+		cout<<" - generate"<<endl;
+		cout<<" - crawl [optional-max-links]"<<endl;
 		return 1;
 	}
 	
@@ -41,37 +37,38 @@ int main(int argc, char *args[])
 	ifstream inBrainFile("brainfile", std::ios::binary);
 	if(inBrainFile)brain.load(inBrainFile);
 
-	wstring command = to_wstring(args[1]);
-	wstring source = L"commandline";
-	wstring text = to_wstring(args[2]);
-	wstring temp;
-	if(readUTF8File(args[2], temp))
+	string command(args[1]);
+	string source = "commandline";
+	string text(args[2]);
+	
+	ifstream in(text);
+	if(in)
 	{
 		source = text;
-		text = temp;
+		text = string(std::istreambuf_iterator<char>{in}, std::istreambuf_iterator<char>{});
 	}
 
-	if(command == L"train")
+	if(command == "train")
 	{
 		brain.train(text, source);
 
 		ofstream outBrainFile("brainfile", std::ios::binary);
 		brain.save(outBrainFile);
 	}
-	else if(command == L"get-vector")
+	else if(command == "get-vector")
 	{
 		WordIndex index = brain.getWordIndex(text);
 		vector<WordVectorComponent> wordVector = brain.createVectorForWord(index);
 
 		bool first = true;
-		wcout<<text<<": [";
+		cout<<text<<": [";
 		for(const WordVectorComponent &v : wordVector)
 		{
 			if(first)first = false;
-			else wcout<<",";
-			wcout<<v.length;
+			else cout<<",";
+			cout<<v.length;
 		}
-		wcout<<"]"<<endl;
+		cout<<"]"<<endl;
 
 		vector<WordVectorComponent> sortedVector = wordVector;
 		sort(sortedVector.begin(), sortedVector.end(), [](const WordVectorComponent &a, const WordVectorComponent &b)
@@ -81,19 +78,19 @@ int main(int argc, char *args[])
 
 		if(sortedVector.size() >= 3)
 		{
-			wcout<<"Peak clusters:"<<endl;
+			cout<<"Peak clusters:"<<endl;
 			for(size_t i = 0; i < 3; ++i)
 			{
-				wcout<<" - {"<<sortedVector[i].length<<"} : "<<brain.getCc()[sortedVector[i].cluster]->to_short_string(brain.getWc())<<endl;
+				cout<<" - {"<<sortedVector[i].length<<"} : "<<brain.getCc()[sortedVector[i].cluster]->to_short_string(brain.getWc())<<endl;
 			}
 		}
 	}
-	else if(command == L"generate")
+	else if(command == "generate")
 	{
-		wstring generated = brain.generate(text, 20);
-		wcout<<"Generated: "<<generated<<endl;
+		string generated = brain.generate(text, 20);
+		cout<<"Generated: "<<generated<<endl;
 	}
-	else if(command == L"crawl")
+	else if(command == "crawl")
 	{
 		Logger::setLogLevel(Logger::Info);
 
@@ -129,7 +126,7 @@ int main(int argc, char *args[])
 			CrawlerResult result;
 			if(workQueue.pop(result))
 			{
-				for(const std::wstring &text : result.texts)
+				for(const std::string &text : result.texts)
 				{
 					if(text.length() > 100)
 					{
@@ -138,7 +135,7 @@ int main(int argc, char *args[])
 				}
 
 				++pagesParsed;
-				Logger::setKPICounter(L"Pages-parsed", pagesParsed);
+				Logger::setKPICounter("Pages-parsed", pagesParsed);
 			}
 		}
 
@@ -154,7 +151,7 @@ int main(int argc, char *args[])
 	}
 	else
 	{
-		wcout<<"Unknown command \""<<command<<"\""<<endl;
+		cout<<"Unknown command \""<<command<<"\""<<endl;
 	}
 
 	return 0;

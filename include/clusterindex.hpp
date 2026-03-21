@@ -34,7 +34,7 @@ struct ClusterIndex
 
 }; //end struct ClusterIndex
 
-inline static std::wostream& operator<< (std::wostream &out, const ClusterIndex &w)
+inline std::ostream& operator<< (std::ostream &out, const ClusterIndex &w)
 {
 	out<<w.id;
 	return out;

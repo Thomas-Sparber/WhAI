@@ -5,15 +5,15 @@
 using std::shared_ptr;
 using std::stringstream;
 using std::vector;
-using std::wstring;
+using std::string;
 
 int main(int /*argc*/, char */*args*/[])
 {
 	Brain brain1(1);
 
-	vector<wstring> tokens = tokenizeText(L"a b c d");
+	vector<wstring> tokens = tokenizeText("a b c d");
 	vector<WordIndex> indices = brain1.getWordIndices(tokens);
-	SourceIndex sourceIndex = brain1.getSourceIndex(L"test");
+	SourceIndex sourceIndex = brain1.getSourceIndex("test");
 	brain1.createClusters(indices, sourceIndex);
 
 	stringstream ss;

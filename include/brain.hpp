@@ -22,17 +22,17 @@ public:
 		levels(levels)
 	{}
 
-	WordIndex getWordIndex(const std::wstring &token)
+	WordIndex getWordIndex(const std::string &token)
 	{
 		return wc.getIndex(token);
 	}
 
-	std::vector<WordIndex> getWordIndices(const std::vector<std::wstring> &tokens)
+	std::vector<WordIndex> getWordIndices(const std::vector<std::string> &tokens)
 	{
 		return wc.getIndices(tokens);
 	}
 
-	SourceIndex getSourceIndex(const std::wstring &source)
+	SourceIndex getSourceIndex(const std::string &source)
 	{
 		return sc.getIndex(source);
 	}
@@ -141,12 +141,12 @@ public:
 		return totalVotes;
 	}
 
-	std::wstring generate(std::wstring seed, std::size_t length) const
+	std::string generate(std::string seed, std::size_t length) const
 	{
 		WordIndex currentWordIdx = wc.getExistingIndex(seed);
-		if(currentWordIdx == wc.getEmptyWordIndex())return L"Seed unknown";
+		if(currentWordIdx == wc.getEmptyWordIndex())return "Seed unknown";
 
-		std::wstring output = seed;
+		std::string output = seed;
 
 		std::vector<std::vector<WordVectorComponent>> activations(levels.size());
 
@@ -160,7 +160,7 @@ public:
 			
 			if(currentWordIdx == wc.getEmptyWordIndex())break;
 			
-			output += L" " + wc[currentWordIdx];
+			output += " " + wc[currentWordIdx];
 		}
 
 		return output;
@@ -184,11 +184,11 @@ public:
 		return totalVotes.begin()->first;
 	}
 
-	void train(const std::wstring &text, const std::wstring &source)
+	void train(const std::string &text, const std::string &source)
 	{
 		auto startTime = std::chrono::steady_clock::now();
 
-		std::vector<std::wstring> tokens = tokenizeText(text);
+		std::vector<std::string> tokens = tokenizeText(text);
 		Logger::WRITE_TO_LOG(Logger::Debug, tokens.size()," tokens");
 
 		std::vector<WordIndex> indices = wc.getIndices(tokens);
@@ -200,11 +200,14 @@ public:
 
 		auto elapsedMs = std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now() - startTime).count();
 		float wps = (tokens.size() * 1000.0f) / elapsedMs;
-		Logger::setKPI(L"Words/sec", wps);
+		Logger::setKPI("Words/sec", wps);
 
 		const std::vector<ClusterIndex> &highestLevelClusters = levels[levels.size()-1].getAllClusters();
 
-		Logger::setKPICounter(L"L" + std::to_wstring(levels.size()) + L"-Clusters", highestLevelClusters.size());
+		for(std::size_t i = 1; i < levels.size(); ++i)
+		{
+			Logger::setKPICounter(std::to_string(i+1) + "-Clusters", levels[i].getAllClusters().size());
+		}
 
 		Logger::WRITE_TO_LOG(Logger::Info, "Training finished. All highest level clusters: ",highestLevelClusters.size());
 		//for(ClusterIndex cluster : highestLevelClusters)Logger::WRITE_TO_LOG(Logger::Info, " - ",cc[cluster]->to_string(wc));
@@ -275,7 +278,7 @@ public:
 
 		std::uint64_t numWords = wc.getWords().size();
 		out.write(reinterpret_cast<const char*>(&numWords), sizeof(numWords));
-		for(const std::wstring &w : wc.getWords())
+		for(const std::string &w : wc.getWords())
 		{
 			std::uint64_t num_chars = w.size();
 			std::uint64_t byte_size = num_chars * sizeof(wchar_t);
@@ -285,7 +288,7 @@ public:
 
 		std::uint64_t numSources = sc.getSources().size();
 		out.write(reinterpret_cast<const char*>(&numSources), sizeof(numSources));
-		for(const std::wstring &w : sc.getSources())
+		for(const std::string &w : sc.getSources())
 		{
 			std::uint64_t num_chars = w.size();
 			std::uint64_t byte_size = num_chars * sizeof(wchar_t);
@@ -328,7 +331,7 @@ public:
 		{
 			std::uint64_t len;
 			in.read(reinterpret_cast<char*>(&len), sizeof(len));
-			std::wstring w;
+			std::string w;
 			w.resize(len);
 			in.read(reinterpret_cast<char*>(&w[0]), len * sizeof(wchar_t));
 			wc.add(w);
@@ -341,7 +344,7 @@ public:
 		{
 			std::uint64_t len;
 			in.read(reinterpret_cast<char*>(&len), sizeof(len));
-			std::wstring w;
+			std::string w;
 			w.resize(len);
 			in.read(reinterpret_cast<char*>(&w[0]), len * sizeof(wchar_t));
 			sc.add(w);

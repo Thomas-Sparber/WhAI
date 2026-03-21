@@ -481,12 +481,12 @@ public:
 		//}
 
 		std::unordered_set<WordIndex> stopWordSet;
-		std::wstring stopWordsString;
+		std::string stopWordsString;
 		size_t stopWordCutoff = findElbowCutoffForFrequencies(wordFrequencies);
 
 		for(std::size_t i = 0; i < stopWordCutoff; ++i)
 		{
-			if(i != 0)stopWordsString += L", ";
+			if(i != 0)stopWordsString += ", ";
 			stopWordsString += wc[wordFrequencies[i].first];
 
 			stopWordSet.insert(wordFrequencies[i].first);

@@ -7,18 +7,18 @@
 using std::cout;
 using std::endl;
 using std::vector;
-using std::wstring;
+using std::string;
 
 int main(int /*argc*/, char */*args*/[])
 {
-	vector<wstring> tokens = tokenizeText(L"    a\nb c\n\nd.    a b d e");
+	vector<wstring> tokens = tokenizeText("    a\nb c\n\nd.    a b d e");
 	if(tokens.size() != 9)
 	{
 		Logger::WRITE_TO_LOG(Logger::Error, "Failed");
 		return 1;
 	}
 
-	if(tokens != vector<wstring>({ L"a", L"b", L"c", L"d", L".", L"a", L"b", L"d", L"e" }))
+	if(tokens != vector<wstring>({ "a", "b", "c", "d", ".", "a", "b", "d", "e" }))
 	{
 		Logger::WRITE_TO_LOG(Logger::Error, "Failed");
 		return 1;

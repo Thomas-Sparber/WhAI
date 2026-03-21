@@ -28,7 +28,7 @@ public:
 }; //end struct ConnectedWord
 
 
-inline static bool operator< (const ConnectedWord &c, std::pair<WordIndex,WordIndex> other)
+inline bool operator< (const ConnectedWord &c, std::pair<WordIndex,WordIndex> other)
 {
 	if(c.word == other.first)
 	{
@@ -38,7 +38,7 @@ inline static bool operator< (const ConnectedWord &c, std::pair<WordIndex,WordIn
 	return c.word < other.first;
 }
 
-inline static bool operator< (const ConnectedWord &c, const ConnectedWord &other)
+inline bool operator< (const ConnectedWord &c, const ConnectedWord &other)
 {
 	if(c.word == other.word)
 	{

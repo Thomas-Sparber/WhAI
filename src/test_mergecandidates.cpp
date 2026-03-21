@@ -11,15 +11,15 @@ using std::shared_mutex;
 using std::shared_ptr;
 using std::vector;
 using std::unordered_map;
-using std::wstring;
+using std::string;
 
 int main(int /*argc*/, char */*args*/[])
 {
 	Brain brain(1);
 
-	vector<wstring> tokens = tokenizeText(L"a b c d");
+	vector<wstring> tokens = tokenizeText("a b c d");
 	vector<WordIndex> indices = brain.getWordIndices(tokens);
-	SourceIndex sourceIndex = brain.getSourceIndex(L"test");
+	SourceIndex sourceIndex = brain.getSourceIndex("test");
 	brain.createClusters(indices, sourceIndex);
 
 	BrainLevel &level = brain.getBrainLevels()[0];

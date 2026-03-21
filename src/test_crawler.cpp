@@ -3,8 +3,8 @@
 
 #include <fstream>
 
-using std::wofstream;
-using std::wstring;
+using std::ofstream;
+using std::string;
 
 int main(int /*argc*/, char */*args*/[])
 {

@@ -11,7 +11,7 @@ struct CrawlerResult
 		texts()
 	{}
 
-	std::wstring url;
-	std::vector<std::wstring> texts;
+	std::string url;
+	std::vector<std::string> texts;
 
 }; //end struct CrawlerResult

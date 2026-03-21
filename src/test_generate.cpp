@@ -1,34 +1,34 @@
 #include <brain.hpp>
 #include <logger.hpp>
 
-using std::wstring;
+using std::string;
 
 int main(int /*argc*/, char */*args*/[])
 {
 	Brain brain(1);
 
-	//std::vector<std::wstring> tokens = tokenizeText(L"a b c d. a b c d. a b c e");
+	//std::vector<std::string> tokens = tokenizeText("a b c d. a b c d. a b c e");
 	//std::vector<WordIndex> indices = brain.getWordIndices(tokens);
 	//brain.createClusters(indices);
 
-	brain.train(L"a b c d. a b c d. a b c e", L"test");
+	brain.train("a b c d. a b c d. a b c e", "test");
 
-	wstring generated = brain.generate(L"a", 1);
-	if(generated != L"a b")
+	wstring generated = brain.generate("a", 1);
+	if(generated != "a b")
 	{
 		Logger::WRITE_TO_LOG(Logger::Error, generated);
 		return 1;
 	}
 
-	generated = brain.generate(L"b", 1);
-	if(generated != L"b c")
+	generated = brain.generate("b", 1);
+	if(generated != "b c")
 	{
 		Logger::WRITE_TO_LOG(Logger::Error, generated);
 		return 1;
 	}
 
 	std::vector<std::vector<WordVectorComponent>> activations(brain.getBrainLevels().size());
-	std::map<WordIndex,double> nextVotes = brain.getNextVotes(brain.getWc().getExistingIndex(L"c"), activations);
+	std::map<WordIndex,double> nextVotes = brain.getNextVotes(brain.getWc().getExistingIndex("c"), activations);
 
 	for(auto [word, weight] : nextVotes)
 	{

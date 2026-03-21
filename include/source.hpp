@@ -22,12 +22,12 @@ public:
 }; //end struct Source
 
 
-inline static bool operator< (const Source &s, SourceIndex other)
+inline bool operator< (const Source &s, SourceIndex other)
 {
 	return s.source < other;
 }
 
-inline static bool operator< (const Source &s, const Source &other)
+inline bool operator< (const Source &s, const Source &other)
 {
 	return s.source < other.source;
 }

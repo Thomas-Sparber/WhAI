@@ -53,14 +53,14 @@ private:
 
 }; //end struct HTTPInit
 
-inline static size_t writeFunction(char *ptr, size_t size, size_t nmemb, void *userdata)
+inline size_t writeFunction(char *ptr, size_t size, size_t nmemb, void *userdata)
 {
     std::string *data = static_cast<std::string*>(userdata);
     data->append(ptr, size * nmemb);
     return size * nmemb;
 }
 
-inline static HTTPResponse doHTTPRequest(const HTTPRequest &r)
+inline HTTPResponse doHTTPRequest(const HTTPRequest &r)
 {
 	HTTPResponse response;
 
@@ -109,7 +109,7 @@ inline static HTTPResponse doHTTPRequest(const HTTPRequest &r)
 	return response;
 }
 
-inline static HTTPResponse httpGet(const std::string &url)
+inline HTTPResponse httpGet(const std::string &url)
 {
 	HTTPRequest request;
 	request.method = "GET";

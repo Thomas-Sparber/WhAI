@@ -30,7 +30,7 @@ struct SourceIndex
 
 }; //end struct SourceIndex
 
-inline static std::wostream& operator<< (std::wostream &out, const SourceIndex &w)
+inline std::ostream& operator<< (std::ostream &out, const SourceIndex &w)
 {
 	out<<w.id;
 	return out;

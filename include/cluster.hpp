@@ -451,16 +451,16 @@ public:
 		return result;
 	}
 
-	std::wstring to_string(const WordContainer &wc) const
+	std::string to_string(const WordContainer &wc) const
 	{
 		bool first = true;
-		std::wstringstream ss;
+		std::stringstream ss;
 
 		ss<<"references: [";
 		first = true;
 		for(WordIndex reference : references)
 		{
-			const std::wstring &spReference = wc[reference];
+			const std::string &spReference = wc[reference];
 			if(first)first = false;
 			else ss<<",";
 			ss<<spReference;
@@ -471,7 +471,7 @@ public:
 		first = true;
 		for(const ConnectedWord &c : content)
 		{
-			const std::wstring &spContent = wc[c.word];
+			const std::string &spContent = wc[c.word];
 			if(first)first = false;
 			else ss<<",";
 			ss<<spContent<<"("<<c.frequency<<"x,"<<c.percentage*100<<"%)";
@@ -482,11 +482,11 @@ public:
 		return ss.str();
 	}
 
-	std::wstring to_short_string(const WordContainer &wc) const
+	std::string to_short_string(const WordContainer &wc) const
 	{
 		if(references.size() == 1)
 		{
-			std::wstringstream ss;
+			std::stringstream ss;
 			ss<<wc[references[0]];
 
 			return ss.str();

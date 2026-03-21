@@ -13,7 +13,7 @@
 using std::queue;
 using std::string;
 using std::vector;
-using std::wstring;
+using std::string;
 
 
 inline void ltrim(std::string &s)
@@ -244,12 +244,7 @@ CrawlerResult Crawler::processNext()
 		for(auto it = e->children.begin(); it != e->children.end(); ++it)q.push(&(*it));
 	}
 
-	result.url = to_wstring(url);
-	const vector<string> &splitted = splitContent(content);
-	result.texts.reserve(splitted.size());
-	for(const string &s : splitted)
-	{
-		result.texts.push_back(to_wstring(s));
-	}
+	result.url = url;
+	result.texts = splitContent(content);
 	return result;
 }
