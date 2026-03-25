@@ -4,6 +4,7 @@
 #include <clusterindex.hpp>
 #include <connectedword.hpp>
 #include <logger.hpp>
+#include <nextword.hpp>
 #include <source.hpp>
 #include <sourceindex.hpp>
 #include <wordcontainer.hpp>
@@ -24,6 +25,7 @@ public:
 	Cluster() :
 		references(),
 		content(),
+		nextWords(),
 		sources(),
 		totalFrequency()
 	{}
@@ -31,6 +33,7 @@ public:
 	Cluster(WordIndex reference1, WordIndex reference2) :
 		references(),
 		content(),
+		nextWords(),
 		sources(),
 		totalFrequency()
 	{
@@ -43,6 +46,7 @@ public:
 	Cluster(std::vector<WordIndex> &new_references) :
 		references(new_references),
 		content(),
+		nextWords(),
 		sources(),
 		totalFrequency()
 	{
@@ -59,6 +63,11 @@ public:
 	const std::vector<WordIndex>& getSignature() const
 	{
 		return references;
+	}
+
+	std::vector<WordIndex>* getSignaturePointer()
+	{
+		return &references;
 	}
 
 	static std::vector<WordIndex> createSignature(const std::vector<WordIndex> &references)
@@ -80,9 +89,9 @@ public:
 
 	std::vector<ConnectedWord>::const_iterator findContent(const ConnectedWord &connectedWord) const
 	{
-		auto it = std::lower_bound(content.begin(), content.end(), std::make_pair(connectedWord.word, connectedWord.nextWord));
+		auto it = std::lower_bound(content.begin(), content.end(), connectedWord.word);
 
-		if(it != content.end() && it->word == connectedWord.word && it->nextWord == connectedWord.nextWord)
+		if(it != content.end() && it->word == connectedWord.word)
 		{
 			return it;
 		}
@@ -90,11 +99,11 @@ public:
 		return content.end();
 	}
 
-	std::vector<ConnectedWord>::const_iterator findContent(WordIndex word, WordIndex nextWord) const
+	std::vector<ConnectedWord>::const_iterator findContent(WordIndex word) const
 	{
-		auto it = std::lower_bound(content.begin(), content.end(), std::make_pair(word, nextWord));
+		auto it = std::lower_bound(content.begin(), content.end(), word);
 
-		if(it != content.end() && it->word == word && it->nextWord == nextWord)
+		if(it != content.end() && it->word == word)
 		{
 			return it; 
 		}
@@ -102,11 +111,11 @@ public:
 		return content.end();
 	}
 
-	std::vector<ConnectedWord>::iterator findContent(WordIndex word, WordIndex nextWord)
+	std::vector<ConnectedWord>::iterator findContent(WordIndex word)
 	{
-		auto it = std::lower_bound(content.begin(), content.end(), std::make_pair(word, nextWord));
+		auto it = std::lower_bound(content.begin(), content.end(), word);
 
-		if(it != content.end() && word == it->word && it->nextWord == nextWord)
+		if(it != content.end() && word == it->word)
 		{
 			return it; 
 		}
@@ -114,11 +123,62 @@ public:
 		return content.end();
 	}
 
-	std::vector<ConnectedWord> findContent(WordIndex word) const
+	/*std::vector<ConnectedWord> findContent(WordIndex word) const
 	{
 		std::vector<ConnectedWord> result;
 
 		for(auto it = content.begin(); it != content.end(); ++it)
+		{
+			if(it->word == word)
+			{
+				result.push_back(*it);
+			}
+		}
+
+		return result;
+	}*/
+
+	std::vector<NextWord>::const_iterator findNextWord(const NextWord &nextWord) const
+	{
+		auto it = std::lower_bound(nextWords.begin(), nextWords.end(), std::make_pair(nextWord.word, nextWord.nextWord));
+
+		if(it != nextWords.end() && it->word == nextWord.word && it->nextWord == nextWord.nextWord)
+		{
+			return it;
+		}
+
+		return nextWords.end();
+	}
+
+	std::vector<NextWord>::const_iterator findNextWord(WordIndex word, WordIndex nextWord) const
+	{
+		auto it = std::lower_bound(nextWords.begin(), nextWords.end(), std::make_pair(word, nextWord));
+
+		if(it != nextWords.end() && it->word == word && it->nextWord == nextWord)
+		{
+			return it; 
+		}
+
+		return nextWords.end();
+	}
+
+	std::vector<NextWord>::iterator findNextWord(WordIndex word, WordIndex nextWord)
+	{
+		auto it = std::lower_bound(nextWords.begin(), nextWords.end(), std::make_pair(word, nextWord));
+
+		if(it != nextWords.end() && word == it->word && it->nextWord == nextWord)
+		{
+			return it; 
+		}
+
+		return nextWords.end();
+	}
+
+	std::vector<NextWord> findNextWords(WordIndex word) const
+	{
+		std::vector<NextWord> result;
+
+		for(auto it = nextWords.begin(); it != nextWords.end(); ++it)
 		{
 			if(it->word == word)
 			{
@@ -158,7 +218,7 @@ public:
 			return 1.0f;
 		}
 
-		double compareCounter = c1->content.size();
+		/*double compareCounter = c1->content.size();
 
 		auto it1 = c1->content.begin();
 		auto it2 = c2->content.begin();
@@ -205,7 +265,43 @@ public:
 			{
 				compareCounter -= count1;
 			}
+		}*/
+
+		auto it1 = c1->content.begin();
+		auto it2 = c2->content.begin();
+
+		double compareCounter = c1->content.size();
+
+		while(it1 != c1->content.end() && it2 != c2->content.end())
+		{
+			if(it1->word < it2->word)
+			{
+				compareCounter -= 1.0;
+				++it1;
+			}
+			else if(it2->word < it1->word)
+			{
+				++it2;
+			}
+			else 
+			{
+				double ratioC1 = static_cast<double>(it1->frequency) * it1->percentage / static_cast<double>(c1->totalFrequency);
+				double ratioC2 = static_cast<double>(it2->frequency) * it2->percentage / static_cast<double>(c2->totalFrequency);
+
+				double difference = 0.0;
+				if(std::abs(ratioC1 - ratioC2) >= 0.0001)
+				{
+					difference = std::abs(ratioC1 - ratioC2) / std::max(ratioC1, ratioC2);
+				}
+				
+				compareCounter -= difference;
+
+				++it1;
+				++it2;
+			}
 		}
+
+		compareCounter -= std::distance(it1, c1->content.end());
 
 		if(compareCounter < 0.0) compareCounter = 0.0;
 
@@ -223,29 +319,29 @@ public:
 		std::size_t referenceFrequency = 0;
 		for(WordIndex reference : references)
 		{
-			const std::vector<ConnectedWord> &referenceInContent = findContent(reference);
-			for(const ConnectedWord &c : referenceInContent)
+			auto referenceInContent = findContent(reference);
+			if(referenceInContent != content.cend())
 			{
-				referenceFrequency += c.frequency;
+				referenceFrequency += referenceInContent->frequency;
 			}
-			if(referenceInContent.size() == 0)Logger::WRITE_TO_LOG(Logger::Error, "Reference not found in Content! references: ",references.size(),", content: ",content.size());
+			else Logger::WRITE_TO_LOG(Logger::Error, "Reference not found in Content! references: ",references.size(),", content: ",content.size());
 		}
 
 		return referenceFrequency;
 	}
 
-	void addContent(WordIndex word, WordIndex nextWord, unsigned int frequency, float percentage)
+	void addContent(WordIndex word, unsigned int frequency, float percentage)
 	{
-		auto it = std::lower_bound(content.begin(), content.end(), std::make_pair(word, nextWord));
+		auto it = std::lower_bound(content.begin(), content.end(), word);
 
-		if(it != content.end() && word == it->word && nextWord == it->nextWord)
+		if(it != content.end() && word == it->word)
 		{
 			it->frequency += frequency;
 			it->percentage = (it->percentage+percentage) / 2;
 		}
 		else
 		{
-			content.insert(it, ConnectedWord(word, nextWord, frequency, percentage));
+			content.insert(it, ConnectedWord(word, frequency, percentage));
 		}
 	}
 
@@ -255,7 +351,7 @@ public:
 
 		for(const ConnectedWord &c : newContent)
 		{
-			addContent(c.word, c.nextWord, c.frequency, c.percentage);
+			addContent(c.word, c.frequency, c.percentage);
 		}
 	}
 
@@ -280,7 +376,7 @@ public:
 		
 		for(std::size_t readIdx = 1; readIdx < content.size(); ++readIdx)
 		{
-			if(content[writeIdx].word == content[readIdx].word && content[writeIdx].nextWord == content[readIdx].nextWord)
+			if(content[writeIdx].word == content[readIdx].word)
 			{
 				content[writeIdx].frequency += content[readIdx].frequency;
 				content[writeIdx].percentage = (content[writeIdx].percentage + content[readIdx].percentage) / 2.0f;
@@ -296,6 +392,68 @@ public:
 		}
 
 		content.resize(writeIdx + 1);
+	}
+	
+	void addNextWord(WordIndex word, WordIndex nextWord, unsigned int frequency)
+	{
+		auto it = std::lower_bound(nextWords.begin(), nextWords.end(), std::make_pair(word, nextWord));
+
+		if(it != nextWords.end() && word == it->word && nextWord == it->nextWord)
+		{
+			it->frequency += frequency;
+		}
+		else
+		{
+			nextWords.insert(it, NextWord(word, nextWord, frequency));
+		}
+	}
+
+	void addNextWords(const std::vector<NextWord> &newNextWords)
+	{
+		if(&newNextWords == &nextWords)return;
+
+		for(const NextWord &c : newNextWords)
+		{
+			addNextWord(c.word, c.nextWord, c.frequency);
+		}
+	}
+
+	void setNextWords(const std::vector<NextWord> &newNextWords1, const std::vector<NextWord> &newNextWords2)
+	{
+		nextWords.clear();
+		addNextWords(newNextWords1, newNextWords2);
+	}
+
+	void addNextWords(const std::vector<NextWord> &newNextWords1, const std::vector<NextWord> &newNextWords2)
+	{
+		nextWords.reserve(nextWords.size() + newNextWords1.size() + newNextWords2.size());
+
+		nextWords.insert(nextWords.end(), newNextWords1.begin(), newNextWords1.end());
+		nextWords.insert(nextWords.end(), newNextWords2.begin(), newNextWords2.end());
+
+		if(nextWords.empty()) return;
+
+		std::sort(nextWords.begin(), nextWords.end());
+
+		std::size_t writeIdx = 0;
+		
+		for(std::size_t readIdx = 1; readIdx < nextWords.size(); ++readIdx)
+		{
+			if(nextWords[writeIdx].word == nextWords[readIdx].word && nextWords[writeIdx].nextWord == nextWords[readIdx].nextWord)
+			{
+				nextWords[writeIdx].frequency += nextWords[readIdx].frequency;
+			}
+			else
+			{
+				writeIdx++;
+				if(writeIdx != readIdx)
+				{
+					nextWords[writeIdx] = nextWords[readIdx];
+				}
+			}
+		}
+
+		nextWords.resize(writeIdx + 1);
 	}
 
 	void addSource(SourceIndex source, std::size_t frequency)
@@ -413,6 +571,11 @@ public:
 		return content;
 	}
 
+	std::vector<NextWord>& getNextWords()
+	{
+		return nextWords;
+	}
+
 	std::vector<Source>& getSources()
 	{
 		return sources;
@@ -433,16 +596,16 @@ public:
 		return references[0];
 	}
 
-	std::vector<ConnectedWord> predictNext(WordIndex currentWord) const
+	std::vector<NextWord> predictNext(WordIndex currentWord) const
 	{
-		std::vector<ConnectedWord> result;
+		std::vector<NextWord> result;
 
-		auto it = std::lower_bound(content.begin(), content.end(), currentWord, [](const ConnectedWord& a, WordIndex id)
+		auto it = std::lower_bound(nextWords.begin(), nextWords.end(), currentWord, [](const NextWord& a, WordIndex id)
 		{
             return a.word < id;
         });
 
-		while(it != content.end() && it->word == currentWord)
+		while(it != nextWords.end() && it->word == currentWord)
 		{
 			result.push_back(*it);
 			it++;
@@ -509,13 +672,22 @@ public:
 		for(const ConnectedWord &cont : content)
 		{
 			std::uint64_t contId = cont.word.id;
-			std::uint64_t contNextId = cont.nextWord.id;
 			std::uint32_t frequency = cont.frequency;
 			//float percentage = cont.percentage;
 			out.write(reinterpret_cast<const char*>(&contId), sizeof(contId));
+			out.write(reinterpret_cast<const char*>(&frequency), sizeof(frequency));
+		}
+
+		std::uint64_t cNumNextWords = nextWords.size();
+		out.write(reinterpret_cast<const char*>(&cNumNextWords), sizeof(cNumNextWords));
+		for(const NextWord &next : nextWords)
+		{
+			std::uint64_t contId = next.word.id;
+			std::uint64_t contNextId = next.nextWord.id;
+			std::uint32_t frequency = next.frequency;
+			out.write(reinterpret_cast<const char*>(&contId), sizeof(contId));
 			out.write(reinterpret_cast<const char*>(&contNextId), sizeof(contNextId));
 			out.write(reinterpret_cast<const char*>(&frequency), sizeof(frequency));
-			//out.write(reinterpret_cast<const char*>(&percentage), sizeof(percentage));
 		}
 
 		std::uint64_t cNumSources = sources.size();
@@ -549,17 +721,29 @@ public:
 		for(std::uint64_t i = 0; i < cNumContent; ++i)
 		{
 			std::uint64_t contId;
-			std::uint64_t contNextId;
 			std::uint32_t freq;
-			//float perc;
 			in.read(reinterpret_cast<char*>(&contId), sizeof(contId));
-			in.read(reinterpret_cast<char*>(&contNextId), sizeof(contNextId));
 			in.read(reinterpret_cast<char*>(&freq), sizeof(freq));
-			//in.read(reinterpret_cast<char*>(&perc), sizeof(perc));
-			content[i] = { WordIndex(contId), WordIndex(contNextId), freq, 0.0f };
+			content[i] = { WordIndex(contId), freq, 0.0f };
 		}
 
 		std::sort(content.begin(), content.end());
+
+		std::uint64_t cNumNextWords;
+		in.read(reinterpret_cast<char*>(&cNumNextWords), sizeof(cNumNextWords));
+		nextWords.resize(cNumNextWords);
+		for(std::uint64_t i = 0; i < cNumNextWords; ++i)
+		{
+			std::uint64_t contId;
+			std::uint64_t contNextId;
+			std::uint32_t freq;
+			in.read(reinterpret_cast<char*>(&contId), sizeof(contId));
+			in.read(reinterpret_cast<char*>(&contNextId), sizeof(contNextId));
+			in.read(reinterpret_cast<char*>(&freq), sizeof(freq));
+			nextWords[i] = { WordIndex(contId), WordIndex(contNextId), freq };
+		}
+
+		std::sort(nextWords.begin(), nextWords.end());
 
 		std::uint64_t cNumSources;
 		in.read(reinterpret_cast<char*>(&cNumSources), sizeof(cNumSources));
@@ -581,6 +765,7 @@ public:
 private:
 	std::vector<WordIndex> references;
 	std::vector<ConnectedWord> content;
+	std::vector<NextWord> nextWords;
 	std::vector<Source> sources;
 	unsigned int totalFrequency;
 

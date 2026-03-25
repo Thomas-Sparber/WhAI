@@ -17,27 +17,24 @@ int main(int /*argc*/, char */*args*/[])
 
 	shared_ptr<Cluster> combined = make_shared<Cluster>(WordIndex(1), WordIndex(2));
 
-	combined->addContent(WordIndex(1), WordIndex(2), 1, 1);
-	combined->addContent(WordIndex(2), WordIndex(3), 2, 1);
-	combined->addContent(WordIndex(3), WordIndex(0), 3, 1);
+	combined->addContent(WordIndex(1), 1, 1);
+	combined->addContent(WordIndex(2), 2, 1);
+	combined->addContent(WordIndex(3), 3, 1);
+	
+	combined->addNextWord(WordIndex(1), WordIndex(2), 1);
+	combined->addNextWord(WordIndex(2), WordIndex(3), 2);
+	combined->addNextWord(WordIndex(3), WordIndex(0), 3);
 
 	combined->calculatePercentages();
 
 	auto resultA = combined->findContent(WordIndex(1));
-	if(resultA.size() == 0)
+	if(resultA == combined->getContent().cend())
 	{
 		Logger::WRITE_TO_LOG(Logger::Error, "Failed");
 		return 1;
 	}
 
-	vector<ConnectedWord> result = combined->findContent(WordIndex(1));
-	if(result.size() == 0)
-	{
-		Logger::WRITE_TO_LOG(Logger::Error, "Failed");
-		return 1;
-	}
-
-	if(result[0].word != WordIndex(1))
+	if(resultA->word != WordIndex(1))
 	{
 		Logger::WRITE_TO_LOG(Logger::Error, "Failed");
 		return 1;

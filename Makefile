@@ -1,7 +1,7 @@
 #CXX=clang++
 CXX=g++
 
-CXXFLAGS_COMMON=-std=c++17 -Wall -Wextra -Weffc++ -Wno-psabi -g -O3 -funwind-tables -I./include -I./libs/tinyhtmlpp
+CXXFLAGS_COMMON=-std=c++17 -Wall -Wextra -Weffc++ -Wno-psabi -g -O3 -I./include -I./libs/tinyhtmlpp
 CXXFLAGS_CLANG=-fsanitize=address -fno-omit-frame-pointer
 CXXFLAGS_GCC=
 #CXXFLAGS=$(CXXFLAGS_COMMON) $(CXXFLAGS_CLANG)

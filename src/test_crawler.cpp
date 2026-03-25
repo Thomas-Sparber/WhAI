@@ -15,9 +15,8 @@ int main(int /*argc*/, char */*args*/[])
 
 	CrawlerResult result = crawler.processNext();
 
-	wofstream out("test.txt", std::ios::binary);
-	out.imbue(std::locale(out.getloc(), new std::codecvt_utf8<wchar_t>));
-	for(const wstring &text : result.texts)
+	ofstream out("test.txt", std::ios::binary);
+	for(const string &text : result.texts)
 	{
 		out<<text<<"\n///////////////////\n";
 	}

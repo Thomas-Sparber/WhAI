@@ -17,9 +17,13 @@ int main(int /*argc*/, char */*args*/[])
 
 	shared_ptr<Cluster> combined = make_shared<Cluster>(WordIndex(1), WordIndex(2));
 
-	combined->addContent(WordIndex(1), WordIndex(2), 1, 1);
-	combined->addContent(WordIndex(2), WordIndex(3), 2, 1);
-	combined->addContent(WordIndex(3), WordIndex(0), 3, 1);
+	combined->addContent(WordIndex(1), 1, 1);
+	combined->addContent(WordIndex(2), 2, 1);
+	combined->addContent(WordIndex(3), 3, 1);
+	
+	combined->addNextWord(WordIndex(1), WordIndex(2), 1);
+	combined->addNextWord(WordIndex(2), WordIndex(3), 2);
+	combined->addNextWord(WordIndex(3), WordIndex(0), 3);
 
 	size_t referenceFrequency = combined->getReferenceFrequency();
 	if(referenceFrequency != 3)

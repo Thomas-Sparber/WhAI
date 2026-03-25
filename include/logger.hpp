@@ -167,7 +167,7 @@ namespace Logger
 
 		if(it == getKPIs().end())
 		{
-			it = getKPIs().insert(std::make_pair(name, 0.0f)).first;
+			it = getKPIs().insert(std::make_pair(name, value)).first;
 		}
 
 		it->second = (it->second * averageOverLast + value) / (averageOverLast + 1);

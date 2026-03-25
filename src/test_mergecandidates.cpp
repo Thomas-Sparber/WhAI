@@ -9,15 +9,15 @@ using std::cout;
 using std::endl;
 using std::shared_mutex;
 using std::shared_ptr;
+using std::string;
 using std::vector;
 using std::unordered_map;
-using std::string;
 
 int main(int /*argc*/, char */*args*/[])
 {
 	Brain brain(1);
 
-	vector<wstring> tokens = tokenizeText("a b c d");
+	vector<string> tokens = tokenizeText("a b c d");
 	vector<WordIndex> indices = brain.getWordIndices(tokens);
 	SourceIndex sourceIndex = brain.getSourceIndex("test");
 	brain.createClusters(indices, sourceIndex);
@@ -37,8 +37,8 @@ int main(int /*argc*/, char */*args*/[])
 	for(ClusterIndex cluster : clusters)
 	{
 		shared_ptr<Cluster> c = brain.getCc()[cluster];
-		vector<ConnectedWord> content = c->findContent(word);
-		if(content.size() == 0)
+		auto it = c->findContent(word);
+		if(it == c->getContent().cend())
 		{
 			Logger::WRITE_TO_LOG(Logger::Error, "Failed");
 			return 1;
@@ -46,7 +46,7 @@ int main(int /*argc*/, char */*args*/[])
 	}
 
 	shared_mutex percentagesMutex;
-	std::unordered_map<std::pair<const std::vector<WordIndex>&,const std::vector<WordIndex>&>,double,vector_pair_hasher> percentages;
+	std::unordered_map<std::pair<std::vector<WordIndex>*,std::vector<WordIndex>*>,double,vector_pair_hasher> percentages;
 	std::vector<MergeCandidate> mergecandidates = level.calculateMergeCandidates(level.getAllClusters(), {}, percentages, percentagesMutex, brain.getCc(), brain.getWc());
 
 	if(mergecandidates.size() != 15)

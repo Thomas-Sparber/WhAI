@@ -7,13 +7,9 @@ int main(int /*argc*/, char */*args*/[])
 {
 	Brain brain(1);
 
-	//std::vector<std::string> tokens = tokenizeText("a b c d. a b c d. a b c e");
-	//std::vector<WordIndex> indices = brain.getWordIndices(tokens);
-	//brain.createClusters(indices);
-
 	brain.train("a b c d. a b c d. a b c e", "test");
 
-	wstring generated = brain.generate("a", 1);
+	string generated = brain.generate("a", 1);
 	if(generated != "a b")
 	{
 		Logger::WRITE_TO_LOG(Logger::Error, generated);

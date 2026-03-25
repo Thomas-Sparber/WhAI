@@ -77,7 +77,8 @@ public:
 				{
 					WordIndex nextCluster = wc.getEmptyWordIndex();
 					if(k+1 < wordIndices.size())nextCluster = wordIndices[k+1];
-					cc[cluster]->addContent(wordIndices[k], nextCluster, 1, 1);
+					cc[cluster]->addContent(wordIndices[k], 1, 1);
+					cc[cluster]->addNextWord(wordIndices[k], nextCluster, 1);
 					storeClusterByWord(cluster, wordIndices[k]);
 				}
 			}
@@ -131,6 +132,7 @@ public:
 				std::shared_ptr<Cluster> existingCluster = cc[existingClusterId];
 
 				existingCluster->addContent(newContent);
+				existingCluster->addNextWords(cc[cluster]->getNextWords());
 				existingCluster->addSources(cc[cluster]->getSources());
 				storeClusterByWord(existingClusterId, newContent);
 				
@@ -163,7 +165,7 @@ public:
 		rebuildIndices(cc);
 	}
 
-	void cleanup(std::unordered_map<ClusterIndex,ClusterIndex> replacements)
+	void cleanup(std::unordered_map<ClusterIndex,ClusterIndex> replacements, const ClusterContainer &cc)
 	{
 		for(ClusterIndex &cluster : clusters)
 		{
@@ -173,6 +175,8 @@ public:
 				cluster = it->second;
 			}
 		}
+
+		rebuildIndices(cc);
 	}
 
 	std::size_t findElbowCutoffForFrequencies(const std::vector<std::pair<WordIndex, size_t>> &wordFrequencies) const
@@ -207,7 +211,7 @@ public:
 		return bestIndex;
 	}
 
-	std::vector<MergeCandidate> calculateMergeCandidates(const std::vector<ClusterIndex> &currentClusters, const std::unordered_set<WordIndex> &stopWordsSet, std::unordered_map<std::pair<const std::vector<WordIndex>&,const std::vector<WordIndex>&>,double,vector_pair_hasher> &percentages, std::shared_mutex &percentagesMutex, const ClusterContainer &cc, const WordContainer &/*wc*/)
+	std::vector<MergeCandidate> calculateMergeCandidates(const std::vector<ClusterIndex> &currentClusters, const std::unordered_set<WordIndex> &stopWordsSet, std::unordered_map<std::pair<std::vector<WordIndex>*,std::vector<WordIndex>*>,double,vector_pair_hasher> &percentages, std::shared_mutex &percentagesMutex, const ClusterContainer &cc, const WordContainer &/*wc*/)
 	{
 		std::size_t estimatedCandidates = currentClusters.size() * 100;
 		std::size_t maxPossible = (currentClusters.size() * (currentClusters.size() - 1)) / 2;
@@ -255,6 +259,8 @@ public:
 
 					const std::vector<ClusterIndex>& clusterList = it->second;
 					//Logger::WRITE_TO_LOG(Logger::Debug, "Calculating similarity: ",std::setw(10),i,"/",std::setw(10),toCombine.size());
+
+					if(clusterList.size() > 100) continue;	//TODO check if good
 
 					for(size_t i = t; i < clusterList.size(); i += numThreads)
 					{
@@ -332,15 +338,15 @@ public:
 									}
 								}
 
-								using SigPair = std::pair<const std::vector<WordIndex>&, const std::vector<WordIndex>&>;
+								using SigPair = std::pair<std::vector<WordIndex>*,std::vector<WordIndex>*>;
 
-								const std::vector<WordIndex> &signatureA = c1->getSignature();
-								const std::vector<WordIndex> &signatureB = c2->getSignature();
+								std::vector<WordIndex> *signatureA = c1->getSignaturePointer();
+								std::vector<WordIndex> *signatureB = c2->getSignaturePointer();
 
 								float similarity;
 								bool found = false;
 
-								SigPair signature = (signatureB < signatureA) ? SigPair{signatureB,signatureA} : SigPair{signatureA,signatureB};
+								SigPair signature = (*signatureB < *signatureA) ? SigPair{signatureB,signatureA} : SigPair{signatureA,signatureB};
 
 								{
 									//Loading percentage value from buffer to save CPU
@@ -505,7 +511,7 @@ public:
 		Logger::WRITE_TO_LOG(Logger::Debug, "BrainLevel is dreaming... merging clusters.");
 
 		std::shared_mutex percentagesMutex;
-		std::unordered_map<std::pair<const std::vector<WordIndex>&,const std::vector<WordIndex>&>,double,vector_pair_hasher> percentages;
+		std::unordered_map<std::pair<std::vector<WordIndex>*,std::vector<WordIndex>*>,double,vector_pair_hasher> percentages;
 
 		std::vector<ClusterIndex> currentClusters = clusters;
 		std::vector<bool> touchedClusters;
@@ -519,7 +525,7 @@ public:
 			stopWordsSet = getStopWords(wc);
 		}
 
-		const float minScore = 0.3f;
+		const float minScore = 0.15f;
 
 		while(keepDreaming)
 		{
@@ -597,6 +603,7 @@ public:
 				}
 
 				metaCluster->addContent(cc[candidate.c1]->getContent(), cc[candidate.c2]->getContent());
+				metaCluster->addNextWords(cc[candidate.c1]->getNextWords(), cc[candidate.c2]->getNextWords());
 				metaCluster->addSources(cc[candidate.c1]->getSources(), cc[candidate.c2]->getSources());
 				storeClusterByWord(metaIndex, metaCluster->getContent());
 				
@@ -666,9 +673,10 @@ public:
 		{
 			float length = 0.0f;
 
-			for(const ConnectedWord &w : cc[clusters[i]]->findContent(word))
+			auto it = cc[clusters[i]]->findContent(word);
+			if(it != cc[clusters[i]]->getContent().cend())
 			{
-				length += w.frequency * w.percentage;
+				length += it->frequency * it->percentage;
 			}
 
 			result[i].cluster = clusters[i];
@@ -688,18 +696,18 @@ public:
 			{
 				if(std::shared_ptr<Cluster> clusterPtr = cc[component.cluster])
 				{
-					for(const ConnectedWord &entry : clusterPtr->predictNext(currentWord))
+					for(const NextWord &entry : clusterPtr->predictNext(currentWord))
 					{
-						double weight = static_cast<double>(entry.frequency) * entry.percentage;
+						double weight = static_cast<double>(entry.frequency);
 						predictions[entry.nextWord] += weight * component.length;
 					}
 				}
 			}
 		}
 
-		double totalWeight = 0.0;
-		for(auto const& [id, w] : predictions) totalWeight += w;
-		for(auto& [id, w] : predictions) w /= totalWeight;
+		//double totalWeight = 0.0;
+		//for(auto const& [id, w] : predictions) totalWeight += w;
+		//for(auto& [id, w] : predictions) w /= totalWeight;
 
 		return predictions;
 	}

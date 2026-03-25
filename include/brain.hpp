@@ -147,20 +147,29 @@ public:
 		if(currentWordIdx == wc.getEmptyWordIndex())return "Seed unknown";
 
 		std::string output = seed;
-
 		std::vector<std::vector<WordVectorComponent>> activations(levels.size());
+		std::vector<WordIndex> recentWords;
 
 		for(std::size_t i = 0; i < length; ++i)
 		{
 			std::map<WordIndex,double> totalVotes = getNextVotes(currentWordIdx, activations);
-
 			if(totalVotes.empty())break;
 
+			for(WordIndex recent : recentWords)
+			{
+				if(totalVotes.count(recent) > 0)
+				{
+					totalVotes[recent] *= 0.1;
+				}
+			}
+
 			currentWordIdx = getBestWord(totalVotes);
-			
 			if(currentWordIdx == wc.getEmptyWordIndex())break;
 			
 			output += " " + wc[currentWordIdx];
+
+			recentWords.push_back(currentWordIdx);
+			if(recentWords.size() > 5)recentWords.erase(recentWords.begin());
 		}
 
 		return output;
@@ -259,7 +268,7 @@ public:
 
 		for(BrainLevel &level : levels)
 		{
-			level.cleanup(replacements);
+			level.cleanup(replacements, cc);
 		}
 
 		while(!allClusters.empty() && !isAlive.back())
@@ -281,7 +290,7 @@ public:
 		for(const std::string &w : wc.getWords())
 		{
 			std::uint64_t num_chars = w.size();
-			std::uint64_t byte_size = num_chars * sizeof(wchar_t);
+			std::uint64_t byte_size = num_chars * sizeof(char);
 			out.write(reinterpret_cast<const char*>(&num_chars), sizeof(num_chars));
 			out.write(reinterpret_cast<const char*>(w.data()), byte_size);
 		}
@@ -291,7 +300,7 @@ public:
 		for(const std::string &w : sc.getSources())
 		{
 			std::uint64_t num_chars = w.size();
-			std::uint64_t byte_size = num_chars * sizeof(wchar_t);
+			std::uint64_t byte_size = num_chars * sizeof(char);
 			out.write(reinterpret_cast<const char*>(&num_chars), sizeof(num_chars));
 			out.write(reinterpret_cast<const char*>(w.data()), byte_size);
 		}
@@ -333,7 +342,7 @@ public:
 			in.read(reinterpret_cast<char*>(&len), sizeof(len));
 			std::string w;
 			w.resize(len);
-			in.read(reinterpret_cast<char*>(&w[0]), len * sizeof(wchar_t));
+			in.read(reinterpret_cast<char*>(&w[0]), len * sizeof(char));
 			wc.add(w);
 		}
 
@@ -346,7 +355,7 @@ public:
 			in.read(reinterpret_cast<char*>(&len), sizeof(len));
 			std::string w;
 			w.resize(len);
-			in.read(reinterpret_cast<char*>(&w[0]), len * sizeof(wchar_t));
+			in.read(reinterpret_cast<char*>(&w[0]), len * sizeof(char));
 			sc.add(w);
 		}
 
@@ -376,7 +385,7 @@ public:
 			levels[l].load(in, cc);
 		}
 
-		Logger::WRITE_TO_LOG(Logger::Info, "Brain successfully loaded");
+		Logger::WRITE_TO_LOG(Logger::Info, "Brain successfully loaded, ",numWords," words, ",numSources," sources, ",totalClusters," clusters");
 		return true;
 	}
 

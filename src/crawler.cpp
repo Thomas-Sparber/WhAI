@@ -5,11 +5,14 @@
 #include <algorithm>
 #include <cctype>
 #include <codecvt>
+#include <filesystem>
 #include <htmlparser.h>
 #include <htmlelement.h>
 #include <locale>
 #include <queue>
 
+using std::ifstream;
+using std::ofstream;
 using std::queue;
 using std::string;
 using std::vector;
@@ -142,6 +145,17 @@ string getLink(const HTMLelement &e, const std::string &url)
     }
 }
 
+string urlToFilename(string url)
+{
+    string illegalChars = "\\/:?\"<>|*";
+
+    url.erase(std::remove_if(url.begin(), url.end(), [&](char c) {
+        return illegalChars.find(c) != string::npos;
+    }), url.end());
+
+    return url;
+}
+
 CrawlerResult Crawler::processNext()
 {
 	CrawlerResult result;
@@ -163,11 +177,25 @@ CrawlerResult Crawler::processNext()
 	string url = linksQueue.front();
 	linksQueue.pop_front();
 
-	HTTPResponse response = httpGet(url);
+	string responseString;
+	string filename = "cache/" + urlToFilename(url);
+	if(std::filesystem::exists(filename))
+	{
+		ifstream in(filename);
+		responseString = string(std::istreambuf_iterator<char>{in}, std::istreambuf_iterator<char>{});
+	}
+	else
+	{
+		HTTPResponse response = httpGet(url);
+		responseString = response.responseString;
+
+		ofstream out(filename);
+		out<<responseString;
+	}
 
 	HTMLparser parser;
 	HTMLelement site;
-	parser.parse(response.responseString, site);
+	parser.parse(responseString, site);
 
 	//Get the html page as pure text
 	string content;

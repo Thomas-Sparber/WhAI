@@ -4,18 +4,19 @@
 #include <iostream>
 #include <set>
 
+using std::cout;
 using std::endl;
 using std::shared_ptr;
 using std::set;
+using std::string;
 using std::vector;
-using std::wcout;
 
 int main(int /*argc*/, char */*args*/[])
 {
 	Brain brain(1);
 
-	std::vector<std::string> tokens = tokenizeText("a b b c c c");
-	std::vector<WordIndex> indices = brain.getWordIndices(tokens);
+	vector<string> tokens = tokenizeText("a b b c c c");
+	vector<WordIndex> indices = brain.getWordIndices(tokens);
 	SourceIndex sourceIndex = brain.getSourceIndex("test");
 	brain.createClusters(indices, sourceIndex);
 
@@ -23,12 +24,12 @@ int main(int /*argc*/, char */*args*/[])
 
 	set<ClusterIndex> usedClusters;
 	
-	wcout<<"Created"<<endl;
+	cout<<"Created"<<endl;
 	for(ClusterIndex cluster : created)
 	{
 		bool used = usedClusters.count(cluster) > 0;
 		if(!used)usedClusters.insert(cluster);
-		wcout<<brain.getCc()[cluster]->to_string(brain.getWc())<<(used ? " (reused)" : "")<<endl;
+		cout<<brain.getCc()[cluster]->to_string(brain.getWc())<<(used ? " (reused)" : "")<<endl;
 	}
 
 	return 0;

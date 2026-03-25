@@ -3,15 +3,15 @@
 #include <sstream>
 
 using std::shared_ptr;
+using std::string;
 using std::stringstream;
 using std::vector;
-using std::string;
 
 int main(int /*argc*/, char */*args*/[])
 {
 	Brain brain1(1);
 
-	vector<wstring> tokens = tokenizeText("a b c d");
+	vector<string> tokens = tokenizeText("a b c d");
 	vector<WordIndex> indices = brain1.getWordIndices(tokens);
 	SourceIndex sourceIndex = brain1.getSourceIndex("test");
 	brain1.createClusters(indices, sourceIndex);
@@ -73,15 +73,39 @@ int main(int /*argc*/, char */*args*/[])
 				return 1;
 			}
 
-			if(content1[w].nextWord != content2[w].nextWord)
-			{
-				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",content1[w].nextWord," != ",content2[w].nextWord);
-				return 1;
-			}
-
 			if(content1[w].frequency != content2[w].frequency)
 			{
 				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",content1[w].frequency," != ",content2[w].frequency);
+				return 1;
+			}
+		}
+
+		vector<NextWord> nextWords1 = c1->getNextWords();
+		vector<NextWord> nextWords2 = c2->getNextWords();
+
+		if(nextWords1.size() != nextWords2.size())
+		{
+			Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",nextWords1.size()," != ",nextWords2.size());
+			return 1;
+		}
+
+		for(size_t w = 0; w < nextWords1.size(); ++w)
+		{
+			if(nextWords1[w].word != nextWords2[w].word)
+			{
+				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",nextWords1[w].word," != ",nextWords2[w].word);
+				return 1;
+			}
+
+			if(nextWords1[w].nextWord != nextWords2[w].nextWord)
+			{
+				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",nextWords1[w].nextWord," != ",nextWords2[w].nextWord);
+				return 1;
+			}
+
+			if(nextWords1[w].frequency != nextWords2[w].frequency)
+			{
+				Logger::WRITE_TO_LOG(Logger::Error, "Failed, ",nextWords1[w].frequency," != ",nextWords2[w].frequency);
 				return 1;
 			}
 		}

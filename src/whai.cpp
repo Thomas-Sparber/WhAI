@@ -134,6 +134,8 @@ int main(int argc, char *args[])
 					}
 				}
 
+				brain.cleanup();
+
 				++pagesParsed;
 				Logger::setKPICounter("Pages-parsed", pagesParsed);
 			}
