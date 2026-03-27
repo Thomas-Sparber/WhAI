@@ -211,18 +211,17 @@ public:
 		return bestIndex;
 	}
 
-	std::vector<MergeCandidate> calculateMergeCandidates(const std::vector<ClusterIndex> &currentClusters, const std::unordered_set<WordIndex> &stopWordsSet, std::unordered_map<std::pair<std::vector<WordIndex>*,std::vector<WordIndex>*>,double,vector_pair_hasher> &percentages, std::shared_mutex &percentagesMutex, const ClusterContainer &cc, const WordContainer &/*wc*/)
+	std::vector<MergeCandidate> calculateMergeCandidates(const std::vector<ClusterIndex> &currentClusters, const std::unordered_set<WordIndex> &stopWordsSet, const ClusterContainer &cc, const WordContainer &/*wc*/)
 	{
 		std::size_t estimatedCandidates = currentClusters.size() * 100;
 		std::size_t maxPossible = (currentClusters.size() * (currentClusters.size() - 1)) / 2;
 
 		std::size_t candidatesCapacity = std::min(estimatedCandidates, maxPossible);
 
-		const std::size_t partitions = 16;
+		const std::size_t partitions = 4096;
 
 		std::vector<MergeCandidate> candidates;
 		candidates.reserve(candidatesCapacity);
-		std::mutex candidatesMutex;
 
 		std::vector<bool> isActive(cc.size(), false);
 		for(ClusterIndex cluster : currentClusters)isActive[cluster.id] = true;
@@ -235,163 +234,126 @@ public:
 		{
 			return stopWordsSet.find(word) != stopWordsSet.end();
 		};
+		std::vector<bool> hasStopwordRef(cc.size(), false);
+		if(findStopWords)
+		{
+			for(ClusterIndex idx : currentClusters)
+			{
+				std::shared_ptr<Cluster> c = cc[idx];
+				if(c->getReferencesSize() == 2)
+				{
+					for(WordIndex ref : c->getReferences())
+					{
+						if(isStopWord(ref))
+						{
+							hasStopwordRef[idx.id] = true;
+							break;
+						}
+					}
+				}
+			}
+		}
 
-		unsigned int numThreads = std::thread::hardware_concurrency();
-		if(numThreads == 0)numThreads = 4;
-
-		std::vector<std::future<void>> futures;
+		std::vector<decltype(clustersByWordId.begin())> iterators;
+		iterators.reserve(clustersByWordId.size());
+		for(auto it = clustersByWordId.begin(); it != clustersByWordId.end(); ++it)
+		{
+			iterators.push_back(it);
+		}
 
 		//Compare all clusters with each other
-		for(unsigned int t = 0; t < numThreads; ++t)
+		#pragma omp parallel
 		{
-			futures.push_back(std::async(std::launch::async, [t, numThreads, this, &candidatesMutex, &candidates, &candidatesCapacity, &findStopWords, &percentages, &percentagesMutex, &checkedSets, &isActive, &checkedSetsMutex, &isStopWord, &cc/*, &wc*/]()
-			{			
-				std::vector<MergeCandidate> localCandidates;
-				localCandidates.reserve(candidatesCapacity / numThreads);
-				
-				for(auto it = clustersByWordId.begin(); it != clustersByWordId.end(); ++it)
+			std::vector<MergeCandidate> localCandidates;
+			localCandidates.reserve(1000);
+
+			#pragma omp for schedule(dynamic, 64)
+			for(size_t idx = 0; idx < iterators.size(); ++idx)
+			{
+				auto it = iterators[idx];
+
+				if(findStopWords && isStopWord(it->first))
 				{
-					if(findStopWords && isStopWord(it->first))
+					//if(t == 0)Logger::WRITE_TO_LOG(Logger::Debug, "Ignoring stopword ",wc[it->first]);
+					continue;
+				}
+
+				const std::vector<ClusterIndex>& clusterList = it->second;
+				//Logger::WRITE_TO_LOG(Logger::Debug, "Calculating similarity: ",std::setw(10),i,"/",std::setw(10),toCombine.size());
+
+				if(clusterList.size() > 100) continue;	//TODO check if good
+
+				for(size_t i = 0; i < clusterList.size(); ++i)
+				{
+					if(!isActive[clusterList[i].id])
 					{
-						//if(t == 0)Logger::WRITE_TO_LOG(Logger::Debug, "Ignoring stopword ",wc[it->first]);
+						//Logger::WRITE_TO_LOG(Logger::Debug, "Cluster",clusterList[i]," not active");
 						continue;
 					}
 
-					const std::vector<ClusterIndex>& clusterList = it->second;
-					//Logger::WRITE_TO_LOG(Logger::Debug, "Calculating similarity: ",std::setw(10),i,"/",std::setw(10),toCombine.size());
+					if(findStopWords && hasStopwordRef[clusterList[i].id])continue;
 
-					if(clusterList.size() > 100) continue;	//TODO check if good
-
-					for(size_t i = t; i < clusterList.size(); i += numThreads)
+					Cluster *c1 = cc[clusterList[i]].get();
+					if(!c1)
 					{
-						if(!isActive[clusterList[i].id])
+						Logger::WRITE_TO_LOG(Logger::Error, "Ouch. it->first: ",it->first,", i:",i);
+						continue;
+					}
+
+					for(size_t j = i + 1; j < clusterList.size(); ++j)
+					{
+						if(!isActive[clusterList[j].id])
 						{
-							//Logger::WRITE_TO_LOG(Logger::Debug, "Cluster",clusterList[i]," not active");
+							//Logger::WRITE_TO_LOG(Logger::Debug, "Cluster",clusterList[j]," not active");
 							continue;
 						}
 
-						Cluster *c1 = cc[clusterList[i]].get();
-						if(!c1)
-						{
-							Logger::WRITE_TO_LOG(Logger::Error, "Ouch. it->first: ",it->first,", i:",i);
-							continue;
-						}
+						if(clusterList[i] != clusterList[j])
+						{							
+							if(findStopWords && hasStopwordRef[clusterList[j].id])continue;
 
-						if(findStopWords && c1->getReferencesSize() == 2)
-						{
-							//If references > 2 it means that it was already merged previously where it was not classified as stopword
-							bool c1ContainsStopwordReference = false;
-							const std::vector<WordIndex> &c1References = c1->getReferences();
-							for(WordIndex reference : c1References)
+							Cluster *c2 = cc[clusterList[j]].get();
+							if(!c2)
 							{
-								if(isStopWord(reference))
-								{
-									c1ContainsStopwordReference = true;
-									break;
-								}
-							}
-							if(c1ContainsStopwordReference)continue;
-						}
-
-						for(size_t j = i + 1; j < clusterList.size(); ++j)
-						{
-							if(!isActive[clusterList[j].id])
-							{
-								//Logger::WRITE_TO_LOG(Logger::Debug, "Cluster",clusterList[j]," not active");
+								Logger::WRITE_TO_LOG(Logger::Error, "Ouch. it->first: ",it->first,", j:",j);
 								continue;
 							}
 
-							if(clusterList[i] != clusterList[j])
+							std::size_t minId = std::min(clusterList[i].id, clusterList[j].id);
+							std::size_t maxId = std::max(clusterList[i].id, clusterList[j].id);
+							std::pair<std::size_t,std::size_t> checkedSet = { minId, maxId };
+							std::size_t index = (minId ^ maxId) % partitions;
 							{
-								Cluster *c2 = cc[clusterList[j]].get();
-								if(!c2)
+								std::unique_lock<std::mutex> lock(checkedSetsMutex[index]);
+								if(!checkedSets[index].insert(checkedSet).second)
 								{
-									Logger::WRITE_TO_LOG(Logger::Error, "Ouch. it->first: ",it->first,", j:",j);
 									continue;
 								}
+							}
 
-								if(c2->getReferencesSize() == 2)
-								{
-									//If references > 2 it means that it was already merged previously where it was not classified as stopword
-									bool c2ContainsStopwordReference = false;
-									const std::vector<WordIndex> &c2References = c2->getReferences();
-									for(WordIndex reference : c2References)
-									{
-										if(isStopWord(reference))
-										{
-											c2ContainsStopwordReference = true;
-											break;
-										}
-									}
-									if(c2ContainsStopwordReference)continue;
-								}
+							float similarity;
+							similarity = c1->compare(*c2); //Compare clusters
+							//Logger::WRITE_TO_LOG(Logger::Debug, "Compare result (calc): ",similarity,", ",c1->to_short_string(wc)," <=> ",c2->to_short_string(wc));
 
-								std::size_t minId = std::min(clusterList[i].id, clusterList[j].id);
-								std::size_t maxId = std::max(clusterList[i].id, clusterList[j].id);
-								std::pair<std::size_t,std::size_t> checkedSet = { minId, maxId };
-								std::size_t index = (minId ^ maxId) % partitions;
-								{
-									std::unique_lock<std::mutex> lock(checkedSetsMutex[index]);
-									if(!checkedSets[index].insert(checkedSet).second)
-									{
-										continue;
-									}
-								}
 
-								using SigPair = std::pair<std::vector<WordIndex>*,std::vector<WordIndex>*>;
+							if(similarity > 1.0f || similarity < 0.0f)
+							{
+								Logger::WRITE_TO_LOG(Logger::Error, "WTF? similarity ",similarity);
+							}
 
-								std::vector<WordIndex> *signatureA = c1->getSignaturePointer();
-								std::vector<WordIndex> *signatureB = c2->getSignaturePointer();
-
-								float similarity;
-								bool found = false;
-
-								SigPair signature = (*signatureB < *signatureA) ? SigPair{signatureB,signatureA} : SigPair{signatureA,signatureB};
-
-								{
-									//Loading percentage value from buffer to save CPU
-									std::shared_lock percentagesLock(percentagesMutex);
-
-									auto result = percentages.find(signature);
-									if(result != percentages.cend())
-									{
-										similarity = result->second;
-										found = true;
-										//Logger::WRITE_TO_LOG(Logger::Debug, "Compare result (cached): ",similarity,", ",c1->to_short_string(wc)," <=> ",c2->to_short_string(wc));
-									}
-								}
-
-								if(!found)
-								{
-									similarity = c1->compare(*c2); //Compare clusters
-									//Logger::WRITE_TO_LOG(Logger::Debug, "Compare result (calc): ",similarity,", ",c1->to_short_string(wc)," <=> ",c2->to_short_string(wc));
-
-									std::unique_lock percentagesLock(percentagesMutex);
-									percentages[signature] = similarity;
-								}
-
-								if(similarity > 1.0f || similarity < 0.0f)
-								{
-									Logger::WRITE_TO_LOG(Logger::Error, "WTF? similarity ",similarity);
-								}
-
-								if(similarity > 0.1f)
-								{
-									localCandidates.push_back({clusterList[i], clusterList[j], similarity});
-								}
+							if(similarity > 0.1f)
+							{
+								localCandidates.push_back({clusterList[i], clusterList[j], similarity});
 							}
 						}
 					}
 				}
+			}
 
-				std::lock_guard<std::mutex> lock(candidatesMutex);
+			#pragma omp critical
+			{
 				candidates.insert(candidates.end(), localCandidates.begin(), localCandidates.end());
-			}));
-		}
-
-		for(auto& f : futures)
-		{
-			f.get();
+			}
 		}
 
 		return candidates;
@@ -531,7 +493,7 @@ public:
 		{
 			Logger::WRITE_TO_LOG(Logger::Debug, "Dreaming epoch ",epochCounter,": ",currentClusters.size()," clusters.");
 
-			std::vector<MergeCandidate> candidates = calculateMergeCandidates(currentClusters, stopWordsSet, percentages, percentagesMutex, cc, wc);
+			std::vector<MergeCandidate> candidates = calculateMergeCandidates(currentClusters, stopWordsSet, cc, wc);
 
 			if(candidates.size() == 0)
 			{

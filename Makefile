@@ -1,13 +1,13 @@
 #CXX=clang++
 CXX=g++
 
-CXXFLAGS_COMMON=-std=c++17 -Wall -Wextra -Weffc++ -Wno-psabi -g -O3 -I./include -I./libs/tinyhtmlpp
+CXXFLAGS_COMMON=-std=c++17 -Wall -Wextra -Weffc++ -Wno-psabi -g -O3 -march=native -I./include -I./libs/tinyhtmlpp -fopenmp
 CXXFLAGS_CLANG=-fsanitize=address -fno-omit-frame-pointer
 CXXFLAGS_GCC=
 #CXXFLAGS=$(CXXFLAGS_COMMON) $(CXXFLAGS_CLANG)
 CXXFLAGS=$(CXXFLAGS_COMMON) $(CXXFLAGS_GCC)
 
-LDFLAGS_COMMON=-pthread -lcurl
+LDFLAGS_COMMON=-pthread -lcurl -fopenmp
 LDFLAGS_CLANG=-fsanitize=address
 LDFLAGS_GCC=
 #LDFLAGS=$(LDFLAGS_COMMON) $(LDFLAGS_CLANG)

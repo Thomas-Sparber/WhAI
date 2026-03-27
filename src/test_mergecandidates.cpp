@@ -45,9 +45,7 @@ int main(int /*argc*/, char */*args*/[])
 		}
 	}
 
-	shared_mutex percentagesMutex;
-	std::unordered_map<std::pair<std::vector<WordIndex>*,std::vector<WordIndex>*>,double,vector_pair_hasher> percentages;
-	std::vector<MergeCandidate> mergecandidates = level.calculateMergeCandidates(level.getAllClusters(), {}, percentages, percentagesMutex, brain.getCc(), brain.getWc());
+	std::vector<MergeCandidate> mergecandidates = level.calculateMergeCandidates(level.getAllClusters(), {}, brain.getCc(), brain.getWc());
 
 	if(mergecandidates.size() != 15)
 	{
