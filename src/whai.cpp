@@ -3,6 +3,7 @@
 #include <textfunctions.hpp>
 #include <workqueue.hpp>
 
+#include <ctime>
 #include <fstream>
 #include <iostream>
 #include <thread>
@@ -20,6 +21,8 @@ using std::vector;
 
 int main(int argc, char *args[])
 {
+	srand(static_cast<unsigned int>(time(nullptr)));
+
 	if(argc < 3)
 	{
 		cout<<"Usage: "<<args[0]<<" [command] [text]"<<endl;
@@ -126,24 +129,45 @@ int main(int argc, char *args[])
 			CrawlerResult result;
 			if(workQueue.pop(result))
 			{
+				size_t trainingChunks = 0;
+				size_t totalChars = 0;
+				size_t skippedChunks = 0;
+				
 				for(const std::string &text : result.texts)
 				{
-					if(text.length() > 100)
+					// Filter: only train on text that looks like real content
+					// - Must be at least 100 chars
+					// - Must contain sentence-ending punctuation
+					if(text.length() > 100 && 
+					   (text.find('.') != std::string::npos || 
+					    text.find('?') != std::string::npos ||
+					    text.find('!') != std::string::npos))
 					{
 						brain.train(text, result.url);
+						++trainingChunks;
+						totalChars += text.length();
+					}
+					else
+					{
+						++skippedChunks;
 					}
 				}
 
-				brain.cleanup();
-
 				++pagesParsed;
 				Logger::setKPICounter("Pages-parsed", pagesParsed);
+				if(trainingChunks > 0 || skippedChunks > 0)
+				{
+					Logger::WRITE_TO_LOG(Logger::Info, "Page ",pagesParsed,": ",trainingChunks," trained, ",skippedChunks," skipped, ",totalChars," chars");
+				}
 			}
 		}
 
 		workQueue.setFinished();
 		running = false;
 		t.join();
+
+		Logger::WRITE_TO_LOG(Logger::Info, "Crawling finished. Running final cleanup...");
+		brain.cleanup();
 
 		ofstream outCrawlerFile("crawlerfile", std::ios::binary);
 		crawler.save(outCrawlerFile);

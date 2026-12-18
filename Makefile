@@ -32,6 +32,12 @@ TEST_TARGETS=\
 	test_compare \
 	test_save \
 	test_generate \
+	test_gen_no_context \
+	test_wanted \
+	test_inspect_nextwords \
+	test_level_distribution \
+	test_crawler_sample \
+	test_crawler_content \
 	test_crawler_whitelist \
 	test_crawler
 

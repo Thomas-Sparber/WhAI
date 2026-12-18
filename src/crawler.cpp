@@ -203,38 +203,10 @@ CrawlerResult Crawler::processNext()
 	{
 		if(url.find("https://en.wikipedia.org") == 0)
 		{
-			//Wikipedia content
-			content = site.getFormattedString([this] (const std::list<const HTMLelement*> &parents, const HTMLelement &e)
+			// Wikipedia: extract all wanted HTML elements
+			content = site.getFormattedString([this] (const std::list<const HTMLelement*> &/*parents*/, const HTMLelement &e)
 			{
-				if(!isWantedHtmlElement(e.name))return false;
-
-				/*if(e.name == "div")
-				{
-					auto it = e.metaData.find("id");
-					if(it != e.metaData.cend())
-					{
-						if(it->second == "mw-content-text")
-						{
-							Logger::WRITE_TO_LOG(Logger::Debug, "Wikipedia content found");
-							return true;
-						}
-					}
-				}*/
-
-				for(const HTMLelement *parent : parents)
-				{
-					auto it = parent->metaData.find("id");
-					if(it != parent->metaData.cend())
-					{
-						if(it->second == "mw-content-text")
-						{
-							//Logger::WRITE_TO_LOG(Logger::Debug, "Wikipedia content found in parent");
-							return true;
-						}
-					}
-				}
-
-				return false;
+				return isWantedHtmlElement(e.name);
 			});
 		}
 		else
@@ -273,6 +245,6 @@ CrawlerResult Crawler::processNext()
 	}
 
 	result.url = url;
-	result.texts = splitContent(content);
+	result.texts = splitContent(content, 1);  // Split at single empty lines for better paragraph separation
 	return result;
 }

@@ -94,15 +94,43 @@ public:
 			Logger::WRITE_TO_LOG(Logger::Debug, "Level ",i+1,": ",levels[i].getAllClusters().size()," clusters");
 		}
 
+		// Only clear Level 0 if higher levels have absorbed the knowledge
 		if(levels.size() > 1)
 		{
-			levels[0].clearClusters(cc);
+			bool hasHigherLevelClusters = false;
+			for(std::size_t i = 1; i < levels.size(); ++i)
+			{
+				if(!levels[i].getAllClusters().empty())
+				{
+					hasHigherLevelClusters = true;
+					break;
+				}
+			}
+
+			if(hasHigherLevelClusters)
+			{
+				Logger::WRITE_TO_LOG(Logger::Debug, "Clearing Level 0 (knowledge migrated to higher levels)");
+				levels[0].clearClusters(cc);
+			}
+			else
+			{
+				Logger::WRITE_TO_LOG(Logger::Debug, "Keeping Level 0 (higher levels still empty)");
+			}
 		}
 	}
 
 	std::vector<WordVectorComponent> createVectorForWord(WordIndex word) const
 	{
-		return levels[levels.size() - 1].createVectorForWord(word, cc);
+		// Use the highest non-empty level
+		for(int l = levels.size() - 1; l >= 0; --l)
+		{
+			if(!levels[l].getAllClusters().empty())
+			{
+				return levels[l].createVectorForWord(word, cc);
+			}
+		}
+		// Fallback: empty vector
+		return std::vector<WordVectorComponent>();
 	}
 
 	std::map<WordIndex,double> getNextVotes(WordIndex currentWordIdx, std::vector<std::vector<WordVectorComponent>> &activations) const
@@ -144,7 +172,7 @@ public:
 	std::string generate(std::string seed, std::size_t length) const
 	{
 		WordIndex currentWordIdx = wc.getExistingIndex(seed);
-		if(currentWordIdx == wc.getEmptyWordIndex())return "Seed unknown";
+		if(currentWordIdx == wc.getEmptyWordIndex())return "Seed unknown: " + seed;
 
 		std::string output = seed;
 		std::vector<std::vector<WordVectorComponent>> activations(levels.size());
@@ -155,11 +183,17 @@ public:
 			std::map<WordIndex,double> totalVotes = getNextVotes(currentWordIdx, activations);
 			if(totalVotes.empty())break;
 
-			for(WordIndex recent : recentWords)
+			// Repetition penalty: scale down recently seen words.
+			// Punctuation tokens (single non-alpha chars) are excluded from the
+			// recent-words window so they don't absorb penalty budget.
+			for(std::size_t ri = 0; ri < recentWords.size(); ++ri)
 			{
+				WordIndex recent = recentWords[ri];
 				if(totalVotes.count(recent) > 0)
 				{
-					totalVotes[recent] *= 0.1;
+					// Stronger penalty for the most recent words
+					double penalty = 0.05 + 0.05 * (static_cast<double>(ri) / recentWords.size());
+					totalVotes[recent] *= penalty;
 				}
 			}
 
@@ -168,8 +202,14 @@ public:
 			
 			output += " " + wc[currentWordIdx];
 
-			recentWords.push_back(currentWordIdx);
-			if(recentWords.size() > 5)recentWords.erase(recentWords.begin());
+			// Only track content words in the recency window (skip punctuation)
+			const std::string &nextWordStr = wc[currentWordIdx];
+			bool isPunct = (nextWordStr.size() == 1 && !std::isalnum(static_cast<unsigned char>(nextWordStr[0])));
+			if(!isPunct)
+			{
+				recentWords.push_back(currentWordIdx);
+				if(recentWords.size() > 10)recentWords.erase(recentWords.begin());
+			}
 		}
 
 		return output;
@@ -280,8 +320,6 @@ public:
 
 	void save(std::ostream &out)
 	{
-		cleanup();
-
 		const char magic[4] = {'B', 'R', 'N', '1'};
 		out.write(magic, 4);
 

@@ -5,6 +5,7 @@
 #include <logger.hpp>
 #include <mergecandidate.hpp>
 #include <pair_hasher.hpp>
+#include <vector_hasher.hpp>
 #include <vector_pair_hasher.hpp>
 #include <wordcontainer.hpp>
 #include <wordvectorcomponent.hpp>
@@ -20,6 +21,11 @@
 #include <unordered_set>
 #include <vector>
 
+struct DefaultGetter {
+    template<typename T>
+    auto operator()(const T& t) const { return t; }
+};
+
 class BrainLevel
 {
 
@@ -27,7 +33,8 @@ public:
 	BrainLevel() :
 		clusters(),
 		clusterIndicesBySignature(),
-		clustersByWordId()
+		clustersByWordId(),
+		wordClusterWeight()
 	{}
 
 	std::vector<ClusterIndex> createClusters(const std::vector<WordIndex> &wordIndices, SourceIndex source, std::size_t attentionWindowSize, ClusterContainer &cc, WordContainer &wc)
@@ -79,7 +86,7 @@ public:
 					if(k+1 < wordIndices.size())nextCluster = wordIndices[k+1];
 					cc[cluster]->addContent(wordIndices[k], 1, 1);
 					cc[cluster]->addNextWord(wordIndices[k], nextCluster, 1);
-					storeClusterByWord(cluster, wordIndices[k]);
+					storeClusterByWord(cluster, wordIndices[k], 1, 1);
 				}
 			}
 		}
@@ -179,6 +186,35 @@ public:
 		rebuildIndices(cc);
 	}
 
+	template <typename Container, typename Getter = DefaultGetter>
+	float computeMean(const Container& values, Getter getValue = Getter())
+	{
+		double sum = 0;
+		for(const auto& item : values)
+		{
+			sum += getValue(item);
+		}
+		return static_cast<float>(sum / values.size());
+	}
+
+	template <typename Container, typename Getter = DefaultGetter>
+	float computeVariance(const Container& values, float mean, Getter getValue = Getter())
+	{
+		double sqDiff = 0;
+		for(const auto& item : values)
+		{
+			float value = static_cast<float>(getValue(item));
+			sqDiff += (value - mean) * (value - mean);
+		}
+		return static_cast<float>(sqDiff / values.size());
+	}
+
+	template <typename Container, typename Getter = DefaultGetter>
+	float computeStdDev(const Container& values, float mean, Getter getValue = Getter())
+	{
+		return std::sqrt(computeVariance(values, mean, getValue));
+	}
+
 	std::size_t findElbowCutoffForFrequencies(const std::vector<std::pair<WordIndex, size_t>> &wordFrequencies) const
 	{
 		if(wordFrequencies.size() < 3)return 0;
@@ -254,9 +290,15 @@ public:
 			}
 		}
 
-		std::vector<decltype(clustersByWordId.begin())> iterators;
-		iterators.reserve(clustersByWordId.size());
-		for(auto it = clustersByWordId.begin(); it != clustersByWordId.end(); ++it)
+		float meanWordConnections = computeMean(wordClusterWeight, [](const auto &v) { return static_cast<float>(v.second.size()); });
+		float stdDevWordConnections = computeStdDev(wordClusterWeight, meanWordConnections, [](const auto &v) { return static_cast<float>(v.second.size()); });
+		std::size_t tooManyWordConnections = static_cast<std::size_t>(std::max(meanWordConnections + stdDevWordConnections, 5.0f));
+		std::size_t bestXClustersPerWord = static_cast<std::size_t>(std::max(meanWordConnections - stdDevWordConnections, 5.0f));
+		sortClusterWeights();
+
+		std::vector<decltype(wordClusterWeight.begin())> iterators;
+		iterators.reserve(wordClusterWeight.size());
+		for(auto it = wordClusterWeight.begin(); it != wordClusterWeight.end(); ++it)
 		{
 			iterators.push_back(it);
 		}
@@ -278,49 +320,49 @@ public:
 					continue;
 				}
 
-				const std::vector<ClusterIndex>& clusterList = it->second;
+				const std::vector<std::pair<ClusterIndex,float>>& clusterList = it->second;
 				//Logger::WRITE_TO_LOG(Logger::Debug, "Calculating similarity: ",std::setw(10),i,"/",std::setw(10),toCombine.size());
 
-				if(clusterList.size() > 100) continue;	//TODO check if good
+				if(clusterList.size() > tooManyWordConnections) continue;	//TODO check if good
 
-				for(size_t i = 0; i < clusterList.size(); ++i)
+				for(size_t i = 0; i < clusterList.size() && i < bestXClustersPerWord; ++i)
 				{
-					if(!isActive[clusterList[i].id])
+					if(!isActive[clusterList[i].first.id])
 					{
-						//Logger::WRITE_TO_LOG(Logger::Debug, "Cluster",clusterList[i]," not active");
+						//Logger::WRITE_TO_LOG(Logger::Debug, "Cluster",clusterList[i].first," not active");
 						continue;
 					}
 
-					if(findStopWords && hasStopwordRef[clusterList[i].id])continue;
+					if(findStopWords && hasStopwordRef[clusterList[i].first.id])continue;
 
-					Cluster *c1 = cc[clusterList[i]].get();
+					Cluster *c1 = cc[clusterList[i].first].get();
 					if(!c1)
 					{
 						Logger::WRITE_TO_LOG(Logger::Error, "Ouch. it->first: ",it->first,", i:",i);
 						continue;
 					}
 
-					for(size_t j = i + 1; j < clusterList.size(); ++j)
+					for(size_t j = i + 1; j < clusterList.size() && j < bestXClustersPerWord; ++j)
 					{
-						if(!isActive[clusterList[j].id])
+						if(!isActive[clusterList[j].first.id])
 						{
-							//Logger::WRITE_TO_LOG(Logger::Debug, "Cluster",clusterList[j]," not active");
+							//Logger::WRITE_TO_LOG(Logger::Debug, "Cluster",clusterList[j].first," not active");
 							continue;
 						}
 
-						if(clusterList[i] != clusterList[j])
+						if(clusterList[i].first != clusterList[j].first)
 						{							
-							if(findStopWords && hasStopwordRef[clusterList[j].id])continue;
+							if(findStopWords && hasStopwordRef[clusterList[j].first.id])continue;
 
-							Cluster *c2 = cc[clusterList[j]].get();
+							Cluster *c2 = cc[clusterList[j].first].get();
 							if(!c2)
 							{
 								Logger::WRITE_TO_LOG(Logger::Error, "Ouch. it->first: ",it->first,", j:",j);
 								continue;
 							}
 
-							std::size_t minId = std::min(clusterList[i].id, clusterList[j].id);
-							std::size_t maxId = std::max(clusterList[i].id, clusterList[j].id);
+							std::size_t minId = std::min(clusterList[i].first.id, clusterList[j].first.id);
+							std::size_t maxId = std::max(clusterList[i].first.id, clusterList[j].first.id);
 							std::pair<std::size_t,std::size_t> checkedSet = { minId, maxId };
 							std::size_t index = (minId ^ maxId) % partitions;
 							{
@@ -343,7 +385,7 @@ public:
 
 							if(similarity > 0.1f)
 							{
-								localCandidates.push_back({clusterList[i], clusterList[j], similarity});
+								localCandidates.push_back({clusterList[i].first, clusterList[j].first, similarity});
 							}
 						}
 					}
@@ -357,28 +399,6 @@ public:
 		}
 
 		return candidates;
-	}
-
-	float computeMean(const std::vector<float> &deltas)
-	{
-		double result = 0;
-		for(float delta : deltas)result += delta;
-		return static_cast<float>(result / deltas.size());
-	}
-
-	float computeVariance(const std::vector<float> &deltas, float mean)
-	{
-		double sqDiff = 0;
-		for(float delta : deltas)
-		{
-			sqDiff += (delta - mean) * (delta - mean);
-		}
-		return static_cast<float>(sqDiff / deltas.size());
-	}
-
-	float computeStdDev(const std::vector<float> &deltas, float mean)
-	{
-		return sqrt(computeVariance(deltas, mean));
 	}
 
 	std::size_t findElbowCutoff(const std::vector<MergeCandidate> &candidates, float minScore, float minMergesPercent=0.05)
@@ -674,7 +694,7 @@ public:
 		return predictions;
 	}
 
-	void storeClusterByWord(ClusterIndex cluster, WordIndex content)
+	void storeClusterByWord(ClusterIndex cluster, WordIndex content, std::size_t frequency, float percentage)
 	{
 		auto mainIt = clustersByWordId.find(content);
 
@@ -693,19 +713,30 @@ public:
 				v.insert(it, cluster);
 			}
 		}
+
+		float weight = frequency * percentage;
+		wordClusterWeight[content].emplace_back(cluster, weight);
 	}
 
 	void storeClusterByWord(ClusterIndex cluster, const std::vector<ConnectedWord> &contentVector)
 	{
 		for(const ConnectedWord &content : contentVector)
 		{
-			storeClusterByWord(cluster, content.word);
+			storeClusterByWord(cluster, content.word, content.frequency, content.percentage);
 		}
 	}
 
 	const std::unordered_map<WordIndex, std::vector<ClusterIndex>>& getClustersByWordId() const
 	{
 		return clustersByWordId;
+	}
+
+	void sortClusterWeights()
+	{
+		for(auto& [word, vec] : wordClusterWeight)
+		{
+			std::sort(vec.begin(), vec.end(), [](const auto& a, const auto& b) { return a.second > b.second; });
+		}
 	}
 
 	void save(std::ostream &out) const
@@ -742,6 +773,7 @@ public:
 	{
 		clusterIndicesBySignature.clear();
 		clustersByWordId.clear();
+		wordClusterWeight.clear();
 
 		for(std::size_t i = 0; i < clusters.size(); ++i)
 		{
@@ -754,8 +786,9 @@ public:
 
 private:
 	std::vector<ClusterIndex> clusters;
-	std::map<std::vector<WordIndex>, ClusterIndex> clusterIndicesBySignature;
+	std::unordered_map<std::vector<WordIndex>, ClusterIndex, vector_hasher> clusterIndicesBySignature;
 
 	std::unordered_map<WordIndex, std::vector<ClusterIndex>> clustersByWordId;
+	std::unordered_map<WordIndex, std::vector<std::pair<ClusterIndex, float>>> wordClusterWeight;
 
 }; //end class BrainLevel
