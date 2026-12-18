@@ -58,10 +58,6 @@ To generate text from a seed word:
 
 WhAI is an open-source experiment. If you are interested in "Low-Level AI", performance optimization, or statistical linguistics, your help is welcome!
 
-**Immediate goals:**
-
-* Refining the generation engine (Repetition penalty & Scoring).
-* Optimizing memory footprint for large-scale "dreams".
 
 ---
 
