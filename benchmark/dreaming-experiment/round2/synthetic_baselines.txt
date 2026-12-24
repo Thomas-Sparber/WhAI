@@ -1,0 +1,16 @@
+== orig
+level  clusters     sig  content  sources   purity   chance clusters*
+L1            0     0.0      0.0     0.00    0.000    0.000         0
+L2            5     9.0     18.4     1.00    0.846    0.346         3
+L3            1     5.0     15.0     1.00    0.500    0.500         1
+L4            4    10.5     17.8     1.00    0.852    0.333         4
+L5            6    69.0     79.0     6.17    0.313    0.194         6
+coverage 1.000  conceptF1 0.452  senses 0.833 (of 2)
+== v11
+level  clusters     sig  content  sources   purity   chance clusters*
+L1            0     0.0      0.0     0.00    0.000    0.000         0
+L2          245    22.7     63.7     7.44    0.311    0.220       245
+L3           53    19.9     63.7     7.36    0.325    0.240        53
+L4            0     0.0      0.0     0.00    0.000    0.000         0
+L5            1    68.0    144.0    16.00    0.279    0.206         1
+coverage 1.000  conceptF1 0.469  senses 2.000 (of 2)

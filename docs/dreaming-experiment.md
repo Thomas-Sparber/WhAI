@@ -125,3 +125,81 @@ shared context words, not shared meaning.
 Conclusion: with the cluster structure in its current form (word pair windows, content overlap, greedy merges),
 we found no evidence that dreaming adds value as a knowledge base, in two independent setups. Exact statistics
 (BM25, PPMI, word counts) give the same or better results at a fraction of the cost.
+
+# Round 2: what makes clusters concepts?
+
+After round 1 the question was whether the merging is still wrong: it merges by shared context words instead of
+shared meaning. Plan: (1) a fast intrinsic measure, (2) stricter stopwords and size control, (3) two-stage dreaming
+(compare clusters by the higher clusters their words belong to, the idea from the project owner), with PPMI vectors
+as control, (4) only the best variant goes to the retrieval benchmark.
+
+## Fast measure: synthetic concepts
+
+`tools_gen_concept_corpus.py` writes 8 topics x 3 articles x 30 paragraphs (44k tokens) with shared function words
+and sentence templates, 10% noise words from other topics, 6 polysemous words (current, bank, virus, pitch, star,
+cell) and a ground truth. `eval_clusters <brainfile> <groundtruth.tsv>` reports per level the purity of the
+signatures (share of the majority topic) together with its chance level (random ground truth words of the same
+number), the coverage, the concept F1 (best cluster per topic) and the senses found for polysemous words.
+A training run takes 10 s to 1.5 min instead of hours.
+
+Raw output: `benchmark/dreaming-experiment/round2/`.
+
+## Results (level 2, seed 7)
+
+| variant | purity | chance | concept F1 | clusters |
+|---|---|---|---|---|
+| original dreaming | 0.846 | 0.346 | 0.452 | 5 (L5: 6 clusters with 69 words, purity 0.31) |
+| V11 (round 1) | 0.311 | 0.220 | 0.469 | 245 |
+| V11 + stopwords df > 0.2 stripped from content | 0.315 | 0.225 | 0.471 | 252 |
+| V11 + max signature 20 | 0.422 | 0.268 | 0.469 | 439 |
+| V11 + PPMI similarity | 0.296 | 0.207 | 0.498 | 167 |
+| V11 + two-stage | 0.424 | 0.289 | 0.485 | 202 |
+| V11 + max signature 20 + two-stage | 0.530 | 0.322 | 0.481 | 259 |
+| **A0**: `--new-sources` replaced by `--avoid-single-source` | 0.466 | 0.214 | 0.674 | 114 |
+| A1: A0 + stopwords df > 0.2, stripped from content | 0.450 | 0.209 | 0.689 | 104 |
+| **A4**: A1 + max signature 20 | 0.536 | 0.253 | 0.747 | 505 |
+| **AT4**: A4 + two-stage | **0.620** | 0.253 | 0.737 | 317 |
+| **AP4**: A4 + PPMI similarity (control) | 0.558 | 0.255 | **0.798** | 553 |
+| AT / AP: two-stage / PPMI without size control | 0.16 | 0.17 | 0.27 | 8 |
+
+Findings:
+1. `--new-sources` (round 1) forced wrong merges. With 3 articles per topic, a cluster that has all three sources
+   can only add a source by merging with a cluster from another topic. Replacing it by `--avoid-single-source`
+   (never merge two clusters from the same single source) almost triples the distance to chance (+0.09 -> +0.25)
+   and raises the concept F1 from 0.47 to 0.67.
+2. Stricter stopwords, also removed from the content, change nothing here (0.466 -> 0.450). In this corpus the
+   function words are few and clearly separated. With the old elbow, Wikipedia already had 294 stopwords. A
+   threshold of df > 0.2 gives 29 (`the , of which was ...`), and df > 0.02 already contains `brain`, `DNA`.
+3. Size control is necessary. Without a limit, the vector similarities (two-stage and PPMI) collapse into 8 giant
+   clusters with ~160 signature words: the expected snowball effect.
+4. The two-stage dreaming gives the purest clusters. The PPMI control covers the topics more broadly.
+
+## Robustness (3 corpus seeds) and learning curve
+
+Level 2, seeds 7 / 11 / 13:
+
+| variant | purity | mean | concept F1 | mean |
+|---|---|---|---|---|
+| A4 | 0.536 / 0.543 / 0.546 | 0.542 | 0.747 / 0.732 / 0.774 | 0.751 |
+| AT4 (two-stage) | 0.620 / 0.582 / 0.568 | **0.590** | 0.737 / 0.718 / 0.747 | 0.734 |
+| AP4 (PPMI control) | 0.558 / 0.567 / 0.564 | 0.563 | 0.798 / 0.796 / 0.772 | **0.789** |
+
+The ranking is the same for every seed: two-stage is purest, PPMI is broadest.
+
+Learning curve (seed 7, the first 8 / 15 / 23 / 30 paragraphs per article), purity on level 2:
+
+| variant | 8 | 15 | 23 | 30 |
+|---|---|---|---|---|
+| A4 | 0.696 | 0.620 | 0.559 | 0.536 |
+| AT4 | 0.706 | 0.624 | 0.587 | 0.620 |
+| AP4 | 0.696 | 0.625 | 0.584 | 0.558 |
+| AT4 - A4 | +0.010 | +0.004 | +0.028 | +0.084 |
+
+Purity falls with more data for all variants (more and larger clusters). The advantage of the second stage grows
+with the amount of data, which fits the hypothesis "the more it knows, the smarter it gets". This is only one seed.
+
+Signature limit: 10 gives purer but fragmented clusters (AT 0.732, F1 0.53), 40 broader but less pure (AT 0.518, F1 0.74).
+20 is the compromise.
+
+The second stage frees the stage 1 clusters before it starts (`cleanup()`). The result is identical (purity 0.620,
+F1 0.737, 317 clusters), and the peak memory is lower.

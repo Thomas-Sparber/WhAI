@@ -1,0 +1,56 @@
+== A0 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates): 0:11.45 max 223 MB
+level  clusters     sig  content  sources   purity   chance clusters*
+L1            0     0.0      0.0     0.00    0.000    0.000         0
+L2          114    38.9    100.2     8.03    0.466    0.214       114
+L3            0     0.0      0.0     0.00    0.000    0.000         0
+L4            1   196.0    213.0    24.00    0.133    0.153         1
+L5            0     0.0      0.0     0.00    0.000    0.000         0
+coverage 1.000  conceptF1 0.674  senses 2.000 (of 2)
+== A1 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords): 0:15.37 max 225 MB
+level  clusters     sig  content  sources   purity   chance clusters*
+L1            0     0.0      0.0     0.00    0.000    0.000         0
+L2          104    40.6    102.5     8.36    0.450    0.209       104
+L3           28    47.6    112.1     9.93    0.416    0.196        28
+L4            1   166.0    211.0    24.00    0.157    0.145         1
+L5            0     0.0      0.0     0.00    0.000    0.000         0
+coverage 1.000  conceptF1 0.689  senses 2.000 (of 2)
+== A4 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20): 0:09.83 max 201 MB
+level  clusters     sig  content  sources   purity   chance clusters*
+L1            0     0.0      0.0     0.00    0.000    0.000         0
+L2          505    17.7     67.5     5.39    0.536    0.253       505
+L3           12    11.0     40.8     4.17    0.417    0.295        12
+L4            0     0.0      0.0     0.00    0.000    0.000         0
+L5            0     0.0      0.0     0.00    0.000    0.000         0
+coverage 1.000  conceptF1 0.747  senses 2.000 (of 2)
+== AP (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --ppmi-similarity): 0:08.47 max 224 MB
+level  clusters     sig  content  sources   purity   chance clusters*
+L1            0     0.0      0.0     0.00    0.000    0.000         0
+L2            8   164.5    210.8    23.62    0.155    0.167         8
+L3            0     0.0      0.0     0.00    0.000    0.000         0
+L4            0     0.0      0.0     0.00    0.000    0.000         0
+L5            0     0.0      0.0     0.00    0.000    0.000         0
+coverage 1.000  conceptF1 0.270  senses 1.333 (of 2)
+== AT (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --two-stage): 0:19.70 max 247 MB
+level  clusters     sig  content  sources   purity   chance clusters*
+L1            0     0.0      0.0     0.00    0.000    0.000         0
+L2            8   159.6    210.5    23.88    0.158    0.166         8
+L3            0     0.0      0.0     0.00    0.000    0.000         0
+L4            0     0.0      0.0     0.00    0.000    0.000         0
+L5            0     0.0      0.0     0.00    0.000    0.000         0
+coverage 1.000  conceptF1 0.273  senses 2.000 (of 2)
+== AT4 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --two-stage): 0:36.25 max 235 MB
+level  clusters     sig  content  sources   purity   chance clusters*
+L1            0     0.0      0.0     0.00    0.000    0.000         0
+L2          317    17.9     79.8     5.61    0.620    0.253       317
+L3            1    12.0     88.0     9.00    0.417    0.250         1
+L4            0     0.0      0.0     0.00    0.000    0.000         0
+L5            0     0.0      0.0     0.00    0.000    0.000         0
+coverage 1.000  conceptF1 0.737  senses 2.000 (of 2)
+== AP4 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --ppmi-similarity): 0:17.52 max 217 MB
+level  clusters     sig  content  sources   purity   chance clusters*
+L1            0     0.0      0.0     0.00    0.000    0.000         0
+L2          553    17.9     67.1     4.89    0.558    0.255       553
+L3           11    16.1     52.4     5.91    0.418    0.249        11
+L4            0     0.0      0.0     0.00    0.000    0.000         0
+L5            0     0.0      0.0     0.00    0.000    0.000         0
+coverage 1.000  conceptF1 0.798  senses 2.000 (of 2)

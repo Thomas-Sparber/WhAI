@@ -146,7 +146,8 @@ public:
 		dreamOptions.pass.wordVectors = conceptVectors();
 		for(std::size_t l = 1; l < levels.size(); ++l)levels[l].setClusters({}, cc);
 		levels[0].setClusters(levelZero, cc);
-		Logger::WRITE_TO_LOG(Logger::Info, "Stage 2: dreaming again over ",levelZero.size()," level 0 clusters with concept vectors");
+		cleanup(); // the stage 1 clusters are only needed through the concept vectors: free them before stage 2
+		Logger::WRITE_TO_LOG(Logger::Info, "Stage 2: dreaming again over ",levels[0].getAllClusters().size()," level 0 clusters with concept vectors");
 		dream();
 		dreamOptions.pass.wordVectors.reset();
 	}
