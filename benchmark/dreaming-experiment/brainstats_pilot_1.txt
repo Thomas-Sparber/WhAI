@@ -1,0 +1,40 @@
+== V0 (): 2:59.13 max 204.887 MB
+1798117787 ./include/brain.hpp(736) INFO: Brain successfully loaded, 13609 words, 11 sources, 4375 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  1070  11.385  22.3056  1  0  0
+L3  1933  13.9674  26.8236  1.10295  0.101914  0
+L4  1106  17.9675  33.0904  1.13743  0.129295  0
+L5  266  26.0602  43.1579  1.25188  0.233083  0
+== V2 (--dream-at-end --min-pair-sources 2): 0:11.06 max 771.758 MB
+1798117798 ./include/brain.hpp(736) INFO: Brain successfully loaded, 13609 words, 11 sources, 54 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  47  3.34043  37.8936  2.68085  1  0.0212766
+L3  7  6.28571  47.5714  3.85714  1  0.142857
+L4  0  0  0  0  0  0
+L5  0  0  0  0  0  0
+== V3 (--dream-at-end --min-pair-sources 2 --cross-source): 0:11.29 max 767.328 MB
+1798117812 ./include/brain.hpp(736) INFO: Brain successfully loaded, 13609 words, 11 sources, 32600 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  32600  2  63.6747  2.99742  1  0.137239
+L2  0  0  0  0  0  0
+L3  0  0  0  0  0  0
+L4  0  0  0  0  0  0
+L5  0  0  0  0  0  0
+== V4 (--dream-at-end --min-pair-sources 3 --cross-source): 0:10.51 max 770.723 MB
+1798117825 ./include/brain.hpp(736) INFO: Brain successfully loaded, 13609 words, 11 sources, 13183 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  13183  2  110.271  4.46651  1  0.339376
+L2  0  0  0  0  0  0
+L3  0  0  0  0  0  0
+L4  0  0  0  0  0  0
+L5  0  0  0  0  0  0
+== V1 (--dream-at-end): 1:53.79 max 878.793 MB
+1798117940 ./include/brain.hpp(736) INFO: Brain successfully loaded, 13609 words, 11 sources, 9469 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  6239  3.53566  15.7902  1.03158  0.0285302  0.000160282
+L3  2879  9.90518  26.6961  1.16672  0.151094  0
+L4  349  16.149  38.4183  1.37822  0.335244  0
+L5  2  23  51.5  1.5  0.5  0

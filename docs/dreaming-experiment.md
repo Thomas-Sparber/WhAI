@@ -1,0 +1,127 @@
+# Experiment: dreaming across documents
+
+Follow-up to [dreaming-retrieval.md](dreaming-retrieval.md). There the clusters turned out to be fragments of
+single paragraphs (1.0-1.5 sources per cluster), and dreaming did not help retrieval.
+
+## Hypothesis
+
+If dreaming merges word pair clusters across different sources, the clusters become cross-document concepts, and
+these concepts help to find paragraphs for paraphrase queries.
+
+- Pre-criterion 1: the average number of sources per cluster rises clearly above 1.5.
+- Pre-criterion 2: the clusters still cover the vocabulary (coverage of the words seen at least 3 times).
+- Stop criterion: if the cluster methods do not beat BM25 and the controls without clusters (PPMI expansion,
+  routing by raw word counts), dreaming offers no advantage for retrieval.
+
+## Diagnosis: why the original dreaming cannot abstract across documents
+
+1. `Brain::dream()` clears level 0 after every training call, and `train()` dreams after every paragraph.
+   A word pair cluster therefore only knows the contexts of the current paragraph. Only clusters with identical
+   signatures are combined later (`insertClusters`), which explains the 1.17-1.46 sources at the higher levels.
+2. Clusters with a stopword in their signature are excluded from merging. In a 10 article pilot, 98% of the
+   word pairs that occur in two or more sources contain a stopword (32020 of 32600).
+3. The candidate search compares the best X clusters per word (`max(mean - std, 5)`), but excluded clusters were
+   removed only after these places were chosen, so they occupied them: about 1300 compared pairs per epoch for
+   32600 clusters.
+4. `Cluster::compare` measures literal overlap and penalizes every difference in relative frequency, and every
+   word counts the same (`,` as much as `photosynthesis`). Cross-document pairs reach an average score of 0.17,
+   the minimum score is 0.15.
+5. The "natural cut-off" (elbow) stops every epoch after a few merges (for example after 13 of 107 candidates).
+
+## Options (all available in `whai train-corpus`, defaults keep the original behavior)
+
+| option | effect |
+|---|---|
+| `--dream-at-end` | collect level 0 over the whole corpus, then dream once |
+| `--min-pair-sources N` | only pairs seen in at least N sources take part (with `--dream-at-end`) |
+| `--cross-source` | never merge clusters that share a source |
+| `--new-sources` | a merge must add sources (neither source set may contain the other) |
+| `--prefilter-candidates` | filter excluded clusters before the best X per word are chosen |
+| `--candidates-per-word N` | compare the N strongest clusters per word |
+| `--cosine` | idf weighted content cosine instead of `Cluster::compare` |
+| `--min-score S` | minimum similarity for a merge |
+| `--no-elbow` | merge all candidates >= min score in every epoch |
+
+Tests: `test_dream_options` (each option and the experiment configuration), `test_dream_determinism`.
+
+## Pilot (10 articles, `brain-stats`)
+
+| variant | time | MB | L2 | L3 | L4 | L5 | sources/cluster L2..L5 |
+|---|---|---|---|---|---|---|---|
+| V0 original | 2:59 | 205 | 1070 | 1933 | 1106 | 266 | 1.00 / 1.10 / 1.14 / 1.25 |
+| V1 `--dream-at-end` | 1:54 | 879 | 6239 | 2879 | 349 | 2 | 1.03 / 1.17 / 1.38 / 1.5 |
+| V2 `--dream-at-end --min-pair-sources 2` | 0:11 | 772 | 47 | 7 | 0 | 0 | 2.68 / 3.86 |
+| V3 V2 + `--cross-source` | 0:11 | 767 | no merge at all | | | | |
+| V5 V2 + new-sources, 30 per word, no elbow | 0:10 | 768 | 104 | 4 | 0 | 0 | 3.53 / 5.5 |
+| V8 V5 + cosine, min 0.3 | 0:11 | 771 | 112 | 0 | 0 | 0 | 3.89 |
+| **V11** `--dream-at-end --new-sources --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates` | 30:05 | 1176 | 6473 | 570 | 8 | 0 | **3.56 / 5.99 / 7.75** |
+
+V11 coverage: 99.9% of the words seen at least 3 times occur in a cluster content, and 93.8% in a signature.
+Both pre-criteria are met.
+
+V11 runs about 10 times longer than the original training: every epoch takes about 2 s for the candidate search,
+but reduces the number of clusters by only about 1% (every cluster can merge once per epoch), so it needs hundreds of epochs.
+
+Example clusters (V11):
+- L3: signature `jet typically countries rather transport change constructed fuel`, content `burning a fossil and ) or , . fuels`, 6 sources
+- L3: signature `France second thus via current process saw On`, content `of the . a takes wave and thus form this current sine`, 7 sources
+- L2: signature `considered machine whether occurs remain run ripeness reflected`, 5 sources (no recognizable concept)
+
+## Retrieval comparison (20 articles)
+
+V11 needs too much time and memory for all 59 articles in this container (6 GB). Both brains are therefore
+trained on the same 20 articles (`/tmp/sub20/c`: every 6th article from position 1 and 4), and all 80 queries of
+these articles are evaluated. The method parameters were fixed in the first benchmark round
+(k=3, a=0.3, l=0.3, R=10). V11 was chosen by the pre-criteria only, without looking at retrieval results,
+so this run is confirmatory.
+
+Brains (`benchmark/dreaming-experiment/brainstats_sub20.txt`):
+
+| brain | training | max MB | L2 | L3 | L4 | L5 | sources/cluster L2..L4 | coverage content / signature |
+|---|---|---|---|---|---|---|---|---|
+| original | 9:10 | 286 | 2017 | 4305 | 2368 | 444 | 1.00 / 1.13 / 1.19 (L5 1.36) | 1.000 / 0.982 |
+| V11 | 1:47:12 | 2812 | 13646 | 765 | 4 | 0 | 4.80 / 8.34 / 18.25 | 1.000 / 0.975 |
+
+Both pre-criteria are met clearly by V11.
+
+Keyword queries (40): BM25 R@1 0.975, R@10 1.000. No method changes a single query, in both brains.
+
+Paraphrase queries (40), R@1 / R@10 (queries better/worse than BM25, p of the sign test):
+
+| method | original dreaming | V11 (cross-document) |
+|---|---|---|
+| bm25 | 0.500 / 0.800 | 0.500 / 0.800 |
+| bm25+cluster all(k=3,a=0.3) | 0.550 / 0.775 (10/5, p 0.30) | 0.475 / 0.800 (6/9, p 0.61) |
+| bm25+cluster L2(k=3,a=0.3) | 0.500 / 0.675 (3/13, p 0.02) | 0.550 / 0.800 (9/7, p 0.80) |
+| bm25+cluster L4(k=3,a=0.3) | 0.500 / 0.825 (8/10, p 0.82) | 0.525 / 0.775 (1/11, p 0.006) |
+| bm25+vec cluster L2(l=0.3) | 0.500 / 0.775 (5/5) | 0.500 / 0.800 (7/2, p 0.18) |
+| bm25+vec cluster all(l=0.3) | 0.500 / 0.800 (10/1, p 0.01) | 0.500 / 0.750 (5/6, p 1.0) |
+| route cluster(R=10) | 0.500 / 0.800 (9/0, p 0.004) | 0.450 / 0.725 (9/3, p 0.15) |
+| control: bm25+ppmi(k=3,a=0.3) | 0.525 / 0.775 (8/3, p 0.23) | (same, no clusters) |
+| control: bm25+vec ppmi(l=0.3) | 0.500 / 0.800 (6/2, p 0.29) | (same) |
+| control: route words(R=10) | 0.500 / 0.800 (11/0, p 0.001) | (same) |
+
+Raw output: `benchmark/dreaming-experiment/retrieval_sub20_original.txt`, `retrieval_sub20_v11.txt`.
+
+## Result
+
+The stop criterion applies. Cross-document dreaming changes the clusters as intended (4.8-18 sources per cluster
+instead of 1.0-1.4), but it does not help retrieval:
+- No cluster method improves R@1 or R@10 consistently, neither in the original nor in the V11 brain.
+- The best V11 variant (`cluster L2`, R@1 0.550) is 2 queries above BM25 (9 better / 7 worse, p = 0.80). It is the
+  best of 7 cluster variants, so after correcting for multiple comparisons it is not a finding. The PPMI expansion
+  without clusters reaches 0.525.
+- Several cluster variants are worse with V11 than with the original dreaming (`cluster all`, `cluster L4`, `route cluster`).
+- The small rank improvements of the routing ("9/0") also come from the control without clusters (`route words` 11/0):
+  the gain is the restriction to a few articles, not the hierarchy.
+- V11 costs 12 times the training time (1:47 h instead of 9 min) and 10 times the memory for 20 articles.
+
+Limits of this experiment: 40 paraphrase queries on 20 articles (small, so differences of 1-3 queries are noise),
+one cross-document configuration (V11), and English Wikipedia only. One plausible reason why the merged clusters do
+not help: their content is dominated by frequent words (`the , of .`), and their signatures mix unrelated words
+(for example `considered machine whether occurs remain run ripeness reflected`). The merge similarity sees
+shared context words, not shared meaning.
+
+Conclusion: with the cluster structure in its current form (word pair windows, content overlap, greedy merges),
+we found no evidence that dreaming adds value as a knowledge base, in two independent setups. Exact statistics
+(BM25, PPMI, word counts) give the same or better results at a fraction of the cost.

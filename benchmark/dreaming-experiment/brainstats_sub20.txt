@@ -1,0 +1,18 @@
+== base (): 9:10.29 max 286.473 MB
+1798121517 ./include/brain.hpp(745) INFO: Brain successfully loaded, 21649 words, 21 sources, 9134 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  2017  11.4229  22.4611  1  0  0
+L3  4305  13.7203  26.8193  1.13148  0.130314  0
+L4  2368  17.7432  32.7986  1.18834  0.181166  0
+L5  444  26.7005  44.7095  1.36486  0.315315  0
+coverage of words seen >= 3 times (7267): in content 0.999725, in signatures 0.982386
+== v11 (--dream-at-end --new-sources --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates): 1:47:12 max 2811.64 MB
+1798127953 ./include/brain.hpp(745) INFO: Brain successfully loaded, 21649 words, 21 sources, 14415 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  13646  14.2473  66.1855  4.80331  1  0.342005
+L3  765  34.4536  134.14  8.34118  1  0.798693
+L4  4  130.5  432.75  18.25  1  1
+L5  0  0  0  0  0  0
+coverage of words seen >= 3 times (7267): in content 1, in signatures 0.97468

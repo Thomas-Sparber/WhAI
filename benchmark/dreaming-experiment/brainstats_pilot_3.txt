@@ -1,0 +1,24 @@
+== V8
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  112  3.84821  56.1875  3.89286  1  0.223214
+L3  0  0  0  0  0  0
+L4  0  0  0  0  0  0
+L5  0  0  0  0  0  0
+coverage of words seen >= 3 times (4211): in content 0.417478, in signatures 0.0767039
+== V9
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  119  4.18487  60.5966  4.09244  1  0.277311
+L3  1  6  87  7  1  1
+L4  0  0  0  0  0  0
+L5  0  0  0  0  0  0
+coverage of words seen >= 3 times (4211): in content 0.46521, in signatures 0.0911897
+== V11
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  6473  9.0156  47.5025  3.56218  1  0.216592
+L3  570  21.0667  92.5965  5.99123  1  0.677193
+L4  8  44  179.5  7.75  1  1
+L5  0  0  0  0  0  0
+coverage of words seen >= 3 times (4211): in content 0.998813, in signatures 0.938019
