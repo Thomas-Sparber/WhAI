@@ -41,6 +41,8 @@ WhAI organizes knowledge into multiple **Brain Levels**.
     ./tools_fetch_corpus.sh && ./whai train-corpus corpus --stats-only
     ./whai generate "Isaac Newton" --seed 3 --length 40 --explain
 
+Does dreaming help as a knowledge base? Benchmark, experiment and results: [docs/dreaming-retrieval.md](docs/dreaming-retrieval.md), [docs/dreaming-experiment.md](docs/dreaming-experiment.md).
+
 ## 🛠️ Installation & Build
 
 ### Prerequisites
