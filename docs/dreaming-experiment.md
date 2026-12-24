@@ -272,3 +272,60 @@ Open question: cleaner concepts did not translate into better retrieval. Either 
 good enough (signature coverage of A4m2 is only 46% of the words), or query expansion is the wrong way to use concepts.
 A synthetic retrieval test with known concepts would separate the two: if clean clusters do not help there either,
 the way they are used is the problem.
+
+# Round 3: is the way concepts are used the problem?
+
+Round 2 left one question open: cleaner concepts did not improve the Wikipedia retrieval. Either the Wikipedia
+clusters are still not good enough, or query expansion is the wrong way to use concepts. A synthetic retrieval test
+with known concepts and a perfect-knowledge upper bound separates the two.
+
+## Setup
+
+`tools_gen_retrieval_corpus.py` (seed 5): 8 topics x 3 articles x 30 paragraphs. Every topic has core words and two
+synonym sets A and B. Article 0 uses core + A, article 1 core + B, article 2 both (it links A and B). 10% noise words.
+160 queries of 3 words from set A (or B) of a topic (`benchmark/dreaming-experiment/round3/queries.tsv`).
+
+`eval_concept_retrieval <brainfile> <queries.tsv> <groundtruth.tsv>`:
+- topic@20: share of the 20 best paragraphs from the query topic (BM25 already reaches 1.0)
+- **concept@20**: the same, but only among the paragraphs that contain none of the query words. A word search gives
+  them score 0, so only concept knowledge can rank them. Unscored paragraphs follow in a fixed pseudo-random order.
+  Chance level: 0.048.
+- ORACLE: query expansion with all true topic words (perfect concept knowledge, upper bound).
+
+A first version measured the share of the "other vocabulary" article in the overall top 20. That cannot discriminate:
+BM25 already fills the top 20 with relevant paragraphs that contain the query words, so even the oracle scored 0.
+
+## Results (concept@20, chance 0.048)
+
+| method | original | A4 | A4m2 | AT4 | AT4m2 | AP4m2 |
+|---|---|---|---|---|---|---|
+| bm25 | 0.047 | 0.047 | 0.047 | 0.047 | 0.047 | 0.047 |
+| ORACLE expansion | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
+| control: bm25+ppmi(k=10) | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
+| control: vec ppmi | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 | 1.000 |
+| bm25+cluster all(k=3) | 0.355 | 0.551 | 0.492 | 0.427 | 0.373 | 0.231 |
+| bm25+cluster all(k=10) | 0.385 | 0.878 | 0.744 | 0.829 | 0.661 | 0.859 |
+| bm25+cluster all(k=30) | 0.292 | 0.775 | 0.937 | 0.971 | 0.879 | 0.970 |
+| vec cluster | 0.372 | 0.844 | 0.997 | 0.996 | 0.991 | 0.996 |
+| route cluster(R=3) | 0.103 | 0.790 | **1.000** | **1.000** | **1.000** | **1.000** |
+| control: route words(R=3) | 0.088 | 0.088 | 0.088 | 0.088 | 0.088 | 0.088 |
+
+Cluster purity on this corpus (`eval_clusters`, level 2): A4 0.540, A4m2 0.687, AT4 0.540, AT4m2 0.698, AP4m2 0.701.
+The original dreaming forms no level 2 clusters here (6/3/7 clusters on L3-L5).
+
+## Result of round 3
+
+1. The way of use is not the problem. With perfect concepts, query expansion reaches 1.0, which is 20 times the chance level.
+2. The repaired dreaming reaches this level: vector search with the clusters 0.99-1.0, expansion with 30 neighbors
+   0.94-0.97. The original dreaming reaches 0.10-0.39.
+3. Article routing through the cluster sources finds the article with the other vocabulary (1.0). Routing by raw
+   word counts cannot (0.088): a cluster that merged A and B words knows sources of both vocabularies. This is the
+   first result where clusters can do something the plain word statistics cannot.
+4. The PPMI control reaches the same level (1.0). On this task, dreaming is as good as the distributional statistics,
+   not better.
+
+Together with round 2: on Wikipedia, even the PPMI control, which is perfect here, does not improve the paragraph
+retrieval (R@1 0.525 vs 0.500). The Wikipedia benchmark asks for one specific paragraph. BM25 already finds the right
+article in 80% of the cases, and the hard part is to tell paragraphs of the same article apart. Topic-level concepts
+cannot do that. So the missing gain on Wikipedia is mainly a property of the task (and of the small data: 20 articles,
+about 200k tokens), not proof that the clusters are useless.

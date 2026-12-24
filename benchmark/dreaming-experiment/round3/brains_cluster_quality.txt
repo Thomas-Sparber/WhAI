@@ -1,0 +1,18 @@
+== orig (): 0:09.86 max 24 MB
+L2            0     0.0      0.0     0.00    0.000    0.000         0
+coverage 1.000  conceptF1 0.459  senses 0.000 (of 2)
+== A4 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20): 0:07.65 max 161 MB
+L2          497    18.2     65.6     4.54    0.540    0.256       497
+coverage 1.000  conceptF1 0.761  senses 0.000 (of 2)
+== A4m2 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --min-pair-sources 2): 0:02.54 max 140 MB
+L2          197    14.6     86.0     6.01    0.687    0.274       197
+coverage 1.000  conceptF1 0.710  senses 0.000 (of 2)
+== AT4 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --two-stage): 0:27.22 max 163 MB
+L2          453    18.4     68.5     4.44    0.540    0.258       453
+coverage 1.000  conceptF1 0.705  senses 0.000 (of 2)
+== AT4m2 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --min-pair-sources 2 --two-stage): 0:04.15 max 140 MB
+L2          181    15.5     89.1     6.35    0.698    0.271       181
+coverage 1.000  conceptF1 0.726  senses 0.000 (of 2)
+== AP4m2 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --min-pair-sources 2 --ppmi-similarity): 0:03.12 max 140 MB
+L2          169    16.1     90.3     6.02    0.701    0.264       169
+coverage 1.000  conceptF1 0.718  senses 0.000 (of 2)
