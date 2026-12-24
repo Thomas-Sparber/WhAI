@@ -1,0 +1,236 @@
+{"id": "Aircraft.txt#22", "type": "keyword", "query": "What are the largest civilian airplanes besides the An-225, including the A380 and Beluga?"}
+{"id": "Aircraft.txt#22", "type": "paraphrase", "query": "Which huge double-decker passenger jet and converted cargo carriers rank just below the biggest Antonov freighters?"}
+{"id": "Aircraft.txt#45", "type": "keyword", "query": "How does a fixed-wing aircraft change pitch and bank angle, angle of attack and sideslip?"}
+{"id": "Aircraft.txt#45", "type": "paraphrase", "query": "In what ways does a plane with rigid wings tilt its nose, lean sideways to turn, and handle crosswind landings?"}
+{"id": "Albert_Einstein.txt#52", "type": "keyword", "query": "Einstein letter to Turkey's Prime Minister \u0130n\u00f6n\u00fc about placing unemployed German-Jewish scientists"}
+{"id": "Albert_Einstein.txt#52", "type": "paraphrase", "query": "Which letter did the physicist send in 1933 to a Turkish leader to find jobs for jobless refugee academics?"}
+{"id": "Albert_Einstein.txt#104", "type": "keyword", "query": "Why did Einstein abandon the static universe model and cosmological constant after Hubble's discovery?"}
+{"id": "Albert_Einstein.txt#104", "type": "paraphrase", "query": "After the astronomer showed distant star systems recede, how did the famous physicist revise his view of the cosmos?"}
+{"id": "Ancient_Egypt.txt#42", "type": "keyword", "query": "How did Nile flooding and fertile soil contribute to ancient Egyptian culture's success?"}
+{"id": "Ancient_Egypt.txt#42", "type": "paraphrase", "query": "What natural advantages of the river valley let early Egyptian society grow plenty of food and taxed land holdings?"}
+{"id": "Ancient_Egypt.txt#85", "type": "keyword", "query": "What was life expectancy in ancient Egypt and why did the wealthy suffer dental disease?"}
+{"id": "Ancient_Egypt.txt#85", "type": "paraphrase", "query": "How long did people live in that early riverside civilization, and did rich eaters get bad teeth and weight?"}
+{"id": "Apple.txt#28", "type": "keyword", "query": "How are apple trees propagated by grafting and what do dwarf rootstocks do?"}
+{"id": "Apple.txt#28", "type": "paraphrase", "query": "Why are cuttings joined onto a different root base to grow small apple trees that fruit earlier?"}
+{"id": "Apple.txt#57", "type": "keyword", "query": "Which apple varieties are cooking apples, eating apples and cider apples?"}
+{"id": "Apple.txt#57", "type": "paraphrase", "query": "What are the usage categories of this fruit, including the bitter kind that is nearly inedible raw?"}
+{"id": "Apple_Inc..txt#49", "type": "keyword", "query": "What happened at Apple after Steve Jobs died in October 2011, iPhone 4s and Siri, record market capitalization?"}
+{"id": "Apple_Inc..txt#49", "type": "paraphrase", "query": "After the co-founder's death, which new phone with a voice assistant came out, and when did company value peak?"}
+{"id": "Apple_Inc..txt#98", "type": "keyword", "query": "Apple corporate secrecy culture, Global Security team and Glassdoor ranking, glucose monitoring Exploratory Design Group"}
+{"id": "Apple_Inc..txt#98", "type": "paraphrase", "query": "How does the iPhone maker keep its work confidential, hire ex-spies, and secretly research blood sugar sensing for its watch?"}
+{"id": "Biology.txt#7", "type": "keyword", "query": "What did Carl Linnaeus and Buffon contribute to taxonomy and classification of species?"}
+{"id": "Biology.txt#7", "type": "paraphrase", "query": "Which eighteenth-century naturalists devised a naming system for living things and hinted that species share ancestors?"}
+{"id": "Biology.txt#15", "type": "keyword", "query": "What is bioenergetics and how does it study energy flow in living systems?"}
+{"id": "Biology.txt#15", "type": "paraphrase", "query": "Which field examines how living things convert and use power, through processes like cell respiration and metabolism?"}
+{"id": "Bird.txt#43", "type": "keyword", "query": "How does blood flow through bird capillaries, venules and veins back to the heart?"}
+{"id": "Bird.txt#43", "type": "paraphrase", "query": "Where does blood trade oxygen for waste gas in avian tissues, and how does it return through thin vessels?"}
+{"id": "Bird.txt#87", "type": "keyword", "query": "Table comparing diversity of avian characteristics among bird species"}
+{"id": "Bird.txt#87", "type": "paraphrase", "query": "Where is a chart showing how much feathered animals differ from one another, even close relatives?"}
+{"id": "Bread.txt#17", "type": "keyword", "query": "What culinary uses does bread have, such as breadcrumbs, croutons, stuffing and French toast?"}
+{"id": "Bread.txt#17", "type": "paraphrase", "query": "Which dishes are made from stale loaves, like crunchy coatings, salad toppers, poultry filling and fried egg-soaked slices?"}
+{"id": "Bread.txt#34", "type": "keyword", "query": "How do baking powder and baking soda leaven quick breads and soda breads chemically?"}
+{"id": "Bread.txt#34", "type": "paraphrase", "query": "Which method makes dough rise without yeast by using gas from an acid reacting with an alkaline powder?"}
+{"id": "Cat.txt#32", "type": "keyword", "query": "Why do cats like tuna? Umami taste receptors and inosine monophosphate and histidine"}
+{"id": "Cat.txt#32", "type": "paraphrase", "query": "What makes felines find a certain fish so tasty, given how their savory taste detection differs from ours?"}
+{"id": "Cat.txt#64", "type": "keyword", "query": "At what age can cats be spayed or neutered and what percentage of US household cats are?"}
+{"id": "Cat.txt#64", "type": "paraphrase", "query": "When is the right time to have a kitten surgically fixed, and how common is it among American pets?"}
+{"id": "Chemistry.txt#30", "type": "keyword", "query": "What is a covalent bond and the octet rule for sharing valence electrons?"}
+{"id": "Chemistry.txt#30", "type": "paraphrase", "query": "How do two atoms share outer electrons to reach eight in their outer shell, forming a neutral molecule?"}
+{"id": "Chemistry.txt#61", "type": "keyword", "query": "What chemistry knowledge did early civilizations like Egyptians and Babylonians have about metallurgy, pottery and dyes?"}
+{"id": "Chemistry.txt#61", "type": "paraphrase", "query": "Which ancient societies had practical skills in working metals, ceramics and colorants but no organized scientific theory?"}
+{"id": "Chess.txt#59", "type": "keyword", "query": "Middlegame strategy: when to simplify into an endgame and bishops of opposite colors"}
+{"id": "Chess.txt#59", "type": "paraphrase", "query": "In a chess game's middle phase, how should a player trade pieces to reach a winning final stage?"}
+{"id": "Chess.txt#119", "type": "keyword", "query": "Which world champions followed Capablanca: Alekhine, Euwe, and Lasker's loss in 1921?"}
+{"id": "Chess.txt#119", "type": "paraphrase", "query": "Who was the Cuban prodigy who beat Lasker, and which Russian-French player and Dutchman held the crown after him?"}
+{"id": "Climate_change.txt#34", "type": "keyword", "query": "How much human CO2 do land plants and oceans absorb, and how will this fraction change?"}
+{"id": "Climate_change.txt#34", "type": "paraphrase", "query": "What share of man-made carbon dioxide gets taken up by vegetation and seas, and why might that drop later?"}
+{"id": "Climate_change.txt#68", "type": "keyword", "query": "Steel and cement CO2 emissions and carbon capture and storage role in reducing industrial emissions"}
+{"id": "Climate_change.txt#68", "type": "paraphrase", "query": "How can heavy industries like metal and concrete making cut greenhouse gases, and can trapping waste gas underground help?"}
+{"id": "Coffee.txt#38", "type": "keyword", "query": "Coffee berry harvesting: selective picking versus strip picking, dry process and wet process"}
+{"id": "Coffee.txt#38", "type": "paraphrase", "query": "How are ripe fruits of the java shrub gathered by hand or machine, and then processed?"}
+{"id": "Coffee.txt#76", "type": "keyword", "query": "Caffeine content and water percentage of brewed coffee versus espresso per 100 ml"}
+{"id": "Coffee.txt#76", "type": "paraphrase", "query": "How much stimulant and nutrients are in a regular cup of the drink compared with a shot of concentrated one?"}
+{"id": "Computer.txt#31", "type": "keyword", "query": "ENIAC first electronic programmable computer in the US, programmed by six women with patch cables"}
+{"id": "Computer.txt#31", "type": "paraphrase", "query": "Which early American electronic machine was set up by rewiring plugs and switches, operated by a team of female programmers?"}
+{"id": "Computer.txt#63", "type": "keyword", "query": "What operations can an arithmetic logic unit perform, integers versus floating point?"}
+{"id": "Computer.txt#63", "type": "paraphrase", "query": "Which part of a processor does addition, subtraction and comparisons, and can complex math be built from simple steps?"}
+{"id": "DNA.txt#29", "type": "keyword", "query": "What are telomere loops, T-loops and D-loops at the ends of chromosomes?"}
+{"id": "DNA.txt#29", "type": "paraphrase", "query": "How does the single strand at a chromosome's tip curl into a circle and invade the double helix?"}
+{"id": "DNA.txt#59", "type": "keyword", "query": "Chromosome territories in the nucleus and chromosomal crossover during sexual reproduction"}
+{"id": "DNA.txt#59", "type": "paraphrase", "query": "Why do separate strands of genetic material stay apart in cells, and when do they swap segments?"}
+{"id": "Dog.txt#24", "type": "keyword", "query": "Common dog parasites and zoonoses: rabies cases caused by dogs and canine diseases"}
+{"id": "Dog.txt#24", "type": "paraphrase", "query": "Which worms, fleas and illnesses affect pet canines, and what diseases can they pass to humans?"}
+{"id": "Dog.txt#48", "type": "keyword", "query": "Which Pacific islands had no dogs, such as the Marianas, Vanuatu, Easter Island and Pitcairn?"}
+{"id": "Dog.txt#48", "type": "paraphrase", "query": "On which remote ocean islands were domestic canines never brought, or killed off by mutineers to avoid being found?"}
+{"id": "Earth.txt#31", "type": "keyword", "query": "What is Earth's surface area and how is it divided into hemispheres?"}
+{"id": "Earth.txt#31", "type": "paraphrase", "query": "About how many square kilometers does our planet's outer surface cover, and how can it be split in halves?"}
+{"id": "Earth.txt#62", "type": "keyword", "query": "How does hydrogen escape Earth's atmosphere and photosynthesis change it to an oxidizing state?"}
+{"id": "Earth.txt#62", "type": "paraphrase", "query": "Why does the lightest gas leak into space from our planet, and how did life add free oxygen?"}
+{"id": "Economics.txt#50", "type": "keyword", "query": "Alternative schools of economics: Marxian, institutional, feminist, econophysics and world systems theory"}
+{"id": "Economics.txt#50", "type": "paraphrase", "query": "Which less mainstream approaches to the study of wealth and markets exist, like those based on class struggle or gender?"}
+{"id": "Economics.txt#100", "type": "keyword", "query": "What is welfare economics and how does it evaluate social welfare from individuals' economic activities?"}
+{"id": "Economics.txt#100", "type": "paraphrase", "query": "Which branch uses small-scale analysis to judge society's well-being and efficiency of how resources are distributed?"}
+{"id": "Electricity.txt#24", "type": "keyword", "query": "Faraday's electric field concept and how it compares to gravitational field with attraction and repulsion"}
+{"id": "Electricity.txt#24", "type": "paraphrase", "query": "How does the force region around a charged object resemble gravity, and in what way does it differ?"}
+{"id": "Electricity.txt#48", "type": "keyword", "query": "Transistor as building block of modern circuitry and integrated circuits with billions of transistors"}
+{"id": "Electricity.txt#48", "type": "paraphrase", "query": "Which tiny switching component, invented last century, is packed by the billions onto a chip a few centimetres wide?"}
+{"id": "Energy.txt#25", "type": "keyword", "query": "How many calories does a human adult need daily, and how much food energy is used for work?"}
+{"id": "Energy.txt#25", "type": "paraphrase", "query": "What daily food intake in energy units is advised for grown people, and how little of it does useful work?"}
+{"id": "Energy.txt#51", "type": "keyword", "query": "Total mechanical energy formula: potential energy mgh plus kinetic energy half mv squared"}
+{"id": "Energy.txt#51", "type": "paraphrase", "query": "How do you compute the sum of stored height-based energy and motion energy from mass, gravity, height and speed?"}
+{"id": "Evolution.txt#37", "type": "keyword", "query": "How important are natural selection versus neutral processes such as genetic drift in evolutionary change?"}
+{"id": "Evolution.txt#37", "type": "paraphrase", "query": "Is it hard to tell whether adaptation or random chance matters more in driving species change?"}
+{"id": "Evolution.txt#74", "type": "keyword", "query": "Evolutionary algorithms and genetic algorithms in computer science, Rechenberg evolution strategies and John Holland"}
+{"id": "Evolution.txt#74", "type": "paraphrase", "query": "How did researchers copy biological natural selection in software during the 1960s to optimize engineering problems?"}
+{"id": "Film.txt#28", "type": "keyword", "query": "Film theory as art: Canudo's Sixth Art, Moscow Film School and formalist theorists"}
+{"id": "Film.txt#28", "type": "paraphrase", "query": "When did people start treating movies as a creative art form, and where was the oldest school teaching this founded?"}
+{"id": "Film.txt#56", "type": "keyword", "query": "Difference between cinema and theatre and screening in American versus British English"}
+{"id": "Film.txt#56", "type": "paraphrase", "query": "How do Americans and Britons differ in words for the place and act of showing a movie?"}
+{"id": "Football.txt#42", "type": "keyword", "query": "Francis Willughby's Book of Games describing goals and football field around 1660"}
+{"id": "Football.txt#42", "type": "paraphrase", "query": "Which seventeenth-century writer first described gates at each end of a playing field and included a diagram of it?"}
+{"id": "Football.txt#85", "type": "keyword", "query": "International Rugby Football Board founded 1886, rifts and professionalism in the football codes"}
+{"id": "Football.txt#85", "type": "paraphrase", "query": "How did the split between different kinds of the sport begin as paid players emerged in the late nineteenth century?"}
+{"id": "France.txt#49", "type": "keyword", "query": "How are the French Parliament, National Assembly and Senate elected and what terms do they serve?"}
+{"id": "France.txt#49", "type": "paraphrase", "query": "What are the two chambers of the legislature in Paris, and how long do deputies and senators stay in office?"}
+{"id": "France.txt#98", "type": "keyword", "query": "How many immigrants and descendants live in France per INSEE 2008, and citizenship grants?"}
+{"id": "France.txt#98", "type": "paraphrase", "query": "What share of the French population was born abroad or has parents who were, and how many became citizens?"}
+{"id": "French_Revolution.txt#47", "type": "keyword", "query": "Outbreak of the French Revolutionary Wars in April 1792 and non-juring priests ordered to swear the oath"}
+{"id": "French_Revolution.txt#47", "type": "paraphrase", "query": "How did the war with Austria and Prussia begin, and what did the government do about clergy refusing allegiance?"}
+{"id": "French_Revolution.txt#94", "type": "keyword", "query": "Vincent Og\u00e9 and Julien Raimond lobbying the Assembly against discrimination of free people of colour, Saint-Domingue uprising"}
+{"id": "French_Revolution.txt#94", "type": "paraphrase", "query": "How did free mixed-race men in the colonies fail to win equal rights, leading to a revolt in 1790?"}
+{"id": "Germany.txt#32", "type": "keyword", "query": "Germany's geography: area in km2, bordering countries, North Sea and Baltic Sea, elevation"}
+{"id": "Germany.txt#32", "type": "paraphrase", "query": "Which nations surround this central European country, how big is its territory, and which seas touch its north?"}
+{"id": "Germany.txt#65", "type": "keyword", "query": "Germany as a destination for immigrants, second after the US, 2015 refugee crisis, 12 million migrants"}
+{"id": "Germany.txt#65", "type": "paraphrase", "query": "How many foreign-born residents live in this country, and why did numbers jump around 2015?"}
+{"id": "Heart.txt#43", "type": "keyword", "query": "What is preload in the heart, ventricular filling and the Frank\u2013Starling law?"}
+{"id": "Heart.txt#43", "type": "paraphrase", "query": "How does the amount of blood stretching the chambers before contraction affect how forcefully the muscle pumps?"}
+{"id": "Heart.txt#87", "type": "keyword", "query": "Treatment for heart failure: cardiac resynchronisation pacemaker, ventricular assist device, transplant"}
+{"id": "Heart.txt#87", "type": "paraphrase", "query": "What devices and surgeries help when the organ can no longer pump well, from implanted regulators to replacement?"}
+{"id": "Horse.txt#33", "type": "keyword", "query": "Horse vision and senses: eye position, 350 degree range of vision and binocular field"}
+{"id": "Horse.txt#33", "type": "paraphrase", "query": "How well can a grazing animal with sideways-facing eyes see around itself, and what part is seen with both eyes?"}
+{"id": "Horse.txt#66", "type": "keyword", "query": "Evidence of horse domestication by 3000 BCE and chariot burials of Sintashta and Petrovka cultures"}
+{"id": "Horse.txt#66", "type": "paraphrase", "query": "When did people first tame equines, and what graves containing war carts prove it?"}
+{"id": "Human_brain.txt#44", "type": "keyword", "query": "Where are the motor cortex and Broca's area located in the brain?"}
+{"id": "Human_brain.txt#44", "type": "paraphrase", "query": "Which lobe holds the region controlling voluntary movement and the area for producing speech?"}
+{"id": "Human_brain.txt#88", "type": "keyword", "query": "Brain infections: meningitis, encephalitis and cerebral abscess despite the blood\u2013brain barrier"}
+{"id": "Human_brain.txt#88", "type": "paraphrase", "query": "What microbial illnesses can attack the protective membranes or tissue of the head's control organ?"}
+{"id": "Internet.txt#36", "type": "keyword", "query": "Government attempts to restrict internet pornography and online gambling have failed"}
+{"id": "Internet.txt#36", "type": "paraphrase", "query": "Have authorities managed to stop people using web sites for adult content and betting?"}
+{"id": "Internet.txt#72", "type": "keyword", "query": "ISP multihoming, Internet exchange points, peering and transit, research networks"}
+{"id": "Internet.txt#72", "type": "paraphrase", "query": "How do service providers connect to several upstream carriers and swap traffic at physical meeting points?"}
+{"id": "Isaac_Newton.txt#43", "type": "keyword", "query": "Principia Mathematica published 1687 with Halley's help, Newton's three laws of motion"}
+{"id": "Isaac_Newton.txt#43", "type": "paraphrase", "query": "When did the famous book setting out the fundamental laws of movement appear, and who supported its printing?"}
+{"id": "Isaac_Newton.txt#86", "type": "keyword", "query": "Samuel Clarke defended Newton, Laplace's Celestial Mechanics and the reply to Napoleon about God"}
+{"id": "Isaac_Newton.txt#86", "type": "paraphrase", "query": "How did a later French scientist explain planetary orbits without needing divine adjustment, unlike the English thinker?"}
+{"id": "Language.txt#38", "type": "keyword", "query": "How do human speech organs like larynx, lungs and vocal tract produce spoken language sounds?"}
+{"id": "Language.txt#38", "type": "paraphrase", "query": "Which body parts let us make audible words by shaping airflow from the lungs through the throat and mouth?"}
+{"id": "Language.txt#76", "type": "keyword", "query": "What is deixis and how do word meanings change with social context of use?"}
+{"id": "Language.txt#76", "type": "paraphrase", "query": "How do words like 'I' or 'here' get their reference from the moment and place they are said?"}
+{"id": "London.txt#37", "type": "keyword", "query": "City of London as financial core and the 32 London boroughs administered since 1965"}
+{"id": "London.txt#37", "type": "paraphrase", "query": "How is the capital's ancient walled centre different from the surrounding districts, and how many administrative divisions are there?"}
+{"id": "London.txt#74", "type": "keyword", "query": "Car travel in London suburbs, M25 ring road length, North and South Circular, motorways to Leeds"}
+{"id": "London.txt#74", "type": "paraphrase", "query": "Which orbital highway circles the British capital, how long is it, and which roads head north?"}
+{"id": "Mars.txt#33", "type": "keyword", "query": "Mars atmosphere composition: carbon dioxide, argon, nitrogen and dust giving the sky its color"}
+{"id": "Mars.txt#33", "type": "paraphrase", "query": "What gases surround the red planet, and why does its sky look tawny or pink?"}
+{"id": "Mars.txt#66", "type": "keyword", "query": "Babylonian astronomers' records of Mars, 37 synodic periods in 79 years"}
+{"id": "Mars.txt#66", "type": "paraphrase", "query": "How did ancient Mesopotamian sky watchers track the red planet's repeating cycles and correct predicted positions?"}
+{"id": "Mathematics.txt#35", "type": "keyword", "query": "Nature of mathematical objects, philosophical problem, logic as mathematical object, G\u00f6del's incompleteness"}
+{"id": "Mathematics.txt#35", "type": "paraphrase", "query": "Do mathematicians care what their abstract entities really are, and what did G\u00f6del show about proving theorems?"}
+{"id": "Mathematics.txt#70", "type": "keyword", "query": "Statistics as mathematical application for data collection using probability theory and random sampling"}
+{"id": "Mathematics.txt#70", "type": "paraphrase", "query": "Which discipline applies chance-based methods to gather and analyze samples of information?"}
+{"id": "Medicine.txt#47", "type": "keyword", "query": "Neuroscience study of nervous system and related specialties neurology, neurosurgery, psychiatry"}
+{"id": "Medicine.txt#47", "type": "paraphrase", "query": "Which scientific fields focus on the brain and spinal cord, and which medical specialties are linked to them?"}
+{"id": "Medicine.txt#95", "type": "keyword", "query": "What is urgent care, walk-in unscheduled treatment outside the hospital emergency department?"}
+{"id": "Medicine.txt#95", "type": "paraphrase", "query": "Where can I get treatment without appointment for minor injuries that don't need the emergency room?"}
+{"id": "Money.txt#21", "type": "keyword", "query": "Bank money as the largest part of broad money in developed countries"}
+{"id": "Money.txt#21", "type": "paraphrase", "query": "What form makes up most of the money supply in rich nations, existing on financial institutions' ledgers?"}
+{"id": "Money.txt#43", "type": "keyword", "query": "How did Bitcoin introduce decentralised digital currency without a trusted third party in 2008?"}
+{"id": "Money.txt#43", "type": "paraphrase", "query": "Which early-2000s anonymous electronic cash systems preceded the peer-to-peer coin needing no banks or governments?"}
+{"id": "Moon.txt#44", "type": "keyword", "query": "Why are lunar maria mostly on the near side, covering 31% of the surface?"}
+{"id": "Moon.txt#44", "type": "paraphrase", "query": "What explains the dark volcanic plains being concentrated on the face of our satellite that points to us?"}
+{"id": "Moon.txt#88", "type": "keyword", "query": "Moon's angular diameter decreasing and why annular eclipses were not possible hundreds of millions of years ago"}
+{"id": "Moon.txt#88", "type": "paraphrase", "query": "Why would the natural satellite once always fully hide the Sun during eclipses in the distant past?"}
+{"id": "Mountain.txt#12", "type": "keyword", "query": "How are volcanoes formed by subduction, magma, shield volcano and stratovolcano, Mount Fuji and Pinatubo"}
+{"id": "Mountain.txt#12", "type": "paraphrase", "query": "How does molten rock rise when one tectonic plate sinks below another and build a cone-shaped peak?"}
+{"id": "Mountain.txt#24", "type": "keyword", "query": "Altitudinal zonation: how colder climate on mountains affects plants and animals along elevation bands"}
+{"id": "Mountain.txt#24", "type": "paraphrase", "query": "Why do different communities of living things appear at different heights on a high slope?"}
+{"id": "Music.txt#36", "type": "keyword", "query": "Improvisation in Baroque and Classical Western art music, basso continuo and cadenzas"}
+{"id": "Music.txt#36", "type": "paraphrase", "query": "How did performers in the eighteenth century make up ornaments, chords and solo flourishes on the spot?"}
+{"id": "Music.txt#72", "type": "keyword", "query": "What is cognitive musicology, computational modeling of musical knowledge in cognitive science?"}
+{"id": "Music.txt#72", "type": "paraphrase", "query": "Which research area uses computer simulations to understand how minds process melodies and harmony?"}
+{"id": "Ocean.txt#34", "type": "keyword", "query": "Ocean waves: crest, trough, wavelength, wind energy transfer, refraction near shore"}
+{"id": "Ocean.txt#34", "type": "paraphrase", "query": "What are the parts of a sea swell, and how do they behave when approaching the coastline?"}
+{"id": "Ocean.txt#68", "type": "keyword", "query": "How is salinity of seawater measured, chlorinity versus electrical conductivity?"}
+{"id": "Ocean.txt#68", "type": "paraphrase", "query": "What is the way to determine how salty the sea is, historically by chloride and today by conductance?"}
+{"id": "Olympic_Games.txt#38", "type": "keyword", "query": "What are Organising Committees for the Olympic Games and when are they dissolved?"}
+{"id": "Olympic_Games.txt#38", "type": "paraphrase", "query": "Which temporary groups run each sporting event of the five rings and disband after reporting to the IOC?"}
+{"id": "Olympic_Games.txt#76", "type": "keyword", "query": "Boycotts of the 1956 Melbourne Olympics over Hungary, Suez Crisis and China"}
+{"id": "Olympic_Games.txt#76", "type": "paraphrase", "query": "Which countries stayed away from the Australian games in the fifties, and for what political reasons?"}
+{"id": "Painting.txt#25", "type": "keyword", "query": "Technique used for ancient Greek and Roman panel paintings and Orthodox icons"}
+{"id": "Painting.txt#25", "type": "paraphrase", "query": "Which method of painting on wooden boards did classical civilizations use that icon painters still follow?"}
+{"id": "Painting.txt#50", "type": "keyword", "query": "Outsider art term coined by Roger Cardinal in 1972, art brut and Jean Dubuffet"}
+{"id": "Painting.txt#50", "type": "paraphrase", "query": "Who invented the label for raw art made outside official culture, such as by asylum inmates?"}
+{"id": "Paris.txt#55", "type": "keyword", "query": "Paris police prefecture size, vehicles, and CRS riot control unit"}
+{"id": "Paris.txt#55", "type": "paraphrase", "query": "How many officers and vehicles serve the French capital, and which special force handles demonstrations?"}
+{"id": "Paris.txt#110", "type": "keyword", "query": "First book printed in France in 1470 and Paris as centre of French publishing and literature"}
+{"id": "Paris.txt#110", "type": "paraphrase", "query": "When was the earliest printed volume in the country produced, and how did the capital become a literary hub?"}
+{"id": "Philosophy.txt#23", "type": "keyword", "query": "Indian philosophy features: Vedas and Upanishads, nature of reality, knowledge and enlightenment"}
+{"id": "Philosophy.txt#23", "type": "paraphrase", "query": "What characterizes thinking from the subcontinent, rooted in ancient Hindu scriptures about the self and ultimate reality?"}
+{"id": "Philosophy.txt#46", "type": "keyword", "query": "Metaphysics: is reality only physical, abstract entities, souls, and the problem of identity over change"}
+{"id": "Philosophy.txt#46", "type": "paraphrase", "query": "Do only material things exist, or also minds and numbers, and how much can something change and stay the same?"}
+{"id": "Photosynthesis.txt#27", "type": "keyword", "query": "Photorespiration, RuBisCO oxygenase activity and closed stomata in hot dry conditions"}
+{"id": "Photosynthesis.txt#27", "type": "paraphrase", "query": "Why do leaves lose efficiency of carbon fixation when pores shut to save water, and how do some plants cope?"}
+{"id": "Photosynthesis.txt#54", "type": "keyword", "query": "Joseph Priestley's experiment with candle, mouse and plant restoring air"}
+{"id": "Photosynthesis.txt#54", "type": "paraphrase", "query": "Which eighteenth-century clergyman showed that greenery could renew air spoiled by a burning flame and a rodent?"}
+{"id": "Piano.txt#35", "type": "keyword", "query": "Upright pianos versus grand pianos: cost, height classification and use in schools and churches"}
+{"id": "Piano.txt#35", "type": "paraphrase", "query": "How do vertical keyboard instruments compare in price and settings of use to the horizontal wing-shaped ones?"}
+{"id": "Piano.txt#70", "type": "keyword", "query": "Extra keys increase sympathetic resonance when damper pedal is pressed, rarely used notes"}
+{"id": "Piano.txt#70", "type": "paraphrase", "query": "Why do the additional notes at the top and bottom of the keyboard add fullness even if seldom played?"}
+{"id": "Prime_number.txt#33", "type": "keyword", "query": "Probability that two random numbers are coprime is 6/\u03c0\u00b2"}
+{"id": "Prime_number.txt#33", "type": "paraphrase", "query": "What is the chance that two randomly chosen large integers share no common divisor?"}
+{"id": "Prime_number.txt#66", "type": "keyword", "query": "Prime ideals in commutative algebra and Lasker\u2013Noether theorem generalizing fundamental theorem of arithmetic"}
+{"id": "Prime_number.txt#66", "type": "paraphrase", "query": "How are prime elements generalized in ring theory, and how does unique factorization extend to ideals?"}
+{"id": "Programming_language.txt#24", "type": "keyword", "query": "What happens if the type declaration is omitted: undefined variable error versus syntactic correctness"}
+{"id": "Programming_language.txt#24", "type": "paraphrase", "query": "Would code still be grammatically valid if the line stating a variable's kind were missing, and when would it fail?"}
+{"id": "Programming_language.txt#48", "type": "keyword", "query": "Programming language design tradeoffs: reliability versus performance, expressivity versus readability"}
+{"id": "Programming_language.txt#48", "type": "paraphrase", "query": "Why must designers of coding notations sacrifice speed for safety, or ease of writing for clarity?"}
+{"id": "Railway.txt#39", "type": "keyword", "query": "What is a train, locomotive propulsion, multiple units and the engine driver's role?"}
+{"id": "Railway.txt#39", "type": "paraphrase", "query": "How are linked rail vehicles pulled or self-propelled, and who operates the engine?"}
+{"id": "Railway.txt#78", "type": "keyword", "query": "US railways privately owned by freight lines, Amtrak as tenant, dispatching and regulation"}
+{"id": "Railway.txt#78", "type": "paraphrase", "query": "Who owns most tracks in America, and how do intercity passenger services share them with cargo carriers?"}
+{"id": "River.txt#16", "type": "keyword", "query": "Stream order in hydrology and the Strahler number for river branching"}
+{"id": "River.txt#16", "type": "paraphrase", "query": "How is the level of branching of tributaries in a drainage basin numbered when two streams merge?"}
+{"id": "River.txt#32", "type": "keyword", "query": "Canal du Midi, nineteenth-century canal building and US canals by 1830, dredging and straightening rivers"}
+{"id": "River.txt#32", "type": "paraphrase", "query": "Which early waterway linked the Atlantic with the Mediterranean, and how were waterways engineered for freight ships?"}
+{"id": "Roman_Empire.txt#50", "type": "keyword", "query": "Roman army after Punic Wars: professional volunteers serving 20 years and shift from conscripts"}
+{"id": "Roman_Empire.txt#50", "type": "paraphrase", "query": "How did Rome's military change from citizen draftees into career soldiers in the late Republic?"}
+{"id": "Roman_Empire.txt#100", "type": "keyword", "query": "Colosseum and Roman circuses, amphitheatres, blood sports sponsored by local elite"}
+{"id": "Roman_Empire.txt#100", "type": "paraphrase", "query": "Which large venues hosted gladiator shows in ancient Rome, and who paid for the spectacles?"}
+{"id": "Shakespeare.txt#19", "type": "keyword", "query": "Shakespeare's burial in Holy Trinity Church and the epitaph curse on his grave"}
+{"id": "Shakespeare.txt#19", "type": "paraphrase", "query": "Where was the famous playwright interred, and what warning is carved on his tombstone against disturbing his remains?"}
+{"id": "Shakespeare.txt#39", "type": "keyword", "query": "Shakespeare's late style after Hamlet, A. C. Bradley, run-on lines and irregular pauses"}
+{"id": "Shakespeare.txt#39", "type": "paraphrase", "query": "How did the bard's verse become more compressed and irregular in his final period, according to a critic?"}
+{"id": "Solar_System.txt#41", "type": "keyword", "query": "Terrestrial inner planets: rocky composition, silicates, iron cores, atmospheres, impact craters"}
+{"id": "Solar_System.txt#41", "type": "paraphrase", "query": "What are the four planets nearest the Sun made of, and which of them have weather-producing air?"}
+{"id": "Solar_System.txt#82", "type": "keyword", "query": "Pluto in the Kuiper belt, 2:3 resonance with Neptune, plutinos and Pluto's five moons"}
+{"id": "Solar_System.txt#82", "type": "paraphrase", "query": "Which dwarf world orbits twice for every three circuits of the outermost giant, and how many satellites has it?"}
+{"id": "Tree.txt#26", "type": "keyword", "query": "Tree bark composition, cork, lenticels and protection of the trunk"}
+{"id": "Tree.txt#26", "type": "paraphrase", "query": "What is the outer covering of a trunk made from, and how does it shield against fire and pests?"}
+{"id": "Tree.txt#53", "type": "keyword", "query": "Uses of wood: furniture, boats, tool handles, musical instruments, pencils and sports equipment"}
+{"id": "Tree.txt#53", "type": "paraphrase", "query": "What everyday objects and vehicles are manufactured from timber?"}
+{"id": "United_States.txt#49", "type": "keyword", "query": "Three branches of US federal government, separation of powers, checks and balances, presidential system"}
+{"id": "United_States.txt#49", "type": "paraphrase", "query": "How is American national authority divided to keep any part from dominating, unlike a parliamentary arrangement?"}
+{"id": "United_States.txt#98", "type": "keyword", "query": "US immigrant population largest in world, 87.7 million in 2022, naturalized citizens and lawful permanent residents"}
+{"id": "United_States.txt#98", "type": "paraphrase", "query": "How many foreign-born residents and their children live in America, and what legal statuses do they hold?"}
+{"id": "Water.txt#43", "type": "keyword", "query": "Where is liquid water found: oceans, lakes, groundwater aquifers, and atmosphere in three states"}
+{"id": "Water.txt#43", "type": "paraphrase", "query": "In which natural places does H2O occur, and what fraction of the planet's supply is salty?"}
+{"id": "Water.txt#87", "type": "keyword", "query": "Water pollution as misuse of water, externalities not in market costs"}
+{"id": "Water.txt#87", "type": "paraphrase", "query": "Why does contaminating the resource impose costs on others while the polluting company keeps its profits?"}
+{"id": "Wine.txt#21", "type": "keyword", "query": "European wine classification by region like Bordeaux, Rioja, Chianti with grape variety restrictions"}
+{"id": "Wine.txt#21", "type": "paraphrase", "query": "How are bottles from the Old Continent labelled by place of origin with rules on grapes and yields?"}
+{"id": "Wine.txt#43", "type": "keyword", "query": "Aging wine for future consumption, optimal drinking window and bottling"}
+{"id": "Wine.txt#43", "type": "paraphrase", "query": "How long should a bottle be stored before drinking, and why is the perfect moment hard to predict?"}
+{"id": "World_War_II.txt#42", "type": "keyword", "query": "Yugoslavia and Greece invaded by Germany in April 1941, Tripartite Pact, Belgrade bombing, Crete airborne invasion"}
+{"id": "World_War_II.txt#42", "type": "paraphrase", "query": "How did the Axis conquer the Balkans in spring 1941 after a coup against the pact-signing government?"}
+{"id": "World_War_II.txt#84", "type": "keyword", "query": "Battle of the Philippine Sea June 1944, Mariana and Palau offensive, Tojo resigns"}
+{"id": "World_War_II.txt#84", "type": "paraphrase", "query": "How did the American naval victory near the Marianas lead to the Japanese premier stepping down and bombers reaching Japan?"}
