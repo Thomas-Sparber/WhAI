@@ -259,7 +259,12 @@ public:
 			useElbow(true),
 			cosineSimilarity(false),
 			minScore(0.15f),
-			prefilterCandidates(false)
+			prefilterCandidates(false),
+			stopwords(),
+			stripContentStopwords(false),
+			maxSignature(0),
+			wordVectors(),
+			avoidSingleSourceMerge(false)
 		{}
 
 		bool crossSourceOnly;          // never merge clusters that share a source
@@ -270,7 +275,53 @@ public:
 		bool cosineSimilarity;         // compare clusters by the cosine of their idf weighted content instead of Cluster::compare
 		float minScore;                // candidates below this similarity are never merged
 		bool prefilterCandidates;      // filter excluded clusters out before the best X clusters per word are chosen
+		std::shared_ptr<const std::unordered_set<WordIndex>> stopwords; // replaces the elbow stopwords (level 0) if set
+		bool stripContentStopwords;    // stopwords do not count in the content similarity (cosine and vector similarity)
+		std::size_t maxSignature;      // 0 = unlimited; never create a cluster with a larger signature
+		// word -> sparse vector (dimension, value). If set, clusters are compared by the cosine of their content
+		// vectors sum(weight * idf * vector(word)) instead of their words (e.g. PPMI vectors or concept vectors)
+		std::shared_ptr<const std::vector<std::vector<std::pair<std::uint32_t, float>>>> wordVectors;
+		bool avoidSingleSourceMerge;   // never merge two clusters that both come from the same single source
 	};
+
+	typedef std::vector<std::pair<std::uint32_t, float>> SparseVector;
+
+	// content vector of a cluster in the space of the word vectors (normalized, at most 64 strongest dimensions)
+	static SparseVector clusterVector(const Cluster &cluster, const std::vector<float> &idf, const DreamPassOptions &options)
+	{
+		std::unordered_map<std::uint32_t, double> sum;
+		const auto &vectors = *options.wordVectors;
+		for(const ConnectedWord &c : const_cast<Cluster&>(cluster).getContent())
+		{
+			if(c.word.id >= vectors.size())continue;
+			double weight = static_cast<double>(c.frequency) * c.percentage * (idf.empty() || c.word.id >= idf.size() ? 1.0f : idf[c.word.id]);
+			if(weight <= 0)continue;
+			for(const auto &e : vectors[c.word.id])sum[e.first] += weight * e.second;
+		}
+		SparseVector v(sum.begin(), sum.end());
+		std::sort(v.begin(), v.end(), [](const auto &a, const auto &b){ return a.second > b.second || (a.second == b.second && a.first < b.first); });
+		if(v.size() > 64)v.resize(64);
+		double norm = 0;
+		for(const auto &e : v)norm += static_cast<double>(e.second) * e.second;
+		norm = std::sqrt(norm);
+		for(auto &e : v)e.second = norm > 0 ? static_cast<float>(e.second / norm) : 0.0f;
+		std::sort(v.begin(), v.end());
+		return v;
+	}
+
+	static float sparseDot(const SparseVector &a, const SparseVector &b)
+	{
+		double dot = 0;
+		auto i = a.begin();
+		auto j = b.begin();
+		while(i != a.end() && j != b.end())
+		{
+			if(i->first == j->first){ dot += static_cast<double>(i->second) * j->second; ++i; ++j; }
+			else if(i->first < j->first)++i;
+			else ++j;
+		}
+		return static_cast<float>(dot);
+	}
 
 	// Cosine of the idf weighted content vectors (content weight = frequency * percentage)
 	static float cosine(const Cluster &a, const Cluster &b, const std::vector<float> &idf)
@@ -357,7 +408,24 @@ public:
 		candidates.reserve(candidatesCapacity);
 
 		std::vector<float> idf;
-		if(options.cosineSimilarity)idf = contentIdf(currentClusters, cc);
+		if(options.cosineSimilarity || options.wordVectors)idf = contentIdf(currentClusters, cc);
+		if(options.stripContentStopwords)
+		{
+			for(WordIndex w : stopWordsSet)if(w.id < idf.size())idf[w.id] = 0.0f;
+			if(options.stopwords)for(WordIndex w : *options.stopwords)if(w.id < idf.size())idf[w.id] = 0.0f;
+		}
+
+		// vector similarity: one content vector per cluster and epoch
+		std::vector<SparseVector> vectorCache;
+		if(options.wordVectors)
+		{
+			vectorCache.resize(cc.size());
+			#pragma omp parallel for schedule(dynamic, 256)
+			for(std::size_t i = 0; i < currentClusters.size(); ++i)
+			{
+				vectorCache[currentClusters[i].id] = clusterVector(*cc[currentClusters[i]], idf, options);
+			}
+		}
 
 		std::vector<bool> isActive(cc.size(), false);
 		for(ClusterIndex cluster : currentClusters)isActive[cluster.id] = true;
@@ -495,11 +563,19 @@ public:
 							// optional: only merge clusters that come from different sources (cross-document abstraction)
 							if(options.crossSourceOnly && shareSource(*c1, *c2))continue;
 							if(options.requireNewSources && (sourcesSubset(*c1, *c2) || sourcesSubset(*c2, *c1)))continue;
+							if(options.maxSignature > 0 && c1->getSignature().size() + c2->getSignature().size() > options.maxSignature)continue;
+							if(options.avoidSingleSourceMerge)
+							{
+								const auto &s1 = c1->getSources();
+								const auto &s2 = c2->getSources();
+								if(s1.size() == 1 && s2.size() == 1 && s1[0].source == s2[0].source)continue;
+							}
 
 							float similarity;
 							// always compare in the same direction (lower cluster id first), independent of the thread
 							++comparedPairs;
-							if(options.cosineSimilarity)similarity = cosine(*c1, *c2, idf);
+							if(options.wordVectors)similarity = sparseDot(vectorCache[clusterList[i].first.id], vectorCache[clusterList[j].first.id]);
+							else if(options.cosineSimilarity)similarity = cosine(*c1, *c2, idf);
 							else similarity = (clusterList[i].first < clusterList[j].first) ? c1->compare(*c2) : c2->compare(*c1);
 							//Logger::WRITE_TO_LOG(Logger::Debug, "Compare result (calc): ",similarity,", ",c1->to_short_string(wc)," <=> ",c2->to_short_string(wc));
 
@@ -637,7 +713,8 @@ public:
 		std::unordered_set<WordIndex> stopWordsSet;
 		if(findStopWords)
 		{
-			stopWordsSet = getStopWords(wc);
+			if(options.stopwords)stopWordsSet = *options.stopwords;
+			else stopWordsSet = getStopWords(wc);
 		}
 
 		const float minScore = options.minScore;

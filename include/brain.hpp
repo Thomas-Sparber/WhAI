@@ -38,14 +38,61 @@ public:
 			deferred(false),
 			minPairSources(1),
 			crossSourceOnly(false),
-			pass()
+			pass(),
+			stopwordDocumentFrequency(0.0),
+			twoStage(false)
 		{}
 
 		bool deferred;              // train() only collects level 0 clusters; dreaming happens once in dreamDeferred()
 		std::size_t minPairSources; // dreamDeferred(): level 0 clusters (word pairs) from fewer sources are dropped before dreaming
 		bool crossSourceOnly;       // never merge two clusters that share a source
 		BrainLevel::DreamPassOptions pass; // candidate search and stopping of each dreaming pass
+		double stopwordDocumentFrequency;  // > 0: stopwords = words in more than this share of the documents (instead of the elbow)
+		bool twoStage;              // dreamDeferred(): dream, describe every word by the higher clusters that contain it,
+		                            // then dream again from level 0 and compare clusters by these concept vectors
 	};
+
+	// Words that occur in more than the given share of the documents
+	std::shared_ptr<const std::unordered_set<WordIndex>> stopwordsByDocumentFrequency(double share) const
+	{
+		auto result = std::make_shared<std::unordered_set<WordIndex>>();
+		const double limit = share * static_cast<double>(documents.size());
+		for(const auto &[word, docs] : wordDocuments)
+		{
+			if(static_cast<double>(docs.size()) > limit)result->insert(WordIndex(word));
+		}
+		return result;
+	}
+
+	// Concept vector of every word: the clusters of level >= 2 that contain the word, weighted with its share of the cluster content
+	std::shared_ptr<const std::vector<BrainLevel::SparseVector>> conceptVectors() const
+	{
+		auto vectors = std::make_shared<std::vector<BrainLevel::SparseVector>>(wc.getWords().size());
+		std::uint32_t dimension = 0;
+		for(std::size_t l = 1; l < levels.size(); ++l)
+		{
+			for(ClusterIndex c : levels[l].getAllClusters())
+			{
+				const auto &content = cc[c]->getContent();
+				double total = 0;
+				for(const ConnectedWord &cw : content)total += cw.frequency * cw.percentage;
+				for(const ConnectedWord &cw : content)
+				{
+					if(total > 0 && cw.word.id < vectors->size())(*vectors)[cw.word.id].push_back({dimension, static_cast<float>(cw.frequency * cw.percentage / total)});
+				}
+				++dimension;
+			}
+		}
+		for(auto &v : *vectors)
+		{
+			double norm = 0;
+			for(auto &e : v)norm += static_cast<double>(e.second) * e.second;
+			norm = std::sqrt(norm);
+			for(auto &e : v)e.second = norm > 0 ? static_cast<float>(e.second / norm) : 0.0f;
+		}
+		Logger::WRITE_TO_LOG(Logger::Info, "Concept vectors: ",dimension," dimensions (clusters of level >= 2)");
+		return vectors;
+	}
 
 	BrainLevel::DreamPassOptions passOptions() const
 	{
@@ -69,6 +116,11 @@ public:
 	// they describe one single text and cannot become a cross-document concept.
 	void dreamDeferred()
 	{
+		if(dreamOptions.stopwordDocumentFrequency > 0)
+		{
+			dreamOptions.pass.stopwords = stopwordsByDocumentFrequency(dreamOptions.stopwordDocumentFrequency);
+			Logger::WRITE_TO_LOG(Logger::Info, "Stopwords by document frequency > ",dreamOptions.stopwordDocumentFrequency,": ",dreamOptions.pass.stopwords->size()," words");
+		}
 		if(dreamOptions.minPairSources > 1)
 		{
 			std::vector<ClusterIndex> kept;
@@ -79,7 +131,24 @@ public:
 			Logger::WRITE_TO_LOG(Logger::Info, "Deferred dreaming: ",kept.size()," of ",levels[0].getAllClusters().size()," level 0 clusters come from at least ",dreamOptions.minPairSources," sources");
 			levels[0].setClusters(kept, cc);
 		}
+
+		if(!dreamOptions.twoStage)
+		{
+			dream();
+			return;
+		}
+
+		// stage 1
+		const std::vector<ClusterIndex> levelZero = levels[0].getAllClusters();
 		dream();
+
+		// stage 2: describe the words by the concepts of stage 1, then dream again from level 0
+		dreamOptions.pass.wordVectors = conceptVectors();
+		for(std::size_t l = 1; l < levels.size(); ++l)levels[l].setClusters({}, cc);
+		levels[0].setClusters(levelZero, cc);
+		Logger::WRITE_TO_LOG(Logger::Info, "Stage 2: dreaming again over ",levelZero.size()," level 0 clusters with concept vectors");
+		dream();
+		dreamOptions.pass.wordVectors.reset();
 	}
 
 	WordIndex getWordIndex(const std::string &token)

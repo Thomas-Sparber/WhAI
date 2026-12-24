@@ -10,3 +10,4 @@ eval_generation
 !/test_*.cpp
 whai
 eval_retrieval
+eval_clusters

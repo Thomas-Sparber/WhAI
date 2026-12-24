@@ -1,6 +1,7 @@
 #include <brain.hpp>
 #include <crawler.hpp>
 #include <generator.hpp>
+#include <vectorspace.hpp>
 #include <textfunctions.hpp>
 #include <workqueue.hpp>
 
@@ -37,6 +38,8 @@ int main(int argc, char *args[])
 		cout<<" - generate-legacy \"word\"    (old cluster bigram generation)"<<endl;
 		cout<<" - train-corpus <directory> [--stats-only] [--dream-at-end] [--min-pair-sources N] [--cross-source]"<<endl;
 		cout<<"       [--new-sources] [--candidates-per-word N] [--keep-frequent-words] [--no-elbow] [--cosine] [--min-score S] [--prefilter-candidates]"<<endl;
+		cout<<"       [--stopword-df X] [--strip-content-stopwords] [--max-signature N] [--two-stage] [--ppmi-similarity]"<<endl;
+		cout<<"       [--avoid-single-source]"<<endl;
 		cout<<"       (trains all *.txt files in sorted order, one paragraph per document)"<<endl;
 		cout<<" - brain-stats brainfile   (clusters per level, words and sources per cluster)"<<endl;
 		cout<<" - crawl [optional-max-links]"<<endl;
@@ -182,6 +185,7 @@ int main(int argc, char *args[])
 	{
 		Logger::setLogLevel(getenv("WHAI_DEBUG") ? Logger::Debug : Logger::Info);
 		bool statsOnly = false;
+		bool ppmiSimilarity = false;
 		Brain::DreamOptions dreamOptions;
 		for(int i = 3; i < argc; ++i)
 		{
@@ -196,6 +200,12 @@ int main(int argc, char *args[])
 			else if(a == "--no-elbow")dreamOptions.pass.useElbow = false;
 			else if(a == "--cosine")dreamOptions.pass.cosineSimilarity = true;
 			else if(a == "--prefilter-candidates")dreamOptions.pass.prefilterCandidates = true;
+			else if(a == "--stopword-df" && i + 1 < argc)dreamOptions.stopwordDocumentFrequency = atof(args[++i]);
+			else if(a == "--strip-content-stopwords")dreamOptions.pass.stripContentStopwords = true;
+			else if(a == "--max-signature" && i + 1 < argc)dreamOptions.pass.maxSignature = static_cast<std::size_t>(atoi(args[++i]));
+			else if(a == "--two-stage")dreamOptions.twoStage = true;
+			else if(a == "--avoid-single-source")dreamOptions.pass.avoidSingleSourceMerge = true;
+			else if(a == "--ppmi-similarity")ppmiSimilarity = true;
 			else if(a == "--min-score" && i + 1 < argc)dreamOptions.pass.minScore = static_cast<float>(atof(args[++i]));
 			else
 			{
@@ -245,6 +255,21 @@ int main(int argc, char *args[])
 			Logger::WRITE_TO_LOG(Logger::Info, file,": ",paragraphs," paragraphs");
 		}
 
+		if(!statsOnly && dreamOptions.deferred && ppmiSimilarity)
+		{
+			// control for the concept vectors: compare clusters by the PPMI vectors of their content words
+			VectorSpace space;
+			space.build(brain);
+			auto vectors = std::make_shared<std::vector<BrainLevel::SparseVector>>(brain.getWc().getWords().size());
+			for(std::size_t w = 0; w < vectors->size(); ++w)
+			{
+				for(const auto &e : space.vectorOf(WordIndex(w)))(*vectors)[w].push_back({e.dimension, e.value});
+			}
+			Brain::DreamOptions withVectors = brain.getDreamOptions();
+			withVectors.pass.wordVectors = vectors;
+			brain.setDreamOptions(withVectors);
+			Logger::WRITE_TO_LOG(Logger::Info, "Clusters are compared by PPMI vectors");
+		}
 		if(!statsOnly && dreamOptions.deferred)
 		{
 			Logger::WRITE_TO_LOG(Logger::Info, "Dreaming over the whole corpus...");
