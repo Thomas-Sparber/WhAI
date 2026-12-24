@@ -40,7 +40,9 @@ public:
 			crossSourceOnly(false),
 			pass(),
 			stopwordDocumentFrequency(0.0),
-			twoStage(false)
+			twoStage(false),
+			twoPassCollection(true),
+			storeClusterSuccessors(true)
 		{}
 
 		bool deferred;              // train() only collects level 0 clusters; dreaming happens once in dreamDeferred()
@@ -50,7 +52,56 @@ public:
 		double stopwordDocumentFrequency;  // > 0: stopwords = words in more than this share of the documents (instead of the elbow)
 		bool twoStage;              // dreamDeferred(): dream, describe every word by the higher clusters that contain it,
 		                            // then dream again from level 0 and compare clusters by these concept vectors
+		bool twoPassCollection;     // deferred + minPairSources > 1: train() keeps only the token sequences; dreamDeferred()
+		                            // first counts the sources of every word pair and creates level 0 clusters only for the
+		                            // pairs that pass the filter (same result, much less memory)
+		bool storeClusterSuccessors; // false: clusters keep no successor table (only Brain::generate() of the old model needs it)
 	};
+
+	bool collectsLazily() const
+	{
+		return dreamOptions.deferred && dreamOptions.minPairSources > 1 && dreamOptions.twoPassCollection;
+	}
+
+	// Pass 1 of the two-pass collection: the word pairs (same attention window as createClusters) that occur in at
+	// least minSources different sources. Counted via a sorted list of (pair, source), which is exact even if the
+	// documents of a source are not contiguous.
+	std::unordered_set<std::uint64_t> pairsFromSources(std::size_t minSources, std::size_t attentionWindowSize = 14) const
+	{
+		std::vector<std::pair<std::uint64_t, std::uint32_t>> occurrences;
+		for(const Document &d : documents)
+		{
+			const std::uint64_t begin = d.offset, end = d.offset + d.length;
+			for(std::uint64_t i = begin; i < end; ++i)
+			{
+				for(std::uint64_t j = i + 1; j < end && j <= i + attentionWindowSize / 2; ++j)
+				{
+					std::size_t a = documentTokens[i], b = documentTokens[j];
+					if(b < a)std::swap(a, b);
+					occurrences.push_back({pairKey(a, b), static_cast<std::uint32_t>(d.source.id)});
+				}
+			}
+			// keep the list small: remove duplicates now and then
+			if(occurrences.size() > 50000000)
+			{
+				std::sort(occurrences.begin(), occurrences.end());
+				occurrences.erase(std::unique(occurrences.begin(), occurrences.end()), occurrences.end());
+			}
+		}
+		std::sort(occurrences.begin(), occurrences.end());
+		occurrences.erase(std::unique(occurrences.begin(), occurrences.end()), occurrences.end());
+
+		std::unordered_set<std::uint64_t> result;
+		for(std::size_t i = 0; i < occurrences.size();)
+		{
+			std::size_t j = i;
+			while(j < occurrences.size() && occurrences[j].first == occurrences[i].first)++j;
+			if(j - i >= minSources)result.insert(occurrences[i].first);
+			i = j;
+		}
+		Logger::WRITE_TO_LOG(Logger::Info, "Two-pass collection: ",result.size()," word pairs occur in at least ",minSources," sources");
+		return result;
+	}
 
 	// Words that occur in more than the given share of the documents
 	std::shared_ptr<const std::unordered_set<WordIndex>> stopwordsByDocumentFrequency(double share) const
@@ -116,6 +167,23 @@ public:
 	// they describe one single text and cannot become a cross-document concept.
 	void dreamDeferred()
 	{
+		if(collectsLazily())
+		{
+			// pass 2: level 0 clusters only for the pairs that pass the source filter
+			const std::unordered_set<std::uint64_t> kept = pairsFromSources(dreamOptions.minPairSources);
+			const std::function<bool(WordIndex, WordIndex)> filter = [&kept](WordIndex a, WordIndex b)
+			{
+				return a < b ? kept.count(pairKey(a.id, b.id)) > 0 : kept.count(pairKey(b.id, a.id)) > 0;
+			};
+			for(const Document &d : documents)
+			{
+				std::vector<WordIndex> indices;
+				indices.reserve(d.length);
+				for(std::uint64_t i = d.offset; i < d.offset + d.length; ++i)indices.push_back(WordIndex(documentTokens[i]));
+				createClusters(indices, d.source, 14, 1000, &filter);
+			}
+		}
+
 		if(dreamOptions.stopwordDocumentFrequency > 0)
 		{
 			dreamOptions.pass.stopwords = stopwordsByDocumentFrequency(dreamOptions.stopwordDocumentFrequency);
@@ -271,7 +339,8 @@ public:
 		updateStatistics(indices, sc.getIndex(source));
 	}
 
-	void createClusters(const std::vector<WordIndex> &wordIndices, SourceIndex source, std::size_t attentionWindowSize=14, std::size_t chunkSize=1000)
+	void createClusters(const std::vector<WordIndex> &wordIndices, SourceIndex source, std::size_t attentionWindowSize=14, std::size_t chunkSize=1000,
+		const std::function<bool(WordIndex, WordIndex)> *pairFilter = nullptr)
 	{
 		for(std::size_t i = 0; i < wordIndices.size(); i += chunkSize)
 		{
@@ -281,7 +350,7 @@ public:
 			
 			std::vector<WordIndex> subset(startIt, endIt);
 
-			levels[0].createClusters(subset, source, attentionWindowSize, cc, wc);
+			levels[0].createClusters(subset, source, attentionWindowSize, cc, wc, pairFilter, dreamOptions.storeClusterSuccessors);
 
 			if(wordIndices.size() > chunkSize && !dreamOptions.deferred)
 			{
@@ -464,7 +533,7 @@ public:
 
 		updateStatistics(indices, sourceIndex);
 
-		createClusters(indices, sourceIndex);
+		if(!collectsLazily())createClusters(indices, sourceIndex);
 
 		if(!dreamOptions.deferred)dream();
 

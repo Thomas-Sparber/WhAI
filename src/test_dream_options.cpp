@@ -6,9 +6,12 @@
 //  5. the default options still give the original result (fingerprint equal to a brain without setDreamOptions)
 #include <brain.hpp>
 
+#include <cstdlib>
+#include <memory>
 #include <set>
 
 #define CHECK(cond) do { if(!(cond)) { Logger::WRITE_TO_LOG(Logger::Error, "Check failed: " #cond); return 1; } } while(0)
+#define CHECK_VOID(cond) do { if(!(cond)) { Logger::WRITE_TO_LOG(Logger::Error, "Check failed: " #cond); std::exit(1); } } while(0)
 
 static std::vector<std::string> texts()
 {
@@ -73,6 +76,7 @@ int main(int /*argc*/, char */*args*/[])
 		Brain b(3);
 		Brain::DreamOptions o = deferred;
 		o.minPairSources = 3;
+		o.twoPassCollection = false; // this part checks the filter on collected clusters; 12. checks that both ways are equal
 		b.setDreamOptions(o);
 		for(std::size_t i = 0; i < t.size(); ++i)b.train(t[i], sources[i]);
 		std::size_t before = b.getBrainLevels()[0].getAllClusters().size();
@@ -289,6 +293,82 @@ int main(int /*argc*/, char */*args*/[])
 			if(sourcesUsed == 1)CHECK(merged == 0);
 			else CHECK(merged > 0);
 		}
+	}
+
+	// 12. two-pass collection gives the same clusters as collecting all pairs and filtering afterwards;
+	//     without cluster successors the clusters are the same except for the empty successor tables
+	{
+		auto fingerprint = [](const Brain &b, bool withSuccessors)
+		{
+			std::string fp;
+			for(std::size_t l = 0; l < b.getBrainLevels().size(); ++l)
+			{
+				fp += "L" + std::to_string(l) + ":";
+				for(ClusterIndex c : b.getBrainLevels()[l].getAllClusters())
+				{
+					const auto &cl = b.getCc()[c];
+					for(WordIndex w : cl->getSignature())fp += std::to_string(w.id) + ",";
+					fp += "|";
+					for(const ConnectedWord &cw : cl->getContent())fp += std::to_string(cw.word.id) + ":" + std::to_string(cw.frequency) + ":" + std::to_string(cw.percentage) + ",";
+					fp += "|";
+					for(const Source &s : cl->getSources())fp += std::to_string(s.source.id) + ":" + std::to_string(s.frequency) + ",";
+					if(withSuccessors){ fp += "|"; for(const NextWord &nw : cl->getNextWords())fp += std::to_string(nw.word.id) + ">" + std::to_string(nw.nextWord.id) + ":" + std::to_string(nw.frequency) + ","; }
+					fp += ";";
+				}
+			}
+			return fp;
+		};
+		auto train = [&](bool twoPass, bool successors)
+		{
+			auto b = std::make_unique<Brain>(3);
+			Brain::DreamOptions o = deferred;
+			o.minPairSources = 2;
+			o.pass.avoidSingleSourceMerge = true;
+			o.pass.candidatesPerWord = 30;
+			o.pass.useElbow = false;
+			o.pass.cosineSimilarity = true;
+			o.pass.minScore = 0.2f;
+			o.pass.prefilterCandidates = true;
+			o.pass.maxSignature = 12;
+			o.stopwordDocumentFrequency = 0.6;
+			o.pass.stripContentStopwords = true;
+			o.twoPassCollection = twoPass;
+			o.storeClusterSuccessors = successors;
+			b->setDreamOptions(o);
+			for(int p = 0; p < 18; ++p)
+			{
+				std::string text = (p % 2 == 0) ? "the rocket reaches the planet quickly . the probe orbits the moon quickly . the satellite circles the comet quickly . a rocket and a probe ."
+				                                : "the whale swims to the reef quickly . the shark dives in the ocean quickly . the dolphin hunts near the island quickly . a whale and a shark .";
+				b->train(text + (p % 3 == 0 ? " the long text has more than one chunk ." : ""), sources[p % 3]);
+			}
+			std::size_t collected = b->getBrainLevels()[0].getAllClusters().size();
+			if(twoPass)CHECK_VOID(collected == 0); // nothing is collected during training
+			b->dreamDeferred();
+			return b;
+		};
+		auto onePass = train(false, true);
+		auto twoPass = train(true, true);
+		auto noSuccessors = train(true, false);
+		std::string a = fingerprint(*onePass, true), b = fingerprint(*twoPass, true);
+		Logger::WRITE_TO_LOG(Logger::Status, "two-pass collection: fingerprints of ",a.size()," bytes, equal: ",(a == b));
+		CHECK(a.size() > 100);
+		CHECK(a == b);
+		CHECK(fingerprint(*onePass, false) == fingerprint(*noSuccessors, false));
+		for(const auto &level : noSuccessors->getBrainLevels())
+			for(ClusterIndex c : level.getAllClusters())CHECK(noSuccessors->getCc()[c]->getNextWords().empty());
+
+		// pass 1 on a tiny example: "x y" occurs in sources a and b, "y z" only in a
+		Brain tiny(2);
+		tiny.trainStatistics("x y z", "a");
+		tiny.trainStatistics("x y", "b");
+		tiny.trainStatistics("x y", "b");
+		auto pairs = tiny.pairsFromSources(2);
+		const WordContainer &w = tiny.getWc();
+		std::size_t x = w.getExistingIndex("x").id, y = w.getExistingIndex("y").id, z = w.getExistingIndex("z").id;
+		CHECK(pairs.count(Brain::pairKey(std::min(x, y), std::max(x, y))) == 1);
+		CHECK(pairs.count(Brain::pairKey(std::min(y, z), std::max(y, z))) == 0);
+		CHECK(pairs.count(Brain::pairKey(std::min(x, z), std::max(x, z))) == 0);
+		CHECK(pairs.size() == 1);
 	}
 
 	// 5. default options == no options

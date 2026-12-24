@@ -39,7 +39,7 @@ int main(int argc, char *args[])
 		cout<<" - train-corpus <directory> [--stats-only] [--dream-at-end] [--min-pair-sources N] [--cross-source]"<<endl;
 		cout<<"       [--new-sources] [--candidates-per-word N] [--keep-frequent-words] [--no-elbow] [--cosine] [--min-score S] [--prefilter-candidates]"<<endl;
 		cout<<"       [--stopword-df X] [--strip-content-stopwords] [--max-signature N] [--two-stage] [--ppmi-similarity]"<<endl;
-		cout<<"       [--avoid-single-source]"<<endl;
+		cout<<"       [--avoid-single-source] [--one-pass-collection] [--no-cluster-successors]"<<endl;
 		cout<<"       (trains all *.txt files in sorted order, one paragraph per document)"<<endl;
 		cout<<" - brain-stats brainfile   (clusters per level, words and sources per cluster)"<<endl;
 		cout<<" - crawl [optional-max-links]"<<endl;
@@ -205,6 +205,8 @@ int main(int argc, char *args[])
 			else if(a == "--max-signature" && i + 1 < argc)dreamOptions.pass.maxSignature = static_cast<std::size_t>(atoi(args[++i]));
 			else if(a == "--two-stage")dreamOptions.twoStage = true;
 			else if(a == "--avoid-single-source")dreamOptions.pass.avoidSingleSourceMerge = true;
+			else if(a == "--one-pass-collection")dreamOptions.twoPassCollection = false;
+			else if(a == "--no-cluster-successors")dreamOptions.storeClusterSuccessors = false;
 			else if(a == "--ppmi-similarity")ppmiSimilarity = true;
 			else if(a == "--min-score" && i + 1 < argc)dreamOptions.pass.minScore = static_cast<float>(atof(args[++i]));
 			else

@@ -11,6 +11,7 @@
 #include <wordvectorcomponent.hpp>
 
 #include <algorithm>
+#include <functional>
 #if defined(__GLIBC__)
 #include <malloc.h>
 #endif
@@ -41,7 +42,10 @@ public:
 		wordClusterWeight()
 	{}
 
-	std::vector<ClusterIndex> createClusters(const std::vector<WordIndex> &wordIndices, SourceIndex source, std::size_t attentionWindowSize, ClusterContainer &cc, WordContainer &wc)
+	// pairFilter (optional): only word pairs for which it returns true get a cluster.
+	// storeSuccessors: false = do not fill the successor table of the clusters (only the old generation uses it)
+	std::vector<ClusterIndex> createClusters(const std::vector<WordIndex> &wordIndices, SourceIndex source, std::size_t attentionWindowSize, ClusterContainer &cc, WordContainer &wc,
+		const std::function<bool(WordIndex, WordIndex)> *pairFilter = nullptr, bool storeSuccessors = true)
 	{
 		std::vector<ClusterIndex> newClusters;
 		newClusters.reserve(wordIndices.size() * attentionWindowSize);
@@ -58,6 +62,7 @@ public:
 			{
 				WordIndex wordIndex1 = wordIndices[i];
 				WordIndex wordIndex2 = wordIndices[j];
+				if(pairFilter && !(*pairFilter)(wordIndex1, wordIndex2))continue;
 
 				const std::vector<WordIndex> signature = Cluster::createSignature(wordIndex1, wordIndex2);
 
@@ -89,7 +94,7 @@ public:
 					WordIndex nextCluster = wc.getEmptyWordIndex();
 					if(k+1 < wordIndices.size())nextCluster = wordIndices[k+1];
 					cc[cluster]->addContent(wordIndices[k], 1, 1);
-					cc[cluster]->addNextWord(wordIndices[k], nextCluster, 1);
+					if(storeSuccessors)cc[cluster]->addNextWord(wordIndices[k], nextCluster, 1);
 					storeClusterByWord(cluster, wordIndices[k], 1, 1);
 				}
 			}
