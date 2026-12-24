@@ -39,15 +39,34 @@ TEST_TARGETS=\
 	test_crawler_sample \
 	test_crawler_content \
 	test_crawler_whitelist \
-	test_crawler
+	test_crawler \
+	test_brain_statistics \
+	test_nextwordpredictor \
+	test_vectorspace \
+	test_generator \
+	test_topicmodel \
+	test_retrieval \
+	test_dream_determinism
 
 all: $(MAIN_TARGET)
+
+eval_nextword: $(OBJECTS) bin/eval_nextword.cpp.o
+	@echo "Linking $@"
+	@$(CXX) $^ -o $@ $(LDFLAGS)
+
+eval_retrieval: $(OBJECTS) bin/eval_retrieval.cpp.o
+	@echo "Linking $@"
+	@$(CXX) $^ -o $@ $(LDFLAGS)
+
+eval_generation: $(OBJECTS) bin/eval_generation.cpp.o
+	@echo "Linking $@"
+	@$(CXX) $^ -o $@ $(LDFLAGS)
 tests: $(TEST_TARGETS)
 
 ALL_SOURCES = $(SOURCES) $(MAIN) $(wildcard $(TEST_DIR)/*.cpp)
 OBJECTS=$(SOURCES:src/%.cpp=bin/%.cpp.o)
 MAIN_OBJECT=$(MAIN:src/%.cpp=bin/%.cpp.o)
-DEPS=$(ALL_SOURCES:src/%.cpp=bin/%.cpp.d)
+DEPS=$(wildcard bin/*.cpp.d)
 -include $(DEPS)
 
 whai: $(OBJECTS) $(MAIN_OBJECT)
@@ -68,7 +87,7 @@ clean:
 	@rm -f \
 		bin/*.o \
 		bin/*.d \
-		$(MAIN_TARGET) \
+		$(MAIN_TARGET) eval_nextword eval_generation eval_retrieval \
 		$(MAIN_TARGET:%=%.exe) \
 		$(TEST_TARGETS) \
 		$(TEST_TARGETS:%=%.exe)

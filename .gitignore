@@ -2,3 +2,11 @@
 *.cpp.d
 brainfile
 cache/*
+eval_nextword
+corpus/
+corpus_synth/
+eval_generation
+/test_*
+!/test_*.cpp
+whai
+eval_retrieval

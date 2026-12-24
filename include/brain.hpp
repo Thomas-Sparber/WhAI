@@ -19,7 +19,15 @@ public:
 		wc(),
 		cc(),
 		sc(),
-		levels(levels)
+		levels(levels),
+		wordFrequencies(),
+		totalWordFrequency(0),
+		wordBigrams(),
+		cooccurrence(),
+		documents(),
+		wordDocuments(),
+		wordTrigrams(),
+		documentTokens()
 	{}
 
 	WordIndex getWordIndex(const std::string &token)
@@ -50,6 +58,95 @@ public:
 	const SourceContainer& getSc() const
 	{
 		return sc;
+	}
+
+	// How often a word was seen during training (unigram prior for generation)
+	double getWordFrequency(WordIndex word) const
+	{
+		return word.id < wordFrequencies.size() ? static_cast<double>(wordFrequencies[word.id]) : 0.0;
+	}
+
+	double getTotalWordFrequency() const
+	{
+		return static_cast<double>(totalWordFrequency);
+	}
+
+	const std::vector<BrainLevel>& getBrainLevels() const
+	{
+		return levels;
+	}
+
+	// Exact adjacent word pair counts: word -> (next word -> count). Sentence boundaries are not special-cased,
+	// punctuation tokens are words like any other.
+	const std::unordered_map<std::size_t, std::unordered_map<std::size_t, std::uint32_t>>& getWordBigrams() const
+	{
+		return wordBigrams;
+	}
+
+	// Distance weighted co-occurrence counts inside a window of +-cooccurrenceWindow words: word -> (context word -> weight).
+	// Symmetric. This is the raw material of the word vector space (see vectorspace.hpp).
+	const std::unordered_map<std::size_t, std::unordered_map<std::size_t, float>>& getCooccurrences() const
+	{
+		return cooccurrence;
+	}
+
+	static constexpr std::size_t cooccurrenceWindow = 5;
+
+	static std::uint64_t pairKey(std::size_t w1, std::size_t w2)
+	{
+		return (static_cast<std::uint64_t>(w1) << 32) | static_cast<std::uint64_t>(w2);
+	}
+
+	// Exact trigram counts: pairKey(word1, word2) -> (next word -> count)
+	const std::unordered_map<std::uint64_t, std::unordered_map<std::size_t, std::uint32_t>>& getWordTrigrams() const
+	{
+		return wordTrigrams;
+	}
+
+	// Every training call (usually one paragraph) is one document. Documents are the units of topic retrieval
+	// and of provenance: "this word was boosted because of document X from source Y".
+	struct Document
+	{
+		Document() :
+			source(),
+			length(0),
+			offset(0)
+		{}
+
+		Document(SourceIndex s, std::uint32_t l, std::uint64_t o) :
+			source(s),
+			length(l),
+			offset(o)
+		{}
+
+		SourceIndex source;
+		std::uint32_t length;
+		std::uint64_t offset; // position of the first token in getDocumentTokens()
+	};
+
+	// The token sequences of all documents, concatenated (word ids)
+	const std::vector<std::uint32_t>& getDocumentTokens() const
+	{
+		return documentTokens;
+	}
+
+	const std::vector<Document>& getDocuments() const
+	{
+		return documents;
+	}
+
+	// word -> (document id, count), document ids ascending
+	const std::unordered_map<std::size_t, std::vector<std::pair<std::uint32_t, std::uint32_t>>>& getWordDocuments() const
+	{
+		return wordDocuments;
+	}
+
+	// Updates only the exact statistics (word counts, bigrams, co-occurrences, documents) and skips cluster creation
+	// and dreaming. Fast, used for experiments with the vector space and for tests.
+	void trainStatistics(const std::string &text, const std::string &source = "statistics")
+	{
+		std::vector<WordIndex> indices = wc.getIndices(tokenizeText(text));
+		updateStatistics(indices, sc.getIndex(source));
 	}
 
 	void createClusters(const std::vector<WordIndex> &wordIndices, SourceIndex source, std::size_t attentionWindowSize=14, std::size_t chunkSize=1000)
@@ -243,6 +340,8 @@ public:
 		std::vector<WordIndex> indices = wc.getIndices(tokens);
 		SourceIndex sourceIndex = sc.getIndex(source);
 
+		updateStatistics(indices, sourceIndex);
+
 		createClusters(indices, sourceIndex);
 
 		dream();
@@ -320,7 +419,7 @@ public:
 
 	void save(std::ostream &out)
 	{
-		const char magic[4] = {'B', 'R', 'N', '1'};
+		const char magic[4] = {'B', 'R', 'N', '7'};
 		out.write(magic, 4);
 
 		std::uint64_t numWords = wc.getWords().size();
@@ -331,6 +430,81 @@ public:
 			std::uint64_t byte_size = num_chars * sizeof(char);
 			out.write(reinterpret_cast<const char*>(&num_chars), sizeof(num_chars));
 			out.write(reinterpret_cast<const char*>(w.data()), byte_size);
+		}
+
+		std::uint64_t numFreq = wordFrequencies.size();
+		out.write(reinterpret_cast<const char*>(&numFreq), sizeof(numFreq));
+		out.write(reinterpret_cast<const char*>(wordFrequencies.data()), numFreq * sizeof(std::uint64_t));
+		out.write(reinterpret_cast<const char*>(&totalWordFrequency), sizeof(totalWordFrequency));
+
+		std::uint64_t numBigramWords = wordBigrams.size();
+		out.write(reinterpret_cast<const char*>(&numBigramWords), sizeof(numBigramWords));
+		for(const auto &[word, successors] : wordBigrams)
+		{
+			std::uint64_t w = word;
+			std::uint64_t n = successors.size();
+			out.write(reinterpret_cast<const char*>(&w), sizeof(w));
+			out.write(reinterpret_cast<const char*>(&n), sizeof(n));
+			for(const auto &[next, count] : successors)
+			{
+				std::uint64_t nx = next;
+				out.write(reinterpret_cast<const char*>(&nx), sizeof(nx));
+				out.write(reinterpret_cast<const char*>(&count), sizeof(count));
+			}
+		}
+
+		std::uint64_t numCoWords = cooccurrence.size();
+		out.write(reinterpret_cast<const char*>(&numCoWords), sizeof(numCoWords));
+		for(const auto &[word, contexts] : cooccurrence)
+		{
+			std::uint64_t w = word;
+			std::uint64_t n = contexts.size();
+			out.write(reinterpret_cast<const char*>(&w), sizeof(w));
+			out.write(reinterpret_cast<const char*>(&n), sizeof(n));
+			for(const auto &[ctx, weight] : contexts)
+			{
+				std::uint64_t cx = ctx;
+				out.write(reinterpret_cast<const char*>(&cx), sizeof(cx));
+				out.write(reinterpret_cast<const char*>(&weight), sizeof(weight));
+			}
+		}
+
+		std::uint64_t numTrigramKeys = wordTrigrams.size();
+		out.write(reinterpret_cast<const char*>(&numTrigramKeys), sizeof(numTrigramKeys));
+		for(const auto &[key, successors] : wordTrigrams)
+		{
+			std::uint64_t n = successors.size();
+			out.write(reinterpret_cast<const char*>(&key), sizeof(key));
+			out.write(reinterpret_cast<const char*>(&n), sizeof(n));
+			for(const auto &[next, count] : successors)
+			{
+				std::uint64_t nx = next;
+				out.write(reinterpret_cast<const char*>(&nx), sizeof(nx));
+				out.write(reinterpret_cast<const char*>(&count), sizeof(count));
+			}
+		}
+
+		std::uint64_t numDocuments = documents.size();
+		out.write(reinterpret_cast<const char*>(&numDocuments), sizeof(numDocuments));
+		for(const Document &d : documents)
+		{
+			std::uint64_t s = d.source.id;
+			out.write(reinterpret_cast<const char*>(&s), sizeof(s));
+			out.write(reinterpret_cast<const char*>(&d.length), sizeof(d.length));
+			out.write(reinterpret_cast<const char*>(&d.offset), sizeof(d.offset));
+		}
+		std::uint64_t numTokens = documentTokens.size();
+		out.write(reinterpret_cast<const char*>(&numTokens), sizeof(numTokens));
+		out.write(reinterpret_cast<const char*>(documentTokens.data()), numTokens * sizeof(std::uint32_t));
+		std::uint64_t numWordDocs = wordDocuments.size();
+		out.write(reinterpret_cast<const char*>(&numWordDocs), sizeof(numWordDocs));
+		for(const auto &[word, docs] : wordDocuments)
+		{
+			std::uint64_t w = word;
+			std::uint64_t n = docs.size();
+			out.write(reinterpret_cast<const char*>(&w), sizeof(w));
+			out.write(reinterpret_cast<const char*>(&n), sizeof(n));
+			out.write(reinterpret_cast<const char*>(docs.data()), n * sizeof(std::pair<std::uint32_t, std::uint32_t>));
 		}
 
 		std::uint64_t numSources = sc.getSources().size();
@@ -366,7 +540,7 @@ public:
 	{
 		char magic[4];
 		in.read(magic, 4);
-		if(magic[0] != 'B' || magic[1] != 'R' || magic[2] != 'N' || magic[3] != '1') {
+		if(magic[0] != 'B' || magic[1] != 'R' || magic[2] != 'N' || magic[3] != '7') {
 			Logger::WRITE_TO_LOG(Logger::Error, "Invalid file format!");
 			return false;
 		}
@@ -381,7 +555,99 @@ public:
 			std::string w;
 			w.resize(len);
 			in.read(reinterpret_cast<char*>(&w[0]), len * sizeof(char));
+			if(i == 0 && w.empty())continue; // index 0 is the empty word, WordContainer::clear() already created it
 			wc.add(w);
+		}
+
+		std::uint64_t numFreq;
+		in.read(reinterpret_cast<char*>(&numFreq), sizeof(numFreq));
+		wordFrequencies.assign(numFreq, 0);
+		in.read(reinterpret_cast<char*>(wordFrequencies.data()), numFreq * sizeof(std::uint64_t));
+		in.read(reinterpret_cast<char*>(&totalWordFrequency), sizeof(totalWordFrequency));
+
+		std::uint64_t numBigramWords;
+		in.read(reinterpret_cast<char*>(&numBigramWords), sizeof(numBigramWords));
+		wordBigrams.clear();
+		for(std::uint64_t i = 0; i < numBigramWords; ++i)
+		{
+			std::uint64_t w, n;
+			in.read(reinterpret_cast<char*>(&w), sizeof(w));
+			in.read(reinterpret_cast<char*>(&n), sizeof(n));
+			auto &successors = wordBigrams[w];
+			for(std::uint64_t j = 0; j < n; ++j)
+			{
+				std::uint64_t nx;
+				std::uint32_t count;
+				in.read(reinterpret_cast<char*>(&nx), sizeof(nx));
+				in.read(reinterpret_cast<char*>(&count), sizeof(count));
+				successors[nx] = count;
+			}
+		}
+
+		std::uint64_t numCoWords;
+		in.read(reinterpret_cast<char*>(&numCoWords), sizeof(numCoWords));
+		cooccurrence.clear();
+		for(std::uint64_t i = 0; i < numCoWords; ++i)
+		{
+			std::uint64_t w, n;
+			in.read(reinterpret_cast<char*>(&w), sizeof(w));
+			in.read(reinterpret_cast<char*>(&n), sizeof(n));
+			auto &contexts = cooccurrence[w];
+			for(std::uint64_t j = 0; j < n; ++j)
+			{
+				std::uint64_t cx;
+				float weight;
+				in.read(reinterpret_cast<char*>(&cx), sizeof(cx));
+				in.read(reinterpret_cast<char*>(&weight), sizeof(weight));
+				contexts[cx] = weight;
+			}
+		}
+
+		std::uint64_t numTrigramKeys;
+		in.read(reinterpret_cast<char*>(&numTrigramKeys), sizeof(numTrigramKeys));
+		wordTrigrams.clear();
+		for(std::uint64_t i = 0; i < numTrigramKeys; ++i)
+		{
+			std::uint64_t key, n;
+			in.read(reinterpret_cast<char*>(&key), sizeof(key));
+			in.read(reinterpret_cast<char*>(&n), sizeof(n));
+			auto &successors = wordTrigrams[key];
+			for(std::uint64_t j = 0; j < n; ++j)
+			{
+				std::uint64_t nx;
+				std::uint32_t count;
+				in.read(reinterpret_cast<char*>(&nx), sizeof(nx));
+				in.read(reinterpret_cast<char*>(&count), sizeof(count));
+				successors[nx] = count;
+			}
+		}
+
+		std::uint64_t numDocuments;
+		in.read(reinterpret_cast<char*>(&numDocuments), sizeof(numDocuments));
+		documents.assign(numDocuments, Document());
+		for(Document &d : documents)
+		{
+			std::uint64_t s;
+			in.read(reinterpret_cast<char*>(&s), sizeof(s));
+			in.read(reinterpret_cast<char*>(&d.length), sizeof(d.length));
+			in.read(reinterpret_cast<char*>(&d.offset), sizeof(d.offset));
+			d.source = SourceIndex(s);
+		}
+		std::uint64_t numTokens;
+		in.read(reinterpret_cast<char*>(&numTokens), sizeof(numTokens));
+		documentTokens.assign(numTokens, 0);
+		in.read(reinterpret_cast<char*>(documentTokens.data()), numTokens * sizeof(std::uint32_t));
+		std::uint64_t numWordDocs;
+		in.read(reinterpret_cast<char*>(&numWordDocs), sizeof(numWordDocs));
+		wordDocuments.clear();
+		for(std::uint64_t i = 0; i < numWordDocs; ++i)
+		{
+			std::uint64_t w, n;
+			in.read(reinterpret_cast<char*>(&w), sizeof(w));
+			in.read(reinterpret_cast<char*>(&n), sizeof(n));
+			auto &docs = wordDocuments[w];
+			docs.resize(n);
+			in.read(reinterpret_cast<char*>(docs.data()), n * sizeof(std::pair<std::uint32_t, std::uint32_t>));
 		}
 
 		std::uint64_t numSources;
@@ -394,6 +660,7 @@ public:
 			std::string w;
 			w.resize(len);
 			in.read(reinterpret_cast<char*>(&w[0]), len * sizeof(char));
+			if(i == 0 && w.empty())continue; // index 0 is the empty source, SourceContainer::clear() already created it
 			sc.add(w);
 		}
 
@@ -428,9 +695,60 @@ public:
 	}
 
 private:
+	void updateStatistics(const std::vector<WordIndex> &indices, SourceIndex source)
+	{
+		if(!indices.empty())
+		{
+			std::uint32_t doc = static_cast<std::uint32_t>(documents.size());
+			documents.push_back({source, static_cast<std::uint32_t>(indices.size()), documentTokens.size()});
+			for(WordIndex w : indices)documentTokens.push_back(static_cast<std::uint32_t>(w.id));
+			std::unordered_map<std::size_t, std::uint32_t> counts;
+			for(WordIndex w : indices)++counts[w.id];
+			for(const auto &[w, n] : counts)wordDocuments[w].push_back({doc, n});
+		}
+
+		for(WordIndex w : indices)
+		{
+			if(wordFrequencies.size() <= w.id)wordFrequencies.resize(wc.getWords().size() + 1, 0);
+			++wordFrequencies[w.id];
+			++totalWordFrequency;
+		}
+		updateBigramsAndCooccurrences(indices);
+	}
+
+	void updateBigramsAndCooccurrences(const std::vector<WordIndex> &indices)
+	{
+		for(std::size_t i = 1; i < indices.size(); ++i)
+		{
+			++wordBigrams[indices[i-1].id][indices[i].id];
+		}
+		for(std::size_t i = 2; i < indices.size(); ++i)
+		{
+			++wordTrigrams[pairKey(indices[i-2].id, indices[i-1].id)][indices[i].id];
+		}
+
+		for(std::size_t i = 0; i < indices.size(); ++i)
+		{
+			for(std::size_t d = 1; d <= cooccurrenceWindow && i + d < indices.size(); ++d)
+			{
+				float weight = 1.0f / static_cast<float>(d);
+				cooccurrence[indices[i].id][indices[i + d].id] += weight;
+				cooccurrence[indices[i + d].id][indices[i].id] += weight;
+			}
+		}
+	}
+
 	WordContainer wc;
 	ClusterContainer cc;
 	SourceContainer sc;
 	std::vector<BrainLevel> levels;
+	std::vector<std::uint64_t> wordFrequencies;
+	std::uint64_t totalWordFrequency = 0;
+	std::unordered_map<std::size_t, std::unordered_map<std::size_t, std::uint32_t>> wordBigrams;
+	std::unordered_map<std::size_t, std::unordered_map<std::size_t, float>> cooccurrence;
+	std::vector<Document> documents;
+	std::unordered_map<std::size_t, std::vector<std::pair<std::uint32_t, std::uint32_t>>> wordDocuments;
+	std::unordered_map<std::uint64_t, std::unordered_map<std::size_t, std::uint32_t>> wordTrigrams;
+	std::vector<std::uint32_t> documentTokens;
 
 }; //end class Brain

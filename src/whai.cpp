@@ -1,9 +1,12 @@
 #include <brain.hpp>
 #include <crawler.hpp>
+#include <generator.hpp>
 #include <textfunctions.hpp>
 #include <workqueue.hpp>
 
+#include <algorithm>
 #include <ctime>
+#include <dirent.h>
 #include <fstream>
 #include <iostream>
 #include <thread>
@@ -30,7 +33,9 @@ int main(int argc, char *args[])
 		cout<<"Available commands:"<<endl;
 		cout<<" - train"<<endl;
 		cout<<" - get-vector"<<endl;
-		cout<<" - generate"<<endl;
+		cout<<" - generate \"prompt\" [--seed N] [--length N] [--temperature T] [--beta B] [--sentence] [--explain]"<<endl;
+		cout<<" - generate-legacy \"word\"    (old cluster bigram generation)"<<endl;
+		cout<<" - train-corpus <directory> [--stats-only]   (trains all *.txt files in sorted order, one paragraph per document)"<<endl;
 		cout<<" - crawl [optional-max-links]"<<endl;
 		return 1;
 	}
@@ -45,7 +50,9 @@ int main(int argc, char *args[])
 	string text(args[2]);
 	
 	ifstream in(text);
-	if(in)
+	DIR *isDirectory = opendir(text.c_str());
+	if(isDirectory)closedir(isDirectory);
+	if(in && !isDirectory)
 	{
 		source = text;
 		text = string(std::istreambuf_iterator<char>{in}, std::istreambuf_iterator<char>{});
@@ -90,8 +97,82 @@ int main(int argc, char *args[])
 	}
 	else if(command == "generate")
 	{
+		Generator::Options opt;
+		bool explain = false;
+		for(int i = 3; i < argc; ++i)
+		{
+			string a(args[i]);
+			bool hasValue = (i + 1 < argc);
+			if(a == "--seed" && hasValue)opt.randomSeed = static_cast<std::uint32_t>(atol(args[++i]));
+			else if(a == "--length" && hasValue)opt.length = static_cast<std::size_t>(atoi(args[++i]));
+			else if(a == "--temperature" && hasValue)opt.temperature = atof(args[++i]);
+			else if(a == "--beta" && hasValue)opt.prediction.beta = atof(args[++i]);
+			else if(a == "--sentence")opt.stopAtSentenceEnd = true;
+			else if(a == "--explain")explain = true;
+		}
+
+		Generator generator(brain);
+		Generator::Result result = generator.generate(text, opt);
+		if(result.prompt.empty())
+		{
+			cout<<"Prompt unknown: "<<text<<endl;
+			return 1;
+		}
+		cout<<"Generated: "<<result.text<<endl;
+		if(explain)cout<<generator.explainResult(result);
+	}
+	else if(command == "generate-legacy")
+	{
 		string generated = brain.generate(text, 20);
 		cout<<"Generated: "<<generated<<endl;
+	}
+	else if(command == "train-corpus")
+	{
+		Logger::setLogLevel(Logger::Info);
+		bool statsOnly = (argc > 3 && string(args[3]) == "--stats-only");
+
+		vector<string> files;
+		if(DIR *dir = opendir(args[2]))
+		{
+			while(dirent *entry = readdir(dir))
+			{
+				string name(entry->d_name);
+				if(name.size() > 4 && name.substr(name.size() - 4) == ".txt")files.push_back(string(args[2]) + "/" + name);
+			}
+			closedir(dir);
+		}
+		sort(files.begin(), files.end());
+		if(files.empty())
+		{
+			cout<<"No *.txt files in "<<args[2]<<endl;
+			return 1;
+		}
+
+		for(const string &file : files)
+		{
+			ifstream fileIn(file);
+			string content((std::istreambuf_iterator<char>(fileIn)), std::istreambuf_iterator<char>());
+			std::size_t paragraphs = 0, start = 0;
+			while(start < content.size())
+			{
+				std::size_t end = content.find('\n', start);
+				if(end == string::npos)end = content.size();
+				string paragraph = content.substr(start, end - start);
+				start = end + 1;
+				// Same filter as the crawler: real prose only
+				if(paragraph.length() <= 100 || paragraph.find('.') == string::npos)continue;
+				if(statsOnly)brain.trainStatistics(paragraph, file);
+				else brain.train(paragraph, file);
+				++paragraphs;
+			}
+			// Free clusters that were replaced while dreaming (keeps memory bounded on large corpora)
+			if(!statsOnly && !getenv("WHAI_NO_INTERMEDIATE_CLEANUP"))brain.cleanup();
+			Logger::WRITE_TO_LOG(Logger::Info, file,": ",paragraphs," paragraphs");
+		}
+
+		if(!statsOnly)brain.cleanup();
+		ofstream outBrainFile("brainfile", std::ios::binary);
+		brain.save(outBrainFile);
 	}
 	else if(command == "crawl")
 	{

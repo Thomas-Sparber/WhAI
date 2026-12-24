@@ -34,6 +34,13 @@ WhAI organizes knowledge into multiple **Brain Levels**.
 * **Persistence:** Full support for saving/loading the brain state via `.brainfile`.
 * **Generation:** Currently in "Alpha". Generated text often reads like a *Wikipedia fever dream*—statistically relevant but lacking advanced grammatical cohesion. This is the main area of active development.
 
+## 🧭 Vector based generation
+
+`whai generate` uses the exact statistics and the vector space of the brain (trigram + document topic model + explanations per token). Design, hypotheses, measurements and the evaluation tools are described in [docs/vector-generation.md](docs/vector-generation.md).
+
+    ./tools_fetch_corpus.sh && ./whai train-corpus corpus --stats-only
+    ./whai generate "Isaac Newton" --seed 3 --length 40 --explain
+
 ## 🛠️ Installation & Build
 
 ### Prerequisites
