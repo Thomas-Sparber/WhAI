@@ -247,7 +247,23 @@ public:
 		return bestIndex;
 	}
 
-	std::vector<MergeCandidate> calculateMergeCandidates(const std::vector<ClusterIndex> &currentClusters, const std::unordered_set<WordIndex> &stopWordsSet, const ClusterContainer &cc, const WordContainer &/*wc*/)
+	// true if both clusters share at least one source (sources are sorted by source index)
+	static bool shareSource(const Cluster &a, const Cluster &b)
+	{
+		const std::vector<Source> &sa = const_cast<Cluster&>(a).getSources();
+		const std::vector<Source> &sb = const_cast<Cluster&>(b).getSources();
+		auto i = sa.begin();
+		auto j = sb.begin();
+		while(i != sa.end() && j != sb.end())
+		{
+			if(i->source == j->source)return true;
+			if(i->source < j->source)++i;
+			else ++j;
+		}
+		return false;
+	}
+
+	std::vector<MergeCandidate> calculateMergeCandidates(const std::vector<ClusterIndex> &currentClusters, const std::unordered_set<WordIndex> &stopWordsSet, const ClusterContainer &cc, const WordContainer &/*wc*/, bool crossSourceOnly = false)
 	{
 		std::size_t estimatedCandidates = currentClusters.size() * 100;
 		std::size_t maxPossible = (currentClusters.size() * (currentClusters.size() - 1)) / 2;
@@ -373,6 +389,9 @@ public:
 								}
 							}
 
+							// optional: only merge clusters that come from different sources (cross-document abstraction)
+							if(crossSourceOnly && shareSource(*c1, *c2))continue;
+
 							float similarity;
 							// always compare in the same direction (lower cluster id first), independent of the thread
 							similarity = (clusterList[i].first < clusterList[j].first) ? c1->compare(*c2) : c2->compare(*c1);
@@ -492,7 +511,7 @@ public:
 		return stopWordSet;
 	}
 
-	std::vector<ClusterIndex> dream(bool findStopWords, const WordContainer &wc, ClusterContainer &cc)
+	std::vector<ClusterIndex> dream(bool findStopWords, const WordContainer &wc, ClusterContainer &cc, bool crossSourceOnly = false)
 	{
 		Logger::WRITE_TO_LOG(Logger::Debug, "BrainLevel is dreaming... merging clusters.");
 
@@ -517,7 +536,7 @@ public:
 		{
 			Logger::WRITE_TO_LOG(Logger::Debug, "Dreaming epoch ",epochCounter,": ",currentClusters.size()," clusters.");
 
-			std::vector<MergeCandidate> candidates = calculateMergeCandidates(currentClusters, stopWordsSet, cc, wc);
+			std::vector<MergeCandidate> candidates = calculateMergeCandidates(currentClusters, stopWordsSet, cc, wc, crossSourceOnly);
 
 			if(candidates.size() == 0)
 			{

@@ -46,7 +46,8 @@ TEST_TARGETS=\
 	test_generator \
 	test_topicmodel \
 	test_retrieval \
-	test_dream_determinism
+	test_dream_determinism \
+	test_dream_options
 
 all: $(MAIN_TARGET)
 

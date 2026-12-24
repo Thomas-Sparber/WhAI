@@ -35,7 +35,9 @@ int main(int argc, char *args[])
 		cout<<" - get-vector"<<endl;
 		cout<<" - generate \"prompt\" [--seed N] [--length N] [--temperature T] [--beta B] [--sentence] [--explain]"<<endl;
 		cout<<" - generate-legacy \"word\"    (old cluster bigram generation)"<<endl;
-		cout<<" - train-corpus <directory> [--stats-only]   (trains all *.txt files in sorted order, one paragraph per document)"<<endl;
+		cout<<" - train-corpus <directory> [--stats-only] [--dream-at-end] [--min-pair-sources N] [--cross-source]"<<endl;
+		cout<<"       (trains all *.txt files in sorted order, one paragraph per document)"<<endl;
+		cout<<" - brain-stats brainfile   (clusters per level, words and sources per cluster)"<<endl;
 		cout<<" - crawl [optional-max-links]"<<endl;
 		return 1;
 	}
@@ -121,6 +123,35 @@ int main(int argc, char *args[])
 		cout<<"Generated: "<<result.text<<endl;
 		if(explain)cout<<generator.explainResult(result);
 	}
+	else if(command == "brain-stats")
+	{
+		// text holds the content of the given file, so the brain is loaded again from the path
+		Brain stats(5);
+		ifstream statsIn(args[2], std::ios::binary);
+		if(!statsIn || !stats.load(statsIn))
+		{
+			cout<<"Could not load "<<args[2]<<endl;
+			return 1;
+		}
+		cout<<"level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources"<<endl;
+		for(std::size_t l = 0; l < stats.getBrainLevels().size(); ++l)
+		{
+			const vector<ClusterIndex> &clusters = stats.getBrainLevels()[l].getAllClusters();
+			double signature = 0, content = 0, sources = 0, multi = 0, many = 0;
+			for(ClusterIndex c : clusters)
+			{
+				const auto &cluster = stats.getCc()[c];
+				signature += cluster->getSignature().size();
+				content += cluster->getContent().size();
+				std::size_t s = cluster->getSources().size();
+				sources += s;
+				if(s >= 2)multi += 1;
+				if(s >= 5)many += 1;
+			}
+			double n = std::max<double>(1.0, clusters.size());
+			cout<<"L"<<(l + 1)<<"  "<<clusters.size()<<"  "<<signature / n<<"  "<<content / n<<"  "<<sources / n<<"  "<<multi / n<<"  "<<many / n<<endl;
+		}
+	}
 	else if(command == "generate-legacy")
 	{
 		string generated = brain.generate(text, 20);
@@ -129,7 +160,23 @@ int main(int argc, char *args[])
 	else if(command == "train-corpus")
 	{
 		Logger::setLogLevel(Logger::Info);
-		bool statsOnly = (argc > 3 && string(args[3]) == "--stats-only");
+		bool statsOnly = false;
+		Brain::DreamOptions dreamOptions;
+		for(int i = 3; i < argc; ++i)
+		{
+			string a(args[i]);
+			if(a == "--stats-only")statsOnly = true;
+			else if(a == "--dream-at-end")dreamOptions.deferred = true;
+			else if(a == "--min-pair-sources" && i + 1 < argc)dreamOptions.minPairSources = static_cast<std::size_t>(atoi(args[++i]));
+			else if(a == "--cross-source")dreamOptions.crossSourceOnly = true;
+			else
+			{
+				cout<<"Unknown option "<<a<<endl;
+				return 1;
+			}
+		}
+		brain.setDreamOptions(dreamOptions);
+		Logger::WRITE_TO_LOG(Logger::Info, "Dream options: deferred=",dreamOptions.deferred,", minPairSources=",dreamOptions.minPairSources,", crossSourceOnly=",dreamOptions.crossSourceOnly);
 
 		vector<string> files;
 		if(DIR *dir = opendir(args[2]))
@@ -166,10 +213,15 @@ int main(int argc, char *args[])
 				++paragraphs;
 			}
 			// Free clusters that were replaced while dreaming (keeps memory bounded on large corpora)
-			if(!statsOnly && !getenv("WHAI_NO_INTERMEDIATE_CLEANUP"))brain.cleanup();
+			if(!statsOnly && !dreamOptions.deferred && !getenv("WHAI_NO_INTERMEDIATE_CLEANUP"))brain.cleanup();
 			Logger::WRITE_TO_LOG(Logger::Info, file,": ",paragraphs," paragraphs");
 		}
 
+		if(!statsOnly && dreamOptions.deferred)
+		{
+			Logger::WRITE_TO_LOG(Logger::Info, "Dreaming over the whole corpus...");
+			brain.dreamDeferred();
+		}
 		if(!statsOnly)brain.cleanup();
 		ofstream outBrainFile("brainfile", std::ios::binary);
 		brain.save(outBrainFile);

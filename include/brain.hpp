@@ -27,8 +27,51 @@ public:
 		documents(),
 		wordDocuments(),
 		wordTrigrams(),
-		documentTokens()
+		documentTokens(),
+		dreamOptions()
 	{}
+
+	// How dreaming is applied. The defaults reproduce the original behavior.
+	struct DreamOptions
+	{
+		DreamOptions() :
+			deferred(false),
+			minPairSources(1),
+			crossSourceOnly(false)
+		{}
+
+		bool deferred;              // train() only collects level 0 clusters; dreaming happens once in dreamDeferred()
+		std::size_t minPairSources; // dreamDeferred(): level 0 clusters (word pairs) from fewer sources are dropped before dreaming
+		bool crossSourceOnly;       // never merge two clusters that share a source
+	};
+
+	void setDreamOptions(const DreamOptions &options)
+	{
+		dreamOptions = options;
+	}
+
+	const DreamOptions& getDreamOptions() const
+	{
+		return dreamOptions;
+	}
+
+	// Dreams over everything that was collected with DreamOptions::deferred.
+	// Level 0 clusters whose word pair was seen in fewer than minPairSources sources are dropped first:
+	// they describe one single text and cannot become a cross-document concept.
+	void dreamDeferred()
+	{
+		if(dreamOptions.minPairSources > 1)
+		{
+			std::vector<ClusterIndex> kept;
+			for(ClusterIndex c : levels[0].getAllClusters())
+			{
+				if(cc[c]->getSources().size() >= dreamOptions.minPairSources)kept.push_back(c);
+			}
+			Logger::WRITE_TO_LOG(Logger::Info, "Deferred dreaming: ",kept.size()," of ",levels[0].getAllClusters().size()," level 0 clusters come from at least ",dreamOptions.minPairSources," sources");
+			levels[0].setClusters(kept, cc);
+		}
+		dream();
+	}
 
 	WordIndex getWordIndex(const std::string &token)
 	{
@@ -161,7 +204,7 @@ public:
 
 			levels[0].createClusters(subset, source, attentionWindowSize, cc, wc);
 
-			if(wordIndices.size() > chunkSize)
+			if(wordIndices.size() > chunkSize && !dreamOptions.deferred)
 			{
 				Logger::WRITE_TO_LOG(Logger::Debug, "Short nap after ",chunkSize," chunks...");
 				dream();
@@ -175,13 +218,13 @@ public:
 		{
 			Logger::WRITE_TO_LOG(Logger::Debug, "Brain level ",(i+1)," is dreaming...");
 			bool isLevel0 = (i == 0);
-			const std::vector<ClusterIndex> abstractedClusters = levels[i].dream(isLevel0, wc, cc);
+			const std::vector<ClusterIndex> abstractedClusters = levels[i].dream(isLevel0, wc, cc, dreamOptions.crossSourceOnly);
 
 			levels[i + 1].insertClusters(abstractedClusters, cc);
 		}
 
 		Logger::WRITE_TO_LOG(Logger::Debug, "Brain level ",levels.size()," is dreaming...");
-		const std::vector<ClusterIndex> abstractedClusters = levels[levels.size() - 1].dream(false, wc, cc);
+		const std::vector<ClusterIndex> abstractedClusters = levels[levels.size() - 1].dream(false, wc, cc, dreamOptions.crossSourceOnly);
 		levels[levels.size() - 1].insertClusters(abstractedClusters, cc);
 
 		Logger::WRITE_TO_LOG(Logger::Debug, "Brain finished dreaming.");
@@ -344,7 +387,7 @@ public:
 
 		createClusters(indices, sourceIndex);
 
-		dream();
+		if(!dreamOptions.deferred)dream();
 
 		auto elapsedMs = std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now() - startTime).count();
 		float wps = (tokens.size() * 1000.0f) / elapsedMs;
@@ -750,5 +793,6 @@ private:
 	std::unordered_map<std::size_t, std::vector<std::pair<std::uint32_t, std::uint32_t>>> wordDocuments;
 	std::unordered_map<std::uint64_t, std::unordered_map<std::size_t, std::uint32_t>> wordTrigrams;
 	std::vector<std::uint32_t> documentTokens;
+	DreamOptions dreamOptions;
 
 }; //end class Brain
