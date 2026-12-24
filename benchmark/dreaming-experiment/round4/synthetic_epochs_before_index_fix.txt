@@ -1,0 +1,12 @@
+A4             epoch 0 purity 0.535 chance 0.258 F1 0.755 clustersL2 502 mem 131 MB
+A4             epoch 1 purity 0.546 chance 0.253 F1 0.766 clustersL2 516 mem 138 MB
+A4             epoch 2 purity 0.549 chance 0.254 F1 0.747 clustersL2 517 mem 136 MB
+A4             epoch 3 purity 0.550 chance 0.257 F1 0.757 clustersL2 514 mem 138 MB
+A4             epoch 4 purity 0.551 chance 0.255 F1 0.758 clustersL2 517 mem 135 MB
+A4             epoch 5 purity 0.552 chance 0.255 F1 0.781 clustersL2 515 mem 143 MB
+A4m2           epoch 0 purity 0.734 chance 0.268 F1 0.753 clustersL2 238 mem 112 MB
+A4m2           epoch 1 purity 0.740 chance 0.262 F1 0.770 clustersL2 225 mem 109 MB
+A4m2           epoch 2 purity 0.736 chance 0.267 F1 0.761 clustersL2 230 mem 111 MB
+A4m2           epoch 3 purity 0.733 chance 0.261 F1 0.773 clustersL2 221 mem 118 MB
+A4m2           epoch 4 purity 0.737 chance 0.262 F1 0.764 clustersL2 220 mem 112 MB
+A4m2           epoch 5 purity 0.736 chance 0.260 F1 0.778 clustersL2 221 mem 112 MB

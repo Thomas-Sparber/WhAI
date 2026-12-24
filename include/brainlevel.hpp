@@ -282,7 +282,8 @@ public:
 			stripContentStopwords(false),
 			maxSignature(0),
 			wordVectors(),
-			avoidSingleSourceMerge(false)
+			avoidSingleSourceMerge(false),
+			cleanCandidateIndex(false)
 		{}
 
 		bool crossSourceOnly;          // never merge clusters that share a source
@@ -300,6 +301,9 @@ public:
 		// vectors sum(weight * idf * vector(word)) instead of their words (e.g. PPMI vectors or concept vectors)
 		std::shared_ptr<const std::vector<std::vector<std::pair<std::uint32_t, float>>>> wordVectors;
 		bool avoidSingleSourceMerge;   // never merge two clusters that both come from the same single source
+		// rebuild the word -> cluster index before the pass. createClusters() adds one entry with weight 1 per occurrence
+		// of a word pair, so the "best X clusters per word" were duplicates and arbitrary ties until the next rebuild
+		bool cleanCandidateIndex;
 	};
 
 	typedef std::vector<std::pair<std::uint32_t, float>> SparseVector;
@@ -738,6 +742,7 @@ public:
 
 	std::vector<ClusterIndex> dream(bool findStopWords, const WordContainer &wc, ClusterContainer &cc, const DreamPassOptions &options = DreamPassOptions())
 	{
+		if(options.cleanCandidateIndex)rebuildIndices(cc);
 		Logger::WRITE_TO_LOG(Logger::Debug, "BrainLevel is dreaming... merging clusters.");
 
 		std::shared_mutex percentagesMutex;
@@ -1002,6 +1007,12 @@ public:
 	const std::unordered_map<WordIndex, std::vector<ClusterIndex>>& getClustersByWordId() const
 	{
 		return clustersByWordId;
+	}
+
+	// word -> (cluster, weight): the index that decides the "best X clusters per word" in the candidate search
+	const std::unordered_map<WordIndex, std::vector<std::pair<ClusterIndex, float>>>& getWordClusterWeight() const
+	{
+		return wordClusterWeight;
 	}
 
 	void sortClusterWeights()

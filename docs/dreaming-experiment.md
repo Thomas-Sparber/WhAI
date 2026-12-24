@@ -329,3 +329,71 @@ retrieval (R@1 0.525 vs 0.500). The Wikipedia benchmark asks for one specific pa
 article in 80% of the cases, and the hard part is to tell paragraphs of the same article apart. Topic-level concepts
 cannot do that. So the missing gain on Wikipedia is mainly a property of the task (and of the small data: 20 articles,
 about 200k tokens), not proof that the clusters are useless.
+
+# Round 4: memory, the candidate index bug, epochs and transfer
+
+## Memory
+
+| change | effect (20 Wikipedia articles) | result |
+|---|---|---|
+| two-pass level 0 collection (`--min-pair-sources`): count pair sources first, create only kept pairs | A4m2 1591 -> 847 MB | identical (fingerprint) |
+| `--no-cluster-successors` | 847 -> 599 MB | identical |
+| `clusterVector()` kept the capacity of all dimensions after truncating to 64 | two-stage 1349 -> 653 MB | identical |
+| candidate search: sorted pair keys instead of a hash set of all compared pairs | small | identical candidates |
+
+With these changes the repaired dreaming runs on all 59 articles (A4m2: 2:35 min, 2.1 GB).
+
+## The candidate index bug
+
+`createClusters()` adds one entry `(cluster, weight 1)` to the word -> cluster index (`wordClusterWeight`) for every
+*occurrence* of a word pair. The candidate search takes the "best X clusters per word" from this index. Until the
+index is rebuilt, these are duplicates and arbitrary ties: for the word `cat` in a small test, the index has 336
+entries with weight 1, but only 23 clusters contain the word (`test_dream_options`, part 13). This affects the first
+dreaming pass on level 1 in all modes, including the original dreaming after every paragraph.
+
+The two-stage dreaming and `--min-pair-sources` happened to rebuild the index (`setClusters()`) before dreaming. So
+part of their advantage in round 2 was this side effect. `--clean-candidate-index` rebuilds it for every pass.
+
+## Re-measured with a clean index (synthetic, level 2, seeds 7 / 11 / 13)
+
+| variant | purity | mean | before the fix (mean) |
+|---|---|---|---|
+| A4 | 0.598 / 0.608 / 0.574 | **0.593** | 0.542 |
+| AT4 (two-stage) | 0.575 / 0.596 / 0.568 | 0.580 | 0.590 |
+| A4m2 | 0.734 / 0.730 / 0.749 | 0.738 | 0.738 (unchanged) |
+| AT4m2 (two-stage) | 0.731 / 0.740 / 0.750 | 0.740 | 0.739 |
+
+**Correction of round 2:** with a clean index the two-stage dreaming is not purer than the one-stage variant (0.580 vs.
+0.593 on noisy input, 0.740 vs. 0.738 on recurring pairs). The earlier advantage and the growing learning curve came
+mainly from the index rebuild. The restriction to recurring pairs still adds +0.14 purity.
+
+## Epochs (idea of the project owner)
+
+Every epoch trains on the same data and uses the concepts of the previous epoch for the similarity from the start
+(`--concepts-from <previous brainfile>`, words mapped by text).
+
+| epoch | 0 | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|---|
+| A4 (clean index), purity | 0.598 | 0.565 | 0.571 | 0.587 | 0.585 | 0.585 |
+| A4 (clean index), F1 | 0.730 | 0.717 | 0.725 | 0.698 | 0.710 | 0.715 |
+| A4m2, purity | 0.734 | 0.740 | 0.736 | 0.733 | 0.737 | 0.736 |
+| A4m2, F1 | 0.753 | 0.770 | 0.761 | 0.773 | 0.764 | 0.778 |
+
+The epochs are stable: there is no drift or collapse through feedback. They also do not improve the purity, and the
+concept F1 of A4m2 rises slightly (+0.025, one seed).
+
+## Transfer: a general brain helps a small specialized brain?
+
+Three small corpora with other seeds (21, 22, 23; 5 paragraphs per article instead of 30), trained alone or with the
+concepts of the general brain (epoch 0 or 3):
+
+| seed | A4 alone | + general e0 | + general e3 | A4m2 alone | + general e0 | + general e3 |
+|---|---|---|---|---|---|---|
+| 21 | 0.764 | 0.768 | 0.771 | 0.962 | 0.968 | 0.968 |
+| 22 | 0.767 | 0.770 | 0.765 | 0.949 | 0.948 | 0.949 |
+| 23 | 0.759 | 0.750 | 0.752 | 0.948 | 0.952 | 0.958 |
+
+The general concepts change the purity by at most ±0.01. The small corpora form few, already clean clusters (A4m2
+0.95), so the synthetic test is near its ceiling here and cannot show a transfer effect.
+
+Raw output: `benchmark/dreaming-experiment/round4/`.

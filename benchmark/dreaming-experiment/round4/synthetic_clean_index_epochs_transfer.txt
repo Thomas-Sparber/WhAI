@@ -1,0 +1,45 @@
+### single and two-stage, seeds 7 / 11 / 13
+c_A4                         purity 0.598 chance 0.257 F1 0.730 clustersL2 344 time 0:09.18
+c_AT4                        purity 0.575 chance 0.251 F1 0.744 clustersL2 371 time 0:47.46
+c_A4m2                       purity 0.734 chance 0.268 F1 0.753 clustersL2 238 time 0:02.83
+c_AT4m2                      purity 0.731 chance 0.258 F1 0.773 clustersL2 219 time 0:06.95
+c_A4_s11                     purity 0.608 chance 0.262 F1 0.732 clustersL2 337 time 0:07.03
+c_AT4_s11                    purity 0.596 chance 0.260 F1 0.718 clustersL2 340 time 0:39.06
+c_A4m2_s11                   purity 0.730 chance 0.272 F1 0.756 clustersL2 230 time 0:03.03
+c_AT4m2_s11                  purity 0.740 chance 0.266 F1 0.764 clustersL2 214 time 0:07.33
+c_A4_s13                     purity 0.574 chance 0.256 F1 0.718 clustersL2 366 time 0:08.91
+c_AT4_s13                    purity 0.568 chance 0.258 F1 0.721 clustersL2 383 time 0:40.67
+c_A4m2_s13                   purity 0.749 chance 0.267 F1 0.763 clustersL2 225 time 0:02.17
+c_AT4m2_s13                  purity 0.750 chance 0.273 F1 0.751 clustersL2 212 time 0:05.21
+### epochs (seed 7)
+cA4            epoch 0 purity 0.598 chance 0.257 F1 0.730 clustersL2 344 mem 111 MB
+cA4            epoch 1 purity 0.565 chance 0.252 F1 0.717 clustersL2 379 mem 114 MB
+cA4            epoch 2 purity 0.571 chance 0.256 F1 0.725 clustersL2 374 mem 113 MB
+cA4            epoch 3 purity 0.587 chance 0.253 F1 0.698 clustersL2 360 mem 115 MB
+cA4            epoch 4 purity 0.585 chance 0.250 F1 0.710 clustersL2 363 mem 112 MB
+cA4            epoch 5 purity 0.585 chance 0.255 F1 0.715 clustersL2 370 mem 113 MB
+cA4m2          epoch 0 purity 0.734 chance 0.268 F1 0.753 clustersL2 238 mem 113 MB
+cA4m2          epoch 1 purity 0.740 chance 0.262 F1 0.770 clustersL2 225 mem 112 MB
+cA4m2          epoch 2 purity 0.736 chance 0.267 F1 0.761 clustersL2 230 mem 120 MB
+cA4m2          epoch 3 purity 0.733 chance 0.261 F1 0.773 clustersL2 221 mem 111 MB
+cA4m2          epoch 4 purity 0.737 chance 0.262 F1 0.764 clustersL2 220 mem 111 MB
+cA4m2          epoch 5 purity 0.736 chance 0.260 F1 0.778 clustersL2 221 mem 110 MB
+### transfer: small specialized corpora (5 paragraphs per article), alone vs. with general concepts
+sp21_A4_alone                purity 0.764 chance 0.282 F1 0.712 clustersL2 199 time 0:00.68
+sp21_A4_gen_e0               purity 0.768 chance 0.275 F1 0.705 clustersL2 196 time 0:02.42
+sp21_A4_gen_e3               purity 0.771 chance 0.278 F1 0.711 clustersL2 197 time 0:02.44
+sp21_A4m2_alone              purity 0.962 chance 0.291 F1 0.767 clustersL2 85 time 0:00.54
+sp21_A4m2_gen_e0             purity 0.968 chance 0.291 F1 0.752 clustersL2 85 time 0:01.46
+sp21_A4m2_gen_e3             purity 0.968 chance 0.276 F1 0.772 clustersL2 83 time 0:01.30
+sp22_A4_alone                purity 0.767 chance 0.275 F1 0.718 clustersL2 192 time 0:00.74
+sp22_A4_gen_e0               purity 0.770 chance 0.275 F1 0.709 clustersL2 198 time 0:02.62
+sp22_A4_gen_e3               purity 0.765 chance 0.276 F1 0.732 clustersL2 189 time 0:02.65
+sp22_A4m2_alone              purity 0.949 chance 0.288 F1 0.775 clustersL2 81 time 0:00.54
+sp22_A4m2_gen_e0             purity 0.948 chance 0.287 F1 0.750 clustersL2 81 time 0:01.44
+sp22_A4m2_gen_e3             purity 0.949 chance 0.285 F1 0.768 clustersL2 84 time 0:01.18
+sp23_A4_alone                purity 0.759 chance 0.272 F1 0.714 clustersL2 187 time 0:00.70
+sp23_A4_gen_e0               purity 0.750 chance 0.277 F1 0.707 clustersL2 190 time 0:02.64
+sp23_A4_gen_e3               purity 0.752 chance 0.271 F1 0.733 clustersL2 185 time 0:02.41
+sp23_A4m2_alone              purity 0.948 chance 0.282 F1 0.739 clustersL2 79 time 0:00.55
+sp23_A4m2_gen_e0             purity 0.952 chance 0.291 F1 0.746 clustersL2 83 time 0:01.27
+sp23_A4m2_gen_e3             purity 0.958 chance 0.292 F1 0.739 clustersL2 84 time 0:01.43

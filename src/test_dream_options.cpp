@@ -371,6 +371,29 @@ int main(int /*argc*/, char */*args*/[])
 		CHECK(pairs.size() == 1);
 	}
 
+	// 13. the word -> cluster index after collecting has one entry per pair occurrence (weight 1); cleanCandidateIndex
+	//     rebuilds it with one entry per cluster and the real content weight
+	{
+		Brain b(2);
+		Brain::DreamOptions o = deferred;
+		o.twoPassCollection = false;
+		b.setDreamOptions(o);
+		for(int i = 0; i < 4; ++i)b.train("the cat chased the dog and the cat ate .", "a.txt");
+		WordIndex cat = b.getWc().getExistingIndex("cat");
+		BrainLevel level0 = b.getBrainLevels()[0];
+		std::size_t entriesBefore = level0.getWordClusterWeight().at(cat).size();
+		bool allOne = true;
+		for(const auto &e : level0.getWordClusterWeight().at(cat))if(e.second != 1.0f)allOne = false;
+		level0.rebuildIndices(b.getCc());
+		std::size_t entriesAfter = level0.getWordClusterWeight().at(cat).size();
+		std::set<std::size_t> distinct;
+		for(ClusterIndex c : level0.getAllClusters())if(b.getCc()[c]->findContent(cat) != b.getCc()[c]->getContent().cend())distinct.insert(c.id);
+		Logger::WRITE_TO_LOG(Logger::Status, "index entries for 'cat': ",entriesBefore," after collecting, ",entriesAfter," after rebuild, ",distinct.size()," clusters contain it");
+		CHECK(allOne);                              // the problem: every occurrence counts as weight 1
+		CHECK(entriesBefore > distinct.size());     // and occurs several times
+		CHECK(entriesAfter == distinct.size());     // after the rebuild: one entry per cluster
+	}
+
 	// 5. default options == no options
 	{
 		Brain a(3), b(3);
