@@ -203,3 +203,72 @@ Signature limit: 10 gives purer but fragmented clusters (AT 0.732, F1 0.53), 40 
 
 The second stage frees the stage 1 clusters before it starts (`cleanup()`). The result is identical (purity 0.620,
 F1 0.737, 317 clusters), and the peak memory is lower.
+
+## Only recurring word pairs (`--min-pair-sources 2`)
+
+A word pair that occurs in one article only cannot become a cross-document concept. With the candidate search fixed,
+the filter that failed in round 1 works, and it is much cheaper (10 Wikipedia articles: 310220 -> 32600 level 0 clusters).
+
+Synthetic, level 2, seeds 7 / 11 / 13:
+
+| variant | purity | concept F1 |
+|---|---|---|
+| A4m2 (A4 + `--min-pair-sources 2`) | 0.734 / 0.730 / 0.749 | 0.753 / 0.756 / 0.763 |
+| AT4m2 (+ two-stage) | 0.731 / 0.737 / 0.750 | 0.769 / 0.758 / 0.765 |
+| AP4m2 (+ PPMI control) | **0.756 / 0.761 / 0.768** | **0.788 / 0.805 / 0.803** |
+
+Chance is about 0.26. The filter raises the purity of all variants by about 0.2. With this cleaner input, the
+two-stage advantage disappears (AT4m2 equals A4m2), and the PPMI control is slightly ahead for every seed.
+The advantage of the second stage showed up only on noisy input.
+
+## Wikipedia pilot (10 articles): PPMI coherence of the signatures
+
+| variant | time | MB | L2 clusters | sources | coherence (random 0.002) |
+|---|---|---|---|---|---|
+| original | 6:10 | 205 | 1070 | 1.00 | 0.032 |
+| A4 | 7:22 | 1573 | 4986 | 2.84 | 0.021 |
+| AT4 | 35:35 | 4401 | 9834 | 2.83 | 0.022 |
+| AP4 | 32:19 | 3359 | 9142 | 2.84 | 0.023 |
+| A4m2 | 0:15 | 781 | 652 | 6.27 | 0.023 |
+| AT4m2 | 0:31 | 803 | 535 | 7.16 | 0.018 |
+| AP4m2 | 1:08 | 1195 | 788 | 5.80 | 0.023 |
+
+This measure has a built-in bias: PPMI comes from co-occurrence in short windows, and the original clusters are
+fragments of single paragraphs whose words stood next to each other. It favors the original by construction, so it
+is no good filter here.
+
+Memory note: `/tmp` in this container is a tmpfs, and its files count as memory. The two-stage variant on 10
+articles needs 4.4 GB and was killed several times until the experiment data was moved to disk (`/home/thomas/whai-exp`).
+
+## Retrieval (20 articles, same setup as round 1, 40 paraphrase queries)
+
+R@1 / R@10 (queries better / worse than BM25):
+
+| method | original | V11 | A4 | A4m2 | AT4m2 | AP4m2 |
+|---|---|---|---|---|---|---|
+| bm25 | 0.500 / 0.800 | same | same | same | same | same |
+| bm25+cluster all(k=3,a=0.3) | 0.550 / 0.775 (10/5) | 0.475 / 0.800 (6/9) | **0.575** / 0.775 (8/7) | 0.550 / 0.725 (8/7) | 0.550 / 0.775 (8/7) | 0.550 / 0.775 (8/8) |
+| bm25+cluster L2(k=3,a=0.3) | 0.500 / 0.675 (3/13) | 0.550 / 0.800 (9/7) | **0.575** / 0.775 (8/8) | 0.550 / 0.750 (8/7) | 0.525 / 0.775 (9/9) | 0.525 / 0.800 (8/6) |
+| bm25+vec cluster all(l=0.3) | 0.500 / 0.800 (10/1) | 0.500 / 0.750 (5/6) | 0.500 / 0.800 (6/2) | 0.500 / 0.800 (4/6) | 0.500 / 0.800 (6/6) | 0.500 / 0.800 (6/2) |
+| route cluster(R=10) | 0.500 / 0.800 (9/0) | 0.450 / 0.725 (9/3) | 0.500 / 0.775 (11/1) | 0.475 / 0.775 (11/1) | 0.450 / 0.750 (12/2) | 0.425 / 0.725 (13/3) |
+| control: bm25+ppmi(k=3,a=0.3) | 0.525 / 0.775 (8/3) | | | | | |
+| control: route words(R=10) | 0.500 / 0.800 (11/0) | | | | | |
+
+Raw output: `benchmark/dreaming-experiment/round2/retrieval_sub20_*.txt`, `brainstats_sub20.txt`.
+
+## Result of round 2
+
+- The merging could be repaired. On the synthetic corpus the cluster purity rose from 0.31 (V11, chance 0.22) to
+  0.73-0.77 (chance 0.26), and the concept F1 from 0.47 to 0.75-0.80. These results are stable over 3 seeds. The
+  main levers were the source rule, the size limit and the restriction to recurring word pairs. Stricter stopwords
+  changed nothing.
+- The two-stage idea gives the purest clusters on noisy input, and its advantage grows with the corpus size. On
+  clean input (recurring pairs) it is equal to the one-stage variant, and the PPMI control is slightly better.
+- Retrieval does not improve. With every variant, R@1 is at most 3 of 40 queries above BM25 (A4: 0.575), the
+  better/worse counts are balanced (8/7), and R@10 does not rise. This is the level of the original dreaming and
+  of the PPMI control without clusters. The stop criterion applies again.
+
+Open question: cleaner concepts did not translate into better retrieval. Either the Wikipedia clusters are still not
+good enough (signature coverage of A4m2 is only 46% of the words), or query expansion is the wrong way to use concepts.
+A synthetic retrieval test with known concepts would separate the two: if clean clusters do not help there either,
+the way they are used is the problem.

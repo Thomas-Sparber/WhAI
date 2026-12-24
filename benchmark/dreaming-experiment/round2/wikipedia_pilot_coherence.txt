@@ -1,0 +1,35 @@
+== orig (): 6:10.38 max 205 MB
+level  clusters     sig  content  sources  coherence  baseline clusters*
+L1            0     0.0      0.0     0.00      0.000     0.000         0
+L2         1070    11.4     22.3     1.00      0.032     0.002      1054
+L3         1933    14.0     26.8     1.10      0.028     0.002      1931
+L4         1106    18.0     33.1     1.14      0.023     0.002      1106
+L5          266    26.1     43.2     1.25      0.019     0.002       266
+== A4 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20): 7:22.06 max 1573 MB
+level  clusters     sig  content  sources  coherence  baseline clusters*
+L1            0     0.0      0.0     0.00      0.000     0.000         0
+L2         4986    17.9     68.4     2.84      0.021     0.002      4986
+L3           14    14.6     46.5     2.86      0.014     0.003        14
+L4            0     0.0      0.0     0.00      0.000     0.000         0
+L5            0     0.0      0.0     0.00      0.000     0.000         0
+== AT4 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --two-stage): 8:47.60 max 4464 MB
+Could not load brainfile
+== AP4 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --ppmi-similarity): 32:19.09 max 3359 MB
+level  clusters     sig  content  sources  coherence  baseline clusters*
+L1            0     0.0      0.0     0.00      0.000     0.000         0
+L2         9142    17.9     62.8     2.84      0.023     0.002      9142
+L3           10    15.0     50.8     2.90      0.015     0.001        10
+L4            0     0.0      0.0     0.00      0.000     0.000         0
+L5            0     0.0      0.0     0.00      0.000     0.000         0
+== A4m2 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --min-pair-sources 2): 0:14.67 max 781 MB
+L2          652    10.6    160.9     6.27      0.023     0.002       636
+L3            1     7.0    126.0     4.00      0.035     0.000         1
+== AT4m2 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --min-pair-sources 2 --two-stage): 0:30.66 max 803 MB
+L2          535    12.9    191.1     7.16      0.018     0.002       535
+L3            1    14.0    179.0     7.00      0.020     0.001         1
+== AP4m2 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --min-pair-sources 2 --ppmi-similarity): 1:08.02 max 1195 MB
+L2          788     9.2    140.3     5.80      0.023     0.002       740
+L3            4     9.0     94.8     6.25      0.015     0.001         4
+== AT4 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --two-stage): 35:35.43 max 4401 MB
+L2         9834    17.6     61.6     2.83      0.022     0.002      9834
+L3            1    20.0     60.0     5.00      0.009     0.001         1

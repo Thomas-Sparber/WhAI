@@ -1,0 +1,9 @@
+A4m2                         purity 0.734 chance 0.268 F1 0.753 clustersL2 238 time 0:05.58
+AT4m2                        purity 0.731 chance 0.263 F1 0.769 clustersL2 216 time 0:11.15
+AP4m2                        purity 0.756 chance 0.255 F1 0.788 clustersL2 210 time 0:07.24
+A4m2_s11                     purity 0.730 chance 0.272 F1 0.756 clustersL2 230 time 0:04.20
+AT4m2_s11                    purity 0.737 chance 0.268 F1 0.758 clustersL2 217 time 0:11.03
+AP4m2_s11                    purity 0.761 chance 0.264 F1 0.805 clustersL2 202 time 0:07.42
+A4m2_s13                     purity 0.749 chance 0.267 F1 0.763 clustersL2 225 time 0:05.60
+AT4m2_s13                    purity 0.750 chance 0.268 F1 0.765 clustersL2 215 time 0:10.60
+AP4m2_s13                    purity 0.768 chance 0.262 F1 0.803 clustersL2 203 time 0:06.28

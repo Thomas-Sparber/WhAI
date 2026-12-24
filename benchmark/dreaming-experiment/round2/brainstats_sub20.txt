@@ -1,0 +1,36 @@
+== A4m2 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --min-pair-sources 2): 0:40.18 max 1591 MB
+1798139667 ./include/brain.hpp(815) INFO: Brain successfully loaded, 21649 words, 21 sources, 1776 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  1769  11.5958  176.254  9.0537  1  0.863765
+L3  7  14  160.143  9.85714  1  0.714286
+L4  0  0  0  0  0  0
+L5  0  0  0  0  0  0
+coverage of words seen >= 3 times (7267): in content 0.996422, in signatures 0.462227
+== AT4m2 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --min-pair-sources 2 --two-stage): 2:15.60 max 2135 MB
+1798139836 ./include/brain.hpp(815) INFO: Brain successfully loaded, 21649 words, 21 sources, 1529 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  1523  13.4596  200.829  10.2712  1  0.959947
+L3  6  16.3333  187.667  11.1667  1  1
+L4  0  0  0  0  0  0
+L5  0  0  0  0  0  0
+coverage of words seen >= 3 times (7267): in content 0.99656, in signatures 0.47007
+== AP4m2 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --min-pair-sources 2 --ppmi-similarity): 3:57.27 max 2998 MB
+1798140106 ./include/brain.hpp(815) INFO: Brain successfully loaded, 21649 words, 21 sources, 2035 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  2024  10.5909  161.319  8.36808  1  0.813241
+L3  11  12.5455  166.273  8.63636  1  0.909091
+L4  0  0  0  0  0  0
+L5  0  0  0  0  0  0
+coverage of words seen >= 3 times (7267): in content 0.99656, in signatures 0.461951
+== A4 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20): 10:29.51 max 2318 MB
+1798140770 ./include/brain.hpp(815) INFO: Brain successfully loaded, 21649 words, 21 sources, 12199 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  12075  17.5356  70.9487  3.42948  1  0.165383
+L3  121  13.6446  52.7025  3.4876  1  0.140496
+L4  3  16.6667  71.6667  4  1  0.333333
+L5  0  0  0  0  0  0
+coverage of words seen >= 3 times (7267): in content 1, in signatures 0.995321
