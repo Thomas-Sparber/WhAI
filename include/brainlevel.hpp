@@ -374,7 +374,8 @@ public:
 							}
 
 							float similarity;
-							similarity = c1->compare(*c2); //Compare clusters
+							// always compare in the same direction (lower cluster id first), independent of the thread
+							similarity = (clusterList[i].first < clusterList[j].first) ? c1->compare(*c2) : c2->compare(*c1);
 							//Logger::WRITE_TO_LOG(Logger::Debug, "Compare result (calc): ",similarity,", ",c1->to_short_string(wc)," <=> ",c2->to_short_string(wc));
 
 
@@ -385,7 +386,10 @@ public:
 
 							if(similarity > 0.1f)
 							{
-								localCandidates.push_back({clusterList[i].first, clusterList[j].first, similarity});
+								// c1 < c2: the order must not depend on which thread saw the pair first
+								ClusterIndex a = clusterList[i].first, b = clusterList[j].first;
+								if(b < a)std::swap(a, b);
+								localCandidates.push_back({a, b, similarity});
 							}
 						}
 					}
@@ -529,9 +533,13 @@ public:
 			Logger::WRITE_TO_LOG(Logger::Debug, "Average candidate score: ",avgScore);
 
 			//Sort clusters to merge
+			// Total order (score, then cluster ids): candidates are collected by several threads in arbitrary order,
+			// ties must not depend on that order, otherwise dreaming is not reproducible
 			std::sort(candidates.begin(), candidates.end(), [](const MergeCandidate& a, const MergeCandidate& b)
 			{
-				return a.score > b.score;
+				if(a.score != b.score)return a.score > b.score;
+				if(a.c1 != b.c1)return a.c1 < b.c1;
+				return a.c2 < b.c2;
 			});
 
 			if(candidates[0].score < minScore)
