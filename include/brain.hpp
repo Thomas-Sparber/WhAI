@@ -37,13 +37,22 @@ public:
 		DreamOptions() :
 			deferred(false),
 			minPairSources(1),
-			crossSourceOnly(false)
+			crossSourceOnly(false),
+			pass()
 		{}
 
 		bool deferred;              // train() only collects level 0 clusters; dreaming happens once in dreamDeferred()
 		std::size_t minPairSources; // dreamDeferred(): level 0 clusters (word pairs) from fewer sources are dropped before dreaming
 		bool crossSourceOnly;       // never merge two clusters that share a source
+		BrainLevel::DreamPassOptions pass; // candidate search and stopping of each dreaming pass
 	};
+
+	BrainLevel::DreamPassOptions passOptions() const
+	{
+		BrainLevel::DreamPassOptions p = dreamOptions.pass;
+		p.crossSourceOnly = p.crossSourceOnly || dreamOptions.crossSourceOnly;
+		return p;
+	}
 
 	void setDreamOptions(const DreamOptions &options)
 	{
@@ -218,13 +227,13 @@ public:
 		{
 			Logger::WRITE_TO_LOG(Logger::Debug, "Brain level ",(i+1)," is dreaming...");
 			bool isLevel0 = (i == 0);
-			const std::vector<ClusterIndex> abstractedClusters = levels[i].dream(isLevel0, wc, cc, dreamOptions.crossSourceOnly);
+			const std::vector<ClusterIndex> abstractedClusters = levels[i].dream(isLevel0, wc, cc, passOptions());
 
 			levels[i + 1].insertClusters(abstractedClusters, cc);
 		}
 
 		Logger::WRITE_TO_LOG(Logger::Debug, "Brain level ",levels.size()," is dreaming...");
-		const std::vector<ClusterIndex> abstractedClusters = levels[levels.size() - 1].dream(false, wc, cc, dreamOptions.crossSourceOnly);
+		const std::vector<ClusterIndex> abstractedClusters = levels[levels.size() - 1].dream(false, wc, cc, passOptions());
 		levels[levels.size() - 1].insertClusters(abstractedClusters, cc);
 
 		Logger::WRITE_TO_LOG(Logger::Debug, "Brain finished dreaming.");

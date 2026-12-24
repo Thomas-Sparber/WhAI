@@ -36,6 +36,7 @@ int main(int argc, char *args[])
 		cout<<" - generate \"prompt\" [--seed N] [--length N] [--temperature T] [--beta B] [--sentence] [--explain]"<<endl;
 		cout<<" - generate-legacy \"word\"    (old cluster bigram generation)"<<endl;
 		cout<<" - train-corpus <directory> [--stats-only] [--dream-at-end] [--min-pair-sources N] [--cross-source]"<<endl;
+		cout<<"       [--new-sources] [--candidates-per-word N] [--keep-frequent-words] [--no-elbow] [--cosine] [--min-score S] [--prefilter-candidates]"<<endl;
 		cout<<"       (trains all *.txt files in sorted order, one paragraph per document)"<<endl;
 		cout<<" - brain-stats brainfile   (clusters per level, words and sources per cluster)"<<endl;
 		cout<<" - crawl [optional-max-links]"<<endl;
@@ -151,6 +152,26 @@ int main(int argc, char *args[])
 			double n = std::max<double>(1.0, clusters.size());
 			cout<<"L"<<(l + 1)<<"  "<<clusters.size()<<"  "<<signature / n<<"  "<<content / n<<"  "<<sources / n<<"  "<<multi / n<<"  "<<many / n<<endl;
 		}
+
+		// coverage: share of the words seen at least 3 times that occur in the content / signature of any cluster
+		vector<bool> inContent(stats.getWc().getWords().size(), false), inSignature(stats.getWc().getWords().size(), false);
+		for(const auto &level : stats.getBrainLevels())
+		{
+			for(ClusterIndex c : level.getAllClusters())
+			{
+				for(const ConnectedWord &cw : stats.getCc()[c]->getContent())if(cw.word.id < inContent.size())inContent[cw.word.id] = true;
+				for(WordIndex w : stats.getCc()[c]->getSignature())if(w.id < inSignature.size())inSignature[w.id] = true;
+			}
+		}
+		double eligible = 0, coveredContent = 0, coveredSignature = 0;
+		for(std::size_t w = 1; w < inContent.size(); ++w)
+		{
+			if(stats.getWordFrequency(WordIndex(w)) < 3)continue;
+			eligible += 1;
+			if(inContent[w])coveredContent += 1;
+			if(inSignature[w])coveredSignature += 1;
+		}
+		cout<<"coverage of words seen >= 3 times ("<<eligible<<"): in content "<<coveredContent / std::max(1.0, eligible)<<", in signatures "<<coveredSignature / std::max(1.0, eligible)<<endl;
 	}
 	else if(command == "generate-legacy")
 	{
@@ -159,7 +180,7 @@ int main(int argc, char *args[])
 	}
 	else if(command == "train-corpus")
 	{
-		Logger::setLogLevel(Logger::Info);
+		Logger::setLogLevel(getenv("WHAI_DEBUG") ? Logger::Debug : Logger::Info);
 		bool statsOnly = false;
 		Brain::DreamOptions dreamOptions;
 		for(int i = 3; i < argc; ++i)
@@ -169,6 +190,13 @@ int main(int argc, char *args[])
 			else if(a == "--dream-at-end")dreamOptions.deferred = true;
 			else if(a == "--min-pair-sources" && i + 1 < argc)dreamOptions.minPairSources = static_cast<std::size_t>(atoi(args[++i]));
 			else if(a == "--cross-source")dreamOptions.crossSourceOnly = true;
+			else if(a == "--new-sources")dreamOptions.pass.requireNewSources = true;
+			else if(a == "--candidates-per-word" && i + 1 < argc)dreamOptions.pass.candidatesPerWord = static_cast<std::size_t>(atoi(args[++i]));
+			else if(a == "--keep-frequent-words")dreamOptions.pass.skipFrequentWords = false;
+			else if(a == "--no-elbow")dreamOptions.pass.useElbow = false;
+			else if(a == "--cosine")dreamOptions.pass.cosineSimilarity = true;
+			else if(a == "--prefilter-candidates")dreamOptions.pass.prefilterCandidates = true;
+			else if(a == "--min-score" && i + 1 < argc)dreamOptions.pass.minScore = static_cast<float>(atof(args[++i]));
 			else
 			{
 				cout<<"Unknown option "<<a<<endl;

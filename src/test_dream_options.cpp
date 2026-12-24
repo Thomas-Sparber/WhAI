@@ -105,6 +105,72 @@ int main(int /*argc*/, char */*args*/[])
 			}
 	}
 
+	// 6. building blocks: cosine of idf weighted content, source subset rule
+	{
+		Cluster a, b, c;
+		a.addContent(WordIndex(1), 2, 1.0f); a.addContent(WordIndex(2), 1, 1.0f);
+		b.addContent(WordIndex(1), 2, 1.0f); b.addContent(WordIndex(2), 1, 1.0f);
+		c.addContent(WordIndex(3), 5, 1.0f);
+		CHECK(std::abs(BrainLevel::cosine(a, b, {}) - 1.0f) < 1e-5f);
+		CHECK(BrainLevel::cosine(a, c, {}) == 0.0f);
+		// a word with idf 0 does not count: only word 2 remains, both clusters still identical
+		std::vector<float> idf = {1.0f, 0.0f, 1.0f, 1.0f};
+		CHECK(std::abs(BrainLevel::cosine(a, b, idf) - 1.0f) < 1e-5f);
+		Cluster d;
+		d.addContent(WordIndex(1), 2, 1.0f); d.addContent(WordIndex(3), 1, 1.0f);
+		CHECK(BrainLevel::cosine(a, d, {}) > 0.0f);
+		CHECK(BrainLevel::cosine(a, d, idf) == 0.0f); // they only share the word with idf 0
+
+		a.addSource(SourceIndex(1), 1);
+		b.addSource(SourceIndex(1), 1); b.addSource(SourceIndex(2), 1);
+		c.addSource(SourceIndex(3), 1);
+		CHECK(BrainLevel::sourcesSubset(a, b));
+		CHECK(!BrainLevel::sourcesSubset(b, a));
+		CHECK(!BrainLevel::sourcesSubset(a, c));
+		CHECK(BrainLevel::shareSource(a, b));
+		CHECK(!BrainLevel::shareSource(a, c));
+	}
+
+	// 7. the configuration of the dreaming experiment: deferred, merges must add sources, prefiltered candidates, cosine
+	{
+		Brain b(3);
+		Brain::DreamOptions o = deferred;
+		o.pass.requireNewSources = true;
+		o.pass.candidatesPerWord = 30;
+		o.pass.useElbow = false;
+		o.pass.cosineSimilarity = true;
+		o.pass.minScore = 0.2f;
+		o.pass.prefilterCandidates = true;
+		b.setDreamOptions(o);
+		// more text: three sources that describe the same topics with varying words
+		const char *subjects[] = {"rocket", "probe", "satellite", "whale", "shark", "dolphin"};
+		const char *verbs[] = {"reaches", "orbits", "circles", "swims", "dives", "hunts"};
+		const char *objects[] = {"planet", "moon", "comet", "reef", "ocean", "island"};
+		for(int s = 0; s < 3; ++s)
+		{
+			std::string text;
+			for(int i = 0; i < 120; ++i)
+			{
+				int topic = (i / 3) % 2;
+				text += std::string("the ") + subjects[topic * 3 + (i + s) % 3] + " " + verbs[topic * 3 + (i * 2 + s) % 3] + " the " + objects[topic * 3 + (i * 5 + s) % 3] + " quickly . ";
+			}
+			b.train(text, sources[s]);
+		}
+		b.dreamDeferred();
+		std::size_t merged = 0;
+		for(std::size_t l = 1; l < b.getBrainLevels().size(); ++l)
+			for(ClusterIndex c : b.getBrainLevels()[l].getAllClusters())
+			{
+				if(b.getCc()[c]->getSignature().size() > 2)
+				{
+					++merged;
+					CHECK(b.getCc()[c]->getSources().size() >= 2);
+				}
+			}
+		Logger::WRITE_TO_LOG(Logger::Status, "experiment configuration: ",merged," merged clusters, all from >= 2 sources");
+		CHECK(merged > 0);
+	}
+
 	// 5. default options == no options
 	{
 		Brain a(3), b(3);

@@ -11,6 +11,7 @@
 #include <wordvectorcomponent.hpp>
 
 #include <algorithm>
+#include <atomic>
 #include <future>
 #include <iomanip>
 #include <list>
@@ -247,6 +248,86 @@ public:
 		return bestIndex;
 	}
 
+	// Options of one dreaming pass. The defaults reproduce the original behavior.
+	struct DreamPassOptions
+	{
+		DreamPassOptions() :
+			crossSourceOnly(false),
+			requireNewSources(false),
+			candidatesPerWord(0),
+			skipFrequentWords(true),
+			useElbow(true),
+			cosineSimilarity(false),
+			minScore(0.15f),
+			prefilterCandidates(false)
+		{}
+
+		bool crossSourceOnly;          // never merge clusters that share a source
+		bool requireNewSources;        // a merge must add sources: neither source set may contain the other
+		std::size_t candidatesPerWord; // how many of the strongest clusters per word are compared pairwise (0 = max(mean - std, 5))
+		bool skipFrequentWords;        // skip words that occur in more than mean + std clusters
+		bool useElbow;                 // stop each epoch at the "natural cut-off"; false = merge all candidates >= min score
+		bool cosineSimilarity;         // compare clusters by the cosine of their idf weighted content instead of Cluster::compare
+		float minScore;                // candidates below this similarity are never merged
+		bool prefilterCandidates;      // filter excluded clusters out before the best X clusters per word are chosen
+	};
+
+	// Cosine of the idf weighted content vectors (content weight = frequency * percentage)
+	static float cosine(const Cluster &a, const Cluster &b, const std::vector<float> &idf)
+	{
+		const std::vector<ConnectedWord> &ca = const_cast<Cluster&>(a).getContent();
+		const std::vector<ConnectedWord> &cb = const_cast<Cluster&>(b).getContent();
+		auto weight = [&idf](const ConnectedWord &c)
+		{
+			float w = idf.empty() || c.word.id >= idf.size() ? 1.0f : idf[c.word.id];
+			return static_cast<double>(c.frequency) * c.percentage * w;
+		};
+		double dot = 0, na = 0, nb = 0;
+		for(const ConnectedWord &c : ca){ double w = weight(c); na += w * w; }
+		for(const ConnectedWord &c : cb){ double w = weight(c); nb += w * w; }
+		auto i = ca.begin();
+		auto j = cb.begin();
+		while(i != ca.end() && j != cb.end())
+		{
+			if(i->word == j->word){ dot += weight(*i) * weight(*j); ++i; ++j; }
+			else if(i->word < j->word)++i;
+			else ++j;
+		}
+		if(na <= 0 || nb <= 0)return 0.0f;
+		return static_cast<float>(dot / std::sqrt(na * nb));
+	}
+
+	// idf of every word over the content of the given clusters
+	static std::vector<float> contentIdf(const std::vector<ClusterIndex> &clusters, const ClusterContainer &cc)
+	{
+		std::vector<float> df;
+		for(ClusterIndex c : clusters)
+		{
+			for(const ConnectedWord &cw : cc[c]->getContent())
+			{
+				if(df.size() <= cw.word.id)df.resize(cw.word.id + 1, 0.0f);
+				df[cw.word.id] += 1.0f;
+			}
+		}
+		const float n = static_cast<float>(clusters.size());
+		for(float &d : df)d = d > 0 ? std::log((n + 1.0f) / (d + 0.5f)) : 0.0f;
+		return df;
+	}
+
+	// true if every source of a is also a source of b
+	static bool sourcesSubset(const Cluster &a, const Cluster &b)
+	{
+		const std::vector<Source> &sa = const_cast<Cluster&>(a).getSources();
+		const std::vector<Source> &sb = const_cast<Cluster&>(b).getSources();
+		auto j = sb.begin();
+		for(const Source &s : sa)
+		{
+			while(j != sb.end() && j->source < s.source)++j;
+			if(j == sb.end() || !(j->source == s.source))return false;
+		}
+		return true;
+	}
+
 	// true if both clusters share at least one source (sources are sorted by source index)
 	static bool shareSource(const Cluster &a, const Cluster &b)
 	{
@@ -263,7 +344,7 @@ public:
 		return false;
 	}
 
-	std::vector<MergeCandidate> calculateMergeCandidates(const std::vector<ClusterIndex> &currentClusters, const std::unordered_set<WordIndex> &stopWordsSet, const ClusterContainer &cc, const WordContainer &/*wc*/, bool crossSourceOnly = false)
+	std::vector<MergeCandidate> calculateMergeCandidates(const std::vector<ClusterIndex> &currentClusters, const std::unordered_set<WordIndex> &stopWordsSet, const ClusterContainer &cc, const WordContainer &/*wc*/, const DreamPassOptions &options = DreamPassOptions())
 	{
 		std::size_t estimatedCandidates = currentClusters.size() * 100;
 		std::size_t maxPossible = (currentClusters.size() * (currentClusters.size() - 1)) / 2;
@@ -274,6 +355,9 @@ public:
 
 		std::vector<MergeCandidate> candidates;
 		candidates.reserve(candidatesCapacity);
+
+		std::vector<float> idf;
+		if(options.cosineSimilarity)idf = contentIdf(currentClusters, cc);
 
 		std::vector<bool> isActive(cc.size(), false);
 		for(ClusterIndex cluster : currentClusters)isActive[cluster.id] = true;
@@ -310,7 +394,13 @@ public:
 		float stdDevWordConnections = computeStdDev(wordClusterWeight, meanWordConnections, [](const auto &v) { return static_cast<float>(v.second.size()); });
 		std::size_t tooManyWordConnections = static_cast<std::size_t>(std::max(meanWordConnections + stdDevWordConnections, 5.0f));
 		std::size_t bestXClustersPerWord = static_cast<std::size_t>(std::max(meanWordConnections - stdDevWordConnections, 5.0f));
+		if(options.candidatesPerWord > 0)bestXClustersPerWord = options.candidatesPerWord;
+		if(!options.skipFrequentWords)tooManyWordConnections = SIZE_MAX;
 		sortClusterWeights();
+
+		std::atomic<std::size_t> comparedPairs(0), skippedWords(0);
+		std::size_t stopwordClusters = 0;
+		for(ClusterIndex idx : currentClusters)if(hasStopwordRef[idx.id])++stopwordClusters;
 
 		std::vector<decltype(wordClusterWeight.begin())> iterators;
 		iterators.reserve(wordClusterWeight.size());
@@ -336,10 +426,23 @@ public:
 					continue;
 				}
 
-				const std::vector<std::pair<ClusterIndex,float>>& clusterList = it->second;
+				// prefilterCandidates: remove inactive clusters and clusters with stopword references before the best X are chosen,
+				// otherwise they occupy the best X places and are skipped afterwards
+				std::vector<std::pair<ClusterIndex,float>> filteredList;
+				if(options.prefilterCandidates)
+				{
+					for(const auto &entry : it->second)
+					{
+						if(entry.first.id >= isActive.size() || !isActive[entry.first.id])continue;
+						if(findStopWords && hasStopwordRef[entry.first.id])continue;
+						if(!filteredList.empty() && filteredList.back().first == entry.first)continue;
+						filteredList.push_back(entry);
+					}
+				}
+				const std::vector<std::pair<ClusterIndex,float>>& clusterList = options.prefilterCandidates ? filteredList : it->second;
 				//Logger::WRITE_TO_LOG(Logger::Debug, "Calculating similarity: ",std::setw(10),i,"/",std::setw(10),toCombine.size());
 
-				if(clusterList.size() > tooManyWordConnections) continue;	//TODO check if good
+				if(clusterList.size() > tooManyWordConnections){ ++skippedWords; continue; }	//TODO check if good
 
 				for(size_t i = 0; i < clusterList.size() && i < bestXClustersPerWord; ++i)
 				{
@@ -390,11 +493,14 @@ public:
 							}
 
 							// optional: only merge clusters that come from different sources (cross-document abstraction)
-							if(crossSourceOnly && shareSource(*c1, *c2))continue;
+							if(options.crossSourceOnly && shareSource(*c1, *c2))continue;
+							if(options.requireNewSources && (sourcesSubset(*c1, *c2) || sourcesSubset(*c2, *c1)))continue;
 
 							float similarity;
 							// always compare in the same direction (lower cluster id first), independent of the thread
-							similarity = (clusterList[i].first < clusterList[j].first) ? c1->compare(*c2) : c2->compare(*c1);
+							++comparedPairs;
+							if(options.cosineSimilarity)similarity = cosine(*c1, *c2, idf);
+							else similarity = (clusterList[i].first < clusterList[j].first) ? c1->compare(*c2) : c2->compare(*c1);
 							//Logger::WRITE_TO_LOG(Logger::Debug, "Compare result (calc): ",similarity,", ",c1->to_short_string(wc)," <=> ",c2->to_short_string(wc));
 
 
@@ -420,6 +526,10 @@ public:
 				candidates.insert(candidates.end(), localCandidates.begin(), localCandidates.end());
 			}
 		}
+
+		Logger::WRITE_TO_LOG(Logger::Debug, "Candidate search: ",currentClusters.size()," clusters, ",stopwordClusters," with a stopword reference (excluded), ",
+			iterators.size()," words, ",skippedWords.load()," skipped as too frequent (> ",tooManyWordConnections," clusters), ",
+			bestXClustersPerWord," clusters per word, ",comparedPairs.load()," pairs compared, ",candidates.size()," candidates");
 
 		return candidates;
 	}
@@ -511,7 +621,7 @@ public:
 		return stopWordSet;
 	}
 
-	std::vector<ClusterIndex> dream(bool findStopWords, const WordContainer &wc, ClusterContainer &cc, bool crossSourceOnly = false)
+	std::vector<ClusterIndex> dream(bool findStopWords, const WordContainer &wc, ClusterContainer &cc, const DreamPassOptions &options = DreamPassOptions())
 	{
 		Logger::WRITE_TO_LOG(Logger::Debug, "BrainLevel is dreaming... merging clusters.");
 
@@ -530,13 +640,13 @@ public:
 			stopWordsSet = getStopWords(wc);
 		}
 
-		const float minScore = 0.15f;
+		const float minScore = options.minScore;
 
 		while(keepDreaming)
 		{
 			Logger::WRITE_TO_LOG(Logger::Debug, "Dreaming epoch ",epochCounter,": ",currentClusters.size()," clusters.");
 
-			std::vector<MergeCandidate> candidates = calculateMergeCandidates(currentClusters, stopWordsSet, cc, wc, crossSourceOnly);
+			std::vector<MergeCandidate> candidates = calculateMergeCandidates(currentClusters, stopWordsSet, cc, wc, options);
 
 			if(candidates.size() == 0)
 			{
@@ -569,7 +679,9 @@ public:
 
 			Logger::WRITE_TO_LOG(Logger::Debug, candidates.size()," candidates remaining for searching elbow index, highest score: ",candidates[0].score,", lowest: ",candidates[candidates.size()-1].score);
 
-			size_t elbowIndex = findElbowCutoff(candidates, minScore);
+			size_t elbowIndex = 0;
+			if(options.useElbow)elbowIndex = findElbowCutoff(candidates, minScore);
+			else while(elbowIndex < candidates.size() && candidates[elbowIndex].score >= minScore)++elbowIndex;
 
 			if(elbowIndex == 0)
 			{
