@@ -316,9 +316,11 @@ public:
 			if(weight <= 0)continue;
 			for(const auto &e : vectors[c.word.id])sum[e.first] += weight * e.second;
 		}
-		SparseVector v(sum.begin(), sum.end());
-		std::sort(v.begin(), v.end(), [](const auto &a, const auto &b){ return a.second > b.second || (a.second == b.second && a.first < b.first); });
-		if(v.size() > 64)v.resize(64);
+		SparseVector all(sum.begin(), sum.end());
+		const std::size_t keep = std::min<std::size_t>(64, all.size());
+		std::partial_sort(all.begin(), all.begin() + keep, all.end(), [](const auto &a, const auto &b){ return a.second > b.second || (a.second == b.second && a.first < b.first); });
+		// a new vector of exactly the kept size: resize() would keep the capacity of all dimensions (~90k cached vectors)
+		SparseVector v(all.begin(), all.begin() + keep);
 		double norm = 0;
 		for(const auto &e : v)norm += static_cast<double>(e.second) * e.second;
 		norm = std::sqrt(norm);
@@ -420,7 +422,6 @@ public:
 
 		std::size_t candidatesCapacity = std::min(estimatedCandidates, maxPossible);
 
-		const std::size_t partitions = 4096;
 
 		std::vector<MergeCandidate> candidates;
 		candidates.reserve(candidatesCapacity);
@@ -448,8 +449,7 @@ public:
 		std::vector<bool> isActive(cc.size(), false);
 		for(ClusterIndex cluster : currentClusters)isActive[cluster.id] = true;
 
-		std::vector<std::unordered_set<std::pair<std::size_t,std::size_t>,pair_hasher>> checkedSets(partitions);
-		std::vector<std::mutex> checkedSetsMutex(partitions);
+		std::vector<std::uint64_t> pairs; // phase 1: candidate pairs (lower cluster id << 32 | higher cluster id)
 
 		bool findStopWords = (stopWordsSet.size() > 0);
 		auto isStopWord = [&stopWordsSet](WordIndex word)
@@ -498,8 +498,8 @@ public:
 		//Compare all clusters with each other
 		#pragma omp parallel
 		{
-			std::vector<MergeCandidate> localCandidates;
-			localCandidates.reserve(1000);
+			std::vector<std::uint64_t> localPairs;
+			localPairs.reserve(1000);
 
 			#pragma omp for schedule(dynamic, 64)
 			for(size_t idx = 0; idx < iterators.size(); ++idx)
@@ -566,18 +566,41 @@ public:
 								continue;
 							}
 
-							std::size_t minId = std::min(clusterList[i].first.id, clusterList[j].first.id);
-							std::size_t maxId = std::max(clusterList[i].first.id, clusterList[j].first.id);
-							std::pair<std::size_t,std::size_t> checkedSet = { minId, maxId };
-							std::size_t index = (minId ^ maxId) % partitions;
-							{
-								std::unique_lock<std::mutex> lock(checkedSetsMutex[index]);
-								if(!checkedSets[index].insert(checkedSet).second)
-								{
-									continue;
-								}
-							}
+							// phase 1 only collects the pair; duplicates are removed by sorting, then phase 2 compares every pair once
+							// (a global hash set of all compared pairs needed ~50 bytes per pair, a sorted key list needs 8)
+							std::uint64_t minId = std::min(clusterList[i].first.id, clusterList[j].first.id);
+							std::uint64_t maxId = std::max(clusterList[i].first.id, clusterList[j].first.id);
+							localPairs.push_back((minId << 32) | maxId);
+						}
+					}
+				}
+			}
 
+			#pragma omp critical
+			{
+				pairs.insert(pairs.end(), localPairs.begin(), localPairs.end());
+			}
+		}
+
+		std::sort(pairs.begin(), pairs.end());
+		pairs.erase(std::unique(pairs.begin(), pairs.end()), pairs.end());
+
+		// phase 2: filters and similarity of every distinct pair
+		#pragma omp parallel
+		{
+			std::vector<MergeCandidate> localCandidates;
+			localCandidates.reserve(1000);
+
+			#pragma omp for schedule(dynamic, 4096)
+			for(std::size_t p = 0; p < pairs.size(); ++p)
+			{
+				ClusterIndex first(static_cast<std::size_t>(pairs[p] >> 32));
+				ClusterIndex second(static_cast<std::size_t>(pairs[p] & 0xFFFFFFFFULL));
+				Cluster *c1 = cc[first].get();
+				Cluster *c2 = cc[second].get();
+				{
+					{
+						{
 							// optional: only merge clusters that come from different sources (cross-document abstraction)
 							if(options.crossSourceOnly && shareSource(*c1, *c2))continue;
 							if(options.requireNewSources && (sourcesSubset(*c1, *c2) || sourcesSubset(*c2, *c1)))continue;
@@ -592,9 +615,9 @@ public:
 							float similarity;
 							// always compare in the same direction (lower cluster id first), independent of the thread
 							++comparedPairs;
-							if(options.wordVectors)similarity = sparseDot(vectorCache[clusterList[i].first.id], vectorCache[clusterList[j].first.id]);
+							if(options.wordVectors)similarity = sparseDot(vectorCache[first.id], vectorCache[second.id]);
 							else if(options.cosineSimilarity)similarity = cosine(*c1, *c2, idf);
-							else similarity = (clusterList[i].first < clusterList[j].first) ? c1->compare(*c2) : c2->compare(*c1);
+							else similarity = c1->compare(*c2); // first < second: always the same direction
 							//Logger::WRITE_TO_LOG(Logger::Debug, "Compare result (calc): ",similarity,", ",c1->to_short_string(wc)," <=> ",c2->to_short_string(wc));
 
 
@@ -605,10 +628,7 @@ public:
 
 							if(similarity > 0.1f)
 							{
-								// c1 < c2: the order must not depend on which thread saw the pair first
-								ClusterIndex a = clusterList[i].first, b = clusterList[j].first;
-								if(b < a)std::swap(a, b);
-								localCandidates.push_back({a, b, similarity});
+								localCandidates.push_back({first, second, similarity});
 							}
 						}
 					}
@@ -860,7 +880,12 @@ public:
 				break;
 			}
 
+#if defined(__GLIBC__) && (__GLIBC__ > 2 || (__GLIBC__ == 2 && __GLIBC_MINOR__ >= 33))
+			Logger::WRITE_TO_LOG(Logger::Debug, "Dreaming epoch finished. Now ",epochResult.size()," Clusters. Memory ",residentMB()," MB resident, ",
+				mallinfo2().uordblks / (1024 * 1024)," MB heap in use, cluster container ",cc.size());
+#else
 			Logger::WRITE_TO_LOG(Logger::Debug, "Dreaming epoch finished. Now ",epochResult.size()," Clusters. Memory ",residentMB()," MB, cluster container ",cc.size());
+#endif
 
 #if defined(__GLIBC__)
 			// many small vectors are freed every epoch (released intermediate clusters, rebuilt indices):

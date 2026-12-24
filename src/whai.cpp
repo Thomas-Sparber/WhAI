@@ -39,7 +39,7 @@ int main(int argc, char *args[])
 		cout<<" - train-corpus <directory> [--stats-only] [--dream-at-end] [--min-pair-sources N] [--cross-source]"<<endl;
 		cout<<"       [--new-sources] [--candidates-per-word N] [--keep-frequent-words] [--no-elbow] [--cosine] [--min-score S] [--prefilter-candidates]"<<endl;
 		cout<<"       [--stopword-df X] [--strip-content-stopwords] [--max-signature N] [--two-stage] [--ppmi-similarity]"<<endl;
-		cout<<"       [--avoid-single-source] [--one-pass-collection] [--no-cluster-successors]"<<endl;
+		cout<<"       [--avoid-single-source] [--one-pass-collection] [--no-cluster-successors] [--concepts-from brainfile]"<<endl;
 		cout<<"       (trains all *.txt files in sorted order, one paragraph per document)"<<endl;
 		cout<<" - brain-stats brainfile   (clusters per level, words and sources per cluster)"<<endl;
 		cout<<" - crawl [optional-max-links]"<<endl;
@@ -186,6 +186,7 @@ int main(int argc, char *args[])
 		Logger::setLogLevel(getenv("WHAI_DEBUG") ? Logger::Debug : Logger::Info);
 		bool statsOnly = false;
 		bool ppmiSimilarity = false;
+		string conceptsFrom;
 		Brain::DreamOptions dreamOptions;
 		for(int i = 3; i < argc; ++i)
 		{
@@ -208,6 +209,7 @@ int main(int argc, char *args[])
 			else if(a == "--one-pass-collection")dreamOptions.twoPassCollection = false;
 			else if(a == "--no-cluster-successors")dreamOptions.storeClusterSuccessors = false;
 			else if(a == "--ppmi-similarity")ppmiSimilarity = true;
+			else if(a == "--concepts-from" && i + 1 < argc)conceptsFrom = args[++i];
 			else if(a == "--min-score" && i + 1 < argc)dreamOptions.pass.minScore = static_cast<float>(atof(args[++i]));
 			else
 			{
@@ -257,6 +259,39 @@ int main(int argc, char *args[])
 			Logger::WRITE_TO_LOG(Logger::Info, file,": ",paragraphs," paragraphs");
 		}
 
+		if(!conceptsFrom.empty() && !dreamOptions.deferred)
+		{
+			cout<<"--concepts-from needs --dream-at-end"<<endl;
+			return 1;
+		}
+		if(!statsOnly && !conceptsFrom.empty())
+		{
+			// concepts of another brain (e.g. the previous epoch or a general brain) decide the similarity from the start.
+			// The words are mapped by their text, so the other brain may have been trained on other data.
+			auto vectors = std::make_shared<std::vector<BrainLevel::SparseVector>>(brain.getWc().getWords().size());
+			std::size_t mapped = 0;
+			{
+				Brain other(5);
+				ifstream otherIn(conceptsFrom, std::ios::binary);
+				if(!otherIn || !other.load(otherIn))
+				{
+					cout<<"Could not load "<<conceptsFrom<<endl;
+					return 1;
+				}
+				auto otherVectors = other.conceptVectors();
+				for(std::size_t w = 1; w < vectors->size(); ++w)
+				{
+					WordIndex o = other.getWc().getExistingIndex(brain.getWc()[WordIndex(w)]);
+					if(o == other.getWc().getEmptyWordIndex() || o.id >= otherVectors->size() || (*otherVectors)[o.id].empty())continue;
+					(*vectors)[w] = (*otherVectors)[o.id];
+					++mapped;
+				}
+			}
+			Brain::DreamOptions withConcepts = brain.getDreamOptions();
+			withConcepts.pass.wordVectors = vectors;
+			brain.setDreamOptions(withConcepts);
+			Logger::WRITE_TO_LOG(Logger::Info, "Concepts from ",conceptsFrom,": ",mapped," of ",vectors->size() - 1," words have a concept vector");
+		}
 		if(!statsOnly && dreamOptions.deferred && ppmiSimilarity)
 		{
 			// control for the concept vectors: compare clusters by the PPMI vectors of their content words
