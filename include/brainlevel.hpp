@@ -11,6 +11,9 @@
 #include <wordvectorcomponent.hpp>
 
 #include <algorithm>
+#if defined(__GLIBC__)
+#include <malloc.h>
+#endif
 #include <atomic>
 #include <future>
 #include <iomanip>
@@ -705,6 +708,7 @@ public:
 		std::unordered_map<std::pair<std::vector<WordIndex>*,std::vector<WordIndex>*>,double,vector_pair_hasher> percentages;
 
 		std::vector<ClusterIndex> currentClusters = clusters;
+		const std::size_t firstNewCluster = cc.size(); // clusters with a higher index are created during this pass
 		std::vector<bool> touchedClusters;
 
 		int keepDreaming = true;
@@ -809,6 +813,12 @@ public:
 
 				epochResult.push_back(metaIndex);
 
+				// intermediate clusters of this pass that went into the new cluster are not used anymore
+				for(ClusterIndex merged : {candidate.c1, candidate.c2})
+				{
+					if(merged.id >= firstNewCluster && merged != metaIndex)cc[merged]->releaseMemory();
+				}
+
 				alreadyMerged[metaIndex.id] = true;
 				alreadyMerged[candidate.c1.id] = true;
 				alreadyMerged[candidate.c2.id] = true;
@@ -835,6 +845,12 @@ public:
 			}
 
 			Logger::WRITE_TO_LOG(Logger::Debug, "Dreaming epoch finished. Now ",epochResult.size()," Clusters.");
+
+#if defined(__GLIBC__)
+			// many small vectors are freed every epoch (released intermediate clusters, rebuilt indices):
+			// give the free heap back to the system, otherwise the resident memory keeps growing
+			malloc_trim(0);
+#endif
 
 			currentClusters = epochResult;
 			epochCounter++;

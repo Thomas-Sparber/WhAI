@@ -586,6 +586,16 @@ public:
 		return references;
 	}
 
+	// Frees content, successors and sources. Used for intermediate clusters of a dreaming pass that were merged
+	// into a new cluster and are not referenced anymore (the signature is kept for the signature index).
+	void releaseMemory()
+	{
+		std::vector<ConnectedWord>().swap(content);
+		std::vector<NextWord>().swap(nextWords);
+		std::vector<Source>().swap(sources);
+		totalFrequency = 0;
+	}
+
 	std::size_t getReferencesSize() const
 	{
 		return references.size();
