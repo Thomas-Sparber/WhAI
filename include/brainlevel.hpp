@@ -11,6 +11,7 @@
 #include <wordvectorcomponent.hpp>
 
 #include <algorithm>
+#include <cstdio>
 #include <functional>
 #if defined(__GLIBC__)
 #include <malloc.h>
@@ -254,6 +255,15 @@ public:
 		
 		Logger::WRITE_TO_LOG(Logger::Debug, "Geometric elbow found at: ",wordFrequencies[bestIndex].first," index: ",bestIndex);
 		return bestIndex;
+	}
+
+	// resident memory of the process in MB (Linux), for debug logs
+	static std::size_t residentMB()
+	{
+		std::size_t pages = 0, resident = 0;
+		std::FILE *f = std::fopen("/proc/self/statm", "r");
+		if(f){ if(std::fscanf(f, "%zu %zu", &pages, &resident) != 2)resident = 0; std::fclose(f); }
+		return resident * 4096 / (1024 * 1024);
 	}
 
 	// Options of one dreaming pass. The defaults reproduce the original behavior.
@@ -611,6 +621,7 @@ public:
 			}
 		}
 
+		Logger::WRITE_TO_LOG(Logger::Debug, "Memory after candidate search: ",residentMB()," MB (",candidates.size()," candidates, vector cache ",vectorCache.size()," slots)");
 		Logger::WRITE_TO_LOG(Logger::Debug, "Candidate search: ",currentClusters.size()," clusters, ",stopwordClusters," with a stopword reference (excluded), ",
 			iterators.size()," words, ",skippedWords.load()," skipped as too frequent (> ",tooManyWordConnections," clusters), ",
 			bestXClustersPerWord," clusters per word, ",comparedPairs.load()," pairs compared, ",candidates.size()," candidates");
@@ -849,7 +860,7 @@ public:
 				break;
 			}
 
-			Logger::WRITE_TO_LOG(Logger::Debug, "Dreaming epoch finished. Now ",epochResult.size()," Clusters.");
+			Logger::WRITE_TO_LOG(Logger::Debug, "Dreaming epoch finished. Now ",epochResult.size()," Clusters. Memory ",residentMB()," MB, cluster container ",cc.size());
 
 #if defined(__GLIBC__)
 			// many small vectors are freed every epoch (released intermediate clusters, rebuilt indices):

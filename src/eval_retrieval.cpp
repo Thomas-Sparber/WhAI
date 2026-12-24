@@ -1,6 +1,7 @@
 // Retrieval benchmark: does the dreaming hierarchy help to find knowledge?
 //
 // Usage: ./eval_retrieval <brainfile> <queries.jsonl> [split: tune|test|all]
+//        ./eval_retrieval <brainfile> <article_queries.tsv>     (article mode: A@1, A@3 = rank of the right article)
 //
 // The brain must have been trained with `whai train-corpus <dir>` (one document per paragraph).
 // queries.jsonl lines: {"id": "<file>.txt#<paragraph index>", "type": "keyword"|"paraphrase", "query": "..."}
@@ -42,7 +43,8 @@ struct BenchQuery
 	string id;
 	string type;
 	string text;
-	std::uint32_t target;
+	std::uint32_t target;    // target paragraph (paragraph mode)
+	std::size_t targetSource; // target article (article mode)
 	std::size_t sampleIndex;
 };
 
@@ -133,8 +135,33 @@ int main(int argc, char *args[])
 		}
 	}
 
-	// queries
+	// queries: *.jsonl = paragraph mode (see above), *.tsv = article mode: <file name><TAB><query>, the target is the article
 	vector<BenchQuery> queries;
+	const bool articleMode = string(args[2]).size() > 4 && string(args[2]).substr(string(args[2]).size() - 4) == ".tsv";
+	if(articleMode)
+	{
+		std::map<string, std::size_t> sourceOfFile;
+		for(std::size_t d = 0; d < docs.size(); ++d)sourceOfFile[baseName(brain.getSc()[docs[d].source])] = docs[d].source.id;
+		std::ifstream in(args[2]);
+		string line;
+		std::size_t n = 0;
+		while(std::getline(in, line))
+		{
+			std::size_t tab = line.find('\t');
+			if(tab == string::npos)continue;
+			auto it = sourceOfFile.find(line.substr(0, tab));
+			if(it == sourceOfFile.end())continue; // article not in this brain
+			BenchQuery q;
+			q.id = line.substr(0, tab) + "#q" + std::to_string(n);
+			q.type = "article";
+			q.text = line.substr(tab + 1);
+			q.target = UINT32_MAX;
+			q.targetSource = it->second;
+			q.sampleIndex = n++;
+			queries.push_back(q);
+		}
+	}
+	else
 	{
 		std::ifstream in(args[2]);
 		string line;
@@ -153,13 +180,15 @@ int main(int argc, char *args[])
 				continue;
 			}
 			q.target = it->second;
+			q.targetSource = docs[q.target].source.id;
 			if(sampleIndex.find(q.id) == sampleIndex.end()){ std::size_t n = sampleIndex.size(); sampleIndex[q.id] = n; }
 			q.sampleIndex = sampleIndex[q.id];
 			bool tune = (q.sampleIndex % 2 == 0);
 			if(split == "all" || (split == "tune") == tune)queries.push_back(q);
 		}
 	}
-	cout<<queries.size()<<" queries ("<<split<<" split)"<<endl<<endl;
+	if(articleMode)cout<<queries.size()<<" article queries (all are used)"<<endl<<endl;
+	else cout<<queries.size()<<" queries ("<<split<<" split)"<<endl<<endl;
 
 	// word ids of the query tokens (all case variants of a term)
 	std::unordered_map<std::uint32_t, vector<WordIndex>> wordsOfTerm;
@@ -455,7 +484,7 @@ int main(int argc, char *args[])
 	}
 
 	// evaluation: methods outer (so that every vector index is built once), output per query type afterwards
-	const vector<string> types = {"keyword", "paraphrase"};
+	const vector<string> types = articleMode ? vector<string>{"article"} : vector<string>{"keyword", "paraphrase"};
 	struct Result { double r1, r10, mrr, art, n, ms; vector<double> ranks; };
 	vector<std::map<string, Result>> results(methods.size());
 	for(std::size_t mi = 0; mi < methods.size(); ++mi)
@@ -469,12 +498,22 @@ int main(int argc, char *args[])
 				if(q.type != type)continue;
 				vector<RetrievalIndex::Hit> hits = methods[mi].second(q);
 				double rank = 1000;
-				for(std::size_t i = 0; i < hits.size(); ++i)if(hits[i].document == q.target){ rank = i + 1; break; }
+				if(articleMode)
+				{
+					// rank of the target article in the order of first appearance in the paragraph ranking
+					std::set<std::size_t> seenSources;
+					for(const auto &h : hits)
+					{
+						std::size_t s = docs[h.document].source.id;
+						if(seenSources.insert(s).second && s == q.targetSource){ rank = seenSources.size(); break; }
+					}
+				}
+				else for(std::size_t i = 0; i < hits.size(); ++i)if(hits[i].document == q.target){ rank = i + 1; break; }
 				r.n += 1;
 				if(rank <= 1)r.r1 += 1;
-				if(rank <= 10)r.r10 += 1;
+				if(rank <= (articleMode ? 3 : 10))r.r10 += 1;
 				if(rank <= 100)r.mrr += 1.0 / rank;
-				if(!hits.empty() && docs[hits[0].document].source == docs[q.target].source)r.art += 1;
+				if(!hits.empty() && docs[hits[0].document].source.id == q.targetSource)r.art += 1;
 				r.ranks.push_back(rank);
 			}
 			r.ms = std::chrono::duration<double, std::milli>(std::chrono::steady_clock::now() - start).count() / std::max(1.0, r.n);
@@ -485,7 +524,7 @@ int main(int argc, char *args[])
 	for(const string &type : types)
 	{
 		cout<<"=== "<<type<<" queries ==="<<endl;
-		cout<<std::left<<std::setw(36)<<"method"<<std::right<<std::setw(7)<<"R@1"<<std::setw(7)<<"R@10"<<std::setw(7)<<"MRR"<<std::setw(8)<<"art@1"
+		cout<<std::left<<std::setw(36)<<"method"<<std::right<<std::setw(7)<<(articleMode ? "A@1" : "R@1")<<std::setw(7)<<(articleMode ? "A@3" : "R@10")<<std::setw(7)<<"MRR"<<std::setw(8)<<"art@1"
 			<<std::setw(11)<<"vs bm25"<<std::setw(8)<<"p"<<std::setw(9)<<"ms/q"<<endl;
 		const vector<double> &bm25Ranks = results[0][type].ranks;
 		for(std::size_t mi = 0; mi < methods.size(); ++mi)
