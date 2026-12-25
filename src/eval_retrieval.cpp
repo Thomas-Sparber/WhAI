@@ -521,6 +521,23 @@ int main(int argc, char *args[])
 		}
 	}
 
+	// optional per query output for further analysis: PER_QUERY_OUT=<file> (method, type, query id, rank)
+	if(const char *perQuery = getenv("PER_QUERY_OUT"))
+	{
+		std::ofstream out(perQuery);
+		out<<"method\ttype\tquery\trank\n";
+		for(std::size_t mi = 0; mi < methods.size(); ++mi)
+			for(const string &type : types)
+			{
+				std::size_t n = 0;
+				for(const BenchQuery &q : queries)
+				{
+					if(q.type != type)continue;
+					out<<methods[mi].first<<"\t"<<type<<"\t"<<q.id<<"\t"<<results[mi][type].ranks[n++]<<"\n";
+				}
+			}
+	}
+
 	for(const string &type : types)
 	{
 		cout<<"=== "<<type<<" queries ==="<<endl;

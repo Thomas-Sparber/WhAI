@@ -55,6 +55,10 @@ eval_nextword: $(OBJECTS) bin/eval_nextword.cpp.o
 	@echo "Linking $@"
 	@$(CXX) $^ -o $@ $(LDFLAGS)
 
+eval_explain: $(OBJECTS) bin/eval_explain.cpp.o
+	@echo "Linking $@"
+	@$(CXX) $^ -o $@ $(LDFLAGS)
+
 eval_efficiency: $(OBJECTS) bin/eval_efficiency.cpp.o
 	@echo "Linking $@"
 	@$(CXX) $^ -o $@ $(LDFLAGS)
@@ -100,7 +104,7 @@ clean:
 	@rm -f \
 		bin/*.o \
 		bin/*.d \
-		$(MAIN_TARGET) eval_nextword eval_generation eval_retrieval eval_clusters eval_concept_retrieval eval_efficiency \
+		$(MAIN_TARGET) eval_nextword eval_generation eval_retrieval eval_clusters eval_concept_retrieval eval_efficiency eval_explain \
 		$(MAIN_TARGET:%=%.exe) \
 		$(TEST_TARGETS) \
 		$(TEST_TARGETS:%=%.exe)
