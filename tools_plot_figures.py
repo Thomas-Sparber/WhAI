@@ -266,3 +266,34 @@ if os.path.isdir(R4):
     fig.savefig(os.path.join(OUT, "learning_curve_wikipedia.png"))
     plt.close(fig)
     print("written", os.path.join(OUT, "learning_curve_wikipedia.png"))
+
+# 11. Efficiency at equal quality (raw: benchmark/efficiency/*.txt from eval_efficiency)
+def parse_efficiency(path):
+    rows = {}
+    for line in open(path):
+        nums = re.findall(r"\d+\.?\d*", line[28:])
+        if len(nums) >= 6 and not line.startswith("method"):
+            rows[line[:28].strip()] = [float(n) for n in nums[:6]]
+    return rows
+if os.path.exists("benchmark/efficiency/wikipedia59_orig.txt"):
+    fig, axes = plt.subplots(1, 2, figsize=(9.5, 3.6))
+    for ax, path, qi, qlabel, title in ((axes[0], "benchmark/efficiency/wikipedia59_orig.txt", 4, "A@1 (article queries)", "Wikipedia, 59 articles (original dreaming)"),
+                                        (axes[1], "benchmark/efficiency/synthetic_A4m2.txt", 4, "concept@20", "Synthetic, other vocabulary (A4m2)")):
+        rows = parse_efficiency(path)
+        synthetic = "synthetic" in path
+        for i, (name, vals) in enumerate(rows.items()):
+            color = "#2a5" if "cluster" in name else ("#c33" if "ppmi" in name else "#333")
+            ax.scatter(vals[2] / 1000.0, vals[qi], s=20 + vals[1] * (20 if synthetic else 0.5), color=color, alpha=0.8)
+            offset = (4, 2) if not synthetic else (4, -12 - 10 * (i % 3))
+            ax.annotate(f"{name}, {vals[1]:.1f} MB", (vals[2] / 1000.0, vals[qi]), fontsize=6, textcoords="offset points", xytext=offset)
+        if synthetic:
+            ax.set_xlim(0, 2.2)
+            ax.set_ylim(-0.05, 1.1)
+            ax.set_xlabel("query latency, median (ms)")
+        else:
+            ax.set_xscale("log")
+            ax.set_xlabel("query latency, median (ms, log scale)")
+        ax.set_ylabel(qlabel)
+        ax.set_title(title, fontsize=8)
+    fig.suptitle("Quality vs. speed: clusters (green), PPMI (red), plain statistics (black); point size = index size", fontsize=8)
+    save(fig, "efficiency.png")

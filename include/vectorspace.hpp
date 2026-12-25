@@ -123,6 +123,16 @@ public:
 		return vectors.size();
 	}
 
+	// number of stored (dimension, value) entries: word vectors, raw PPMI rows and the inverted index
+	std::size_t entryCount() const
+	{
+		std::size_t n = 0;
+		for(const auto &v : vectors)n += v.size();
+		for(const auto &v : pmiRows)n += v.size();
+		for(const auto &v : inverted)n += v.size();
+		return n;
+	}
+
 	const std::vector<Entry>& vectorOf(WordIndex word) const
 	{
 		static const std::vector<Entry> empty;

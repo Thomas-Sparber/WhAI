@@ -11,7 +11,7 @@ creates knowledge that is useful beyond plain statistics. All numbers can be rep
 repository. Details and raw data are linked in every section.
 
 **Contents:** [Abstract](#abstract) · [1 Thesis](#1-introduction-and-thesis) · [2 System](#2-the-system) ·
-[3 Method](#3-method) · [4 Results](#4-results) · [5 Discussion](#5-discussion) · [6 Conclusion](#6-conclusion-and-future-work) ·
+[3 Method](#3-method) · [4 Results](#4-results) ([4.7 Efficiency](#47-efficiency-at-equal-quality)) · [5 Discussion](#5-discussion) · [6 Conclusion](#6-conclusion-and-future-work) ·
 [Build and usage](#build-and-usage)
 
 ---
@@ -36,6 +36,8 @@ retrieval.
 - **Two-stage dreaming and epochs.** A second dreaming stage that compares clusters through the concepts of the first,
   repeated epochs, and the transfer of concepts from a general to a specialized brain are stable, but they bring no
   measurable gain once the index bug is fixed.
+- **Efficiency.** Cluster routing is not more efficient than comparable statistics: PPMI centroids solve the
+  vocabulary-mismatch task at the same latency and size, and on Wikipedia routing by raw word counts is better and 6x faster.
 
 We conclude that, in its current form, dreaming creates real but redundant knowledge. It reproduces what
 co-occurrence statistics already contain, at a higher cost.
@@ -97,6 +99,7 @@ model (`topicmodel.hpp`), a Witten-Bell n-gram predictor (`nextwordpredictor.hpp
 | article retrieval: 177 paraphrase queries | `eval_retrieval` (article mode) | A@1, A@3 |
 | cluster quality with ground truth | `eval_clusters` | purity vs. chance, concept F1 |
 | retrieval with known concepts | `eval_concept_retrieval` | concept@20 among documents without any query word, oracle upper bound |
+| efficiency at equal quality | `eval_efficiency` | build time, index size, query latency, quality |
 
 The retrieval queries were written by a separate agent session that had no access to the code or the methods.
 Parameters were chosen on the tuning half of the paragraph queries and evaluated once on the test half.
@@ -215,6 +218,19 @@ previous epoch from the start (`--concepts-from`). The epochs are stable and sho
 
 Details: [docs/dreaming-experiment.md](docs/dreaming-experiment.md) (round 4).
 
+### 4.7 Efficiency at equal quality
+
+Hypothesis: cluster routing reaches the quality of PPMI vector search at a fraction of the latency and index size.
+With separately timed build phases and a PPMI method of comparable cost (one centroid per article), this does not
+hold. On Wikipedia (59 articles), routing by raw word counts is better (A@1 0.881) and 6 times faster (0.57 ms) than
+cluster routing (0.876, 3.4 ms). On the synthetic vocabulary-mismatch task, where raw word routing fails (0.09),
+cluster routing and PPMI centroid routing both reach 1.0 at the same latency (0.48 ms) and index size (0.5 MB).
+The efficiency comes from routing at article level, not from the dreaming.
+
+![efficiency](docs/figures/efficiency.png)
+
+Details: [docs/efficiency.md](docs/efficiency.md).
+
 ## 5 Discussion
 
 **What was learned.**
@@ -242,7 +258,8 @@ Details: [docs/dreaming-experiment.md](docs/dreaming-experiment.md) (round 4).
 The thesis is **not confirmed** in its strong form. The dreaming hierarchy can be repaired to produce cross-document
 concepts. These concepts are real: they are measurably purer than chance, they find documents without shared words,
 and they route queries to articles with another vocabulary. But on every task we measured, the same knowledge is
-available from co-occurrence statistics (PPMI) or plain word counts, at a fraction of the cost. On real Wikipedia text
+available from co-occurrence statistics (PPMI) or plain word counts, at the same or lower query cost and a much lower
+training cost. On real Wikipedia text
 they do not beat BM25. What did help WhAI were exact, transparent statistics: they gave the better generator and the
 better retrieval, and both remain fully traceable to their sources.
 
@@ -253,6 +270,8 @@ Directions that follow from the results:
   Here clusters offer something statistics do not: a named, inspectable group with sources.
 - **A merge rule that uses meaning from the start**, e.g. clusters over PPMI word vectors (in the spirit of Brown
   clustering), evaluated against the PPMI baseline itself.
+- **Class-based smoothing for rare words:** clusters as word classes in the n-gram model, compared with the PPMI
+  neighbor smoothing.
 - **A compact memory layout** (32-bit indices, compact content) for corpora of 1000+ articles.
 
 ---
@@ -261,7 +280,7 @@ Directions that follow from the results:
 
 Prerequisites: a C++17 compiler (GCC, Clang or MSVC), [libcurl](https://curl.se/libcurl/), [OpenMP](https://www.openmp.org/).
 Build with `make`. Tests: `make tests` (the crawler tests need network access). Evaluation tools:
-`make eval_nextword eval_generation eval_retrieval eval_clusters eval_concept_retrieval`.
+`make eval_nextword eval_generation eval_retrieval eval_clusters eval_concept_retrieval eval_efficiency`.
 
 ```sh
 ./tools_fetch_corpus.sh                                   # fixed Wikipedia corpus -> corpus/

@@ -1,0 +1,10 @@
+Brain: 6187 paragraphs, 59 articles, 177 article queries
+
+method                        build ms  index MB  q p50 us  q mean us    A@1    A@3
+bm25                                79       4.7      2530       2624  0.859  0.983
+ppmi expansion (k=10)              425      27.9    331575     339210  0.864  0.977
+ppmi vectors + bm25              47161     528.2    323596     315997  0.870  0.989
+ppmi routing (centroids)         47502      42.4      7395       7822  0.864  0.994
+word routing (raw counts)           79       7.8       548        577  0.881  0.949
+cluster routing                    439      20.6     12051      12574  0.853  0.949
+cluster vectors + bm25           48031     393.6    587920     573004  0.870  0.983
