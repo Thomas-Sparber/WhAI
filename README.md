@@ -2,285 +2,330 @@
 
 > **Because you shouldn't need a datacenter to understand how your AI thinks.**
 
-WhAI (=Whitebox AI) is an experimental language engine written in pure C++. Unlike neural networks, it describes
-language with transparent statistics and a hierarchy of word clusters ("brain levels") that is built in a
-"dreaming" phase. Every generated word and every search result can be traced back to its training sources.
+WhAI is an experimental language engine in pure C++. It describes language with transparent statistics and a
+hierarchy of word clusters that is built in a "dreaming" phase. Every generated word and every search result can be
+traced back to its sources.
 
-This README is also a short research report. It asks whether the dreaming hierarchy, the central idea of WhAI,
-creates knowledge that is useful beyond plain statistics. All numbers can be reproduced with the tools in this
-repository. Details and raw data are linked in every section.
+This README is also a research report. It asks one question: **does dreaming create knowledge that plain statistics do
+not have?** All numbers can be reproduced with the tools in this repository.
 
-**Contents:** [Abstract](#abstract) · [1 Thesis](#1-introduction-and-thesis) · [2 System](#2-the-system) ·
-[3 Method](#3-method) · [4 Results](#4-results) ([4.7 Efficiency](#47-efficiency-at-equal-quality)) · [5 Discussion](#5-discussion) · [6 Conclusion](#6-conclusion-and-future-work) ·
-[Build and usage](#build-and-usage)
-
----
-
-## Abstract
-
-We tested whether WhAI's dreaming hierarchy is useful (a) for text generation and (b) as a knowledge base for
-retrieval.
-- **Generation.** Exact n-gram statistics plus a retrieval-based topic model reduce the perplexity on held-out
-  Wikipedia text from 663 (cluster bigrams of the original model) to 342. Generated text stays on topic more often
-  (39% -> 69% on-topic words).
-- **Retrieval, diagnosis.** The original dreaming produces fragments of single paragraphs (1.0-1.5 sources per
-  cluster), and it does not improve on BM25.
-- **Repair.** We located six causes in the merge procedure, among them a candidate index that ranked clusters by
-  duplicated weight-1 entries. After the repair, dreaming builds cross-document concepts: on a synthetic corpus with
-  known topics, cluster purity rises from 0.31 to 0.73-0.75 (chance about 0.26).
-- **Use of the concepts.** In a synthetic retrieval test, the repaired clusters find documents without any query word
-  at oracle level (concept@20 0.94-1.0, chance 0.05). Routing through cluster sources does this where raw word counts
-  fail (1.0 vs. 0.09).
-- **Limits.** A distributional baseline (PPMI co-occurrence vectors) is equally good. On Wikipedia, with 10 to 59
-  articles, no cluster method beats BM25 or the controls without clusters, neither for paragraphs nor for articles.
-- **Two-stage dreaming and epochs.** A second dreaming stage that compares clusters through the concepts of the first,
-  repeated epochs, and the transfer of concepts from a general to a specialized brain are stable, but they bring no
-  measurable gain once the index bug is fixed.
-- **Efficiency.** Cluster routing is not more efficient than comparable statistics: PPMI centroids solve the
-  vocabulary-mismatch task at the same latency and size, and on Wikipedia routing by raw word counts is better and 6x faster.
-
-We conclude that, in its current form, dreaming creates real but redundant knowledge. It reproduces what
-co-occurrence statistics already contain, at a higher cost.
+**Contents:** [Results at a glance](#results-at-a-glance) · [1 Idea and thesis](#1-idea-and-thesis) ·
+[2 What was built](#2-what-was-built) · [3 How it was tested](#3-how-it-was-tested) · [4 Experiments](#4-experiments) ·
+[5 Correlation and causation](#5-correlation-and-causation) · [6 Discussion](#6-discussion) ·
+[7 Conclusion and next steps](#7-conclusion-and-next-steps) · [Build and usage](#build-and-usage)
 
 ---
 
-## 1 Introduction and thesis
+## Results at a glance
 
-Modern language models need large hardware, and their knowledge cannot be inspected. WhAI tries the opposite: it
-stores language as countable, inspectable structures in C++.
-1. **Word pair clusters:** every word pair in a window gets a cluster with its context words.
-2. **Dreaming:** similar clusters are merged repeatedly into more abstract clusters on up to five brain levels.
-3. **Use:** the hierarchy is used for generation and as a knowledge base.
+| claim | verdict | key evidence | section |
+|---|---|---|---|
+| Statistics can generate better text than the original cluster model | **confirmed** | perplexity 663 -> 342, on-topic words 39% -> 69% | [4.1](#41-generation) |
+| Dreaming builds concepts across documents | **confirmed after repair** | sources per cluster 1.0 -> 4.8-18; synthetic purity 0.31 -> 0.74 (chance 0.26) | [4.2](#42-diagnosis-the-original-clusters-are-paragraph-fragments)-[4.4](#44-concept-quality-on-synthetic-data) |
+| Concepts find documents that share no word with the query | **confirmed (synthetic)** | concept@20 0.94-1.0 (chance 0.05); routing through clusters 1.0 vs. raw words 0.09 | [4.5](#45-are-concepts-usable-the-oracle-test) |
+| ...better than plain statistics (PPMI) | **not confirmed** | PPMI reaches 1.0 as well | [4.5](#45-are-concepts-usable-the-oracle-test) |
+| Concepts improve retrieval on real text (Wikipedia, 10-59 articles) | **not confirmed** | no cluster method beats BM25 or the controls; cluster expansion 7 better / 30 worse | [4.6](#46-real-text-wikipedia-learning-curve) |
+| Higher brain levels hold more abstract concepts | **not confirmed** | levels grow (signature x6) at constant purity, abstraction share at chance | [4.7](#47-do-higher-levels-abstract) |
+| Clusters are more efficient at equal quality | **not confirmed** | raw word routing is better (A@1 0.881) and 6x faster than cluster routing | [4.8](#48-efficiency) |
+| Concepts make results easier to understand | **not confirmed** | judges' accuracy: words 0.642, PPMI 0.675, clusters 0.633 | [4.9](#49-explanations) |
+| Two-stage dreaming, epochs, transfer from a general brain | **stable, no gain** | the early two-stage advantage was a side effect of an index bug | [4.4](#44-concept-quality-on-synthetic-data) |
 
-**Thesis.** The dreaming hierarchy creates *concepts*: groups of words that belong together in meaning, across
-documents. These concepts carry knowledge that plain word statistics do not have, so they improve (H1) text
-generation and (H2) the retrieval of knowledge, especially when a query uses other words than the text.
+The short version: dreaming can be repaired to produce real concepts. They carry the same knowledge as co-occurrence
+statistics, but not more. Concepts of either kind only help when the evidence per concept is dense
+([section 5](#5-correlation-and-causation)).
 
-**Falsification criteria (fixed in advance).** For H2, a cluster-based method must beat BM25 *and* a control without
-clusters (PPMI co-occurrence vectors, raw word counts) on held-out queries, with parameters chosen on a separate
-tuning split.
+---
 
-## 2 The system
+## 1 Idea and thesis
 
-```mermaid
-flowchart LR
-    T[text] --> K[tokenizer]
-    K --> S[exact statistics<br/>counts, bigrams, trigrams,<br/>co-occurrences, documents]
-    K --> L0[level 1: word pair clusters]
-    L0 --> D[dreaming: merge similar clusters]
-    D --> L2[levels 2-5]
-    S --> G[generator<br/>trigram + topic model]
-    S --> R[retrieval<br/>BM25, PPMI]
-    L2 --> R2[cluster methods<br/>expansion, vectors, routing]
-```
+The starting point was this: every existing word is a dimension, and every word is described by all others ("how much
+*fruit* is in *apple*", "how much *it* is in *we*"). A dense matrix of that kind would exceed any hardware. So similar
+contexts are merged into **clusters** to compress it, and **dreaming** merges them again and again. Each pass is meant
+to push the remaining, more abstract concepts to a higher level, until the top levels hold only the most abstract ones.
 
-The project started with the cluster hierarchy only. During this study the following parts were added
-(all in `include/`): exact statistics in `brain.hpp`, a PPMI vector space (`vectorspace.hpp`), a retrieval topic
-model (`topicmodel.hpp`), a Witten-Bell n-gram predictor (`nextwordpredictor.hpp`), a generator with explanations
-(`generator.hpp`), BM25 retrieval (`retrieval.hpp`), and options for the dreaming (`brainlevel.hpp`, `whai train-corpus --help`).
+From this follow testable claims: the clusters are concepts across documents (T1); they help to find knowledge,
+especially when the query uses other words (T2); higher levels are more abstract (T3); and they are efficient (T4) and
+explainable (T5). A claim counts as confirmed only if a cluster method beats BM25 **and** a control without clusters on
+held-out queries.
 
-## 3 Method
+Note: the first part of the idea, every word a dimension, exists in this repository as the **PPMI vector space**
+(`include/vectorspace.hpp`). Dimension = word, value = positive pointwise mutual information, stored sparsely. For 59
+Wikipedia articles it needs about 23 MB, and it serves as the main control.
 
-**Corpora.**
-- *Wikipedia:* a fixed list of 59 English articles (`corpus_titles.txt`, `./tools_fetch_corpus.sh`), 6187 paragraphs,
-  545k tokens. Nested subsets of 10, 20 and 40 articles are used for the learning curve.
-- *Synthetic concepts* (`tools_gen_concept_corpus.py`): 8 topics x 3 articles, shared function words and sentence
-  templates, 10% noise, polysemous words, ground truth.
-- *Synthetic retrieval* (`tools_gen_retrieval_corpus.py`): every topic has two synonym sets A and B; one article uses
-  A, one B, one both.
+## 2 What was built
 
-**Benchmarks and metrics.**
-
-| benchmark | tool | metric |
-|---|---|---|
-| next word prediction on held-out paragraphs | `eval_nextword` | perplexity, top-1/top-5 |
-| generated text | `eval_generation` | on-topic share, seen trigrams, longest copied span |
-| paragraph retrieval: 236 queries (keyword and paraphrase) for 118 sampled paragraphs | `eval_retrieval` | R@1, R@10, MRR, sign test vs. BM25 |
-| article retrieval: 177 paraphrase queries | `eval_retrieval` (article mode) | A@1, A@3 |
-| cluster quality with ground truth | `eval_clusters` | purity vs. chance, concept F1 |
-| retrieval with known concepts | `eval_concept_retrieval` | concept@20 among documents without any query word, oracle upper bound |
-| efficiency at equal quality | `eval_efficiency` | build time, index size, query latency, quality |
-
-The retrieval queries were written by a separate agent session that had no access to the code or the methods.
-Parameters were chosen on the tuning half of the paragraph queries and evaluated once on the test half.
-Raw outputs are in `benchmark/`, and the figures are made by `tools_plot_figures.py`.
-
-## 4 Results
-
-### 4.1 Generation (H1)
-
-The original model predicted the next word from cluster bigrams. The cluster hierarchy merges the successor tables of
-many words, and the information "which word follows which" is lost:
-
-| predictor (59 articles, test positions) | perplexity |
+| part | file |
 |---|---|
-| cluster bigram (original, 16 articles, dev) | 663 |
+| exact statistics (counts, bi-/trigrams, co-occurrences, documents) | `include/brain.hpp` |
+| PPMI word space ("every word a dimension") | `include/vectorspace.hpp` |
+| retrieval topic model and Witten-Bell n-gram generator with explanations | `include/topicmodel.hpp`, `nextwordpredictor.hpp`, `generator.hpp` |
+| BM25 retrieval | `include/retrieval.hpp` |
+| dreaming options (all off by default, the original behavior is kept) | `include/brainlevel.hpp`, `whai train-corpus` |
+| evaluation tools | `src/eval_*.cpp`, `tools_*.py` |
+
+## 3 How it was tested
+
+- **Corpora:**
+  - a fixed list of 59 English Wikipedia articles (6187 paragraphs, 545k tokens), plus nested subsets of 10/20/40
+  - four synthetic corpora with known ground truth: topics; synonym sets; a two-level topic hierarchy; small "specialized" corpora
+- **Queries:** written by separate agent sessions without access to the code:
+  - 236 paragraph queries (keyword and paraphrase)
+  - 177 article queries
+- **Splits and parameters:** a tuning and a test half for the parameters, and confirmatory runs with fixed parameters.
+- **Controls in every comparison:** BM25, PPMI, raw word counts and, where possible, an oracle with the true concepts.
+- **Statistics:** sign tests on paired per-query results, 3 seeds for the synthetic data. Raw outputs are in
+  `benchmark/`, and the figures are made by `tools_plot_figures.py`.
+
+---
+
+## 4 Experiments
+
+### 4.1 Generation
+
+The original model predicted the next word from cluster bigrams, but clusters merge the successor tables of many words.
+Exact statistics do better:
+
+| predictor (held-out Wikipedia paragraphs) | perplexity |
+|---|---|
+| cluster bigram (original) | 663 |
 | exact word bigram | 394 |
 | trigram (Witten-Bell) | 372 |
-| trigram + document topic model | 336 |
+| trigram + retrieval topic model (generator default: 342) | 336 |
 
-![perplexity](docs/figures/generation_perplexity.png)
+![perplexity](docs/figures/generation_perplexity.png) ![trade-off](docs/figures/generation_tradeoff.png)
 
-Generation uses the trigram, a topic model that retrieves the paragraphs most similar to the prompt (with the prompt
-as an anchor against topic drift), and sampling. Compared with the original `generate()`, the share of on-topic
-content words rises from 39% to 69% at the same local grammar (seen trigrams 76% vs. 75%). Topic and grammar are a
-trade-off: more trigram weight gives better grammar and more copying.
+The topic model retrieves the paragraphs most similar to the prompt, with the prompt as an anchor against drift. Compared
+with the original `generate()`, on-topic words rise from 39% to 69% at the same local grammar (seen trigrams 76% vs.
+75%). More trigram weight gives better grammar but more copying; the default is a compromise. Details:
+[docs/vector-generation.md](docs/vector-generation.md).
 
-![trade-off](docs/figures/generation_tradeoff.png)
+### 4.2 Diagnosis: the original clusters are paragraph fragments
 
-H1 holds for the *statistics*, not for the clusters. Details: [docs/vector-generation.md](docs/vector-generation.md).
+With the original dreaming, no cluster method beats BM25 on paraphrase queries (test half: BM25 R@1 0.458, best cluster
+method 0.458). The clusters explain why: on all levels they come from 1.0-1.5 sources. Example (level 4): signature
+`An aerial vehicle can fly gaining support It`, 1 source. Overlapping word windows of the same text share almost all
+context words, so they are merged first. The hierarchy rebuilds paragraphs instead of abstracting.
 
-### 4.2 Dreaming as a knowledge base, round 1: diagnosis
-
-With the original dreaming, no cluster method beats BM25 on paraphrase queries (59 articles, test half: BM25 R@1
-0.458, best cluster method 0.458). The reason is visible in the clusters: they are fragments of single paragraphs.
-Overlapping word windows of the same text share almost all context words, so they are merged first.
-
-![sources per cluster](docs/figures/sources_per_cluster.png)
+![sources](docs/figures/sources_per_cluster.png)
 
 Details: [docs/dreaming-retrieval.md](docs/dreaming-retrieval.md).
 
-### 4.3 Round 2: repairing the merge
+### 4.3 Six causes in the merge procedure
 
-Five causes were found and turned into options (the defaults keep the original behavior):
-1. Level 1 was cleared after every paragraph, so a pair cluster never saw a second document (`--dream-at-end`).
-2. 98% of the word pairs that occur in several articles contain a stopword and were never merged.
-3. Excluded clusters took the "best X per word" places in the candidate search, so only about 1300 pairs were compared
-   per epoch (`--prefilter-candidates`).
-4. The literal overlap measure counts every word the same (`--cosine`, idf weighted).
-5. The "natural cut-off" stopped every epoch after a few merges (`--no-elbow`).
+| cause | effect | fix (option) |
+|---|---|---|
+| level 1 was cleared after every paragraph | a pair cluster never saw a second document | `--dream-at-end` |
+| clusters with a stopword in the signature are never merged | 98% of the pairs seen in several articles excluded | `--min-pair-sources 2` keeps only recurring pairs |
+| excluded clusters occupied the "best X per word" places | ~1300 compared pairs per epoch for 32600 clusters | `--prefilter-candidates` |
+| literal overlap similarity, every word counts the same | cross-document pairs score 0.17 (minimum 0.15) | `--cosine` (idf weighted) |
+| "natural cut-off" stopped each epoch after a few merges | e.g. 13 of 107 candidates | `--no-elbow` |
+| **candidate index with one weight-1 entry per pair occurrence** | 336 entries for 23 clusters; arbitrary candidates | `--clean-candidate-index` |
 
-Three more decisions turned out to matter most on the synthetic concept corpus: a source rule (`--avoid-single-source`
-instead of "a merge must add sources", which forced cross-topic merges), a size limit (`--max-signature 20`, without it
-everything collapses into 8 giant clusters), and recurring pairs only (`--min-pair-sources 2`). Stricter stopwords
-changed nothing.
-
-![synthetic purity](docs/figures/synthetic_purity.png)
-
-The project owner's idea of a **two-stage dreaming** (dream, describe every word by the higher clusters it belongs
-to, then dream again with these concept vectors) first looked like the purest variant on noisy input, with an advantage
-that grew with the amount of data. Round 4 showed that this came from a side effect: the second stage rebuilt a
-faulty candidate index (see [4.6](#46-scaling-to-more-data-epochs-and-transfer)). With a clean index, the two-stage
-variant is as good as the one-stage variant (dashed vs. solid lines below). On clean input (recurring pairs) the PPMI
-control is slightly better for all 3 corpus seeds.
-
-![learning curve](docs/figures/learning_curve_synthetic.png) ![seeds](docs/figures/synthetic_seeds.png)
-
-On Wikipedia (20 articles), none of the repaired variants improves paragraph retrieval: the best R@1 is 0.575 vs.
-0.500 for BM25 (8 queries better, 7 worse), and R@10 does not rise.
-
-![retrieval wikipedia](docs/figures/retrieval_wikipedia.png)
-
-Details: [docs/dreaming-experiment.md](docs/dreaming-experiment.md) (rounds 1-3).
-
-### 4.4 Round 3: is the way of use the problem?
-
-A synthetic retrieval test separates the quality of the concepts from the way they are used. It asks for documents
-that contain *none* of the query words, and an oracle with the true topic words gives the upper bound.
-
-![concept retrieval](docs/figures/concept_retrieval_synthetic.png)
-
-- With perfect concepts, query expansion reaches 1.0 (chance 0.048). The way of use works.
-- The repaired dreaming reaches 0.94-1.0, the original 0.10-0.39.
-- Routing through cluster sources finds the article with the other vocabulary (1.0). Raw word statistics cannot (0.09).
-  This is the one capability where clusters beat plain word counts.
-- The PPMI control also reaches 1.0.
-
-### 4.5 Memory and speed
-
-The experiments were limited by a 6 GB container. Two changes with identical results (checked by fingerprints of all
-clusters) reduced the memory 2.7-fold: level 1 is collected in two passes, so only pairs that pass the source filter
-become clusters, and clusters no longer store successor tables that only the old generation needs.
+Three decisions matter most for concept quality: a source rule (`--avoid-single-source`; the first rule "a merge must
+add sources" forced cross-topic merges), a size limit (`--max-signature 20`; without it the vector similarities collapse
+into 8 giant clusters), and recurring pairs only. Stricter stopwords changed nothing. Along the way: dreaming was not
+deterministic (fixed), the memory was reduced 2-4x with identical results (two-pass collection, no successor tables,
+a vector capacity bug), and `Brain::load` shifted all word indices by one (fixed).
 
 ![memory](docs/figures/memory.png)
 
-### 4.6 Scaling to more data, epochs and transfer
+### 4.4 Concept quality on synthetic data
 
-**Learning curve on Wikipedia.** Nested subsets of 10, 20, 40 and 59 articles, with all queries of the included
-articles. With more data, the cluster query expansion falls below BM25 (59 articles: 7 queries better, 30 worse,
-p < 0.001). The vector hybrids stay at the BM25 level. At article level, the best cluster method (0.881) is between
-the PPMI hybrid (0.870) and plain routing by word counts (0.910).
+On a corpus with 8 known topics (3 articles each), cluster purity (share of the majority topic among the signature
+words) against chance:
 
-![learning curve wikipedia](docs/figures/learning_curve_wikipedia.png)
+![synthetic purity](docs/figures/synthetic_purity.png)
 
-**A correction found on the way.** Right after collecting, the word -> cluster index that ranks the "best X clusters
-per word" contains one entry with weight 1 per *occurrence* of a word pair (336 entries for 23 clusters in a test).
-The two-stage dreaming and the source filter happened to rebuild this index. With a clean index
-(`--clean-candidate-index`), the earlier two-stage advantage and its growing learning curve disappear (synthetic
-purity 0.580 two-stage vs. 0.593 one-stage).
+| variant (3 seeds) | purity | chance |
+|---|---|---|
+| first cross-document attempt (V11) | 0.31 | 0.22 |
+| repaired, clean index (A4) | 0.59 | 0.26 |
+| + recurring pairs only (A4m2) | **0.74** | 0.26 |
+| + two-stage dreaming (AT4m2) | 0.74 | 0.26 |
+| PPMI similarity instead of content (AP4m2) | 0.76 | 0.26 |
 
-**Epochs and transfer (idea of the project owner).** Every epoch trains on the same data and uses the concepts of the
-previous epoch from the start (`--concepts-from`). The epochs are stable and show no drift, but the purity stays flat
-(0.733-0.740 over 6 epochs). Concepts of a general brain change the purity of small specialized brains by at most
-±0.01, which is close to the ceiling of the synthetic test.
+**The two-stage idea** (dream, describe every word by the higher clusters it belongs to, dream again with these concept
+vectors) first looked like the purest variant, with an advantage that grew with the amount of data. The reason was a
+side effect: the second stage rebuilt the faulty candidate index. With a clean index both lines coincide:
+
+![learning curve synthetic](docs/figures/learning_curve_synthetic.png)
+
+**Epochs and transfer.** Epochs on the same data (the concepts of epoch k-1 decide the similarity in epoch k,
+`--concepts-from`) are stable over 6 epochs and show no drift, but no gain either (purity 0.733-0.740). Concepts of a
+general brain change small specialized brains by at most ±0.01.
 
 ![epochs and transfer](docs/figures/epochs_transfer.png)
 
-Details: [docs/dreaming-experiment.md](docs/dreaming-experiment.md) (round 4).
+Details: [docs/dreaming-experiment.md](docs/dreaming-experiment.md), rounds 2 and 4.
 
-### 4.7 Efficiency at equal quality
+### 4.5 Are concepts usable? The oracle test
 
-Hypothesis: cluster routing reaches the quality of PPMI vector search at a fraction of the latency and index size.
-With separately timed build phases and a PPMI method of comparable cost (one centroid per article), this does not
-hold. On Wikipedia (59 articles), routing by raw word counts is better (A@1 0.881) and 6 times faster (0.57 ms) than
-cluster routing (0.876, 3.4 ms). On the synthetic vocabulary-mismatch task, where raw word routing fails (0.09),
-cluster routing and PPMI centroid routing both reach 1.0 at the same latency (0.48 ms) and index size (0.5 MB).
-The efficiency comes from routing at article level, not from the dreaming.
+Synthetic corpus with two synonym sets per topic: one article uses set A, one set B, one both. The queries use A words,
+and the measure counts the share of topic paragraphs among the 20 best paragraphs **that contain no query word**
+(concept@20). A word search cannot rank them, and an oracle that knows the true topic words gives the upper bound.
+
+![concept retrieval](docs/figures/concept_retrieval_synthetic.png)
+
+| method | original dreaming | repaired (A4m2) |
+|---|---|---|
+| BM25 (= chance) | 0.047 | 0.047 |
+| oracle expansion | 1.000 | 1.000 |
+| cluster vectors | 0.372 | 0.997 |
+| cluster expansion (30 neighbors) | 0.292 | 0.937 |
+| routing through cluster sources | 0.103 | **1.000** |
+| control: routing by raw words | 0.088 | 0.088 |
+| control: PPMI | 1.000 | 1.000 |
+
+The way of use works (the oracle reaches 1.0), and the repaired clusters reach oracle level. Routing through cluster
+sources does what raw word counts cannot: a cluster that merged A and B words knows the sources of both vocabularies.
+PPMI does the same.
+
+### 4.6 Real text: Wikipedia learning curve
+
+Nested subsets of 10, 20, 40 and 59 articles, with all queries of the included articles (20 to 118 paraphrase queries,
+30 to 177 article queries):
+
+![learning curve wikipedia](docs/figures/learning_curve_wikipedia.png)
+
+| 59 articles | paragraph R@1 (paraphrase) | article A@1 |
+|---|---|---|
+| BM25 | 0.500 | 0.859 |
+| PPMI expansion / vector hybrid | 0.483 / 0.500 | 0.859 / 0.870 |
+| routing by raw word counts | 0.483 | **0.910** |
+| cluster expansion (original / A4m2 / AT4m2) | 0.466 / 0.466 / 0.449 | 0.847 / 0.831 / 0.831 |
+| cluster vector hybrid (original / A4m2 / AT4m2) | 0.508 / 0.500 / 0.500 | 0.881 / 0.876 / 0.864 |
+
+With more data, cluster expansion falls below BM25 (A4m2: 7 queries better, 30 worse, p < 0.001). The vector hybrids
+stay at the BM25 level. No cluster method beats its control at any size. Details: [docs/dreaming-experiment.md](docs/dreaming-experiment.md), round 4.
+
+### 4.7 Do higher levels abstract?
+
+Corpus with two super topics (science, everyday) of 4 topics each. The **abstraction share** counts, among the words of
+a cluster outside its main topic, the share that comes from a *sibling* topic. If higher levels abstract, it must rise
+above chance.
+
+- With the usual dreaming no hierarchy forms. Merging within a level repeats until nothing changes, so the repaired
+  dreaming puts almost everything on level 2.
+- With one merge epoch per level (`--one-epoch-per-level`) a hierarchy forms: from L2 to L5 the signatures grow from 3
+  to 17.5 words and the sources from 4.4 to 9.6, while the topic purity stays at 0.83 (chance 0.56 -> 0.29).
+- The abstraction share stays at chance on every level (0.33-0.50 vs. 0.37-0.55).
+
+![hierarchy](docs/figures/hierarchy.png)
+
+Higher levels are **broader concepts of the same topic, not more abstract ones**. A pitfall on the way: with the usual
+stopword threshold, the super-topic words were removed as stopwords, which would have biased the test against
+abstraction. Details: [docs/hierarchy.md](docs/hierarchy.md).
+
+### 4.8 Efficiency
+
+Build phases timed separately, plus two fair controls: PPMI routing over one centroid per article, and routing by raw
+word counts.
 
 ![efficiency](docs/figures/efficiency.png)
 
+- **Wikipedia (59 articles):** routing by raw word counts is the best method (A@1 0.881, 0.57 ms, no build). Cluster
+  routing (original dreaming) reaches 0.876 at 3.4 ms, plus 54 min of dreaming.
+- **Vocabulary mismatch (synthetic):** cluster routing and PPMI routing both reach 1.0 at 0.48 ms and 0.5 MB.
+- The large latency gap seen earlier (ms vs. hundreds of ms) separates article routing from paragraph vector search,
+  not clusters from statistics.
+
 Details: [docs/efficiency.md](docs/efficiency.md).
 
-## 5 Discussion
+### 4.9 Explanations
 
-**What was learned.**
-- The original dreaming merges *context*, not *meaning*. This was not a matter of stopwords, but of the merge rules
-  (sources, candidate search, size, single-document pairs).
-- Repaired, the dreaming produces measurable concepts. In controlled settings they are as useful as the best
-  distributional statistics, but not better.
-- On real Wikipedia text, topic-level concepts do not help where the benchmarks are hard. BM25 already finds the right
-  article in 86-100% of the article queries, and the hard part of the paragraph task is telling paragraphs of the same
-  article apart.
-- Several apparent effects came from implementation details: a candidate index with duplicated entries, a source
-  rule that forced cross-topic merges, and memory that was reserved but unused. Controls (PPMI, raw word counts, an
-  oracle) and repeated runs with several seeds were necessary to tell real effects from artifacts.
+Setup:
+- **Cases:** 60 paraphrase queries, each with the right paragraph and a hard negative.
+- **Three explanations per case:** shared words; + PPMI word pairs; + the strongest cluster concept (main words, number
+  of articles, linking words).
+- **Judges:** three blinded agent sessions in a Latin square. They saw only the query and the explanation, and decided
+  relevant yes/no.
+
+| explanation | accuracy | usefulness (1-5) |
+|---|---|---|
+| shared words | 0.642 | 2.34 |
+| + PPMI word pairs | **0.675** | **2.71** |
+| + cluster concept | 0.633 | 2.37 |
+
+![explanations](docs/figures/explanations.png)
+
+No difference is significant (cluster vs. words: 17 vs. 18 cases where only one was right). Many Wikipedia concepts are
+unspecific, e.g. `{few, only, may, after, power, weeks, take, minutes}`. Details: [docs/explanations.md](docs/explanations.md).
+
+---
+
+## 5 Correlation and causation
+
+The results look contradictory: concepts work perfectly on synthetic data and not at all on Wikipedia. Three analyses
+explain this.
+
+**1. Word overlap decides BM25, and no semantic method fills the gap on Wikipedia.** For every paraphrase query, the
+number of content words shared with its target paragraph (`tools_analyze_overlap.py`, 59 articles):
+
+| shared content words | queries | BM25 | PPMI expansion | cluster expansion | cluster vectors | PPMI vectors |
+|---|---|---|---|---|---|---|
+| 0 | 7 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| 1 | 19 | 0.000 | 0.000 | 0.000 | 0.000 | 0.000 |
+| 2 | 18 | 0.056 | 0.111 | 0.056 | 0.056 | 0.056 |
+| 3+ | 74 | 0.784 | 0.743 | 0.730 | 0.784 | 0.784 |
+
+BM25 success correlates strongly with the overlap (r = 0.74). The gain of the concept methods correlates only weakly
+with low overlap (r = -0.04 to -0.13). With at most one shared word, no method succeeds (0 of 26 queries).
+
+**2. The same methods solve zero overlap when the evidence per concept is dense.** In the synthetic test the overlap is
+zero by construction, and the methods reach 1.0. This is the intervention: there every concept occurs in about 90
+paragraphs with recurring words. In the Wikipedia corpus a concept occurs in one or a few articles.
+
+**3. More data of other topics does not add evidence for the same concept.** The learning curve adds articles on new
+topics, and no concept method improves (4.6). This is consistent with density per concept as the deciding factor, and
+not with corpus size as such.
+
+**Not causal, but correlated:** cluster purity and retrieval success. On synthetic data, purer variants find more (A4
+0.59 purity -> cluster vectors 0.84; A4m2 0.69 -> 0.997). The fix of the candidate index changed purity and two-stage
+advantage together, so purity differences across code versions must not be read as effects of the method. This is why
+every comparison in this report uses the same code version for all variants.
+
+**Conclusion of this section:** whether concepts help depends on the density of evidence per concept. Whether they
+come from clusters or from PPMI does not matter. This is a hypothesis for a corpus with many documents per topic, e.g. a
+legal or medical collection, where the same matter is described in changing words.
+
+## 6 Discussion
+
+**What holds.** Dreaming, repaired, produces real cross-document concepts. They are purer than chance, they are stable
+over epochs, and they route queries across vocabularies. **What does not hold.** They carry no knowledge beyond
+co-occurrence statistics, they do not abstract across topics, they are not more efficient, and as explanations they
+are not more helpful. The things that improved WhAI in this study are exact statistics, which stay fully traceable.
 
 **Threats to validity.**
-- Small corpora: 59 articles (545k tokens) at most.
-- Few hard queries: 40 paraphrase queries per comparison, so differences of 1-3 queries are noise.
-- The queries were written by an LLM agent. It did not know the methods, but it read only parts of the articles, and some
-  article queries contain distinctive names.
-- The synthetic corpora are simple: the PPMI baseline is perfect on them, so they cannot show an advantage over PPMI.
-- One configuration family was explored, so other merge rules may behave differently.
+- Small corpus (59 articles), so differences of 1-3 queries are noise.
+- The queries and the judges are agent sessions without access to the methods. They read only parts of the articles,
+  and they worked fast.
+- The synthetic corpora are simple, and PPMI solves them perfectly, so they cannot show an advantage over PPMI.
+- Some apparent effects in this study were artifacts of implementation details, found only through controls and repeated
+  measurements:
+  - an index bug,
+  - a source rule that forced cross-topic merges,
+  - unused reserved memory,
+  - stopwords that removed the super-topic signal.
 
-## 6 Conclusion and future work
+## 7 Conclusion and next steps
 
-The thesis is **not confirmed** in its strong form. The dreaming hierarchy can be repaired to produce cross-document
-concepts. These concepts are real: they are measurably purer than chance, they find documents without shared words,
-and they route queries to articles with another vocabulary. But on every task we measured, the same knowledge is
-available from co-occurrence statistics (PPMI) or plain word counts, at the same or lower query cost and a much lower
-training cost. On real Wikipedia text
-they do not beat BM25. What did help WhAI were exact, transparent statistics: they gave the better generator and the
-better retrieval, and both remain fully traceable to their sources.
+The thesis is **not confirmed** in its strong form. The clusters are a working compression of the "every word is a
+dimension" idea. Stored sparsely, that idea needs no compression at this scale, and it is at least as good.
 
-Directions that follow from the results:
-- **A task that needs concepts on real data** and is not solved by word matching. Candidates are multilingual or
-  cross-domain retrieval, or much larger corpora where synonyms are frequent.
-- **Concepts as a whitebox feature:** navigation and explanation ("which documents belong to this concept, and why").
-  Here clusters offer something statistics do not: a named, inspectable group with sources.
-- **A merge rule that uses meaning from the start**, e.g. clusters over PPMI word vectors (in the spirit of Brown
-  clustering), evaluated against the PPMI baseline itself.
-- **Class-based smoothing for rare words:** clusters as word classes in the n-gram model, compared with the PPMI
-  neighbor smoothing.
-- **A compact memory layout** (32-bit indices, compact content) for corpora of 1000+ articles.
+Next steps that follow from the data:
+1. **A dense domain corpus**, the decisive test of section 5. For example, many documents on the same legal or medical
+   topics in changing words, with queries in everyday language. There concepts should help. If clusters then still
+   equal PPMI, the dreaming has no USP as a knowledge base.
+2. **An MCP knowledge server** on the components that work (BM25, PPMI, article routing, exact provenance).
+3. **A merge rule that rewards shared rare context**, if abstraction across topics is the goal (see [docs/hierarchy.md](docs/hierarchy.md)).
 
 ---
 
 ## Build and usage
 
 Prerequisites: a C++17 compiler (GCC, Clang or MSVC), [libcurl](https://curl.se/libcurl/), [OpenMP](https://www.openmp.org/).
-Build with `make`. Tests: `make tests` (the crawler tests need network access). Evaluation tools:
-`make eval_nextword eval_generation eval_retrieval eval_clusters eval_concept_retrieval eval_efficiency`.
+Build with `make`. Tests: `make tests` (the crawler tests need network access).
+Evaluation tools: `make eval_nextword eval_generation eval_retrieval eval_clusters eval_concept_retrieval eval_efficiency eval_explain`.
 
 ```sh
 ./tools_fetch_corpus.sh                                   # fixed Wikipedia corpus -> corpus/
@@ -288,16 +333,20 @@ Build with `make`. Tests: `make tests` (the crawler tests need network access). 
 ./whai train-corpus corpus                                # with the original dreaming
 ./whai train-corpus corpus --dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow \
     --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords \
-    --max-signature 20 --min-pair-sources 2 --no-cluster-successors   # repaired dreaming ("A4m2")
+    --max-signature 20 --min-pair-sources 2 --no-cluster-successors --clean-candidate-index   # repaired ("A4m2")
 ./whai generate "Isaac Newton" --seed 3 --length 40 --explain
 ./whai brain-stats brainfile
 ./whai crawl 15                                           # crawler (English Wikipedia)
 python3 tools_plot_figures.py                             # figures in docs/figures/
 ```
 
+Detailed documents: [vector-generation](docs/vector-generation.md) · [dreaming-retrieval](docs/dreaming-retrieval.md) ·
+[dreaming-experiment](docs/dreaming-experiment.md) · [hierarchy](docs/hierarchy.md) · [efficiency](docs/efficiency.md) ·
+[explanations](docs/explanations.md)
+
 ## Contributing
 
-WhAI is an open-source experiment. If you are interested in "Low-Level AI", performance optimization or statistical
+WhAI is an open-source experiment. If you are interested in low-level AI, performance optimization or statistical
 linguistics, your help is welcome!
 
 ---
