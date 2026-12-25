@@ -1,6 +1,6 @@
 // Intrinsic evaluation of the clusters of a brain: are they concepts?
 //
-// Usage: ./eval_clusters <brainfile> [groundtruth.tsv]
+// Usage: ./eval_clusters <brainfile> [groundtruth.tsv] [super_groundtruth.tsv]
 //
 // Per level: number of clusters, signature / content size, sources per cluster.
 //
@@ -10,6 +10,9 @@
 //  coverage    share of the ground truth words that occur in the signature of any cluster on level >= 2
 //  conceptF1   for every topic the best cluster (F1 of its signature words against the topic words), mean over topics
 //  senses      for polysemous words: mean number of different majority topics of the clusters that contain them
+//  abstraction (with a super topic ground truth, e.g. tools_gen_hierarchy_corpus.py): among the known signature words
+//              that do NOT belong to the majority topic of a cluster, the share that belongs to the same super topic.
+//              Abstraction means that a cluster takes in sibling topics. Chance: the same for random words.
 //
 // Without ground truth (e.g. Wikipedia):
 //  coherence   mean pairwise PPMI cosine of the (at most 20 strongest) content-bearing signature words of a cluster,
@@ -74,6 +77,30 @@ int main(int argc, char *args[])
 			}
 		}
 	}
+	// optional super topic of every topic: from a second ground truth file, by majority over the shared words
+	std::map<string, string> superOf;
+	if(argc > 3)
+	{
+		std::map<std::size_t, string> superOfWord;
+		std::ifstream in(args[3]);
+		string line;
+		while(std::getline(in, line))
+		{
+			std::size_t tab = line.find('\t');
+			if(tab == string::npos)continue;
+			WordIndex w = wc.getExistingIndex(line.substr(0, tab));
+			if(w != wc.getEmptyWordIndex())superOfWord[w.id] = line.substr(tab + 1);
+		}
+		std::map<string, std::map<string, int>> votes;
+		for(auto &kv : topicsOf)
+			for(const string &t : kv.second)
+				if(superOfWord.count(kv.first))votes[t][superOfWord[kv.first]]++;
+		for(auto &kv : votes)
+		{
+			int best = -1;
+			for(auto &s2 : kv.second)if(s2.second > best){ best = s2.second; superOf[kv.first] = s2.first; }
+		}
+	}
 	const bool hasTruth = !topicsOf.empty();
 	vector<std::size_t> truthWords;
 	for(auto &kv : topicsOf)truthWords.push_back(kv.first);
@@ -120,6 +147,7 @@ int main(int argc, char *args[])
 
 	cout<<std::left<<std::setw(6)<<"level"<<std::right<<std::setw(9)<<"clusters"<<std::setw(8)<<"sig"<<std::setw(9)<<"content"<<std::setw(9)<<"sources";
 	if(hasTruth)cout<<std::setw(9)<<"purity"<<std::setw(9)<<"chance"<<std::setw(10)<<"clusters*";
+	if(hasTruth && !superOf.empty())cout<<std::setw(13)<<"abstraction"<<std::setw(9)<<"chance";
 	else cout<<std::setw(11)<<"coherence"<<std::setw(10)<<"baseline"<<std::setw(10)<<"clusters*";
 	cout<<endl;
 
@@ -133,6 +161,7 @@ int main(int argc, char *args[])
 		const auto &clusters = levels[l].getAllClusters();
 		double sig = 0, content = 0, sources = 0;
 		double puritySum = 0, purityWeight = 0, evaluated = 0, randomPuritySum = 0;
+		double siblingWords = 0, otherWords = 0, randomSibling = 0, randomOther = 0;
 		double coherenceSum = 0, baselineSum = 0;
 		for(ClusterIndex c : clusters)
 		{
@@ -156,6 +185,26 @@ int main(int argc, char *args[])
 				purityWeight += known.size();
 				evaluated += 1;
 				for(std::size_t w : known)if(topicsOf[w].size() > 1 && topicsOf[w].count(majority))sensesOf[w].insert(majority);
+
+				// abstraction: words outside the majority topic that belong to a sibling topic (same super topic)
+				if(!superOf.empty())
+				{
+					auto countSiblings = [&](const vector<std::size_t> &words, const string &main, double &sibling, double &other)
+					{
+						for(std::size_t w : words)
+						{
+							if(topicsOf[w].count(main))continue;
+							other += 1;
+							for(const string &t : topicsOf[w])if(superOf[t] == superOf[main]){ sibling += 1; break; }
+						}
+					};
+					countSiblings(known, majority, siblingWords, otherWords);
+					std::uniform_int_distribution<std::size_t> pickWord(0, truthWords.size() - 1);
+					vector<std::size_t> random;
+					random.push_back(known[0]); // keep the majority topic of a real cluster, draw the other words at random
+					for(std::size_t i = 1; i < known.size(); ++i)random.push_back(truthWords[pickWord(rng)]);
+					countSiblings(random, majority, randomSibling, randomOther);
+				}
 
 				// chance level: the same number of random ground truth words
 				{
@@ -196,6 +245,7 @@ int main(int argc, char *args[])
 			<<std::setw(8)<<sig / n<<std::setw(9)<<content / n<<std::setprecision(2)<<std::setw(9)<<sources / n;
 		if(hasTruth)cout<<std::setprecision(3)<<std::setw(9)<<(purityWeight > 0 ? puritySum / purityWeight : 0.0)
 			<<std::setw(9)<<(purityWeight > 0 ? randomPuritySum / purityWeight : 0.0)<<std::setw(10)<<static_cast<std::size_t>(evaluated);
+		if(hasTruth && !superOf.empty())cout<<std::setw(13)<<(otherWords > 0 ? siblingWords / otherWords : 0.0)<<std::setw(9)<<(randomOther > 0 ? randomSibling / randomOther : 0.0);
 		else cout<<std::setprecision(3)<<std::setw(11)<<(evaluated > 0 ? coherenceSum / evaluated : 0.0)<<std::setw(10)<<(evaluated > 0 ? baselineSum / evaluated : 0.0)<<std::setw(10)<<static_cast<std::size_t>(evaluated);
 		cout<<endl;
 	}

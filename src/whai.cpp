@@ -40,7 +40,7 @@ int main(int argc, char *args[])
 		cout<<"       [--new-sources] [--candidates-per-word N] [--keep-frequent-words] [--no-elbow] [--cosine] [--min-score S] [--prefilter-candidates]"<<endl;
 		cout<<"       [--stopword-df X] [--strip-content-stopwords] [--max-signature N] [--two-stage] [--ppmi-similarity]"<<endl;
 		cout<<"       [--avoid-single-source] [--one-pass-collection] [--no-cluster-successors] [--concepts-from brainfile]"<<endl;
-		cout<<"       [--clean-candidate-index]"<<endl;
+		cout<<"       [--clean-candidate-index] [--one-epoch-per-level]"<<endl;
 		cout<<"       (trains all *.txt files in sorted order, one paragraph per document)"<<endl;
 		cout<<" - brain-stats brainfile   (clusters per level, words and sources per cluster)"<<endl;
 		cout<<" - crawl [optional-max-links]"<<endl;
@@ -210,6 +210,7 @@ int main(int argc, char *args[])
 			else if(a == "--one-pass-collection")dreamOptions.twoPassCollection = false;
 			else if(a == "--no-cluster-successors")dreamOptions.storeClusterSuccessors = false;
 			else if(a == "--clean-candidate-index")dreamOptions.pass.cleanCandidateIndex = true;
+			else if(a == "--one-epoch-per-level")dreamOptions.pass.maxEpochs = 1;
 			else if(a == "--ppmi-similarity")ppmiSimilarity = true;
 			else if(a == "--concepts-from" && i + 1 < argc)conceptsFrom = args[++i];
 			else if(a == "--min-score" && i + 1 < argc)dreamOptions.pass.minScore = static_cast<float>(atof(args[++i]));

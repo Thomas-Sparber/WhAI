@@ -283,7 +283,8 @@ public:
 			maxSignature(0),
 			wordVectors(),
 			avoidSingleSourceMerge(false),
-			cleanCandidateIndex(false)
+			cleanCandidateIndex(false),
+			maxEpochs(0)
 		{}
 
 		bool crossSourceOnly;          // never merge clusters that share a source
@@ -304,6 +305,8 @@ public:
 		// rebuild the word -> cluster index before the pass. createClusters() adds one entry with weight 1 per occurrence
 		// of a word pair, so the "best X clusters per word" were duplicates and arbitrary ties until the next rebuild
 		bool cleanCandidateIndex;
+		// 0 = merge until nothing changes; 1 = one merge epoch per level, so that level n means "merged n-1 times"
+		std::size_t maxEpochs;
 	};
 
 	typedef std::vector<std::pair<std::uint32_t, float>> SparseVector;
@@ -900,6 +903,7 @@ public:
 
 			currentClusters = epochResult;
 			epochCounter++;
+			if(options.maxEpochs > 0 && static_cast<std::size_t>(epochCounter) > options.maxEpochs)break;
 		}
 
 		Logger::WRITE_TO_LOG(Logger::Debug, "Epoches finished. Now ",currentClusters.size()," Clusters. Cleaning up orphans.");
