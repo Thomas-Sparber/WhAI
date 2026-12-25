@@ -1,0 +1,30 @@
+== 40 AT4m2 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --no-cluster-successors --clean-candidate-index --min-pair-sources 2 --two-stage): 10:46.65 max 1440 MB, exit 0
+1798153894 ./include/brain.hpp(884) INFO: Brain successfully loaded, 34166 words, 41 sources, 4742 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  4736  14.3402  225.515  13.5171  1  0.982052
+L3  6  18.3333  192.5  12.8333  1  1
+L4  0  0  0  0  0  0
+L5  0  0  0  0  0  0
+coverage of words seen >= 3 times (12064): in content 0.999586, in signatures 0.578249
+evaluated 40/AT4m2
+== 59 AT4m2 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --no-cluster-successors --clean-candidate-index --min-pair-sources 2 --two-stage): 32:52.99 max 2189 MB, exit 0
+1798156288 ./include/brain.hpp(884) INFO: Brain successfully loaded, 42127 words, 60 sources, 7992 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  7987  14.75  243.09  15.8001  1  0.990109
+L3  5  18.2  218.6  17.6  1  1
+L4  0  0  0  0  0  0
+L5  0  0  0  0  0  0
+coverage of words seen >= 3 times (15254): in content 0.999934, in signatures 0.62718
+evaluated 59/AT4m2
+== 20 A4c (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --no-cluster-successors --clean-candidate-index): 4:18.97 max 1864 MB, exit 0
+1798157814 ./include/brain.hpp(884) INFO: Brain successfully loaded, 21649 words, 21 sources, 13165 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  13154  17.1057  69.0125  3.38004  1  0.164209
+L3  11  17.3636  58.2727  3.90909  1  0.272727
+L4  0  0  0  0  0  0
+L5  0  0  0  0  0  0
+coverage of words seen >= 3 times (7267): in content 1, in signatures 0.995597
+evaluated 20/A4c

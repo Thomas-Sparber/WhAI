@@ -1,0 +1,14 @@
+evaluated 59/A4m2
+== 40 AT4m2 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --min-pair-sources 2 --no-cluster-successors --two-stage): 3:53.72 max 5152 MB, exit 0
+== 59 AT4m2 (--dream-at-end --avoid-single-source --candidates-per-word 30 --no-elbow --cosine --min-score 0.2 --prefilter-candidates --stopword-df 0.2 --strip-content-stopwords --max-signature 20 --min-pair-sources 2 --no-cluster-successors --two-stage): 9:43.78 max 5163 MB, exit 0
+== 40 orig (): 48:25.78 max 355 MB, exit 0
+1798152091 ./include/brain.hpp(884) INFO: Brain successfully loaded, 34166 words, 41 sources, 19775 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  4121  10.7639  21.7867  1.00024  0.00024266  0
+L3  9366  13.4649  26.5852  1.16421  0.162396  0
+L4  5253  17.6467  32.8353  1.24253  0.220255  0
+L5  1035  25.9014  43.7246  1.42995  0.348792  0.00193237
+coverage of words seen >= 3 times (12064): in content 0.999751, in signatures 0.984416
+evaluated 40/orig
+evaluated 59/orig

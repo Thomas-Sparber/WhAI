@@ -397,3 +397,42 @@ The general concepts change the purity by at most ±0.01. The small corpora form
 0.95), so the synthetic test is near its ceiling here and cannot show a transfer effect.
 
 Raw output: `benchmark/dreaming-experiment/round4/`.
+
+## Learning curve on Wikipedia (10 / 20 / 40 / 59 articles)
+
+Nested subsets (`round4/articles_40.txt`; 10 = the pilot, 20 = round 1/2). At each size, all queries of the
+included articles are used: 20 / 40 / 80 / 118 paraphrase queries for paragraphs, 30 / 60 / 120 / 177 article
+queries. Brains: the original dreaming, A4m2 (repaired, recurring pairs) and AT4m2 (two-stage). Both use a clean
+index, because the source filter rebuilds it. Method parameters are the same as in round 1.
+
+Paragraph retrieval, paraphrase queries, R@1 (better/worse than BM25):
+
+| articles | BM25 | PPMI expansion | PPMI vector hybrid | cluster expansion: original / A4m2 / AT4m2 | cluster vector hybrid L2: original / A4m2 / AT4m2 |
+|---|---|---|---|---|---|
+| 10 | 0.550 | 0.550 (1/3) | 0.550 (3/1) | 0.600 (3/4) / 0.500 (0/7) / 0.500 (0/7) | 0.550 / 0.550 / 0.550 |
+| 20 | 0.500 | 0.525 (8/3) | 0.500 (6/2) | 0.550 (10/5) / 0.550 (8/7) / 0.550 (8/7) | 0.500 / 0.500 / 0.500 |
+| 40 | 0.500 | 0.500 (7/10) | 0.500 (8/3) | 0.463 (8/16) / 0.438 (7/20) / 0.463 (7/16) | 0.500 / 0.500 / 0.500 |
+| 59 | 0.500 | 0.483 (9/17) | 0.500 (10/5) | 0.466 (14/24) / 0.466 (7/30) / 0.449 (12/27) | 0.508 (15/12) / 0.500 / 0.500 |
+
+Article retrieval, article queries, A@1:
+
+| articles | BM25 | PPMI vector hybrid | route words R=3 | cluster vector hybrid L2: original / A4m2 / AT4m2 | route clusters R=3: original / A4m2 / AT4m2 |
+|---|---|---|---|---|---|
+| 10 | 1.000 | 0.967 | 1.000 | 1.000 / 0.967 / 0.967 | 1.000 / 0.967 / 0.967 |
+| 20 | 0.933 | 0.933 | 0.967 | 0.950 / 0.933 / 0.933 | 0.950 / 0.933 / 0.933 |
+| 40 | 0.892 | 0.908 | 0.942 | 0.908 / - / 0.900 | 0.917 / 0.933 / 0.925 |
+| 59 | 0.859 | 0.870 | **0.910** | **0.881** / 0.876 / 0.864 | 0.898 / 0.864 / 0.881 |
+
+(- : this method was not part of that run.)
+
+Findings:
+- With more data, the cluster query expansion falls clearly below BM25 (59 articles: 7 better / 30 worse for A4m2,
+  p < 0.001). The vector hybrids stay at the BM25 level.
+- At article level, the best cluster method (vector hybrid of the original dreaming, 0.881) is between the PPMI hybrid
+  (0.870) and the routing by raw word counts (0.910). The repaired and two-stage variants are not better than the
+  original here.
+- The two-stage dreaming (AT4m2) is not better than the one-stage variant on Wikipedia either.
+- A4 with a clean index on 20 articles (`20_A4c_*`) gives the same picture (paraphrase R@1 0.500 / 0.475 for the cluster
+  expansions, article A@1 0.950).
+
+The stop criterion of the dreaming experiment applies at every corpus size.

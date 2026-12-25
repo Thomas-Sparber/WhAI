@@ -1,0 +1,12 @@
+cA4_p8                       purity 0.708 chance 0.263 F1 0.713 clustersL2 254 time 0:01.00
+cAT4_p8                      purity 0.707 chance 0.266 F1 0.696 clustersL2 242 time 0:02.89
+cA4m2_p8                     purity 0.933 chance 0.278 F1 0.767 clustersL2 137 time 0:00.76
+cAT4m2_p8                    purity 0.939 chance 0.286 F1 0.747 clustersL2 126 time 0:01.82
+cA4_p15                      purity 0.631 chance 0.263 F1 0.728 clustersL2 322 time 0:02.18
+cAT4_p15                     purity 0.632 chance 0.264 F1 0.723 clustersL2 309 time 0:09.41
+cA4m2_p15                    purity 0.882 chance 0.286 F1 0.773 clustersL2 189 time 0:01.27
+cAT4m2_p15                   purity 0.883 chance 0.283 F1 0.777 clustersL2 180 time 0:02.63
+cA4_p23                      purity 0.591 chance 0.260 F1 0.725 clustersL2 367 time 0:04.24
+cAT4_p23                     purity 0.586 chance 0.258 F1 0.719 clustersL2 370 time 0:25.07
+cA4m2_p23                    purity 0.806 chance 0.274 F1 0.772 clustersL2 220 time 0:01.70
+cAT4m2_p23                   purity 0.809 chance 0.271 F1 0.780 clustersL2 204 time 0:04.10

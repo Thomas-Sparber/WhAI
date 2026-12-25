@@ -123,31 +123,37 @@ plt.close(fig)
 print("written", os.path.join(OUT, "retrieval_wikipedia.png"))
 
 # 5. Synthetic cluster purity (docs/dreaming-experiment.md, round 2, level 2, seed 7)
-rows = [("V11", 0.311, 0.220), ("V11+stopwords", 0.315, 0.225), ("V11+size 20", 0.422, 0.268),
+rows = [("original", 0.846, 0.346), ("V11", 0.311, 0.220), ("V11+stopwords", 0.315, 0.225), ("V11+size 20", 0.422, 0.268),
         ("V11+PPMI", 0.296, 0.207), ("V11+two-stage", 0.424, 0.289), ("V11+size+two-stage", 0.530, 0.322),
         ("A0 source rule", 0.466, 0.214), ("A1 +stopwords", 0.450, 0.209), ("A4 +size 20", 0.536, 0.253),
         ("AT4 +two-stage", 0.620, 0.253), ("AP4 +PPMI", 0.558, 0.255),
-        ("A4m2 recurring", 0.734, 0.268), ("AT4m2", 0.731, 0.263), ("AP4m2", 0.756, 0.255)]
+        ("A4m2 recurring", 0.734, 0.268), ("AT4m2", 0.731, 0.263), ("AP4m2", 0.756, 0.255),
+        ("A4 clean index", 0.598, 0.257), ("AT4 clean index", 0.575, 0.251)]
 fig, ax = plt.subplots(figsize=(8, 3.3))
 x = range(len(rows))
 ax.bar(x, [r[1] for r in rows], label="purity", color="#47a")
 ax.bar(x, [r[2] for r in rows], label="chance", color="#ccc", width=0.4)
 ax.set_xticks(list(x), [r[0] for r in rows], rotation=35, ha="right")
 ax.set_ylabel("purity of level 2 clusters")
-ax.set_title("Synthetic concept corpus: which change makes clusters concepts?")
+ax.set_title("Synthetic concept corpus: which change makes clusters concepts? (original: only 5 clusters)")
 ax.legend()
 save(fig, "synthetic_purity.png")
 
-# 6. Learning curve (round 2, seed 7)
-fig, ax = plt.subplots(figsize=(5, 3))
+# 6. Learning curve (seed 7): before the index fix (round 2, dashed) and with a clean candidate index (round 4, solid)
+#    raw: benchmark/dreaming-experiment/round2/synthetic_seeds_learning_curve_size.txt, round4/synthetic_learning_curve_clean_index.txt
+fig, ax = plt.subplots(figsize=(5.5, 3.2))
 sizes = [8, 15, 23, 30]
-for name, vals in (("A4", [0.696, 0.620, 0.559, 0.536]), ("AT4 two-stage", [0.706, 0.624, 0.587, 0.620]),
-                   ("AP4 PPMI", [0.696, 0.625, 0.584, 0.558])):
-    ax.plot(sizes, vals, marker="o", label=name)
+for name, vals, color, style in (("A4 (index bug)", [0.696, 0.620, 0.559, 0.536], "#888", "--"),
+                                 ("AT4 two-stage (index bug)", [0.706, 0.624, 0.587, 0.620], "#2a5", "--"),
+                                 ("A4 (clean index)", [0.708, 0.631, 0.591, 0.598], "#888", "-"),
+                                 ("AT4 two-stage (clean index)", [0.707, 0.632, 0.586, 0.575], "#2a5", "-"),
+                                 ("A4m2 (clean)", [0.933, 0.882, 0.806, 0.734], "#47a", "-"),
+                                 ("AT4m2 two-stage (clean)", [0.939, 0.883, 0.809, 0.731], "#a64", "-")):
+    ax.plot(sizes, vals, marker="o", color=color, ls=style, label=name)
 ax.set_xlabel("paragraphs per article")
 ax.set_ylabel("purity (level 2)")
-ax.set_title("Learning curve: the two-stage advantage grows with data")
-ax.legend()
+ax.set_title("Learning curve: the two-stage advantage was the index bug")
+ax.legend(fontsize=6)
 save(fig, "learning_curve_synthetic.png")
 
 # 7. Seeds (round 2): mean and range
@@ -162,8 +168,32 @@ for ax, idx, label in ((axes[0], 0, "purity"), (axes[1], 1, "concept F1")):
     highs = [max(variants[n][idx]) - m for n, m in zip(names, means)]
     ax.bar(names, means, yerr=[lows, highs], capsize=3, color=["#888", "#2a5", "#a64"] * 2)
     ax.set_ylim(0.4, 0.85)
-    ax.set_title(f"{label}, 3 corpus seeds (min-max)")
+    ax.set_title(f"{label}, 3 seeds (min-max), before the index fix")
 save(fig, "synthetic_seeds.png")
+
+# 7b. Epochs and transfer (round 4, raw: benchmark/dreaming-experiment/round4/synthetic_clean_index_epochs_transfer.txt)
+fig, axes = plt.subplots(1, 2, figsize=(9, 3))
+epochs = list(range(6))
+axes[0].plot(epochs, [0.598, 0.565, 0.571, 0.587, 0.585, 0.585], marker="o", label="A4 purity")
+axes[0].plot(epochs, [0.734, 0.740, 0.736, 0.733, 0.737, 0.736], marker="o", label="A4m2 purity")
+axes[0].plot(epochs, [0.753, 0.770, 0.761, 0.773, 0.764, 0.778], marker="s", ls=":", label="A4m2 concept F1")
+axes[0].set_xlabel("epoch (concepts of the previous epoch decide the similarity)")
+axes[0].set_title("Epochs on the same data: stable, no gain")
+axes[0].set_ylim(0.5, 0.85)
+axes[0].legend(fontsize=7)
+seeds = ["21", "22", "23"]
+alone = [0.962, 0.949, 0.948]
+general = [0.968, 0.948, 0.952]
+general3 = [0.968, 0.949, 0.958]
+x = range(3)
+axes[1].bar([i - 0.25 for i in x], alone, 0.25, label="alone")
+axes[1].bar(list(x), general, 0.25, label="+ general concepts (epoch 0)")
+axes[1].bar([i + 0.25 for i in x], general3, 0.25, label="+ general concepts (epoch 3)")
+axes[1].set_xticks(list(x), [f"seed {s}" for s in seeds])
+axes[1].set_ylim(0.9, 1.0)
+axes[1].set_title("Transfer to small brains (A4m2): no effect")
+axes[1].legend(fontsize=7)
+save(fig, "epochs_transfer.png")
 
 # 8. Synthetic retrieval with known concepts (raw: benchmark/dreaming-experiment/round3/)
 brains = ["orig", "A4", "A4m2", "AT4", "AT4m2", "AP4m2"]
@@ -200,3 +230,39 @@ ax.set_ylabel("peak memory (MB)")
 ax.set_title("Memory of dreaming variants")
 plt.setp(ax.get_xticklabels(), fontsize=7)
 save(fig, "memory.png")
+
+# 10. Learning curve on Wikipedia (raw: benchmark/dreaming-experiment/round4/<size>_<brain>_{paragraph,article}.txt)
+R4 = "benchmark/dreaming-experiment/round4"
+if os.path.isdir(R4):
+    sizes = [10, 20, 40, 59]
+    fig, axes = plt.subplots(1, 2, figsize=(9, 3.3))
+    curves = [("orig", "bm25", "BM25", "k", "--"),
+              ("orig", "bm25+cluster all(k=3,a=0.3)", "expand (original dreaming)", "#888", "-"),
+              ("A4m2", "bm25+cluster all(k=3,a=0.3)", "expand (repaired, A4m2)", "#47a", "-"),
+              ("AT4m2", "bm25+cluster all(k=3,a=0.3)", "expand (two-stage, AT4m2)", "#2a5", "-"),
+              ("A4m2", "bm25+vec cluster L2(l=0.3)", "vector hybrid (A4m2)", "#a64", "-"),
+              ("A4m2", "bm25+ppmi(k=3,a=0.3)", "control: PPMI expansion", "r", ":"),
+              ("A4m2", "bm25+vec ppmi(l=0.3)", "control: PPMI vector hybrid", "m", ":")]
+    for ax, kind, section, label in ((axes[0], "paragraph", "paraphrase", "paragraph R@1 (paraphrase queries)"),
+                                     (axes[1], "article", "article", "article A@1 (article queries)")):
+        for brain, method, name, color, style in curves:
+            xs, ys = [], []
+            for n in sizes:
+                path = f"{R4}/{n}_{brain}_{kind}.txt"
+                if os.path.exists(path):
+                    values = parse_retrieval(path, section)
+                    if method in values:
+                        xs.append(n)
+                        ys.append(values[method][0])
+            if xs:
+                top = (method == "bm25")
+                ax.plot(xs, ys, marker="o", color=color, ls=style, label=name, zorder=6 if top else 3, lw=2.2 if top else 1.4)
+        ax.set_xlabel("Wikipedia articles in the brain (queries of these articles)")
+        ax.set_title(label)
+    axes[0].set_ylabel("share of queries")
+    handles, labels = axes[0].get_legend_handles_labels()
+    fig.legend(handles, labels, loc="lower center", ncol=4, fontsize=7, bbox_to_anchor=(0.5, -0.02))
+    fig.tight_layout(rect=(0, 0.12, 1, 1))
+    fig.savefig(os.path.join(OUT, "learning_curve_wikipedia.png"))
+    plt.close(fig)
+    print("written", os.path.join(OUT, "learning_curve_wikipedia.png"))
