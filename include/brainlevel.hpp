@@ -284,7 +284,8 @@ public:
 			wordVectors(),
 			avoidSingleSourceMerge(false),
 			cleanCandidateIndex(false),
-			maxEpochs(0)
+			maxEpochs(0),
+			releaseIntermediateClusters(false)
 		{}
 
 		bool crossSourceOnly;          // never merge clusters that share a source
@@ -307,6 +308,10 @@ public:
 		bool cleanCandidateIndex;
 		// 0 = merge until nothing changes; 1 = one merge epoch per level, so that level n means "merged n-1 times"
 		std::size_t maxEpochs;
+		// free content, successors and sources of clusters that were created and merged again in the same pass.
+		// Saves memory, but is not identical to the original: if a later epoch creates the same signature again,
+		// the original adds to the full old cluster, with this option to an emptied one. Off = original behavior.
+		bool releaseIntermediateClusters;
 	};
 
 	typedef std::vector<std::pair<std::uint32_t, float>> SparseVector;
@@ -860,7 +865,7 @@ public:
 				// intermediate clusters of this pass that went into the new cluster are not used anymore
 				for(ClusterIndex merged : {candidate.c1, candidate.c2})
 				{
-					if(merged.id >= firstNewCluster && merged != metaIndex)cc[merged]->releaseMemory();
+					if(options.releaseIntermediateClusters && merged.id >= firstNewCluster && merged != metaIndex)cc[merged]->releaseMemory();
 				}
 
 				alreadyMerged[metaIndex.id] = true;

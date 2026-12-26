@@ -89,11 +89,18 @@ int main(int argc, char *args[])
 	if(files.size() > maxArticles)files.resize(maxArticles);
 
 	Brain brain(5);
+	// CLEAN_INDEX=1: original dreaming with the candidate index fix (--clean-candidate-index)
+	if(getenv("CLEAN_INDEX"))
+	{
+		Brain::DreamOptions options;
+		options.pass.cleanCandidateIndex = true;
+		brain.setDreamOptions(options);
+	}
 	vector<vector<string>> testParagraphs;
 	std::size_t trainWords = 0;
 
 	string dirTag = corpusDir; for(char &ch : dirTag)if(ch == 0x2f)ch = 0x5f;
-	string cacheFile = string("cache/eval_brain") + (getenv("NODREAM") ? "_stats_" : "_") + dirTag + "_" + std::to_string(files.size()) + "_" + std::to_string(heldOutEvery) + ".brain";
+	string cacheFile = string("cache/eval_brain") + (getenv("NODREAM") ? "_stats_" : "_") + (getenv("CLEAN_INDEX") ? "cleanindex_" : "") + dirTag + "_" + std::to_string(files.size()) + "_" + std::to_string(heldOutEvery) + ".brain";
 	bool loaded = false;
 	{
 		std::ifstream cached(cacheFile, std::ios::binary);

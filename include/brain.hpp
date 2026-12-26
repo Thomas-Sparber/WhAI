@@ -149,6 +149,9 @@ public:
 	{
 		BrainLevel::DreamPassOptions p = dreamOptions.pass;
 		p.crossSourceOnly = p.crossSourceOnly || dreamOptions.crossSourceOnly;
+		// the one big pass over the whole corpus needs it to fit into memory; the original dreaming after every
+		// paragraph does not, and stays exactly the original algorithm
+		p.releaseIntermediateClusters = p.releaseIntermediateClusters || dreamOptions.deferred;
 		return p;
 	}
 
