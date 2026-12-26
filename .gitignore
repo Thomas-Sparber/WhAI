@@ -14,3 +14,5 @@ eval_clusters
 eval_concept_retrieval
 eval_efficiency
 eval_explain
+demo_brainlevels
+__pycache__/

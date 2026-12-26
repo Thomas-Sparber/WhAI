@@ -1,0 +1,48 @@
+
+=== paraphrase queries: shared content words with the target paragraph ===
+distribution: 0: 7, 1: 19, 2: 18, 3+: 74
+method                                R@1 ov=0    R@1 ov=1    R@1 ov=2   R@1 ov=3+
+bm25                                     0.000       0.000       0.056       0.784
+bm25+ppmi(k=3,a=0.3)                     0.000       0.000       0.111       0.743
+bm25+cluster all(k=3,a=0.3)              0.000       0.000       0.222       0.689
+bm25+cluster L2(k=3,a=0.3)               0.000       0.000       0.056       0.676
+bm25+cluster L4(k=3,a=0.3)               0.000       0.000       0.056       0.703
+bm25+vec cluster L2(l=0.3)               0.000       0.000       0.111       0.784
+bm25+vec cluster all(l=0.3)              0.000       0.000       0.056       0.784
+bm25+vec ppmi(l=0.3)                     0.000       0.000       0.056       0.784
+route cluster(R=10)                      0.000       0.000       0.056       0.757
+route words(R=10)                        0.000       0.000       0.056       0.757
+correlation overlap ~ BM25 R@1 success: r = 0.737 (n=118)
+correlation overlap ~ reciprocal rank gain of bm25+ppmi(k=3,a=0.3): r = -0.124
+correlation overlap ~ reciprocal rank gain of bm25+cluster all(k=3,a=0.3): r = -0.134
+correlation overlap ~ reciprocal rank gain of bm25+cluster L2(k=3,a=0.3): r = -0.068
+correlation overlap ~ reciprocal rank gain of bm25+cluster L4(k=3,a=0.3): r = -0.071
+correlation overlap ~ reciprocal rank gain of bm25+vec cluster L2(l=0.3): r = -0.072
+correlation overlap ~ reciprocal rank gain of bm25+vec cluster all(l=0.3): r = -0.033
+correlation overlap ~ reciprocal rank gain of bm25+vec ppmi(l=0.3): r = -0.038
+correlation overlap ~ reciprocal rank gain of route cluster(R=10): r = -0.121
+correlation overlap ~ reciprocal rank gain of route words(R=10): r = -0.059
+
+=== keyword queries: shared content words with the target paragraph ===
+distribution: 0: 0, 1: 0, 2: 0, 3+: 118
+method                                R@1 ov=0    R@1 ov=1    R@1 ov=2   R@1 ov=3+
+bm25                                       nan         nan         nan       0.966
+bm25+ppmi(k=3,a=0.3)                       nan         nan         nan       0.966
+bm25+cluster all(k=3,a=0.3)                nan         nan         nan       0.966
+bm25+cluster L2(k=3,a=0.3)                 nan         nan         nan       0.975
+bm25+cluster L4(k=3,a=0.3)                 nan         nan         nan       0.975
+bm25+vec cluster L2(l=0.3)                 nan         nan         nan       0.975
+bm25+vec cluster all(l=0.3)                nan         nan         nan       0.966
+bm25+vec ppmi(l=0.3)                       nan         nan         nan       0.966
+route cluster(R=10)                        nan         nan         nan       0.966
+route words(R=10)                          nan         nan         nan       0.966
+correlation overlap ~ BM25 R@1 success: r = 0.320 (n=118)
+correlation overlap ~ reciprocal rank gain of bm25+ppmi(k=3,a=0.3): r = nan
+correlation overlap ~ reciprocal rank gain of bm25+cluster all(k=3,a=0.3): r = nan
+correlation overlap ~ reciprocal rank gain of bm25+cluster L2(k=3,a=0.3): r = -0.214
+correlation overlap ~ reciprocal rank gain of bm25+cluster L4(k=3,a=0.3): r = -0.079
+correlation overlap ~ reciprocal rank gain of bm25+vec cluster L2(l=0.3): r = -0.214
+correlation overlap ~ reciprocal rank gain of bm25+vec cluster all(l=0.3): r = nan
+correlation overlap ~ reciprocal rank gain of bm25+vec ppmi(l=0.3): r = nan
+correlation overlap ~ reciprocal rank gain of route cluster(R=10): r = nan
+correlation overlap ~ reciprocal rank gain of route words(R=10): r = nan

@@ -13,7 +13,8 @@ import os
 import re
 from collections import defaultdict
 
-D = "benchmark/explanations"
+D = os.environ.get("EXPLAIN_DIR", "benchmark/explanations")
+FIG = os.environ.get("EXPLAIN_FIG", "docs/figures/explanations.png")
 key = {r["item"]: r for r in csv.DictReader(open(f"{D}/key.tsv"), delimiter="\t")}
 evidence = {}
 for j in range(3):
@@ -95,8 +96,12 @@ xs = [x["use"] for x in rows]
 ys = [1.0 if x["said"] == x["truth"] else 0.0 for x in rows]
 mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
 cov = sum((a - mx) * (b - my) for a, b in zip(xs, ys))
-r = cov / math.sqrt(sum((a - mx) ** 2 for a in xs) * sum((b - my) ** 2 for b in ys))
-print(f"point-biserial correlation usefulness ~ correct decision: r = {r:.3f} (n={len(rows)})")
+var = sum((a - mx) ** 2 for a in xs) * sum((b - my) ** 2 for b in ys)
+if var > 0:
+    r = cov / math.sqrt(var)
+    print(f"point-biserial correlation usefulness ~ correct decision: r = {r:.3f} (n={len(rows)})")
+else:
+    print("point-biserial correlation usefulness ~ correct decision: undefined (the judges gave one constant usefulness)")
 
 for m in methods:
     r_ = [x for x in rows if x["method"] == m]
@@ -118,7 +123,7 @@ try:
     axes[1].set_ylim(1, 5)
     axes[1].set_title("Usefulness rating (1-5)")
     fig.tight_layout()
-    fig.savefig("docs/figures/explanations.png", dpi=120)
-    print("written docs/figures/explanations.png")
+    fig.savefig(FIG, dpi=120)
+    print("written", FIG)
 except ImportError:
     pass

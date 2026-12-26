@@ -1,0 +1,23 @@
+360 judged items of 360
+
+method    n   accuracy  recall(rel)  specificity  confidence  usefulness
+words    120   0.558     0.467        0.650        2.50        2.00
+ppmi     120   0.708     0.667        0.750        2.50        2.00
+cluster  120   0.625     0.433        0.817        2.46        2.00
+
+accuracy per judge (Latin square: every judge sees every case once)
+judge 0: words 0.525 (n=40)  ppmi 0.700 (n=40)  cluster 0.625 (n=40)  
+judge 1: words 0.575 (n=40)  ppmi 0.750 (n=40)  cluster 0.675 (n=40)  
+judge 2: words 0.575 (n=40)  ppmi 0.675 (n=40)  cluster 0.575 (n=40)  
+
+paired per case (the same query and paragraph, explained by two methods for two judges)
+cluster vs words: 21 cases only cluster correct, 13 only words correct, sign test p = 0.229
+cluster vs ppmi: 13 cases only cluster correct, 23 only ppmi correct, sign test p = 0.132
+ppmi vs words: 26 cases only ppmi correct, 8 only words correct, sign test p = 0.003
+
+mechanical baseline (relevant if >= t shared words, best t on the data): t=4, accuracy 0.600
+point-biserial correlation usefulness ~ correct decision: undefined (the judges gave one constant usefulness)
+words: extra evidence empty in 3 of 120 items
+ppmi: extra evidence empty in 64 of 120 items
+cluster: extra evidence empty in 0 of 120 items
+written /tmp/expl_orig.png

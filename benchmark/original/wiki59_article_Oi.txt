@@ -1,0 +1,18 @@
+Brain: 6187 paragraphs, 42127 words, levels: L1=0 L2=16534 L3=8626 L4=688 L5=18 clusters; index built in 1.6s
+177 article queries (all are used)
+
+=== article queries ===
+method                                  A@1    A@3    MRR   art@1    vs bm25       p     ms/q
+bm25                                  0.859  0.983  0.920   0.859    0/0       1.000      1.4
+bm25+ppmi(k=3,a=0.3)                  0.859  0.977  0.919   0.859    3/3       1.000    140.4
+bm25+cluster all(k=3,a=0.3)           0.864  0.983  0.921   0.864    5/8       0.581      6.7
+bm25+cluster L2(k=3,a=0.3)            0.876  0.994  0.929   0.876   10/10      1.000      4.1
+bm25+cluster L4(k=3,a=0.3)            0.859  0.972  0.916   0.859    7/11      0.481      3.6
+bm25+vec cluster L2(l=0.3)            0.881  0.989  0.933   0.881    7/1       0.070    343.9
+bm25+vec cluster all(l=0.3)           0.864  0.989  0.924   0.864    3/0       0.250    886.1
+bm25+vec ppmi(l=0.3)                  0.870  0.989  0.927   0.870    4/0       0.125    728.4
+route cluster(R=3)                    0.881  0.955  0.917   0.881   11/8       0.648      9.3
+route words(R=3)                      0.910  0.949  0.929   0.910   14/9       0.405      1.1
+route cluster(R=10)                   0.853  0.977  0.910   0.853    3/4       1.000     10.8
+route words(R=10)                     0.870  0.989  0.926   0.870    4/1       0.375      1.5
+

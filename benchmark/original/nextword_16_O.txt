@@ -1,0 +1,21 @@
+Trained 16 articles, 138545 words in 552.1s; 204 held-out paragraphs
+Evaluating on 1500 held-out positions (dev split)
+
+predictor                                           top1    top5     MRR   perplex    mix  covered     sec
+unigram (reference)                                0.065   0.245   0.146     851.1   0.95    1.000     7.0
+cluster-bigram (current WhAI)                      0.086   0.219   0.146     663.9   0.15    0.546   351.1
+vector: exact bigram                               0.165   0.309   0.233     396.4   0.45    0.548     0.8
+vector: cluster bigram (sparse)                    0.085   0.223   0.145     672.1   0.15    0.545     0.8
+vector: exact + topic(cluster vectors) b=2         0.161   0.307   0.228     390.1   0.45    0.548    34.5
+vector: exact + topic(PPMI cosine) b=1             0.157   0.307   0.226     393.1   0.45    0.548    23.4
+vector: exact + topic(PPMI cosine) b=2             0.159   0.303   0.226     391.0   0.45    0.548    27.4
+vector: exact + topic(PPMI cosine) b=4             0.157   0.299   0.223     390.8   0.45    0.548    24.8
+vector: exact + topic(mean PMI) b=0.25             0.160   0.298   0.226     391.8   0.45    0.548     3.1
+vector: exact + topic(mean PMI) b=0.50             0.160   0.299   0.226     388.2   0.45    0.548     3.7
+vector: exact + topic(mean PMI) b=1.00             0.158   0.299   0.225     384.2   0.45    0.548     3.7
+vector: exact + topic(mean PMI) b=2.00             0.153   0.301   0.221     387.8   0.45    0.548     3.9
+vector: exact + topic(mean PMI) b=1 ctx=3          0.146   0.294   0.214     392.0   0.45    0.548     1.7
+vector: exact + topic(mean PMI) b=1 ctx=20         0.161   0.300   0.228     382.8   0.45    0.548     4.9
+vector: exact + topic(mean PMI) b=1 +top50 cands   0.166   0.347   0.251     359.3   0.50    0.635     3.1
+vector: exact + neighbors(PPMI) w=0.1              0.160   0.323   0.238     397.9   0.50    0.685     8.6
+vector: exact + neighbors(PPMI) w=0.3              0.155   0.314   0.232     409.8   0.50    0.685     5.2

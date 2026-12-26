@@ -1,0 +1,361 @@
+cluster	first_paragraph_before_dreaming	0	My grandmother	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	My slices	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	My a	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	My red	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	My apple	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	My into	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	My fresh	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	grandmother slices	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	grandmother a	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	grandmother red	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	grandmother apple	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	grandmother into	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	grandmother fresh	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	grandmother juice	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	slices a	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	slices red	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	slices apple	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	slices into	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	slices fresh	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	slices juice	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	slices .	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	a red	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	a apple	.:6.125,the:3.125,a:2,apple:2,autumn:1.125,market:1.125,into:0.5,fresh:0.5,juice:0.5,The:0.5,harvests:0.5,crisp:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	a into	a:1.8,My:0.8,grandmother:0.8,slices:0.8,red:0.8,apple:0.8,into:0.8,fresh:0.8,juice:0.8,.:0.8,The:0.8,farmer:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	a fresh	a:1.8,My:0.8,grandmother:0.8,slices:0.8,red:0.8,apple:0.8,into:0.8,fresh:0.8,juice:0.8,.:0.8,The:0.8,farmer:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	a juice	a:1.8,apple:1.8,grandmother:0.8,slices:0.8,red:0.8,into:0.8,fresh:0.8,juice:0.8,.:0.8,The:0.8,My:0.2,farmer:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	a .	a:5,apple:5,.:5,the:2.45,crisp:1.25,for:1.25,harvests:0.8,autumn:0.8,market:0.8,into:0.45,fresh:0.45,juice:0.45	fruit_0
+cluster	first_paragraph_before_dreaming	0	a The	a:1.8,apple:1.8,red:0.8,into:0.8,fresh:0.8,juice:0.8,.:0.8,The:0.8,My:0.2,grandmother:0.2,slices:0.2,farmer:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	red apple	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	red into	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	red fresh	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	red juice	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	red .	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	red The	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	red farmer	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple into	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple fresh	My:0.5,grandmother:0.5,slices:0.5,a:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple juice	a:1.8,apple:1.8,grandmother:0.8,slices:0.8,red:0.8,into:0.8,fresh:0.8,juice:0.8,.:0.8,The:0.8,farmer:0.8,harvests:0.8	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple .	a:5,apple:5,.:5,harvests:1.25,crisp:1.25,for:1.25,the:1.25,The:0.8,market:0.8,tree:0.8,juice:0.45,farmer:0.45	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple The	a:2.28571,apple:2.28571,.:2.28571,The:1.28571,red:0.571429,into:0.571429,fresh:0.571429,juice:0.571429,farmer:0.571429,harvests:0.571429,crisp:0.571429,for:0.571429	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple farmer	apple:1.8,a:0.8,red:0.8,into:0.8,fresh:0.8,juice:0.8,.:0.8,The:0.8,farmer:0.8,harvests:0.8,My:0.2,grandmother:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple harvests	apple:2.28571,a:1.28571,.:1.28571,harvests:1.28571,the:1.28571,into:0.571429,fresh:0.571429,juice:0.571429,The:0.571429,farmer:0.571429,for:0.571429,autumn:0.571429	fruit_0
+cluster	first_paragraph_before_dreaming	0	into fresh	a:2,My:0.5,grandmother:0.5,slices:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	into juice	a:2,My:0.5,grandmother:0.5,slices:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	into .	a:2,My:0.5,grandmother:0.5,slices:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	into The	a:2,My:0.5,grandmother:0.5,slices:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	into farmer	a:2,My:0.5,grandmother:0.5,slices:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	into harvests	a:2,My:0.5,grandmother:0.5,slices:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	fresh juice	a:2,My:0.5,grandmother:0.5,slices:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	fresh .	a:2,My:0.5,grandmother:0.5,slices:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	fresh The	a:2,My:0.5,grandmother:0.5,slices:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	fresh farmer	a:2,My:0.5,grandmother:0.5,slices:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	fresh harvests	a:2,My:0.5,grandmother:0.5,slices:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	fresh crisp	a:2,My:0.5,grandmother:0.5,slices:0.5,red:0.5,apple:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	juice .	a:2,apple:2,grandmother:0.5,slices:0.5,red:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5,harvests:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	juice The	a:2,apple:2,grandmother:0.5,slices:0.5,red:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5,harvests:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	juice farmer	a:2,apple:2,grandmother:0.5,slices:0.5,red:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5,harvests:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	juice harvests	a:2,apple:2,grandmother:0.5,slices:0.5,red:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5,harvests:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	juice crisp	a:2,apple:2,grandmother:0.5,slices:0.5,red:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5,harvests:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	. The	a:2.25,apple:2.25,.:1,The:1,crisp:1,for:1,the:1,slices:0.25,red:0.25,into:0.25,fresh:0.25,juice:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	. farmer	a:2,apple:2,slices:0.5,red:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5,harvests:0.5,crisp:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	. harvests	a:4,apple:4,.:1,harvests:1,crisp:1,for:1,slices:0.25,red:0.25,into:0.25,fresh:0.25,juice:0.25,The:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	. crisp	a:3.6,apple:3.6,.:3.6,crisp:1.6,for:1.6,The:0.9,the:0.9,fresh:0.4,juice:0.4,farmer:0.4,harvests:0.4,autumn:0.4	fruit_0
+cluster	first_paragraph_before_dreaming	0	. for	a:3.6,apple:3.6,.:3.6,crisp:1.6,for:1.6,The:0.9,harvests:0.9,the:0.9,farmer:0.4,autumn:0.4,market:0.4,tree:0.4	fruit_0
+cluster	first_paragraph_before_dreaming	0	The farmer	a:2,apple:2,red:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5,harvests:0.5,crisp:0.5,for:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	The harvests	a:2,apple:2,red:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5,harvests:0.5,crisp:0.5,for:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	The crisp	a:2.25,apple:2.25,.:2.25,The:1,crisp:1,for:1,the:1,red:0.25,into:0.25,fresh:0.25,juice:0.25,farmer:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	The for	a:2.25,apple:2.25,.:2.25,The:1,crisp:1,for:1,the:1,red:0.25,into:0.25,fresh:0.25,juice:0.25,farmer:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	The the	apple:2.28571,the:2.28571,a:1.28571,.:1.28571,The:1.28571,crisp:1.28571,for:1.28571,autumn:0.571429,market:0.571429,tree:0.571429,blossoms:0.571429,in:0.571429	fruit_0
+cluster	first_paragraph_before_dreaming	0	farmer harvests	apple:2,a:0.5,red:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5,harvests:0.5,crisp:0.5,for:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	a farmer	apple:2,a:0.5,red:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5,harvests:0.5,crisp:0.5,for:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	farmer crisp	apple:2,a:0.5,red:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5,harvests:0.5,crisp:0.5,for:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	farmer for	apple:2,a:0.5,red:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5,harvests:0.5,crisp:0.5,for:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	farmer the	apple:2,a:0.5,red:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5,harvests:0.5,crisp:0.5,for:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	farmer autumn	apple:2,a:0.5,red:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5,harvests:0.5,crisp:0.5,for:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	a harvests	apple:2.25,the:2.25,a:1,.:1,harvests:1,for:1,autumn:1,market:1,into:0.25,fresh:0.25,juice:0.25,The:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	harvests crisp	apple:2,a:0.5,into:0.5,fresh:0.5,juice:0.5,.:0.5,The:0.5,farmer:0.5,harvests:0.5,crisp:0.5,for:0.5,the:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	harvests for	apple:1.8,.:1.8,harvests:1.8,a:0.8,The:0.8,farmer:0.8,crisp:0.8,for:0.8,the:0.8,autumn:0.8,market:0.8,into:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	harvests the	a:2,apple:2,harvests:2,the:2,.:1.125,for:1.125,autumn:1.125,market:1.125,The:0.5,farmer:0.5,crisp:0.5,Our:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	harvests autumn	a:1.8,apple:1.8,harvests:1.8,.:0.8,farmer:0.8,crisp:0.8,for:0.8,the:0.8,autumn:0.8,market:0.8,into:0.2,fresh:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	harvests market	apple:3.2,a:1.8,harvests:1.8,.:0.8,crisp:0.8,for:0.8,the:0.8,autumn:0.8,market:0.8,into:0.2,fresh:0.2,juice:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	a crisp	.:4,the:2.25,a:1,apple:1,crisp:1,for:1,autumn:1,market:1,into:0.25,fresh:0.25,juice:0.25,The:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	a for	.:4,the:2.25,a:1,apple:1,crisp:1,for:1,autumn:1,market:1,into:0.25,fresh:0.25,juice:0.25,The:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	a the	.:4.57143,a:3.5,the:3.5,apple:1.78571,harvests:1.78571,autumn:1.14286,market:1.14286,crisp:0.642857,for:0.642857,Our:0.642857,neighbour:0.642857,old:0.642857	fruit_0
+cluster	first_paragraph_before_dreaming	0	a autumn	.:3.57143,a:2.28571,the:2.28571,apple:1.28571,harvests:1.28571,crisp:1.28571,for:1.28571,autumn:1.28571,market:1.28571,farmer:0.571429,into:0.142857,fresh:0.142857	fruit_0
+cluster	first_paragraph_before_dreaming	0	a market	.:3.57143,a:2.28571,apple:2.28571,the:2.28571,harvests:1.28571,crisp:1.28571,for:1.28571,autumn:1.28571,market:1.28571,into:0.142857,fresh:0.142857,juice:0.142857	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple crisp	.:4,a:1,apple:1,The:1,crisp:1,for:1,the:1,autumn:1,market:1,fresh:0.25,juice:0.25,farmer:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	crisp for	.:4,a:1,apple:1,The:1,crisp:1,for:1,the:1,autumn:1,market:1,fresh:0.25,juice:0.25,farmer:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	crisp the	.:4,a:1,apple:1,The:1,crisp:1,for:1,the:1,autumn:1,market:1,fresh:0.25,juice:0.25,farmer:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	crisp autumn	.:4,a:1,apple:1,The:1,crisp:1,for:1,the:1,autumn:1,market:1,fresh:0.25,juice:0.25,farmer:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	crisp market	.:4,a:1,apple:1,The:1,crisp:1,for:1,the:1,autumn:1,market:1,fresh:0.25,juice:0.25,farmer:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	crisp Our	.:2,a:0.5,apple:0.5,fresh:0.5,juice:0.5,The:0.5,farmer:0.5,harvests:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple for	.:4,a:1,apple:1,The:1,crisp:1,for:1,the:1,autumn:1,market:1,tree:1,juice:0.25,farmer:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple the	.:6,a:1.5,apple:1.5,the:1.5,market:1.5,tree:1.5,The:0.666667,harvests:0.666667,crisp:0.666667,for:0.666667,autumn:0.666667,Our:0.666667	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple autumn	.:4,a:1,apple:1,The:1,crisp:1,for:1,the:1,autumn:1,market:1,tree:1,juice:0.25,farmer:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple market	.:3.57143,a:2.28571,apple:2.28571,harvests:1.28571,crisp:1.28571,for:1.28571,the:1.28571,autumn:1.28571,market:1.28571,The:0.571429,Our:0.571429,neighbour:0.571429	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple Our	apple:1.8,.:1.8,the:1.8,a:0.8,harvests:0.8,crisp:0.8,for:0.8,autumn:0.8,market:0.8,Our:0.8,neighbour:0.8,juice:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple neighbour	apple:1.8,.:1.8,the:1.8,a:0.8,harvests:0.8,for:0.8,autumn:0.8,market:0.8,Our:0.8,neighbour:0.8,juice:0.2,The:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	for the	.:4,a:1,apple:1,The:1,harvests:1,crisp:1,for:1,the:1,autumn:1,market:1,farmer:0.25,Our:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	for autumn	.:4,a:1,apple:1,The:1,harvests:1,crisp:1,for:1,the:1,autumn:1,market:1,farmer:0.25,Our:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	for market	.:4,a:1,apple:1,The:1,harvests:1,crisp:1,for:1,the:1,autumn:1,market:1,farmer:0.25,Our:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	for Our	.:2,harvests:2,a:0.5,apple:0.5,The:0.5,farmer:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	for neighbour	.:2,harvests:2,a:0.5,apple:0.5,The:0.5,farmer:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	the autumn	.:2.66667,a:1.5,The:1.5,the:1.5,autumn:1.5,in:1.5,apple:0.666667,harvests:0.666667,crisp:0.666667,for:0.666667,market:0.666667,tree:0.666667	fruit_0
+cluster	first_paragraph_before_dreaming	0	the market	a:2.25,apple:1,.:1,The:1,harvests:1,crisp:1,for:1,the:1,autumn:1,market:1,farmer:0.25,Our:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	. the	a:3,.:3,the:3,apple:1.33333,The:1.33333,autumn:1.33333,tree:1.33333,in:1.33333,harvests:0.75,crisp:0.75,for:0.75,market:0.75	fruit_0
+cluster	first_paragraph_before_dreaming	0	the Our	a:1.8,apple:1.8,harvests:1.8,the:1.8,.:0.8,crisp:0.8,for:0.8,autumn:0.8,market:0.8,Our:0.8,neighbour:0.8,The:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	the neighbour	a:1.8,apple:1.8,harvests:1.8,the:1.8,.:0.8,for:0.8,autumn:0.8,market:0.8,Our:0.8,neighbour:0.8,The:0.2,farmer:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	autumn market	a:2.25,apple:1,.:1,harvests:1,crisp:1,for:1,the:1,autumn:1,market:1,The:0.25,farmer:0.25,Our:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	. autumn	a:1.5,.:1.5,the:1.5,autumn:1.5,in:1.5,apple:0.666667,harvests:0.666667,crisp:0.666667,for:0.666667,market:0.666667,spring:0.666667,The:0.166667	fruit_0
+cluster	first_paragraph_before_dreaming	0	autumn Our	a:2,harvests:2,apple:0.5,.:0.5,farmer:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	autumn neighbour	a:2,harvests:2,apple:0.5,.:0.5,farmer:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	autumn sweet	a:2,harvests:2,apple:0.5,.:0.5,farmer:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	. market	a:2.25,apple:2.25,.:1,harvests:1,crisp:1,for:1,the:1,autumn:1,market:1,The:0.25,Our:0.25,neighbour:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	market Our	a:2,apple:2,harvests:2,.:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	market neighbour	a:2,apple:2,harvests:2,.:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	market sweet	a:2,apple:2,harvests:2,.:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	. Our	a:2,apple:2,.:0.5,harvests:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	. neighbour	a:2,apple:2,.:0.5,harvests:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	. sweet	a:1.8,apple:1.8,.:1.8,harvests:0.8,the:0.8,autumn:0.8,market:0.8,Our:0.8,neighbour:0.8,sweet:0.8,from:0.8,crisp:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	. from	a:1.8,apple:1.8,.:1.8,harvests:0.8,the:0.8,Our:0.8,neighbour:0.8,sweet:0.8,from:0.8,crisp:0.2,for:0.2,autumn:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	Our neighbour	apple:2,the:2,a:0.5,.:0.5,harvests:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	harvests Our	apple:2,the:2,a:0.5,.:0.5,harvests:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	a Our	apple:2,the:2,a:0.5,.:0.5,harvests:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	Our sweet	apple:2,the:2,a:0.5,.:0.5,harvests:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	Our from	apple:2,the:2,a:0.5,.:0.5,harvests:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	harvests neighbour	apple:2,the:2,a:0.5,.:0.5,harvests:0.5,for:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	a neighbour	apple:2,the:2,a:0.5,.:0.5,harvests:0.5,for:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	neighbour sweet	apple:2,the:2,a:0.5,.:0.5,harvests:0.5,for:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	neighbour from	apple:2,the:2,a:0.5,.:0.5,harvests:0.5,for:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	neighbour old	apple:2,the:2,a:0.5,.:0.5,harvests:0.5,for:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	harvests sweet	the:2,a:0.5,apple:0.5,.:0.5,harvests:0.5,for:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	harvests from	the:2,a:0.5,apple:0.5,.:0.5,harvests:0.5,for:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	harvests old	the:2,a:0.5,apple:0.5,.:0.5,harvests:0.5,for:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	harvests tree	the:2,a:0.5,apple:0.5,.:0.5,harvests:0.5,for:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	a sweet	.:2,the:2,a:0.5,apple:0.5,harvests:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	a from	.:2,the:2,a:0.5,apple:0.5,harvests:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	a old	a:1.8,.:1.8,the:1.8,apple:0.8,harvests:0.8,neighbour:0.8,sweet:0.8,from:0.8,old:0.8,tree:0.8,crisp:0.2,autumn:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	a tree	a:1.8,apple:1.8,.:1.8,the:1.8,harvests:0.8,sweet:0.8,from:0.8,old:0.8,tree:0.8,crisp:0.2,autumn:0.2,market:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple sweet	.:2,a:0.5,apple:0.5,harvests:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	sweet from	.:2,a:0.5,apple:0.5,harvests:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	the sweet	.:2,a:0.5,apple:0.5,harvests:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	sweet old	.:2,a:0.5,apple:0.5,harvests:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	sweet tree	.:2,a:0.5,apple:0.5,harvests:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	sweet A	.:2,a:0.5,apple:0.5,harvests:0.5,the:0.5,autumn:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple from	.:2,a:0.5,apple:0.5,harvests:0.5,the:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple old	.:2,a:0.5,apple:0.5,harvests:0.5,the:0.5,market:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple tree	.:3.125,a:2,apple:2,tree:2,the:1.125,A:1.125,child:1.125,harvests:0.5,crisp:0.5,market:0.5,sweet:0.5,from:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple A	apple:1.8,.:1.8,the:1.8,a:0.8,sweet:0.8,from:0.8,old:0.8,tree:0.8,A:0.8,child:0.8,harvests:0.2,crisp:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple child	apple:1.8,.:1.8,the:1.8,a:0.8,from:0.8,old:0.8,tree:0.8,A:0.8,child:0.8,harvests:0.2,crisp:0.2,for:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	the from	.:2,a:0.5,apple:0.5,harvests:0.5,the:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	from old	.:2,a:0.5,apple:0.5,harvests:0.5,the:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	from tree	.:2,a:0.5,apple:0.5,harvests:0.5,the:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	from A	.:2,a:0.5,apple:0.5,harvests:0.5,the:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	from child	.:2,a:0.5,apple:0.5,harvests:0.5,the:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	from picks	.:2,a:0.5,apple:0.5,harvests:0.5,the:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	the old	a:2,apple:0.5,.:0.5,harvests:0.5,the:0.5,Our:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	the tree	the:2.28571,a:1.28571,apple:1.28571,.:1.28571,tree:1.28571,The:0.571429,for:0.571429,autumn:0.571429,market:0.571429,A:0.571429,child:0.571429,picks:0.571429	fruit_0
+cluster	first_paragraph_before_dreaming	0	the A	a:1.8,apple:1.8,the:1.8,.:0.8,sweet:0.8,from:0.8,old:0.8,tree:0.8,A:0.8,child:0.8,picks:0.8,harvests:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	the child	a:1.8,apple:1.8,the:1.8,.:0.8,from:0.8,old:0.8,tree:0.8,A:0.8,child:0.8,picks:0.8,harvests:0.2,crisp:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	the picks	a:1.8,the:1.8,apple:0.8,.:0.8,from:0.8,old:0.8,tree:0.8,A:0.8,child:0.8,picks:0.8,harvests:0.2,crisp:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	old tree	a:2,apple:0.5,.:0.5,harvests:0.5,crisp:0.5,the:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	. old	a:2,apple:0.5,.:0.5,harvests:0.5,crisp:0.5,the:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	old A	a:2,apple:0.5,.:0.5,harvests:0.5,crisp:0.5,the:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	old child	a:2,apple:0.5,.:0.5,harvests:0.5,crisp:0.5,the:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	old picks	a:2,apple:0.5,.:0.5,harvests:0.5,crisp:0.5,the:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	crisp old	a:2,apple:0.5,.:0.5,harvests:0.5,crisp:0.5,the:0.5,neighbour:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	. tree	a:2.25,apple:2.25,the:2.25,.:1,crisp:1,tree:1,The:0.25,harvests:0.25,for:0.25,autumn:0.25,market:0.25,sweet:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	tree A	a:2,apple:2,.:0.5,harvests:0.5,crisp:0.5,the:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	tree child	a:2,apple:2,.:0.5,harvests:0.5,crisp:0.5,the:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	tree picks	a:2,apple:2,.:0.5,harvests:0.5,crisp:0.5,the:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	crisp tree	a:2,apple:2,.:0.5,harvests:0.5,crisp:0.5,the:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	. A	a:2,apple:2,.:0.5,crisp:0.5,for:0.5,the:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	. child	a:2,apple:2,.:0.5,crisp:0.5,for:0.5,the:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	. picks	a:2,apple:2,.:0.5,crisp:0.5,for:0.5,the:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	A child	apple:2,the:2,a:0.5,.:0.5,crisp:0.5,for:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	A picks	apple:2,the:2,a:0.5,.:0.5,crisp:0.5,for:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	a A	apple:2,the:2,a:0.5,.:0.5,crisp:0.5,for:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	crisp A	apple:2,the:2,a:0.5,.:0.5,crisp:0.5,for:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	for A	apple:2,the:2,a:0.5,.:0.5,crisp:0.5,for:0.5,sweet:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	child picks	apple:2,the:2,a:0.5,.:0.5,crisp:0.5,for:0.5,autumn:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	a child	apple:2,the:2,a:0.5,.:0.5,crisp:0.5,for:0.5,autumn:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	crisp child	apple:2,the:2,a:0.5,.:0.5,crisp:0.5,for:0.5,autumn:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	for child	apple:2,the:2,a:0.5,.:0.5,crisp:0.5,for:0.5,autumn:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	autumn child	apple:2,the:2,a:0.5,.:0.5,crisp:0.5,for:0.5,autumn:0.5,from:0.5,old:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	a picks	the:2,a:0.5,apple:0.5,.:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	crisp picks	the:2,a:0.5,apple:0.5,.:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	apple picks	the:2,a:0.5,apple:0.5,.:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	for picks	the:2,a:0.5,apple:0.5,.:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	autumn picks	the:2,a:0.5,apple:0.5,.:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	market picks	the:2,a:0.5,apple:0.5,.:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,from:0.5,old:0.5,tree:0.5,A:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	for tree	.:2,a:0.5,apple:0.5,The:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	for blossoms	.:2,a:0.5,apple:0.5,The:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,tree:0.5,A:0.5,child:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	the blossoms	the:1.8,in:1.8,.:0.8,The:0.8,for:0.8,autumn:0.8,market:0.8,tree:0.8,blossoms:0.8,a:0.2,apple:0.2,crisp:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	the in	in:2.77778,.:1.77778,the:1.77778,autumn:1.77778,The:1,tree:1,blossoms:1,market:0.444444,spring:0.444444,and:0.444444,fruit:0.444444,ripens:0.444444	fruit_0
+cluster	first_paragraph_before_dreaming	0	The autumn	a:0.5,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,tree:0.5,child:0.5,picks:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	autumn tree	a:0.5,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,tree:0.5,child:0.5,picks:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	autumn blossoms	a:0.5,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,tree:0.5,child:0.5,picks:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	autumn in	in:2.77778,the:1.77778,autumn:1.77778,.:1,blossoms:1,spring:1,The:0.444444,market:0.444444,tree:0.444444,and:0.444444,fruit:0.444444,ripens:0.444444	fruit_0
+cluster	first_paragraph_before_dreaming	0	autumn spring	.:1.8,autumn:1.8,in:1.8,The:0.8,the:0.8,market:0.8,tree:0.8,blossoms:0.8,spring:0.8,a:0.2,apple:0.2,crisp:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	The market	a:0.5,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,tree:0.5,picks:0.5,blossoms:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	market tree	a:0.5,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,tree:0.5,picks:0.5,blossoms:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	market blossoms	a:0.5,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,tree:0.5,picks:0.5,blossoms:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	market in	a:0.5,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,tree:0.5,picks:0.5,blossoms:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	market spring	a:0.5,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,tree:0.5,picks:0.5,blossoms:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	market and	a:0.5,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,the:0.5,autumn:0.5,market:0.5,tree:0.5,picks:0.5,blossoms:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	. blossoms	the:2,a:0.5,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,in:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	. in	the:1.8,in:1.8,.:0.8,autumn:0.8,blossoms:0.8,spring:0.8,and:0.8,a:0.2,apple:0.2,The:0.2,crisp:0.2,for:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	. spring	.:1.8,the:1.8,autumn:1.8,in:1.8,The:0.8,market:0.8,tree:0.8,blossoms:0.8,spring:0.8,and:0.8,a:0.2,apple:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	. and	.:1.8,the:1.8,in:1.8,The:0.8,autumn:0.8,market:0.8,tree:0.8,blossoms:0.8,spring:0.8,and:0.8,a:0.2,apple:0.2	fruit_0
+cluster	first_paragraph_before_dreaming	0	The tree	the:2,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,in:0.5,spring:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	The blossoms	the:2,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,in:0.5,spring:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	The in	the:2,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,in:0.5,spring:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	The spring	the:2,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,in:0.5,spring:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	The and	the:2,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,in:0.5,spring:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	The fruit	the:2,apple:0.5,.:0.5,The:0.5,crisp:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,in:0.5,spring:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	tree blossoms	the:2,apple:0.5,.:0.5,The:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,in:0.5,spring:0.5,and:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	tree in	the:2,apple:0.5,.:0.5,The:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,in:0.5,spring:0.5,and:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	tree spring	the:2,apple:0.5,.:0.5,The:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,in:0.5,spring:0.5,and:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	tree and	the:2,apple:0.5,.:0.5,The:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,in:0.5,spring:0.5,and:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	tree fruit	the:2,apple:0.5,.:0.5,The:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,in:0.5,spring:0.5,and:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	tree ripens	the:2,apple:0.5,.:0.5,The:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,in:0.5,spring:0.5,and:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	blossoms in	the:2.66667,in:2.66667,.:0.666667,The:0.666667,for:0.666667,autumn:0.666667,market:0.666667,tree:0.666667,blossoms:0.666667,spring:0.666667,and:0.666667,fruit:0.666667	fruit_0
+cluster	first_paragraph_before_dreaming	0	blossoms spring	the:2,in:2,.:0.5,The:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	blossoms and	the:2,in:2,.:0.5,The:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	blossoms fruit	the:2,in:2,.:0.5,The:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	blossoms ripens	the:2,in:2,.:0.5,The:0.5,for:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	in spring	autumn:2.66667,in:2.66667,.:1.5,the:1.5,The:0.666667,market:0.666667,tree:0.666667,blossoms:0.666667,spring:0.666667,and:0.666667,fruit:0.666667,ripens:0.666667	fruit_0
+cluster	first_paragraph_before_dreaming	0	in and	in:2.66667,.:1.5,the:1.5,autumn:1.5,The:0.666667,market:0.666667,tree:0.666667,blossoms:0.666667,spring:0.666667,and:0.666667,fruit:0.666667,ripens:0.666667	fruit_0
+cluster	first_paragraph_before_dreaming	0	in fruit	in:2.66667,the:1.5,autumn:1.5,.:0.666667,The:0.666667,tree:0.666667,blossoms:0.666667,spring:0.666667,and:0.666667,fruit:0.666667,ripens:0.666667,market:0.166667	fruit_0
+cluster	first_paragraph_before_dreaming	0	in ripens	in:2.66667,the:1.5,autumn:1.5,.:0.666667,tree:0.666667,blossoms:0.666667,spring:0.666667,and:0.666667,fruit:0.666667,ripens:0.666667,The:0.166667,market:0.166667	fruit_0
+cluster	first_paragraph_before_dreaming	0	in in	the:1,autumn:1,in:1,.:0.25,The:0.25,market:0.25,tree:0.25,blossoms:0.25,spring:0.25,and:0.25,fruit:0.25,ripens:0.25	fruit_0
+cluster	first_paragraph_before_dreaming	0	spring and	.:2,autumn:2,in:2,The:0.5,the:0.5,market:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5,ripens:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	the spring	.:2,autumn:2,in:2,The:0.5,the:0.5,market:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5,ripens:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	spring fruit	.:2,autumn:2,in:2,The:0.5,the:0.5,market:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5,ripens:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	spring ripens	.:2,autumn:2,in:2,The:0.5,the:0.5,market:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5,ripens:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	the and	.:2,in:2,The:0.5,the:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5,ripens:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	and fruit	.:2,in:2,The:0.5,the:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5,ripens:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	and ripens	.:2,in:2,The:0.5,the:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5,ripens:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	autumn and	.:2,in:2,The:0.5,the:0.5,autumn:0.5,market:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5,ripens:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	the fruit	.:2,in:2,The:0.5,the:0.5,autumn:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5,ripens:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	the ripens	.:2,in:2,The:0.5,the:0.5,autumn:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5,ripens:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	fruit ripens	in:2,.:0.5,The:0.5,the:0.5,autumn:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5,ripens:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	autumn fruit	in:2,.:0.5,The:0.5,the:0.5,autumn:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5,ripens:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	. fruit	in:2,.:0.5,The:0.5,the:0.5,autumn:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5,ripens:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	autumn ripens	in:2,.:0.5,the:0.5,autumn:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5,ripens:0.5	fruit_0
+cluster	first_paragraph_before_dreaming	0	. ripens	in:2,.:0.5,the:0.5,autumn:0.5,tree:0.5,blossoms:0.5,spring:0.5,and:0.5,fruit:0.5,ripens:0.5	fruit_0
+cluster	first_paragraph_after_dreaming	1	blossoms in spring and fruit ripens	in:30.8571,autumn:18.6667,the:16.9312,.:16.0952,tree:7.71429,blossoms:7.71429,spring:7.71429,and:7.71429,fruit:7.71429,ripens:7.71429,The:7.43122,market:6.61376	fruit_0
+cluster	first_paragraph_after_dreaming	2	My grandmother slices red into fresh juice farmer	My:2.592,grandmother:2.592,slices:2.592,a:2.592,red:2.592,apple:2.592,into:2.592,fresh:2.592,juice:1.352,.:0.512,The:0.128,farmer:0.128	fruit_0
+cluster	first_paragraph_after_dreaming	2	sweet from old A child picks	.:12.0227,apple:11,the:11,a:8.20455,from:5.81818,old:5.81818,tree:5.81818,A:5.81818,sweet:4.45455,child:3.84091,picks:3.84091,harvests:2.27273	fruit_0
+cluster	first_paragraph_after_dreaming	2	into fresh juice farmer Our neighbour sweet from old	a:21.7391,apple:11.2696,.:6.81739,harvests:6.81739,grandmother:4.2087,slices:4.2087,red:4.2087,into:4.2087,fresh:4.2087,juice:4.2087,The:4.2087,farmer:4.2087	fruit_0
+sizes	1	0	1	3	0	0
+sizes	2	0	2	3	0	0
+sizes	3	0	2	2	0	1
+sizes	4	0	1	3	0	1
+sizes	5	0	1	2	0	1
+sizes	6	0	0	4	0	1
+sizes	7	0	16	4	0	1
+sizes	8	0	7	1	3	1
+sizes	9	0	1	2	3	1
+sizes	10	0	2	3	3	1
+sizes	11	0	1	3	2	1
+sizes	12	0	4	3	2	1
+sizes	13	0	3	2	3	1
+sizes	14	0	1	2	2	1
+sizes	15	0	0	4	2	1
+sizes	16	0	2	4	3	1
+sizes	17	0	12	4	3	1
+sizes	18	0	0	3	0	1
+sizes	19	0	0	1	2	1
+sizes	20	0	3	1	2	1
+sizes	21	0	2	3	2	1
+sizes	22	0	1	0	3	1
+sizes	23	0	1	3	3	1
+sizes	24	0	6	3	3	1
+sizes	25	0	6	2	3	1
+sizes	26	0	2	5	3	1
+sizes	27	0	6	5	3	1
+sizes	28	0	3	3	2	2
+sizes	29	0	3	5	2	2
+sizes	30	0	2	3	4	2
+sizes	31	0	3	3	5	2
+sizes	32	0	5	3	5	2
+sizes	33	0	1	5	5	2
+sizes	34	0	6	5	5	2
+sizes	35	0	2	3	4	2
+sizes	36	0	3	5	3	3
+sizes	37	0	1	3	5	3
+sizes	38	0	6	1	6	3
+sizes	39	0	2	3	6	3
+sizes	40	0	1	1	6	4
+sizes	41	0	3	1	6	4
+sizes	42	0	1	4	6	4
+sizes	43	0	4	2	5	2
+sizes	44	0	3	4	5	2
+sizes	45	0	3	1	5	3
+sizes	46	0	3	1	4	3
+sizes	47	0	5	4	4	3
+sizes	48	0	2	3	5	3
+cluster	final	1	red The farmer harvests and pie needs butter , flour sugar	The:17.8977,and:6.04058,pie:6.04058,needs:6.04058,butter:6.04058,,:6.04058,flour:6.04058,sugar:6.04058,.:4.38961,farmer:2.2224,harvests:1.56006,a:1.01461	fruit_2
+cluster	final	1	and new operating system	the:22,.:20.0455,and:5.5,keynote:5.5,new:5.5,chip:5.5,shows:5.5,operating:5.5,system:5.5,The:4.54545,better:1.63636,camera:1.63636	tech_2
+cluster	final	2	Our software after team	apple:1.14286,the:1.14286,Our:1.14286,an:1.14286,after:1.14286,computer:1.14286,launches:1.14286,team:1.14286,software:0.285714	tech_2
+cluster	final	2	and Developers write phone engineer	the:5.53846,for:1.38462,and:1.38462,Developers:1.38462,write:1.38462,software:1.38462,phone:1.38462,laptop:0.615385,.:0.153846,The:0.153846,launches:0.153846,engineer:0.153846	tech_2
+cluster	final	2	Our in and Developers write software phone next online store computer team buys	the:63.6225,.:18.1225,laptop:11.5984,store:7.71888,Developers:6.98996,write:6.98996,software:6.98996,for:6.5241,in:6.29719,online:6.29719,phone:4.62651,and:3.21285	tech_2
+cluster	final	3	My grandmother red harvests A fruit before first frost Bees visit blossom of every	the:14.4538,My:11.2117,grandmother:11.2117,tree:10.5219,fruit:10.5219,Bees:10.5219,visit:10.5219,blossom:10.5219,of:10.5219,every:10.5219,.:10.2968,slices:4.37956	fruit_1,fruit_2
+cluster	final	3	The farmer harvests autumn market in with cinnamon online store engineer	the:34.848,apple:11.552,.:4.608,programs:4.232,The:3.872,in:2.888,ripe:2.048,online:2.048,laptop:1.568,store:1.568,engineer:1.568,for:0.8	fruit_2,tech_0
+cluster	final	3	The and phone keynote designer an after update releases computer new shows operating system	the:40.0476,and:8.67857,The:6.29762,new:5.25,chip:5.25,shows:5.25,.:4.29762,keynote:4.29762,operating:3.44048,system:2.0119,A:0.964286,laptop:0.761905	tech_0,tech_1
+cluster	final	3	A and of software customer computer Microsoft Google also build computers millions users	and:295.84,.:125.44,software:84.64,also:81.9025,Google:81,Microsoft:79.21,build:77.44,computers:73.1025,A:14.0625,chip:10.4006,faster:9.9225,a:8.1225	tech_1
+cluster	final	3	a for A in with of company designer designs an device online store customer computer developer buys millions users better camera	apple:30.8742,.:28.7364,an:23.2528,A:10.2822,designs:8.06231,the:7.7867,for:7.65069,computer:7.24985,developer:6.8598,The:6.60575,designer:5.40743,of:4.53505	tech_2
+cluster	final	4	My grandmother slices a red into fresh juice The farmer harvests crisp for the autumn market Our neighbour sweet from old tree A child picks blossoms in spring and fruit ripens ripe before first frost pie needs butter , flour sugar baker Cider are pressed harvest green warm orchard eats with cinnamon presses bakes Bees visit blossom of every Pears cherries grow same	.:7096.15,apple:3967.98,a:3523.19,the:3318.93,The:1522.32,and:587.989,tree:387.482,picks:361.97,juice:345.412,first:306.786,sugar:292.515,frost:292.15	fruit_0,fruit_1,fruit_2
+cluster	final	4	slices a crisp Our neighbour sweet A child and sugar warm with cinnamon presses updates an device releases store faster chip developer engineer sells charger cable	a:29.8109,with:18.3381,apple:9.63897,A:9.63897,device:7.59957,the:6.60172,and:6.60172,.:4.81662,The:4.81662,developer:4.24713,an:3.21562,charger:2.49355	fruit_0,fruit_1,fruit_2,tech_2
+cluster	final	4	slices a The crisp for the Our neighbour from old tree A picks in and ripe before pie sugar warm orchard with cinnamon of every Pears cherries grow same Developers write software phone laptop company updates next keynote designer designs an device after update releases online store customer computer launches new iphone faster chip team programs Microsoft Google also build computers developer buys engineer shows operating system sells charger cable millions users better camera Engineers test release	.:2152.8,the:1804.45,apple:1149.07,The:411.685,a:368.96,and:315.466,software:296.466,an:180.425,for:161.156,with:150.979,device:97.2533,company:85.704	fruit_2,tech_0,tech_1,tech_2
+cosine	apple	apple	1
+cosine	apple	pie	0.959654
+cosine	apple	juice	0.960501
+cosine	apple	tree	0.962297
+cosine	apple	iphone	0.278146
+cosine	apple	software	0.267798
+cosine	apple	laptop	0.270589
+cosine	pie	apple	0.959654
+cosine	pie	pie	1
+cosine	pie	juice	0.998888
+cosine	pie	tree	0.998495
+cosine	pie	iphone	0.00079133
+cosine	pie	software	0.00076072
+cosine	pie	laptop	0.000768771
+cosine	juice	apple	0.960501
+cosine	juice	pie	0.998888
+cosine	juice	juice	1
+cosine	juice	tree	0.999601
+cosine	juice	iphone	0
+cosine	juice	software	0
+cosine	juice	laptop	0
+cosine	tree	apple	0.962297
+cosine	tree	pie	0.998495
+cosine	tree	juice	0.999601
+cosine	tree	tree	1
+cosine	tree	iphone	0.00782797
+cosine	tree	software	0.00752517
+cosine	tree	laptop	0.00760481
+cosine	iphone	apple	0.278146
+cosine	iphone	pie	0.00079133
+cosine	iphone	juice	0
+cosine	iphone	tree	0.00782797
+cosine	iphone	iphone	1
+cosine	iphone	software	0.961319
+cosine	iphone	laptop	0.971492
+cosine	software	apple	0.267798
+cosine	software	pie	0.00076072
+cosine	software	juice	0
+cosine	software	tree	0.00752517
+cosine	software	iphone	0.961319
+cosine	software	software	1
+cosine	software	laptop	0.95914
+cosine	laptop	apple	0.270589
+cosine	laptop	pie	0.000768771
+cosine	laptop	juice	0
+cosine	laptop	tree	0.00760481
+cosine	laptop	iphone	0.971492
+cosine	laptop	software	0.95914
+cosine	laptop	laptop	1

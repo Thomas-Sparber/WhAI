@@ -1,0 +1,10 @@
+Brain: 720 paragraphs, 24 articles, 160 concept queries
+
+method                        build ms  index MB  q p50 us  q mean us concept@20  topic@20
+bm25                                 5       0.3       591        574      0.047     1.000
+ppmi expansion (k=10)                9       0.5      1504       1546      1.000     1.000
+ppmi vectors + bm25                 49       1.1      1876       1932      1.000     1.000
+ppmi routing (centroids)            50       0.5      1214       1152      1.000     1.000
+word routing (raw counts)            5       0.5       537        706      0.088     1.000
+cluster routing                      5       0.3      1080       1053      0.051     0.482
+cluster vectors + bm25              11       0.4      1400       1382      0.272     1.000

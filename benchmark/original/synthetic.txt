@@ -1,0 +1,152 @@
+== /home/thomas/whai-exp/orig2/O/concepts: 0:15.29 max 25 MB, exit 0
+1798315201 ./include/brain.hpp(887) INFO: Brain successfully loaded, 214 words, 25 sources, 16 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  5  9  18.4  1  0  0
+L3  1  5  15  1  0  0
+L4  4  10.5  17.75  1  0  0
+L5  6  69  79  6.16667  0.833333  0.333333
+coverage of words seen >= 3 times (213): in content 1, in signatures 0.99061
+L1            0     0.0      0.0     0.00    0.000    0.000         0      0.000     0.000         0
+L2            5     9.0     18.4     1.00    0.846    0.346         3      0.000     0.000         3
+L3            1     5.0     15.0     1.00    0.500    0.500         1      0.000     0.000         1
+L4            4    10.5     17.8     1.00    0.852    0.333         4      0.000     0.000         4
+L5            6    69.0     79.0     6.17    0.313    0.194         6      0.000     0.000         6
+coverage 1.000  conceptF1 0.452  senses 0.833 (of 2)
+== /home/thomas/whai-exp/orig2/O/concepts_s11: 0:12.28 max 24 MB, exit 0
+1798315214 ./include/brain.hpp(887) INFO: Brain successfully loaded, 214 words, 25 sources, 5 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  0  0  0  0  0  0
+L3  1  4  15  1  0  0
+L4  0  0  0  0  0  0
+L5  4  79.75  85.75  7.5  1  0.25
+coverage of words seen >= 3 times (213): in content 1, in signatures 0.995305
+L1            0     0.0      0.0     0.00    0.000    0.000         0      0.000     0.000         0
+L2            0     0.0      0.0     0.00    0.000    0.000         0      0.000     0.000         0
+L3            1     4.0     15.0     1.00    0.500    0.500         1      0.000     0.000         1
+L4            0     0.0      0.0     0.00    0.000    0.000         0      0.000     0.000         0
+L5            4    79.8     85.8     7.50    0.219    0.208         4      0.000     0.000         4
+coverage 1.000  conceptF1 0.287  senses 0.833 (of 2)
+== /home/thomas/whai-exp/orig2/O/concepts_s13: 0:12.66 max 25 MB, exit 0
+1798315226 ./include/brain.hpp(887) INFO: Brain successfully loaded, 214 words, 25 sources, 18 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  5  3.2  12.8  1  0  0
+L3  2  8  15  1  0  0
+L4  4  14.25  23  1  0  0
+L5  7  61  68  5  0.714286  0.142857
+coverage of words seen >= 3 times (213): in content 1, in signatures 0.995305
+L1            0     0.0      0.0     0.00    0.000    0.000         0      0.000     0.000         0
+L2            5     3.2     12.8     1.00    0.800    0.400         2      0.000     0.000         2
+L3            2     8.0     15.0     1.00    0.923    0.385         2      0.000     0.000         2
+L4            4    14.2     23.0     1.00    0.912    0.294         4      0.000     0.000         4
+L5            7    61.0     68.0     5.00    0.365    0.210         7      0.000     0.000         7
+coverage 1.000  conceptF1 0.402  senses 0.833 (of 2)
+== /home/thomas/whai-exp/orig2/O/rsynth: 0:12.62 max 26 MB, exit 0
+1798315239 ./include/brain.hpp(887) INFO: Brain successfully loaded, 218 words, 25 sources, 17 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  0  0  0  0  0  0
+L3  6  6.33333  16.6667  1  0  0
+L4  6  16.3333  29  1  0  0
+L5  5  66.2  76.4  6.6  0.6  0.4
+coverage of words seen >= 3 times (217): in content 1, in signatures 1
+L1            0     0.0      0.0     0.00    0.000    0.000         0      0.000     0.000         0
+L2            0     0.0      0.0     0.00    0.000    0.000         0      0.000     0.000         0
+L3            6     6.3     16.7     1.00    0.824    0.412         5      0.000     0.000         5
+L4            6    16.3     29.0     1.00    0.879    0.288         6      0.000     0.000         6
+L5            5    66.2     76.4     6.60    0.256    0.189         5      0.000     0.000         5
+coverage 1.000  conceptF1 0.369  senses 0.000 (of 2)
+== /home/thomas/whai-exp/orig2/O/hier: 0:13.85 max 26 MB, exit 0
+1798315267 ./include/brain.hpp(887) INFO: Brain successfully loaded, 138 words, 25 sources, 8 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  1  3  13  1  0  0
+L3  1  4  9  1  0  0
+L4  2  25.5  33  1  0  0
+L5  4  55.25  63.25  7.25  0.75  0.25
+coverage of words seen >= 3 times (137): in content 1, in signatures 0.992701
+level  clusters     sig  content  sources   purity   chance clusters*  abstraction   chance
+L1            0     0.0      0.0     0.00    0.000    0.000         0        0.000    0.000
+L2            1     3.0     13.0     1.00    1.000    0.500         1        0.000    0.000
+L3            1     4.0      9.0     1.00    0.000    0.000         0        0.000    0.000
+L4            2    25.5     33.0     1.00    0.800    0.320         2        0.600    0.350
+L5            4    55.2     63.2     7.25    0.252    0.232         4        0.526    0.385
+coverage 1.000  conceptF1 0.455  senses 0.000 (of 2)
+== /home/thomas/whai-exp/orig2/Oi/concepts: 0:17.33 max 27 MB, exit 0
+1798315284 ./include/brain.hpp(887) INFO: Brain successfully loaded, 214 words, 25 sources, 15 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  3  13  21.6667  1  0  0
+L3  0  0  0  0  0  0
+L4  6  19.6667  29.3333  1.16667  0.166667  0
+L5  6  77  87.1667  6.33333  0.833333  0.333333
+coverage of words seen >= 3 times (213): in content 1, in signatures 0.99061
+L1            0     0.0      0.0     0.00    0.000    0.000         0      0.000     0.000         0
+L2            3    13.0     21.7     1.00    0.920    0.360         3      0.000     0.000         3
+L3            0     0.0      0.0     0.00    0.000    0.000         0      0.000     0.000         0
+L4            6    19.7     29.3     1.17    0.821    0.262         6      0.000     0.000         6
+L5            6    77.0     87.2     6.33    0.286    0.202         6      0.000     0.000         6
+coverage 1.000  conceptF1 0.463  senses 1.500 (of 2)
+== /home/thomas/whai-exp/orig2/Oi/concepts_s11: 0:17.38 max 27 MB, exit 0
+1798315301 ./include/brain.hpp(887) INFO: Brain successfully loaded, 214 words, 25 sources, 11 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  1  4  9  1  0  0
+L3  3  16.3333  24  1  0  0
+L4  3  19  27.3333  1  0  0
+L5  4  80.25  85.75  6.75  0.25  0.25
+coverage of words seen >= 3 times (213): in content 1, in signatures 0.99061
+L1            0     0.0      0.0     0.00    0.000    0.000         0      0.000     0.000         0
+L2            1     4.0      9.0     1.00    0.750    0.500         1      0.000     0.000         1
+L3            3    16.3     24.0     1.00    0.719    0.406         3      0.000     0.000         3
+L4            3    19.0     27.3     1.00    0.800    0.289         3      0.000     0.000         3
+L5            4    80.2     85.8     6.75    0.272    0.201         4      0.000     0.000         4
+coverage 1.000  conceptF1 0.388  senses 0.833 (of 2)
+== /home/thomas/whai-exp/orig2/Oi/concepts_s13: 0:19.86 max 27 MB, exit 0
+1798315321 ./include/brain.hpp(887) INFO: Brain successfully loaded, 214 words, 25 sources, 12 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  3  9.66667  17  1  0  0
+L3  1  17  25  1  0  0
+L4  0  0  0  0  0  0
+L5  8  52.75  61.5  4.625  0.625  0.125
+coverage of words seen >= 3 times (213): in content 1, in signatures 0.995305
+L1            0     0.0      0.0     0.00    0.000    0.000         0      0.000     0.000         0
+L2            3     9.7     17.0     1.00    0.900    0.350         3      0.000     0.000         3
+L3            1    17.0     25.0     1.00    1.000    0.250         1      0.000     0.000         1
+L4            0     0.0      0.0     0.00    0.000    0.000         0      0.000     0.000         0
+L5            8    52.8     61.5     4.62    0.317    0.201         8      0.000     0.000         8
+coverage 1.000  conceptF1 0.388  senses 1.000 (of 2)
+== /home/thomas/whai-exp/orig2/Oi/rsynth: 0:29.04 max 27 MB, exit 0
+1798315351 ./include/brain.hpp(887) INFO: Brain successfully loaded, 218 words, 25 sources, 14 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  0  0  0  0  0  0
+L3  3  12  21.6667  1  0  0
+L4  2  16.5  27  1  0  0
+L5  9  53.8889  61.1111  4  0.333333  0.111111
+coverage of words seen >= 3 times (217): in content 1, in signatures 0.995392
+L1            0     0.0      0.0     0.00    0.000    0.000         0      0.000     0.000         0
+L2            0     0.0      0.0     0.00    0.000    0.000         0      0.000     0.000         0
+L3            3    12.0     21.7     1.00    0.864    0.364         3      0.000     0.000         3
+L4            2    16.5     27.0     1.00    0.833    0.300         2      0.000     0.000         2
+L5            9    53.9     61.1     4.00    0.436    0.201         9      0.000     0.000         9
+coverage 1.000  conceptF1 0.430  senses 0.000 (of 2)
+== /home/thomas/whai-exp/orig2/Oi/hier: 0:19.05 max 27 MB, exit 0
+1798315383 ./include/brain.hpp(887) INFO: Brain successfully loaded, 138 words, 25 sources, 8 clusters
+level  clusters  avg-signature  avg-content  avg-sources  share>=2-sources  share>=5-sources
+L1  0  0  0  0  0  0
+L2  0  0  0  0  0  0
+L3  1  5  11  1  0  0
+L4  3  23  34  1  0  0
+L5  4  73.5  80  7.5  1  0.25
+coverage of words seen >= 3 times (137): in content 1, in signatures 0.992701
+level  clusters     sig  content  sources   purity   chance clusters*  abstraction   chance
+L1            0     0.0      0.0     0.00    0.000    0.000         0        0.000    0.000
+L2            0     0.0      0.0     0.00    0.000    0.000         0        0.000    0.000
+L3            1     5.0     11.0     1.00    1.000    0.500         1        0.000    0.000
+L4            3    23.0     34.0     1.00    0.758    0.303         3        0.625    0.379
+L5            4    73.5     80.0     7.50    0.213    0.175         4        0.434    0.397
+coverage 1.000  conceptF1 0.346  senses 0.000 (of 2)

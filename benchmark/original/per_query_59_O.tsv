@@ -1,0 +1,2361 @@
+method	type	query	rank
+bm25	keyword	Aircraft.txt#22	1
+bm25	keyword	Aircraft.txt#45	1
+bm25	keyword	Albert_Einstein.txt#52	1
+bm25	keyword	Albert_Einstein.txt#104	1
+bm25	keyword	Ancient_Egypt.txt#42	1
+bm25	keyword	Ancient_Egypt.txt#85	2
+bm25	keyword	Apple.txt#28	3
+bm25	keyword	Apple.txt#57	1
+bm25	keyword	Apple_Inc..txt#49	1
+bm25	keyword	Apple_Inc..txt#98	1
+bm25	keyword	Biology.txt#7	1
+bm25	keyword	Biology.txt#15	1
+bm25	keyword	Bird.txt#43	1
+bm25	keyword	Bird.txt#87	1
+bm25	keyword	Bread.txt#17	1
+bm25	keyword	Bread.txt#34	1
+bm25	keyword	Cat.txt#32	1
+bm25	keyword	Cat.txt#64	1
+bm25	keyword	Chemistry.txt#30	1
+bm25	keyword	Chemistry.txt#61	1
+bm25	keyword	Chess.txt#59	1
+bm25	keyword	Chess.txt#119	1
+bm25	keyword	Climate_change.txt#34	1
+bm25	keyword	Climate_change.txt#68	1
+bm25	keyword	Coffee.txt#38	1
+bm25	keyword	Coffee.txt#76	1
+bm25	keyword	Computer.txt#31	1
+bm25	keyword	Computer.txt#63	1
+bm25	keyword	DNA.txt#29	1
+bm25	keyword	DNA.txt#59	1
+bm25	keyword	Dog.txt#24	1
+bm25	keyword	Dog.txt#48	1
+bm25	keyword	Earth.txt#31	1
+bm25	keyword	Earth.txt#62	1
+bm25	keyword	Economics.txt#50	1
+bm25	keyword	Economics.txt#100	1
+bm25	keyword	Electricity.txt#24	1
+bm25	keyword	Electricity.txt#48	1
+bm25	keyword	Energy.txt#25	1
+bm25	keyword	Energy.txt#51	1
+bm25	keyword	Evolution.txt#37	1
+bm25	keyword	Evolution.txt#74	1
+bm25	keyword	Film.txt#28	1
+bm25	keyword	Film.txt#56	2
+bm25	keyword	Football.txt#42	1
+bm25	keyword	Football.txt#85	1
+bm25	keyword	France.txt#49	1
+bm25	keyword	France.txt#98	1
+bm25	keyword	French_Revolution.txt#47	1
+bm25	keyword	French_Revolution.txt#94	1
+bm25	keyword	Germany.txt#32	1
+bm25	keyword	Germany.txt#65	1
+bm25	keyword	Heart.txt#43	2
+bm25	keyword	Heart.txt#87	1
+bm25	keyword	Horse.txt#33	1
+bm25	keyword	Horse.txt#66	1
+bm25	keyword	Human_brain.txt#44	1
+bm25	keyword	Human_brain.txt#88	1
+bm25	keyword	Internet.txt#36	1
+bm25	keyword	Internet.txt#72	1
+bm25	keyword	Isaac_Newton.txt#43	1
+bm25	keyword	Isaac_Newton.txt#86	1
+bm25	keyword	Language.txt#38	1
+bm25	keyword	Language.txt#76	1
+bm25	keyword	London.txt#37	1
+bm25	keyword	London.txt#74	1
+bm25	keyword	Mars.txt#33	1
+bm25	keyword	Mars.txt#66	1
+bm25	keyword	Mathematics.txt#35	1
+bm25	keyword	Mathematics.txt#70	1
+bm25	keyword	Medicine.txt#47	1
+bm25	keyword	Medicine.txt#95	1
+bm25	keyword	Money.txt#21	1
+bm25	keyword	Money.txt#43	1
+bm25	keyword	Moon.txt#44	1
+bm25	keyword	Moon.txt#88	1
+bm25	keyword	Mountain.txt#12	1
+bm25	keyword	Mountain.txt#24	1
+bm25	keyword	Music.txt#36	1
+bm25	keyword	Music.txt#72	1
+bm25	keyword	Ocean.txt#34	1
+bm25	keyword	Ocean.txt#68	1
+bm25	keyword	Olympic_Games.txt#38	1
+bm25	keyword	Olympic_Games.txt#76	1
+bm25	keyword	Painting.txt#25	1
+bm25	keyword	Painting.txt#50	1
+bm25	keyword	Paris.txt#55	1
+bm25	keyword	Paris.txt#110	1
+bm25	keyword	Philosophy.txt#23	1
+bm25	keyword	Philosophy.txt#46	1
+bm25	keyword	Photosynthesis.txt#27	1
+bm25	keyword	Photosynthesis.txt#54	1
+bm25	keyword	Piano.txt#35	1
+bm25	keyword	Piano.txt#70	1
+bm25	keyword	Prime_number.txt#33	1
+bm25	keyword	Prime_number.txt#66	1
+bm25	keyword	Programming_language.txt#24	1
+bm25	keyword	Programming_language.txt#48	1
+bm25	keyword	Railway.txt#39	1
+bm25	keyword	Railway.txt#78	1
+bm25	keyword	River.txt#16	1
+bm25	keyword	River.txt#32	1
+bm25	keyword	Roman_Empire.txt#50	1
+bm25	keyword	Roman_Empire.txt#100	1
+bm25	keyword	Shakespeare.txt#19	1
+bm25	keyword	Shakespeare.txt#39	1
+bm25	keyword	Solar_System.txt#41	1
+bm25	keyword	Solar_System.txt#82	1
+bm25	keyword	Tree.txt#26	1
+bm25	keyword	Tree.txt#53	1
+bm25	keyword	United_States.txt#49	1
+bm25	keyword	United_States.txt#98	1
+bm25	keyword	Water.txt#43	1
+bm25	keyword	Water.txt#87	1
+bm25	keyword	Wine.txt#21	1
+bm25	keyword	Wine.txt#43	1
+bm25	keyword	World_War_II.txt#42	1
+bm25	keyword	World_War_II.txt#84	1
+bm25	paraphrase	Aircraft.txt#22	1
+bm25	paraphrase	Aircraft.txt#45	1
+bm25	paraphrase	Albert_Einstein.txt#52	2
+bm25	paraphrase	Albert_Einstein.txt#104	25
+bm25	paraphrase	Ancient_Egypt.txt#42	1
+bm25	paraphrase	Ancient_Egypt.txt#85	1000
+bm25	paraphrase	Apple.txt#28	1
+bm25	paraphrase	Apple.txt#57	16
+bm25	paraphrase	Apple_Inc..txt#49	10
+bm25	paraphrase	Apple_Inc..txt#98	87
+bm25	paraphrase	Biology.txt#7	18
+bm25	paraphrase	Biology.txt#15	1
+bm25	paraphrase	Bird.txt#43	1
+bm25	paraphrase	Bird.txt#87	1000
+bm25	paraphrase	Bread.txt#17	1
+bm25	paraphrase	Bread.txt#34	2
+bm25	paraphrase	Cat.txt#32	1
+bm25	paraphrase	Cat.txt#64	28
+bm25	paraphrase	Chemistry.txt#30	1
+bm25	paraphrase	Chemistry.txt#61	10
+bm25	paraphrase	Chess.txt#59	1000
+bm25	paraphrase	Chess.txt#119	1
+bm25	paraphrase	Climate_change.txt#34	11
+bm25	paraphrase	Climate_change.txt#68	1
+bm25	paraphrase	Coffee.txt#38	1
+bm25	paraphrase	Coffee.txt#76	1000
+bm25	paraphrase	Computer.txt#31	1
+bm25	paraphrase	Computer.txt#63	1
+bm25	paraphrase	DNA.txt#29	10
+bm25	paraphrase	DNA.txt#59	1
+bm25	paraphrase	Dog.txt#24	10
+bm25	paraphrase	Dog.txt#48	1
+bm25	paraphrase	Earth.txt#31	1000
+bm25	paraphrase	Earth.txt#62	1
+bm25	paraphrase	Economics.txt#50	1000
+bm25	paraphrase	Economics.txt#100	4
+bm25	paraphrase	Electricity.txt#24	2
+bm25	paraphrase	Electricity.txt#48	1
+bm25	paraphrase	Energy.txt#25	1
+bm25	paraphrase	Energy.txt#51	1
+bm25	paraphrase	Evolution.txt#37	8
+bm25	paraphrase	Evolution.txt#74	1
+bm25	paraphrase	Film.txt#28	1
+bm25	paraphrase	Film.txt#56	3
+bm25	paraphrase	Football.txt#42	1
+bm25	paraphrase	Football.txt#85	1000
+bm25	paraphrase	France.txt#49	1
+bm25	paraphrase	France.txt#98	91
+bm25	paraphrase	French_Revolution.txt#47	1000
+bm25	paraphrase	French_Revolution.txt#94	1
+bm25	paraphrase	Germany.txt#32	13
+bm25	paraphrase	Germany.txt#65	1000
+bm25	paraphrase	Heart.txt#43	1
+bm25	paraphrase	Heart.txt#87	1
+bm25	paraphrase	Horse.txt#33	30
+bm25	paraphrase	Horse.txt#66	70
+bm25	paraphrase	Human_brain.txt#44	1
+bm25	paraphrase	Human_brain.txt#88	1000
+bm25	paraphrase	Internet.txt#36	8
+bm25	paraphrase	Internet.txt#72	3
+bm25	paraphrase	Isaac_Newton.txt#43	1000
+bm25	paraphrase	Isaac_Newton.txt#86	1
+bm25	paraphrase	Language.txt#38	1
+bm25	paraphrase	Language.txt#76	1
+bm25	paraphrase	London.txt#37	12
+bm25	paraphrase	London.txt#74	1
+bm25	paraphrase	Mars.txt#33	1
+bm25	paraphrase	Mars.txt#66	2
+bm25	paraphrase	Mathematics.txt#35	1
+bm25	paraphrase	Mathematics.txt#70	5
+bm25	paraphrase	Medicine.txt#47	1
+bm25	paraphrase	Medicine.txt#95	1
+bm25	paraphrase	Money.txt#21	4
+bm25	paraphrase	Money.txt#43	1
+bm25	paraphrase	Moon.txt#44	1000
+bm25	paraphrase	Moon.txt#88	1
+bm25	paraphrase	Mountain.txt#12	1
+bm25	paraphrase	Mountain.txt#24	1000
+bm25	paraphrase	Music.txt#36	1
+bm25	paraphrase	Music.txt#72	1000
+bm25	paraphrase	Ocean.txt#34	25
+bm25	paraphrase	Ocean.txt#68	4
+bm25	paraphrase	Olympic_Games.txt#38	1
+bm25	paraphrase	Olympic_Games.txt#76	1000
+bm25	paraphrase	Painting.txt#25	9
+bm25	paraphrase	Painting.txt#50	1
+bm25	paraphrase	Paris.txt#55	1
+bm25	paraphrase	Paris.txt#110	1
+bm25	paraphrase	Philosophy.txt#23	1
+bm25	paraphrase	Philosophy.txt#46	1
+bm25	paraphrase	Photosynthesis.txt#27	1
+bm25	paraphrase	Photosynthesis.txt#54	1
+bm25	paraphrase	Piano.txt#35	1000
+bm25	paraphrase	Piano.txt#70	1000
+bm25	paraphrase	Prime_number.txt#33	4
+bm25	paraphrase	Prime_number.txt#66	4
+bm25	paraphrase	Programming_language.txt#24	1
+bm25	paraphrase	Programming_language.txt#48	50
+bm25	paraphrase	Railway.txt#39	1
+bm25	paraphrase	Railway.txt#78	48
+bm25	paraphrase	River.txt#16	1
+bm25	paraphrase	River.txt#32	2
+bm25	paraphrase	Roman_Empire.txt#50	1
+bm25	paraphrase	Roman_Empire.txt#100	4
+bm25	paraphrase	Shakespeare.txt#19	1
+bm25	paraphrase	Shakespeare.txt#39	4
+bm25	paraphrase	Solar_System.txt#41	4
+bm25	paraphrase	Solar_System.txt#82	1
+bm25	paraphrase	Tree.txt#26	1
+bm25	paraphrase	Tree.txt#53	1000
+bm25	paraphrase	United_States.txt#49	1
+bm25	paraphrase	United_States.txt#98	1
+bm25	paraphrase	Water.txt#43	1000
+bm25	paraphrase	Water.txt#87	1
+bm25	paraphrase	Wine.txt#21	8
+bm25	paraphrase	Wine.txt#43	1
+bm25	paraphrase	World_War_II.txt#42	2
+bm25	paraphrase	World_War_II.txt#84	2
+bm25+ppmi(k=3,a=0.3)	keyword	Aircraft.txt#22	1
+bm25+ppmi(k=3,a=0.3)	keyword	Aircraft.txt#45	1
+bm25+ppmi(k=3,a=0.3)	keyword	Albert_Einstein.txt#52	1
+bm25+ppmi(k=3,a=0.3)	keyword	Albert_Einstein.txt#104	1
+bm25+ppmi(k=3,a=0.3)	keyword	Ancient_Egypt.txt#42	1
+bm25+ppmi(k=3,a=0.3)	keyword	Ancient_Egypt.txt#85	2
+bm25+ppmi(k=3,a=0.3)	keyword	Apple.txt#28	3
+bm25+ppmi(k=3,a=0.3)	keyword	Apple.txt#57	1
+bm25+ppmi(k=3,a=0.3)	keyword	Apple_Inc..txt#49	1
+bm25+ppmi(k=3,a=0.3)	keyword	Apple_Inc..txt#98	1
+bm25+ppmi(k=3,a=0.3)	keyword	Biology.txt#7	1
+bm25+ppmi(k=3,a=0.3)	keyword	Biology.txt#15	1
+bm25+ppmi(k=3,a=0.3)	keyword	Bird.txt#43	1
+bm25+ppmi(k=3,a=0.3)	keyword	Bird.txt#87	1
+bm25+ppmi(k=3,a=0.3)	keyword	Bread.txt#17	1
+bm25+ppmi(k=3,a=0.3)	keyword	Bread.txt#34	1
+bm25+ppmi(k=3,a=0.3)	keyword	Cat.txt#32	1
+bm25+ppmi(k=3,a=0.3)	keyword	Cat.txt#64	1
+bm25+ppmi(k=3,a=0.3)	keyword	Chemistry.txt#30	1
+bm25+ppmi(k=3,a=0.3)	keyword	Chemistry.txt#61	1
+bm25+ppmi(k=3,a=0.3)	keyword	Chess.txt#59	1
+bm25+ppmi(k=3,a=0.3)	keyword	Chess.txt#119	1
+bm25+ppmi(k=3,a=0.3)	keyword	Climate_change.txt#34	1
+bm25+ppmi(k=3,a=0.3)	keyword	Climate_change.txt#68	1
+bm25+ppmi(k=3,a=0.3)	keyword	Coffee.txt#38	1
+bm25+ppmi(k=3,a=0.3)	keyword	Coffee.txt#76	1
+bm25+ppmi(k=3,a=0.3)	keyword	Computer.txt#31	1
+bm25+ppmi(k=3,a=0.3)	keyword	Computer.txt#63	1
+bm25+ppmi(k=3,a=0.3)	keyword	DNA.txt#29	1
+bm25+ppmi(k=3,a=0.3)	keyword	DNA.txt#59	1
+bm25+ppmi(k=3,a=0.3)	keyword	Dog.txt#24	1
+bm25+ppmi(k=3,a=0.3)	keyword	Dog.txt#48	1
+bm25+ppmi(k=3,a=0.3)	keyword	Earth.txt#31	1
+bm25+ppmi(k=3,a=0.3)	keyword	Earth.txt#62	1
+bm25+ppmi(k=3,a=0.3)	keyword	Economics.txt#50	1
+bm25+ppmi(k=3,a=0.3)	keyword	Economics.txt#100	1
+bm25+ppmi(k=3,a=0.3)	keyword	Electricity.txt#24	1
+bm25+ppmi(k=3,a=0.3)	keyword	Electricity.txt#48	1
+bm25+ppmi(k=3,a=0.3)	keyword	Energy.txt#25	1
+bm25+ppmi(k=3,a=0.3)	keyword	Energy.txt#51	1
+bm25+ppmi(k=3,a=0.3)	keyword	Evolution.txt#37	1
+bm25+ppmi(k=3,a=0.3)	keyword	Evolution.txt#74	1
+bm25+ppmi(k=3,a=0.3)	keyword	Film.txt#28	1
+bm25+ppmi(k=3,a=0.3)	keyword	Film.txt#56	2
+bm25+ppmi(k=3,a=0.3)	keyword	Football.txt#42	1
+bm25+ppmi(k=3,a=0.3)	keyword	Football.txt#85	1
+bm25+ppmi(k=3,a=0.3)	keyword	France.txt#49	1
+bm25+ppmi(k=3,a=0.3)	keyword	France.txt#98	1
+bm25+ppmi(k=3,a=0.3)	keyword	French_Revolution.txt#47	1
+bm25+ppmi(k=3,a=0.3)	keyword	French_Revolution.txt#94	1
+bm25+ppmi(k=3,a=0.3)	keyword	Germany.txt#32	1
+bm25+ppmi(k=3,a=0.3)	keyword	Germany.txt#65	1
+bm25+ppmi(k=3,a=0.3)	keyword	Heart.txt#43	2
+bm25+ppmi(k=3,a=0.3)	keyword	Heart.txt#87	1
+bm25+ppmi(k=3,a=0.3)	keyword	Horse.txt#33	1
+bm25+ppmi(k=3,a=0.3)	keyword	Horse.txt#66	1
+bm25+ppmi(k=3,a=0.3)	keyword	Human_brain.txt#44	1
+bm25+ppmi(k=3,a=0.3)	keyword	Human_brain.txt#88	1
+bm25+ppmi(k=3,a=0.3)	keyword	Internet.txt#36	1
+bm25+ppmi(k=3,a=0.3)	keyword	Internet.txt#72	1
+bm25+ppmi(k=3,a=0.3)	keyword	Isaac_Newton.txt#43	1
+bm25+ppmi(k=3,a=0.3)	keyword	Isaac_Newton.txt#86	1
+bm25+ppmi(k=3,a=0.3)	keyword	Language.txt#38	1
+bm25+ppmi(k=3,a=0.3)	keyword	Language.txt#76	1
+bm25+ppmi(k=3,a=0.3)	keyword	London.txt#37	1
+bm25+ppmi(k=3,a=0.3)	keyword	London.txt#74	1
+bm25+ppmi(k=3,a=0.3)	keyword	Mars.txt#33	1
+bm25+ppmi(k=3,a=0.3)	keyword	Mars.txt#66	1
+bm25+ppmi(k=3,a=0.3)	keyword	Mathematics.txt#35	1
+bm25+ppmi(k=3,a=0.3)	keyword	Mathematics.txt#70	1
+bm25+ppmi(k=3,a=0.3)	keyword	Medicine.txt#47	1
+bm25+ppmi(k=3,a=0.3)	keyword	Medicine.txt#95	1
+bm25+ppmi(k=3,a=0.3)	keyword	Money.txt#21	1
+bm25+ppmi(k=3,a=0.3)	keyword	Money.txt#43	1
+bm25+ppmi(k=3,a=0.3)	keyword	Moon.txt#44	1
+bm25+ppmi(k=3,a=0.3)	keyword	Moon.txt#88	1
+bm25+ppmi(k=3,a=0.3)	keyword	Mountain.txt#12	1
+bm25+ppmi(k=3,a=0.3)	keyword	Mountain.txt#24	1
+bm25+ppmi(k=3,a=0.3)	keyword	Music.txt#36	1
+bm25+ppmi(k=3,a=0.3)	keyword	Music.txt#72	1
+bm25+ppmi(k=3,a=0.3)	keyword	Ocean.txt#34	1
+bm25+ppmi(k=3,a=0.3)	keyword	Ocean.txt#68	1
+bm25+ppmi(k=3,a=0.3)	keyword	Olympic_Games.txt#38	1
+bm25+ppmi(k=3,a=0.3)	keyword	Olympic_Games.txt#76	1
+bm25+ppmi(k=3,a=0.3)	keyword	Painting.txt#25	1
+bm25+ppmi(k=3,a=0.3)	keyword	Painting.txt#50	1
+bm25+ppmi(k=3,a=0.3)	keyword	Paris.txt#55	1
+bm25+ppmi(k=3,a=0.3)	keyword	Paris.txt#110	1
+bm25+ppmi(k=3,a=0.3)	keyword	Philosophy.txt#23	1
+bm25+ppmi(k=3,a=0.3)	keyword	Philosophy.txt#46	1
+bm25+ppmi(k=3,a=0.3)	keyword	Photosynthesis.txt#27	1
+bm25+ppmi(k=3,a=0.3)	keyword	Photosynthesis.txt#54	1
+bm25+ppmi(k=3,a=0.3)	keyword	Piano.txt#35	1
+bm25+ppmi(k=3,a=0.3)	keyword	Piano.txt#70	1
+bm25+ppmi(k=3,a=0.3)	keyword	Prime_number.txt#33	1
+bm25+ppmi(k=3,a=0.3)	keyword	Prime_number.txt#66	1
+bm25+ppmi(k=3,a=0.3)	keyword	Programming_language.txt#24	1
+bm25+ppmi(k=3,a=0.3)	keyword	Programming_language.txt#48	1
+bm25+ppmi(k=3,a=0.3)	keyword	Railway.txt#39	1
+bm25+ppmi(k=3,a=0.3)	keyword	Railway.txt#78	1
+bm25+ppmi(k=3,a=0.3)	keyword	River.txt#16	1
+bm25+ppmi(k=3,a=0.3)	keyword	River.txt#32	1
+bm25+ppmi(k=3,a=0.3)	keyword	Roman_Empire.txt#50	1
+bm25+ppmi(k=3,a=0.3)	keyword	Roman_Empire.txt#100	1
+bm25+ppmi(k=3,a=0.3)	keyword	Shakespeare.txt#19	1
+bm25+ppmi(k=3,a=0.3)	keyword	Shakespeare.txt#39	1
+bm25+ppmi(k=3,a=0.3)	keyword	Solar_System.txt#41	1
+bm25+ppmi(k=3,a=0.3)	keyword	Solar_System.txt#82	1
+bm25+ppmi(k=3,a=0.3)	keyword	Tree.txt#26	1
+bm25+ppmi(k=3,a=0.3)	keyword	Tree.txt#53	1
+bm25+ppmi(k=3,a=0.3)	keyword	United_States.txt#49	1
+bm25+ppmi(k=3,a=0.3)	keyword	United_States.txt#98	1
+bm25+ppmi(k=3,a=0.3)	keyword	Water.txt#43	1
+bm25+ppmi(k=3,a=0.3)	keyword	Water.txt#87	1
+bm25+ppmi(k=3,a=0.3)	keyword	Wine.txt#21	1
+bm25+ppmi(k=3,a=0.3)	keyword	Wine.txt#43	1
+bm25+ppmi(k=3,a=0.3)	keyword	World_War_II.txt#42	1
+bm25+ppmi(k=3,a=0.3)	keyword	World_War_II.txt#84	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Aircraft.txt#22	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Aircraft.txt#45	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Albert_Einstein.txt#52	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Albert_Einstein.txt#104	19
+bm25+ppmi(k=3,a=0.3)	paraphrase	Ancient_Egypt.txt#42	2
+bm25+ppmi(k=3,a=0.3)	paraphrase	Ancient_Egypt.txt#85	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Apple.txt#28	2
+bm25+ppmi(k=3,a=0.3)	paraphrase	Apple.txt#57	17
+bm25+ppmi(k=3,a=0.3)	paraphrase	Apple_Inc..txt#49	13
+bm25+ppmi(k=3,a=0.3)	paraphrase	Apple_Inc..txt#98	60
+bm25+ppmi(k=3,a=0.3)	paraphrase	Biology.txt#7	16
+bm25+ppmi(k=3,a=0.3)	paraphrase	Biology.txt#15	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Bird.txt#43	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Bird.txt#87	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Bread.txt#17	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Bread.txt#34	3
+bm25+ppmi(k=3,a=0.3)	paraphrase	Cat.txt#32	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Cat.txt#64	16
+bm25+ppmi(k=3,a=0.3)	paraphrase	Chemistry.txt#30	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Chemistry.txt#61	11
+bm25+ppmi(k=3,a=0.3)	paraphrase	Chess.txt#59	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Chess.txt#119	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Climate_change.txt#34	14
+bm25+ppmi(k=3,a=0.3)	paraphrase	Climate_change.txt#68	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Coffee.txt#38	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Coffee.txt#76	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Computer.txt#31	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Computer.txt#63	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	DNA.txt#29	9
+bm25+ppmi(k=3,a=0.3)	paraphrase	DNA.txt#59	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Dog.txt#24	6
+bm25+ppmi(k=3,a=0.3)	paraphrase	Dog.txt#48	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Earth.txt#31	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Earth.txt#62	2
+bm25+ppmi(k=3,a=0.3)	paraphrase	Economics.txt#50	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Economics.txt#100	4
+bm25+ppmi(k=3,a=0.3)	paraphrase	Electricity.txt#24	2
+bm25+ppmi(k=3,a=0.3)	paraphrase	Electricity.txt#48	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Energy.txt#25	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Energy.txt#51	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Evolution.txt#37	9
+bm25+ppmi(k=3,a=0.3)	paraphrase	Evolution.txt#74	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Film.txt#28	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Film.txt#56	3
+bm25+ppmi(k=3,a=0.3)	paraphrase	Football.txt#42	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Football.txt#85	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	France.txt#49	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	France.txt#98	97
+bm25+ppmi(k=3,a=0.3)	paraphrase	French_Revolution.txt#47	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	French_Revolution.txt#94	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Germany.txt#32	13
+bm25+ppmi(k=3,a=0.3)	paraphrase	Germany.txt#65	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Heart.txt#43	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Heart.txt#87	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Horse.txt#33	30
+bm25+ppmi(k=3,a=0.3)	paraphrase	Horse.txt#66	17
+bm25+ppmi(k=3,a=0.3)	paraphrase	Human_brain.txt#44	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Human_brain.txt#88	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Internet.txt#36	10
+bm25+ppmi(k=3,a=0.3)	paraphrase	Internet.txt#72	3
+bm25+ppmi(k=3,a=0.3)	paraphrase	Isaac_Newton.txt#43	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Isaac_Newton.txt#86	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Language.txt#38	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Language.txt#76	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	London.txt#37	12
+bm25+ppmi(k=3,a=0.3)	paraphrase	London.txt#74	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Mars.txt#33	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Mars.txt#66	3
+bm25+ppmi(k=3,a=0.3)	paraphrase	Mathematics.txt#35	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Mathematics.txt#70	5
+bm25+ppmi(k=3,a=0.3)	paraphrase	Medicine.txt#47	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Medicine.txt#95	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Money.txt#21	4
+bm25+ppmi(k=3,a=0.3)	paraphrase	Money.txt#43	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Moon.txt#44	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Moon.txt#88	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Mountain.txt#12	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Mountain.txt#24	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Music.txt#36	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Music.txt#72	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Ocean.txt#34	26
+bm25+ppmi(k=3,a=0.3)	paraphrase	Ocean.txt#68	4
+bm25+ppmi(k=3,a=0.3)	paraphrase	Olympic_Games.txt#38	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Olympic_Games.txt#76	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Painting.txt#25	9
+bm25+ppmi(k=3,a=0.3)	paraphrase	Painting.txt#50	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Paris.txt#55	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Paris.txt#110	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Philosophy.txt#23	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Philosophy.txt#46	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Photosynthesis.txt#27	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Photosynthesis.txt#54	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Piano.txt#35	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Piano.txt#70	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Prime_number.txt#33	4
+bm25+ppmi(k=3,a=0.3)	paraphrase	Prime_number.txt#66	4
+bm25+ppmi(k=3,a=0.3)	paraphrase	Programming_language.txt#24	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Programming_language.txt#48	53
+bm25+ppmi(k=3,a=0.3)	paraphrase	Railway.txt#39	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Railway.txt#78	55
+bm25+ppmi(k=3,a=0.3)	paraphrase	River.txt#16	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	River.txt#32	2
+bm25+ppmi(k=3,a=0.3)	paraphrase	Roman_Empire.txt#50	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Roman_Empire.txt#100	2
+bm25+ppmi(k=3,a=0.3)	paraphrase	Shakespeare.txt#19	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Shakespeare.txt#39	5
+bm25+ppmi(k=3,a=0.3)	paraphrase	Solar_System.txt#41	5
+bm25+ppmi(k=3,a=0.3)	paraphrase	Solar_System.txt#82	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Tree.txt#26	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Tree.txt#53	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	United_States.txt#49	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	United_States.txt#98	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Water.txt#43	1000
+bm25+ppmi(k=3,a=0.3)	paraphrase	Water.txt#87	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	Wine.txt#21	8
+bm25+ppmi(k=3,a=0.3)	paraphrase	Wine.txt#43	1
+bm25+ppmi(k=3,a=0.3)	paraphrase	World_War_II.txt#42	2
+bm25+ppmi(k=3,a=0.3)	paraphrase	World_War_II.txt#84	2
+bm25+cluster all(k=3,a=0.3)	keyword	Aircraft.txt#22	1
+bm25+cluster all(k=3,a=0.3)	keyword	Aircraft.txt#45	1
+bm25+cluster all(k=3,a=0.3)	keyword	Albert_Einstein.txt#52	1
+bm25+cluster all(k=3,a=0.3)	keyword	Albert_Einstein.txt#104	1
+bm25+cluster all(k=3,a=0.3)	keyword	Ancient_Egypt.txt#42	1
+bm25+cluster all(k=3,a=0.3)	keyword	Ancient_Egypt.txt#85	2
+bm25+cluster all(k=3,a=0.3)	keyword	Apple.txt#28	3
+bm25+cluster all(k=3,a=0.3)	keyword	Apple.txt#57	1
+bm25+cluster all(k=3,a=0.3)	keyword	Apple_Inc..txt#49	1
+bm25+cluster all(k=3,a=0.3)	keyword	Apple_Inc..txt#98	1
+bm25+cluster all(k=3,a=0.3)	keyword	Biology.txt#7	1
+bm25+cluster all(k=3,a=0.3)	keyword	Biology.txt#15	1
+bm25+cluster all(k=3,a=0.3)	keyword	Bird.txt#43	1
+bm25+cluster all(k=3,a=0.3)	keyword	Bird.txt#87	1
+bm25+cluster all(k=3,a=0.3)	keyword	Bread.txt#17	1
+bm25+cluster all(k=3,a=0.3)	keyword	Bread.txt#34	1
+bm25+cluster all(k=3,a=0.3)	keyword	Cat.txt#32	1
+bm25+cluster all(k=3,a=0.3)	keyword	Cat.txt#64	1
+bm25+cluster all(k=3,a=0.3)	keyword	Chemistry.txt#30	1
+bm25+cluster all(k=3,a=0.3)	keyword	Chemistry.txt#61	1
+bm25+cluster all(k=3,a=0.3)	keyword	Chess.txt#59	1
+bm25+cluster all(k=3,a=0.3)	keyword	Chess.txt#119	1
+bm25+cluster all(k=3,a=0.3)	keyword	Climate_change.txt#34	1
+bm25+cluster all(k=3,a=0.3)	keyword	Climate_change.txt#68	1
+bm25+cluster all(k=3,a=0.3)	keyword	Coffee.txt#38	1
+bm25+cluster all(k=3,a=0.3)	keyword	Coffee.txt#76	1
+bm25+cluster all(k=3,a=0.3)	keyword	Computer.txt#31	1
+bm25+cluster all(k=3,a=0.3)	keyword	Computer.txt#63	1
+bm25+cluster all(k=3,a=0.3)	keyword	DNA.txt#29	1
+bm25+cluster all(k=3,a=0.3)	keyword	DNA.txt#59	1
+bm25+cluster all(k=3,a=0.3)	keyword	Dog.txt#24	1
+bm25+cluster all(k=3,a=0.3)	keyword	Dog.txt#48	1
+bm25+cluster all(k=3,a=0.3)	keyword	Earth.txt#31	1
+bm25+cluster all(k=3,a=0.3)	keyword	Earth.txt#62	1
+bm25+cluster all(k=3,a=0.3)	keyword	Economics.txt#50	1
+bm25+cluster all(k=3,a=0.3)	keyword	Economics.txt#100	1
+bm25+cluster all(k=3,a=0.3)	keyword	Electricity.txt#24	1
+bm25+cluster all(k=3,a=0.3)	keyword	Electricity.txt#48	1
+bm25+cluster all(k=3,a=0.3)	keyword	Energy.txt#25	1
+bm25+cluster all(k=3,a=0.3)	keyword	Energy.txt#51	1
+bm25+cluster all(k=3,a=0.3)	keyword	Evolution.txt#37	1
+bm25+cluster all(k=3,a=0.3)	keyword	Evolution.txt#74	1
+bm25+cluster all(k=3,a=0.3)	keyword	Film.txt#28	1
+bm25+cluster all(k=3,a=0.3)	keyword	Film.txt#56	2
+bm25+cluster all(k=3,a=0.3)	keyword	Football.txt#42	1
+bm25+cluster all(k=3,a=0.3)	keyword	Football.txt#85	1
+bm25+cluster all(k=3,a=0.3)	keyword	France.txt#49	1
+bm25+cluster all(k=3,a=0.3)	keyword	France.txt#98	1
+bm25+cluster all(k=3,a=0.3)	keyword	French_Revolution.txt#47	1
+bm25+cluster all(k=3,a=0.3)	keyword	French_Revolution.txt#94	1
+bm25+cluster all(k=3,a=0.3)	keyword	Germany.txt#32	1
+bm25+cluster all(k=3,a=0.3)	keyword	Germany.txt#65	1
+bm25+cluster all(k=3,a=0.3)	keyword	Heart.txt#43	2
+bm25+cluster all(k=3,a=0.3)	keyword	Heart.txt#87	1
+bm25+cluster all(k=3,a=0.3)	keyword	Horse.txt#33	1
+bm25+cluster all(k=3,a=0.3)	keyword	Horse.txt#66	1
+bm25+cluster all(k=3,a=0.3)	keyword	Human_brain.txt#44	1
+bm25+cluster all(k=3,a=0.3)	keyword	Human_brain.txt#88	1
+bm25+cluster all(k=3,a=0.3)	keyword	Internet.txt#36	1
+bm25+cluster all(k=3,a=0.3)	keyword	Internet.txt#72	1
+bm25+cluster all(k=3,a=0.3)	keyword	Isaac_Newton.txt#43	1
+bm25+cluster all(k=3,a=0.3)	keyword	Isaac_Newton.txt#86	1
+bm25+cluster all(k=3,a=0.3)	keyword	Language.txt#38	1
+bm25+cluster all(k=3,a=0.3)	keyword	Language.txt#76	1
+bm25+cluster all(k=3,a=0.3)	keyword	London.txt#37	1
+bm25+cluster all(k=3,a=0.3)	keyword	London.txt#74	1
+bm25+cluster all(k=3,a=0.3)	keyword	Mars.txt#33	1
+bm25+cluster all(k=3,a=0.3)	keyword	Mars.txt#66	1
+bm25+cluster all(k=3,a=0.3)	keyword	Mathematics.txt#35	1
+bm25+cluster all(k=3,a=0.3)	keyword	Mathematics.txt#70	1
+bm25+cluster all(k=3,a=0.3)	keyword	Medicine.txt#47	1
+bm25+cluster all(k=3,a=0.3)	keyword	Medicine.txt#95	1
+bm25+cluster all(k=3,a=0.3)	keyword	Money.txt#21	1
+bm25+cluster all(k=3,a=0.3)	keyword	Money.txt#43	1
+bm25+cluster all(k=3,a=0.3)	keyword	Moon.txt#44	1
+bm25+cluster all(k=3,a=0.3)	keyword	Moon.txt#88	1
+bm25+cluster all(k=3,a=0.3)	keyword	Mountain.txt#12	1
+bm25+cluster all(k=3,a=0.3)	keyword	Mountain.txt#24	1
+bm25+cluster all(k=3,a=0.3)	keyword	Music.txt#36	1
+bm25+cluster all(k=3,a=0.3)	keyword	Music.txt#72	1
+bm25+cluster all(k=3,a=0.3)	keyword	Ocean.txt#34	1
+bm25+cluster all(k=3,a=0.3)	keyword	Ocean.txt#68	1
+bm25+cluster all(k=3,a=0.3)	keyword	Olympic_Games.txt#38	1
+bm25+cluster all(k=3,a=0.3)	keyword	Olympic_Games.txt#76	1
+bm25+cluster all(k=3,a=0.3)	keyword	Painting.txt#25	1
+bm25+cluster all(k=3,a=0.3)	keyword	Painting.txt#50	1
+bm25+cluster all(k=3,a=0.3)	keyword	Paris.txt#55	1
+bm25+cluster all(k=3,a=0.3)	keyword	Paris.txt#110	1
+bm25+cluster all(k=3,a=0.3)	keyword	Philosophy.txt#23	1
+bm25+cluster all(k=3,a=0.3)	keyword	Philosophy.txt#46	1
+bm25+cluster all(k=3,a=0.3)	keyword	Photosynthesis.txt#27	1
+bm25+cluster all(k=3,a=0.3)	keyword	Photosynthesis.txt#54	1
+bm25+cluster all(k=3,a=0.3)	keyword	Piano.txt#35	1
+bm25+cluster all(k=3,a=0.3)	keyword	Piano.txt#70	1
+bm25+cluster all(k=3,a=0.3)	keyword	Prime_number.txt#33	1
+bm25+cluster all(k=3,a=0.3)	keyword	Prime_number.txt#66	1
+bm25+cluster all(k=3,a=0.3)	keyword	Programming_language.txt#24	1
+bm25+cluster all(k=3,a=0.3)	keyword	Programming_language.txt#48	1
+bm25+cluster all(k=3,a=0.3)	keyword	Railway.txt#39	1
+bm25+cluster all(k=3,a=0.3)	keyword	Railway.txt#78	1
+bm25+cluster all(k=3,a=0.3)	keyword	River.txt#16	1
+bm25+cluster all(k=3,a=0.3)	keyword	River.txt#32	1
+bm25+cluster all(k=3,a=0.3)	keyword	Roman_Empire.txt#50	1
+bm25+cluster all(k=3,a=0.3)	keyword	Roman_Empire.txt#100	1
+bm25+cluster all(k=3,a=0.3)	keyword	Shakespeare.txt#19	1
+bm25+cluster all(k=3,a=0.3)	keyword	Shakespeare.txt#39	1
+bm25+cluster all(k=3,a=0.3)	keyword	Solar_System.txt#41	1
+bm25+cluster all(k=3,a=0.3)	keyword	Solar_System.txt#82	1
+bm25+cluster all(k=3,a=0.3)	keyword	Tree.txt#26	1
+bm25+cluster all(k=3,a=0.3)	keyword	Tree.txt#53	1
+bm25+cluster all(k=3,a=0.3)	keyword	United_States.txt#49	1
+bm25+cluster all(k=3,a=0.3)	keyword	United_States.txt#98	1
+bm25+cluster all(k=3,a=0.3)	keyword	Water.txt#43	1
+bm25+cluster all(k=3,a=0.3)	keyword	Water.txt#87	1
+bm25+cluster all(k=3,a=0.3)	keyword	Wine.txt#21	1
+bm25+cluster all(k=3,a=0.3)	keyword	Wine.txt#43	1
+bm25+cluster all(k=3,a=0.3)	keyword	World_War_II.txt#42	1
+bm25+cluster all(k=3,a=0.3)	keyword	World_War_II.txt#84	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Aircraft.txt#22	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Aircraft.txt#45	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Albert_Einstein.txt#52	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Albert_Einstein.txt#104	28
+bm25+cluster all(k=3,a=0.3)	paraphrase	Ancient_Egypt.txt#42	2
+bm25+cluster all(k=3,a=0.3)	paraphrase	Ancient_Egypt.txt#85	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Apple.txt#28	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Apple.txt#57	6
+bm25+cluster all(k=3,a=0.3)	paraphrase	Apple_Inc..txt#49	12
+bm25+cluster all(k=3,a=0.3)	paraphrase	Apple_Inc..txt#98	77
+bm25+cluster all(k=3,a=0.3)	paraphrase	Biology.txt#7	22
+bm25+cluster all(k=3,a=0.3)	paraphrase	Biology.txt#15	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Bird.txt#43	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Bird.txt#87	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Bread.txt#17	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Bread.txt#34	2
+bm25+cluster all(k=3,a=0.3)	paraphrase	Cat.txt#32	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Cat.txt#64	23
+bm25+cluster all(k=3,a=0.3)	paraphrase	Chemistry.txt#30	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Chemistry.txt#61	15
+bm25+cluster all(k=3,a=0.3)	paraphrase	Chess.txt#59	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Chess.txt#119	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Climate_change.txt#34	13
+bm25+cluster all(k=3,a=0.3)	paraphrase	Climate_change.txt#68	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Coffee.txt#38	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Coffee.txt#76	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Computer.txt#31	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Computer.txt#63	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	DNA.txt#29	13
+bm25+cluster all(k=3,a=0.3)	paraphrase	DNA.txt#59	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Dog.txt#24	3
+bm25+cluster all(k=3,a=0.3)	paraphrase	Dog.txt#48	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Earth.txt#31	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Earth.txt#62	2
+bm25+cluster all(k=3,a=0.3)	paraphrase	Economics.txt#50	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Economics.txt#100	2
+bm25+cluster all(k=3,a=0.3)	paraphrase	Electricity.txt#24	2
+bm25+cluster all(k=3,a=0.3)	paraphrase	Electricity.txt#48	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Energy.txt#25	2
+bm25+cluster all(k=3,a=0.3)	paraphrase	Energy.txt#51	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Evolution.txt#37	12
+bm25+cluster all(k=3,a=0.3)	paraphrase	Evolution.txt#74	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Film.txt#28	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Film.txt#56	2
+bm25+cluster all(k=3,a=0.3)	paraphrase	Football.txt#42	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Football.txt#85	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	France.txt#49	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	France.txt#98	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	French_Revolution.txt#47	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	French_Revolution.txt#94	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Germany.txt#32	19
+bm25+cluster all(k=3,a=0.3)	paraphrase	Germany.txt#65	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Heart.txt#43	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Heart.txt#87	2
+bm25+cluster all(k=3,a=0.3)	paraphrase	Horse.txt#33	20
+bm25+cluster all(k=3,a=0.3)	paraphrase	Horse.txt#66	87
+bm25+cluster all(k=3,a=0.3)	paraphrase	Human_brain.txt#44	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Human_brain.txt#88	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Internet.txt#36	15
+bm25+cluster all(k=3,a=0.3)	paraphrase	Internet.txt#72	2
+bm25+cluster all(k=3,a=0.3)	paraphrase	Isaac_Newton.txt#43	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Isaac_Newton.txt#86	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Language.txt#38	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Language.txt#76	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	London.txt#37	17
+bm25+cluster all(k=3,a=0.3)	paraphrase	London.txt#74	2
+bm25+cluster all(k=3,a=0.3)	paraphrase	Mars.txt#33	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Mars.txt#66	2
+bm25+cluster all(k=3,a=0.3)	paraphrase	Mathematics.txt#35	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Mathematics.txt#70	5
+bm25+cluster all(k=3,a=0.3)	paraphrase	Medicine.txt#47	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Medicine.txt#95	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Money.txt#21	4
+bm25+cluster all(k=3,a=0.3)	paraphrase	Money.txt#43	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Moon.txt#44	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Moon.txt#88	2
+bm25+cluster all(k=3,a=0.3)	paraphrase	Mountain.txt#12	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Mountain.txt#24	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Music.txt#36	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Music.txt#72	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Ocean.txt#34	16
+bm25+cluster all(k=3,a=0.3)	paraphrase	Ocean.txt#68	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Olympic_Games.txt#38	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Olympic_Games.txt#76	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Painting.txt#25	10
+bm25+cluster all(k=3,a=0.3)	paraphrase	Painting.txt#50	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Paris.txt#55	2
+bm25+cluster all(k=3,a=0.3)	paraphrase	Paris.txt#110	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Philosophy.txt#23	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Philosophy.txt#46	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Photosynthesis.txt#27	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Photosynthesis.txt#54	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Piano.txt#35	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Piano.txt#70	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Prime_number.txt#33	5
+bm25+cluster all(k=3,a=0.3)	paraphrase	Prime_number.txt#66	4
+bm25+cluster all(k=3,a=0.3)	paraphrase	Programming_language.txt#24	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Programming_language.txt#48	74
+bm25+cluster all(k=3,a=0.3)	paraphrase	Railway.txt#39	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Railway.txt#78	43
+bm25+cluster all(k=3,a=0.3)	paraphrase	River.txt#16	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	River.txt#32	3
+bm25+cluster all(k=3,a=0.3)	paraphrase	Roman_Empire.txt#50	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Roman_Empire.txt#100	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Shakespeare.txt#19	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Shakespeare.txt#39	4
+bm25+cluster all(k=3,a=0.3)	paraphrase	Solar_System.txt#41	3
+bm25+cluster all(k=3,a=0.3)	paraphrase	Solar_System.txt#82	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Tree.txt#26	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Tree.txt#53	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	United_States.txt#49	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	United_States.txt#98	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Water.txt#43	1000
+bm25+cluster all(k=3,a=0.3)	paraphrase	Water.txt#87	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	Wine.txt#21	13
+bm25+cluster all(k=3,a=0.3)	paraphrase	Wine.txt#43	1
+bm25+cluster all(k=3,a=0.3)	paraphrase	World_War_II.txt#42	2
+bm25+cluster all(k=3,a=0.3)	paraphrase	World_War_II.txt#84	2
+bm25+cluster L2(k=3,a=0.3)	keyword	Aircraft.txt#22	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Aircraft.txt#45	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Albert_Einstein.txt#52	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Albert_Einstein.txt#104	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Ancient_Egypt.txt#42	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Ancient_Egypt.txt#85	2
+bm25+cluster L2(k=3,a=0.3)	keyword	Apple.txt#28	3
+bm25+cluster L2(k=3,a=0.3)	keyword	Apple.txt#57	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Apple_Inc..txt#49	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Apple_Inc..txt#98	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Biology.txt#7	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Biology.txt#15	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Bird.txt#43	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Bird.txt#87	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Bread.txt#17	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Bread.txt#34	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Cat.txt#32	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Cat.txt#64	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Chemistry.txt#30	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Chemistry.txt#61	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Chess.txt#59	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Chess.txt#119	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Climate_change.txt#34	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Climate_change.txt#68	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Coffee.txt#38	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Coffee.txt#76	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Computer.txt#31	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Computer.txt#63	1
+bm25+cluster L2(k=3,a=0.3)	keyword	DNA.txt#29	1
+bm25+cluster L2(k=3,a=0.3)	keyword	DNA.txt#59	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Dog.txt#24	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Dog.txt#48	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Earth.txt#31	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Earth.txt#62	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Economics.txt#50	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Economics.txt#100	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Electricity.txt#24	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Electricity.txt#48	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Energy.txt#25	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Energy.txt#51	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Evolution.txt#37	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Evolution.txt#74	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Film.txt#28	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Film.txt#56	2
+bm25+cluster L2(k=3,a=0.3)	keyword	Football.txt#42	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Football.txt#85	1
+bm25+cluster L2(k=3,a=0.3)	keyword	France.txt#49	1
+bm25+cluster L2(k=3,a=0.3)	keyword	France.txt#98	1
+bm25+cluster L2(k=3,a=0.3)	keyword	French_Revolution.txt#47	1
+bm25+cluster L2(k=3,a=0.3)	keyword	French_Revolution.txt#94	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Germany.txt#32	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Germany.txt#65	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Heart.txt#43	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Heart.txt#87	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Horse.txt#33	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Horse.txt#66	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Human_brain.txt#44	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Human_brain.txt#88	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Internet.txt#36	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Internet.txt#72	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Isaac_Newton.txt#43	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Isaac_Newton.txt#86	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Language.txt#38	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Language.txt#76	1
+bm25+cluster L2(k=3,a=0.3)	keyword	London.txt#37	1
+bm25+cluster L2(k=3,a=0.3)	keyword	London.txt#74	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Mars.txt#33	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Mars.txt#66	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Mathematics.txt#35	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Mathematics.txt#70	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Medicine.txt#47	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Medicine.txt#95	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Money.txt#21	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Money.txt#43	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Moon.txt#44	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Moon.txt#88	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Mountain.txt#12	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Mountain.txt#24	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Music.txt#36	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Music.txt#72	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Ocean.txt#34	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Ocean.txt#68	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Olympic_Games.txt#38	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Olympic_Games.txt#76	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Painting.txt#25	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Painting.txt#50	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Paris.txt#55	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Paris.txt#110	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Philosophy.txt#23	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Philosophy.txt#46	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Photosynthesis.txt#27	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Photosynthesis.txt#54	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Piano.txt#35	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Piano.txt#70	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Prime_number.txt#33	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Prime_number.txt#66	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Programming_language.txt#24	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Programming_language.txt#48	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Railway.txt#39	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Railway.txt#78	1
+bm25+cluster L2(k=3,a=0.3)	keyword	River.txt#16	1
+bm25+cluster L2(k=3,a=0.3)	keyword	River.txt#32	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Roman_Empire.txt#50	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Roman_Empire.txt#100	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Shakespeare.txt#19	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Shakespeare.txt#39	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Solar_System.txt#41	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Solar_System.txt#82	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Tree.txt#26	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Tree.txt#53	1
+bm25+cluster L2(k=3,a=0.3)	keyword	United_States.txt#49	1
+bm25+cluster L2(k=3,a=0.3)	keyword	United_States.txt#98	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Water.txt#43	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Water.txt#87	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Wine.txt#21	1
+bm25+cluster L2(k=3,a=0.3)	keyword	Wine.txt#43	1
+bm25+cluster L2(k=3,a=0.3)	keyword	World_War_II.txt#42	1
+bm25+cluster L2(k=3,a=0.3)	keyword	World_War_II.txt#84	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Aircraft.txt#22	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Aircraft.txt#45	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Albert_Einstein.txt#52	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Albert_Einstein.txt#104	35
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Ancient_Egypt.txt#42	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Ancient_Egypt.txt#85	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Apple.txt#28	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Apple.txt#57	22
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Apple_Inc..txt#49	9
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Apple_Inc..txt#98	11
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Biology.txt#7	26
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Biology.txt#15	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Bird.txt#43	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Bird.txt#87	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Bread.txt#17	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Bread.txt#34	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Cat.txt#32	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Cat.txt#64	38
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Chemistry.txt#30	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Chemistry.txt#61	11
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Chess.txt#59	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Chess.txt#119	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Climate_change.txt#34	11
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Climate_change.txt#68	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Coffee.txt#38	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Coffee.txt#76	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Computer.txt#31	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Computer.txt#63	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	DNA.txt#29	11
+bm25+cluster L2(k=3,a=0.3)	paraphrase	DNA.txt#59	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Dog.txt#24	20
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Dog.txt#48	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Earth.txt#31	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Earth.txt#62	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Economics.txt#50	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Economics.txt#100	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Electricity.txt#24	3
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Electricity.txt#48	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Energy.txt#25	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Energy.txt#51	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Evolution.txt#37	10
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Evolution.txt#74	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Film.txt#28	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Film.txt#56	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Football.txt#42	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Football.txt#85	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	France.txt#49	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	France.txt#98	63
+bm25+cluster L2(k=3,a=0.3)	paraphrase	French_Revolution.txt#47	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	French_Revolution.txt#94	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Germany.txt#32	22
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Germany.txt#65	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Heart.txt#43	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Heart.txt#87	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Horse.txt#33	11
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Horse.txt#66	29
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Human_brain.txt#44	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Human_brain.txt#88	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Internet.txt#36	14
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Internet.txt#72	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Isaac_Newton.txt#43	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Isaac_Newton.txt#86	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Language.txt#38	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Language.txt#76	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	London.txt#37	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	London.txt#74	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Mars.txt#33	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Mars.txt#66	6
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Mathematics.txt#35	3
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Mathematics.txt#70	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Medicine.txt#47	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Medicine.txt#95	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Money.txt#21	4
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Money.txt#43	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Moon.txt#44	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Moon.txt#88	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Mountain.txt#12	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Mountain.txt#24	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Music.txt#36	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Music.txt#72	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Ocean.txt#34	16
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Ocean.txt#68	4
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Olympic_Games.txt#38	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Olympic_Games.txt#76	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Painting.txt#25	13
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Painting.txt#50	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Paris.txt#55	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Paris.txt#110	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Philosophy.txt#23	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Philosophy.txt#46	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Photosynthesis.txt#27	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Photosynthesis.txt#54	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Piano.txt#35	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Piano.txt#70	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Prime_number.txt#33	5
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Prime_number.txt#66	4
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Programming_language.txt#24	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Programming_language.txt#48	62
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Railway.txt#39	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Railway.txt#78	28
+bm25+cluster L2(k=3,a=0.3)	paraphrase	River.txt#16	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	River.txt#32	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Roman_Empire.txt#50	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Roman_Empire.txt#100	4
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Shakespeare.txt#19	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Shakespeare.txt#39	6
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Solar_System.txt#41	9
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Solar_System.txt#82	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Tree.txt#26	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Tree.txt#53	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	United_States.txt#49	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	United_States.txt#98	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Water.txt#43	1000
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Water.txt#87	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Wine.txt#21	22
+bm25+cluster L2(k=3,a=0.3)	paraphrase	Wine.txt#43	1
+bm25+cluster L2(k=3,a=0.3)	paraphrase	World_War_II.txt#42	2
+bm25+cluster L2(k=3,a=0.3)	paraphrase	World_War_II.txt#84	2
+bm25+cluster L4(k=3,a=0.3)	keyword	Aircraft.txt#22	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Aircraft.txt#45	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Albert_Einstein.txt#52	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Albert_Einstein.txt#104	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Ancient_Egypt.txt#42	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Ancient_Egypt.txt#85	2
+bm25+cluster L4(k=3,a=0.3)	keyword	Apple.txt#28	3
+bm25+cluster L4(k=3,a=0.3)	keyword	Apple.txt#57	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Apple_Inc..txt#49	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Apple_Inc..txt#98	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Biology.txt#7	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Biology.txt#15	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Bird.txt#43	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Bird.txt#87	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Bread.txt#17	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Bread.txt#34	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Cat.txt#32	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Cat.txt#64	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Chemistry.txt#30	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Chemistry.txt#61	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Chess.txt#59	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Chess.txt#119	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Climate_change.txt#34	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Climate_change.txt#68	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Coffee.txt#38	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Coffee.txt#76	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Computer.txt#31	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Computer.txt#63	1
+bm25+cluster L4(k=3,a=0.3)	keyword	DNA.txt#29	1
+bm25+cluster L4(k=3,a=0.3)	keyword	DNA.txt#59	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Dog.txt#24	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Dog.txt#48	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Earth.txt#31	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Earth.txt#62	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Economics.txt#50	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Economics.txt#100	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Electricity.txt#24	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Electricity.txt#48	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Energy.txt#25	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Energy.txt#51	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Evolution.txt#37	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Evolution.txt#74	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Film.txt#28	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Film.txt#56	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Football.txt#42	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Football.txt#85	1
+bm25+cluster L4(k=3,a=0.3)	keyword	France.txt#49	1
+bm25+cluster L4(k=3,a=0.3)	keyword	France.txt#98	1
+bm25+cluster L4(k=3,a=0.3)	keyword	French_Revolution.txt#47	1
+bm25+cluster L4(k=3,a=0.3)	keyword	French_Revolution.txt#94	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Germany.txt#32	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Germany.txt#65	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Heart.txt#43	2
+bm25+cluster L4(k=3,a=0.3)	keyword	Heart.txt#87	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Horse.txt#33	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Horse.txt#66	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Human_brain.txt#44	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Human_brain.txt#88	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Internet.txt#36	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Internet.txt#72	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Isaac_Newton.txt#43	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Isaac_Newton.txt#86	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Language.txt#38	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Language.txt#76	1
+bm25+cluster L4(k=3,a=0.3)	keyword	London.txt#37	1
+bm25+cluster L4(k=3,a=0.3)	keyword	London.txt#74	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Mars.txt#33	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Mars.txt#66	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Mathematics.txt#35	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Mathematics.txt#70	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Medicine.txt#47	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Medicine.txt#95	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Money.txt#21	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Money.txt#43	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Moon.txt#44	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Moon.txt#88	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Mountain.txt#12	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Mountain.txt#24	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Music.txt#36	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Music.txt#72	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Ocean.txt#34	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Ocean.txt#68	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Olympic_Games.txt#38	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Olympic_Games.txt#76	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Painting.txt#25	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Painting.txt#50	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Paris.txt#55	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Paris.txt#110	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Philosophy.txt#23	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Philosophy.txt#46	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Photosynthesis.txt#27	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Photosynthesis.txt#54	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Piano.txt#35	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Piano.txt#70	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Prime_number.txt#33	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Prime_number.txt#66	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Programming_language.txt#24	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Programming_language.txt#48	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Railway.txt#39	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Railway.txt#78	1
+bm25+cluster L4(k=3,a=0.3)	keyword	River.txt#16	1
+bm25+cluster L4(k=3,a=0.3)	keyword	River.txt#32	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Roman_Empire.txt#50	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Roman_Empire.txt#100	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Shakespeare.txt#19	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Shakespeare.txt#39	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Solar_System.txt#41	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Solar_System.txt#82	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Tree.txt#26	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Tree.txt#53	1
+bm25+cluster L4(k=3,a=0.3)	keyword	United_States.txt#49	1
+bm25+cluster L4(k=3,a=0.3)	keyword	United_States.txt#98	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Water.txt#43	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Water.txt#87	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Wine.txt#21	1
+bm25+cluster L4(k=3,a=0.3)	keyword	Wine.txt#43	1
+bm25+cluster L4(k=3,a=0.3)	keyword	World_War_II.txt#42	1
+bm25+cluster L4(k=3,a=0.3)	keyword	World_War_II.txt#84	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Aircraft.txt#22	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Aircraft.txt#45	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Albert_Einstein.txt#52	3
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Albert_Einstein.txt#104	39
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Ancient_Egypt.txt#42	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Ancient_Egypt.txt#85	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Apple.txt#28	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Apple.txt#57	4
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Apple_Inc..txt#49	13
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Apple_Inc..txt#98	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Biology.txt#7	2
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Biology.txt#15	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Bird.txt#43	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Bird.txt#87	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Bread.txt#17	2
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Bread.txt#34	2
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Cat.txt#32	3
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Cat.txt#64	43
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Chemistry.txt#30	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Chemistry.txt#61	2
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Chess.txt#59	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Chess.txt#119	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Climate_change.txt#34	10
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Climate_change.txt#68	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Coffee.txt#38	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Coffee.txt#76	82
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Computer.txt#31	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Computer.txt#63	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	DNA.txt#29	13
+bm25+cluster L4(k=3,a=0.3)	paraphrase	DNA.txt#59	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Dog.txt#24	8
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Dog.txt#48	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Earth.txt#31	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Earth.txt#62	2
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Economics.txt#50	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Economics.txt#100	3
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Electricity.txt#24	2
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Electricity.txt#48	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Energy.txt#25	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Energy.txt#51	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Evolution.txt#37	4
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Evolution.txt#74	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Film.txt#28	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Film.txt#56	6
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Football.txt#42	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Football.txt#85	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	France.txt#49	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	France.txt#98	100
+bm25+cluster L4(k=3,a=0.3)	paraphrase	French_Revolution.txt#47	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	French_Revolution.txt#94	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Germany.txt#32	30
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Germany.txt#65	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Heart.txt#43	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Heart.txt#87	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Horse.txt#33	35
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Horse.txt#66	81
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Human_brain.txt#44	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Human_brain.txt#88	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Internet.txt#36	18
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Internet.txt#72	3
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Isaac_Newton.txt#43	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Isaac_Newton.txt#86	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Language.txt#38	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Language.txt#76	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	London.txt#37	21
+bm25+cluster L4(k=3,a=0.3)	paraphrase	London.txt#74	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Mars.txt#33	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Mars.txt#66	3
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Mathematics.txt#35	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Mathematics.txt#70	6
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Medicine.txt#47	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Medicine.txt#95	3
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Money.txt#21	4
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Money.txt#43	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Moon.txt#44	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Moon.txt#88	2
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Mountain.txt#12	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Mountain.txt#24	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Music.txt#36	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Music.txt#72	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Ocean.txt#34	18
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Ocean.txt#68	6
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Olympic_Games.txt#38	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Olympic_Games.txt#76	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Painting.txt#25	11
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Painting.txt#50	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Paris.txt#55	2
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Paris.txt#110	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Philosophy.txt#23	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Philosophy.txt#46	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Photosynthesis.txt#27	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Photosynthesis.txt#54	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Piano.txt#35	75
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Piano.txt#70	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Prime_number.txt#33	4
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Prime_number.txt#66	4
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Programming_language.txt#24	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Programming_language.txt#48	80
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Railway.txt#39	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Railway.txt#78	68
+bm25+cluster L4(k=3,a=0.3)	paraphrase	River.txt#16	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	River.txt#32	2
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Roman_Empire.txt#50	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Roman_Empire.txt#100	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Shakespeare.txt#19	2
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Shakespeare.txt#39	6
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Solar_System.txt#41	5
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Solar_System.txt#82	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Tree.txt#26	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Tree.txt#53	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	United_States.txt#49	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	United_States.txt#98	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Water.txt#43	1000
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Water.txt#87	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Wine.txt#21	23
+bm25+cluster L4(k=3,a=0.3)	paraphrase	Wine.txt#43	1
+bm25+cluster L4(k=3,a=0.3)	paraphrase	World_War_II.txt#42	2
+bm25+cluster L4(k=3,a=0.3)	paraphrase	World_War_II.txt#84	2
+bm25+vec cluster L2(l=0.3)	keyword	Aircraft.txt#22	1
+bm25+vec cluster L2(l=0.3)	keyword	Aircraft.txt#45	1
+bm25+vec cluster L2(l=0.3)	keyword	Albert_Einstein.txt#52	1
+bm25+vec cluster L2(l=0.3)	keyword	Albert_Einstein.txt#104	1
+bm25+vec cluster L2(l=0.3)	keyword	Ancient_Egypt.txt#42	1
+bm25+vec cluster L2(l=0.3)	keyword	Ancient_Egypt.txt#85	2
+bm25+vec cluster L2(l=0.3)	keyword	Apple.txt#28	3
+bm25+vec cluster L2(l=0.3)	keyword	Apple.txt#57	1
+bm25+vec cluster L2(l=0.3)	keyword	Apple_Inc..txt#49	1
+bm25+vec cluster L2(l=0.3)	keyword	Apple_Inc..txt#98	1
+bm25+vec cluster L2(l=0.3)	keyword	Biology.txt#7	1
+bm25+vec cluster L2(l=0.3)	keyword	Biology.txt#15	1
+bm25+vec cluster L2(l=0.3)	keyword	Bird.txt#43	1
+bm25+vec cluster L2(l=0.3)	keyword	Bird.txt#87	1
+bm25+vec cluster L2(l=0.3)	keyword	Bread.txt#17	1
+bm25+vec cluster L2(l=0.3)	keyword	Bread.txt#34	1
+bm25+vec cluster L2(l=0.3)	keyword	Cat.txt#32	1
+bm25+vec cluster L2(l=0.3)	keyword	Cat.txt#64	1
+bm25+vec cluster L2(l=0.3)	keyword	Chemistry.txt#30	1
+bm25+vec cluster L2(l=0.3)	keyword	Chemistry.txt#61	1
+bm25+vec cluster L2(l=0.3)	keyword	Chess.txt#59	1
+bm25+vec cluster L2(l=0.3)	keyword	Chess.txt#119	1
+bm25+vec cluster L2(l=0.3)	keyword	Climate_change.txt#34	1
+bm25+vec cluster L2(l=0.3)	keyword	Climate_change.txt#68	1
+bm25+vec cluster L2(l=0.3)	keyword	Coffee.txt#38	1
+bm25+vec cluster L2(l=0.3)	keyword	Coffee.txt#76	1
+bm25+vec cluster L2(l=0.3)	keyword	Computer.txt#31	1
+bm25+vec cluster L2(l=0.3)	keyword	Computer.txt#63	1
+bm25+vec cluster L2(l=0.3)	keyword	DNA.txt#29	1
+bm25+vec cluster L2(l=0.3)	keyword	DNA.txt#59	1
+bm25+vec cluster L2(l=0.3)	keyword	Dog.txt#24	1
+bm25+vec cluster L2(l=0.3)	keyword	Dog.txt#48	1
+bm25+vec cluster L2(l=0.3)	keyword	Earth.txt#31	1
+bm25+vec cluster L2(l=0.3)	keyword	Earth.txt#62	1
+bm25+vec cluster L2(l=0.3)	keyword	Economics.txt#50	1
+bm25+vec cluster L2(l=0.3)	keyword	Economics.txt#100	1
+bm25+vec cluster L2(l=0.3)	keyword	Electricity.txt#24	1
+bm25+vec cluster L2(l=0.3)	keyword	Electricity.txt#48	1
+bm25+vec cluster L2(l=0.3)	keyword	Energy.txt#25	1
+bm25+vec cluster L2(l=0.3)	keyword	Energy.txt#51	1
+bm25+vec cluster L2(l=0.3)	keyword	Evolution.txt#37	1
+bm25+vec cluster L2(l=0.3)	keyword	Evolution.txt#74	1
+bm25+vec cluster L2(l=0.3)	keyword	Film.txt#28	1
+bm25+vec cluster L2(l=0.3)	keyword	Film.txt#56	2
+bm25+vec cluster L2(l=0.3)	keyword	Football.txt#42	1
+bm25+vec cluster L2(l=0.3)	keyword	Football.txt#85	1
+bm25+vec cluster L2(l=0.3)	keyword	France.txt#49	1
+bm25+vec cluster L2(l=0.3)	keyword	France.txt#98	1
+bm25+vec cluster L2(l=0.3)	keyword	French_Revolution.txt#47	1
+bm25+vec cluster L2(l=0.3)	keyword	French_Revolution.txt#94	1
+bm25+vec cluster L2(l=0.3)	keyword	Germany.txt#32	1
+bm25+vec cluster L2(l=0.3)	keyword	Germany.txt#65	1
+bm25+vec cluster L2(l=0.3)	keyword	Heart.txt#43	1
+bm25+vec cluster L2(l=0.3)	keyword	Heart.txt#87	1
+bm25+vec cluster L2(l=0.3)	keyword	Horse.txt#33	1
+bm25+vec cluster L2(l=0.3)	keyword	Horse.txt#66	1
+bm25+vec cluster L2(l=0.3)	keyword	Human_brain.txt#44	1
+bm25+vec cluster L2(l=0.3)	keyword	Human_brain.txt#88	1
+bm25+vec cluster L2(l=0.3)	keyword	Internet.txt#36	1
+bm25+vec cluster L2(l=0.3)	keyword	Internet.txt#72	1
+bm25+vec cluster L2(l=0.3)	keyword	Isaac_Newton.txt#43	1
+bm25+vec cluster L2(l=0.3)	keyword	Isaac_Newton.txt#86	1
+bm25+vec cluster L2(l=0.3)	keyword	Language.txt#38	1
+bm25+vec cluster L2(l=0.3)	keyword	Language.txt#76	1
+bm25+vec cluster L2(l=0.3)	keyword	London.txt#37	1
+bm25+vec cluster L2(l=0.3)	keyword	London.txt#74	1
+bm25+vec cluster L2(l=0.3)	keyword	Mars.txt#33	1
+bm25+vec cluster L2(l=0.3)	keyword	Mars.txt#66	1
+bm25+vec cluster L2(l=0.3)	keyword	Mathematics.txt#35	1
+bm25+vec cluster L2(l=0.3)	keyword	Mathematics.txt#70	1
+bm25+vec cluster L2(l=0.3)	keyword	Medicine.txt#47	1
+bm25+vec cluster L2(l=0.3)	keyword	Medicine.txt#95	1
+bm25+vec cluster L2(l=0.3)	keyword	Money.txt#21	1
+bm25+vec cluster L2(l=0.3)	keyword	Money.txt#43	1
+bm25+vec cluster L2(l=0.3)	keyword	Moon.txt#44	1
+bm25+vec cluster L2(l=0.3)	keyword	Moon.txt#88	1
+bm25+vec cluster L2(l=0.3)	keyword	Mountain.txt#12	1
+bm25+vec cluster L2(l=0.3)	keyword	Mountain.txt#24	1
+bm25+vec cluster L2(l=0.3)	keyword	Music.txt#36	1
+bm25+vec cluster L2(l=0.3)	keyword	Music.txt#72	1
+bm25+vec cluster L2(l=0.3)	keyword	Ocean.txt#34	1
+bm25+vec cluster L2(l=0.3)	keyword	Ocean.txt#68	1
+bm25+vec cluster L2(l=0.3)	keyword	Olympic_Games.txt#38	1
+bm25+vec cluster L2(l=0.3)	keyword	Olympic_Games.txt#76	1
+bm25+vec cluster L2(l=0.3)	keyword	Painting.txt#25	1
+bm25+vec cluster L2(l=0.3)	keyword	Painting.txt#50	1
+bm25+vec cluster L2(l=0.3)	keyword	Paris.txt#55	1
+bm25+vec cluster L2(l=0.3)	keyword	Paris.txt#110	1
+bm25+vec cluster L2(l=0.3)	keyword	Philosophy.txt#23	1
+bm25+vec cluster L2(l=0.3)	keyword	Philosophy.txt#46	1
+bm25+vec cluster L2(l=0.3)	keyword	Photosynthesis.txt#27	1
+bm25+vec cluster L2(l=0.3)	keyword	Photosynthesis.txt#54	1
+bm25+vec cluster L2(l=0.3)	keyword	Piano.txt#35	1
+bm25+vec cluster L2(l=0.3)	keyword	Piano.txt#70	1
+bm25+vec cluster L2(l=0.3)	keyword	Prime_number.txt#33	1
+bm25+vec cluster L2(l=0.3)	keyword	Prime_number.txt#66	1
+bm25+vec cluster L2(l=0.3)	keyword	Programming_language.txt#24	1
+bm25+vec cluster L2(l=0.3)	keyword	Programming_language.txt#48	1
+bm25+vec cluster L2(l=0.3)	keyword	Railway.txt#39	1
+bm25+vec cluster L2(l=0.3)	keyword	Railway.txt#78	1
+bm25+vec cluster L2(l=0.3)	keyword	River.txt#16	1
+bm25+vec cluster L2(l=0.3)	keyword	River.txt#32	1
+bm25+vec cluster L2(l=0.3)	keyword	Roman_Empire.txt#50	1
+bm25+vec cluster L2(l=0.3)	keyword	Roman_Empire.txt#100	1
+bm25+vec cluster L2(l=0.3)	keyword	Shakespeare.txt#19	1
+bm25+vec cluster L2(l=0.3)	keyword	Shakespeare.txt#39	1
+bm25+vec cluster L2(l=0.3)	keyword	Solar_System.txt#41	1
+bm25+vec cluster L2(l=0.3)	keyword	Solar_System.txt#82	1
+bm25+vec cluster L2(l=0.3)	keyword	Tree.txt#26	1
+bm25+vec cluster L2(l=0.3)	keyword	Tree.txt#53	1
+bm25+vec cluster L2(l=0.3)	keyword	United_States.txt#49	1
+bm25+vec cluster L2(l=0.3)	keyword	United_States.txt#98	1
+bm25+vec cluster L2(l=0.3)	keyword	Water.txt#43	1
+bm25+vec cluster L2(l=0.3)	keyword	Water.txt#87	1
+bm25+vec cluster L2(l=0.3)	keyword	Wine.txt#21	1
+bm25+vec cluster L2(l=0.3)	keyword	Wine.txt#43	1
+bm25+vec cluster L2(l=0.3)	keyword	World_War_II.txt#42	1
+bm25+vec cluster L2(l=0.3)	keyword	World_War_II.txt#84	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Aircraft.txt#22	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Aircraft.txt#45	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Albert_Einstein.txt#52	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Albert_Einstein.txt#104	28
+bm25+vec cluster L2(l=0.3)	paraphrase	Ancient_Egypt.txt#42	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Ancient_Egypt.txt#85	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Apple.txt#28	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Apple.txt#57	20
+bm25+vec cluster L2(l=0.3)	paraphrase	Apple_Inc..txt#49	10
+bm25+vec cluster L2(l=0.3)	paraphrase	Apple_Inc..txt#98	55
+bm25+vec cluster L2(l=0.3)	paraphrase	Biology.txt#7	16
+bm25+vec cluster L2(l=0.3)	paraphrase	Biology.txt#15	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Bird.txt#43	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Bird.txt#87	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Bread.txt#17	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Bread.txt#34	3
+bm25+vec cluster L2(l=0.3)	paraphrase	Cat.txt#32	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Cat.txt#64	33
+bm25+vec cluster L2(l=0.3)	paraphrase	Chemistry.txt#30	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Chemistry.txt#61	10
+bm25+vec cluster L2(l=0.3)	paraphrase	Chess.txt#59	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Chess.txt#119	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Climate_change.txt#34	12
+bm25+vec cluster L2(l=0.3)	paraphrase	Climate_change.txt#68	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Coffee.txt#38	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Coffee.txt#76	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Computer.txt#31	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Computer.txt#63	1
+bm25+vec cluster L2(l=0.3)	paraphrase	DNA.txt#29	10
+bm25+vec cluster L2(l=0.3)	paraphrase	DNA.txt#59	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Dog.txt#24	12
+bm25+vec cluster L2(l=0.3)	paraphrase	Dog.txt#48	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Earth.txt#31	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Earth.txt#62	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Economics.txt#50	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Economics.txt#100	4
+bm25+vec cluster L2(l=0.3)	paraphrase	Electricity.txt#24	3
+bm25+vec cluster L2(l=0.3)	paraphrase	Electricity.txt#48	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Energy.txt#25	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Energy.txt#51	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Evolution.txt#37	8
+bm25+vec cluster L2(l=0.3)	paraphrase	Evolution.txt#74	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Film.txt#28	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Film.txt#56	2
+bm25+vec cluster L2(l=0.3)	paraphrase	Football.txt#42	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Football.txt#85	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	France.txt#49	1
+bm25+vec cluster L2(l=0.3)	paraphrase	France.txt#98	73
+bm25+vec cluster L2(l=0.3)	paraphrase	French_Revolution.txt#47	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	French_Revolution.txt#94	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Germany.txt#32	15
+bm25+vec cluster L2(l=0.3)	paraphrase	Germany.txt#65	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Heart.txt#43	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Heart.txt#87	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Horse.txt#33	21
+bm25+vec cluster L2(l=0.3)	paraphrase	Horse.txt#66	69
+bm25+vec cluster L2(l=0.3)	paraphrase	Human_brain.txt#44	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Human_brain.txt#88	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Internet.txt#36	9
+bm25+vec cluster L2(l=0.3)	paraphrase	Internet.txt#72	3
+bm25+vec cluster L2(l=0.3)	paraphrase	Isaac_Newton.txt#43	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Isaac_Newton.txt#86	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Language.txt#38	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Language.txt#76	1
+bm25+vec cluster L2(l=0.3)	paraphrase	London.txt#37	10
+bm25+vec cluster L2(l=0.3)	paraphrase	London.txt#74	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Mars.txt#33	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Mars.txt#66	3
+bm25+vec cluster L2(l=0.3)	paraphrase	Mathematics.txt#35	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Mathematics.txt#70	3
+bm25+vec cluster L2(l=0.3)	paraphrase	Medicine.txt#47	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Medicine.txt#95	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Money.txt#21	4
+bm25+vec cluster L2(l=0.3)	paraphrase	Money.txt#43	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Moon.txt#44	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Moon.txt#88	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Mountain.txt#12	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Mountain.txt#24	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Music.txt#36	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Music.txt#72	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Ocean.txt#34	23
+bm25+vec cluster L2(l=0.3)	paraphrase	Ocean.txt#68	3
+bm25+vec cluster L2(l=0.3)	paraphrase	Olympic_Games.txt#38	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Olympic_Games.txt#76	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Painting.txt#25	8
+bm25+vec cluster L2(l=0.3)	paraphrase	Painting.txt#50	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Paris.txt#55	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Paris.txt#110	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Philosophy.txt#23	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Philosophy.txt#46	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Photosynthesis.txt#27	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Photosynthesis.txt#54	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Piano.txt#35	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Piano.txt#70	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Prime_number.txt#33	4
+bm25+vec cluster L2(l=0.3)	paraphrase	Prime_number.txt#66	4
+bm25+vec cluster L2(l=0.3)	paraphrase	Programming_language.txt#24	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Programming_language.txt#48	48
+bm25+vec cluster L2(l=0.3)	paraphrase	Railway.txt#39	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Railway.txt#78	42
+bm25+vec cluster L2(l=0.3)	paraphrase	River.txt#16	1
+bm25+vec cluster L2(l=0.3)	paraphrase	River.txt#32	2
+bm25+vec cluster L2(l=0.3)	paraphrase	Roman_Empire.txt#50	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Roman_Empire.txt#100	2
+bm25+vec cluster L2(l=0.3)	paraphrase	Shakespeare.txt#19	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Shakespeare.txt#39	4
+bm25+vec cluster L2(l=0.3)	paraphrase	Solar_System.txt#41	5
+bm25+vec cluster L2(l=0.3)	paraphrase	Solar_System.txt#82	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Tree.txt#26	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Tree.txt#53	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	United_States.txt#49	1
+bm25+vec cluster L2(l=0.3)	paraphrase	United_States.txt#98	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Water.txt#43	1000
+bm25+vec cluster L2(l=0.3)	paraphrase	Water.txt#87	1
+bm25+vec cluster L2(l=0.3)	paraphrase	Wine.txt#21	12
+bm25+vec cluster L2(l=0.3)	paraphrase	Wine.txt#43	1
+bm25+vec cluster L2(l=0.3)	paraphrase	World_War_II.txt#42	2
+bm25+vec cluster L2(l=0.3)	paraphrase	World_War_II.txt#84	2
+bm25+vec cluster all(l=0.3)	keyword	Aircraft.txt#22	1
+bm25+vec cluster all(l=0.3)	keyword	Aircraft.txt#45	1
+bm25+vec cluster all(l=0.3)	keyword	Albert_Einstein.txt#52	1
+bm25+vec cluster all(l=0.3)	keyword	Albert_Einstein.txt#104	1
+bm25+vec cluster all(l=0.3)	keyword	Ancient_Egypt.txt#42	1
+bm25+vec cluster all(l=0.3)	keyword	Ancient_Egypt.txt#85	2
+bm25+vec cluster all(l=0.3)	keyword	Apple.txt#28	3
+bm25+vec cluster all(l=0.3)	keyword	Apple.txt#57	1
+bm25+vec cluster all(l=0.3)	keyword	Apple_Inc..txt#49	1
+bm25+vec cluster all(l=0.3)	keyword	Apple_Inc..txt#98	1
+bm25+vec cluster all(l=0.3)	keyword	Biology.txt#7	1
+bm25+vec cluster all(l=0.3)	keyword	Biology.txt#15	1
+bm25+vec cluster all(l=0.3)	keyword	Bird.txt#43	1
+bm25+vec cluster all(l=0.3)	keyword	Bird.txt#87	1
+bm25+vec cluster all(l=0.3)	keyword	Bread.txt#17	1
+bm25+vec cluster all(l=0.3)	keyword	Bread.txt#34	1
+bm25+vec cluster all(l=0.3)	keyword	Cat.txt#32	1
+bm25+vec cluster all(l=0.3)	keyword	Cat.txt#64	1
+bm25+vec cluster all(l=0.3)	keyword	Chemistry.txt#30	1
+bm25+vec cluster all(l=0.3)	keyword	Chemistry.txt#61	1
+bm25+vec cluster all(l=0.3)	keyword	Chess.txt#59	1
+bm25+vec cluster all(l=0.3)	keyword	Chess.txt#119	1
+bm25+vec cluster all(l=0.3)	keyword	Climate_change.txt#34	1
+bm25+vec cluster all(l=0.3)	keyword	Climate_change.txt#68	1
+bm25+vec cluster all(l=0.3)	keyword	Coffee.txt#38	1
+bm25+vec cluster all(l=0.3)	keyword	Coffee.txt#76	1
+bm25+vec cluster all(l=0.3)	keyword	Computer.txt#31	1
+bm25+vec cluster all(l=0.3)	keyword	Computer.txt#63	1
+bm25+vec cluster all(l=0.3)	keyword	DNA.txt#29	1
+bm25+vec cluster all(l=0.3)	keyword	DNA.txt#59	1
+bm25+vec cluster all(l=0.3)	keyword	Dog.txt#24	1
+bm25+vec cluster all(l=0.3)	keyword	Dog.txt#48	1
+bm25+vec cluster all(l=0.3)	keyword	Earth.txt#31	1
+bm25+vec cluster all(l=0.3)	keyword	Earth.txt#62	1
+bm25+vec cluster all(l=0.3)	keyword	Economics.txt#50	1
+bm25+vec cluster all(l=0.3)	keyword	Economics.txt#100	1
+bm25+vec cluster all(l=0.3)	keyword	Electricity.txt#24	1
+bm25+vec cluster all(l=0.3)	keyword	Electricity.txt#48	1
+bm25+vec cluster all(l=0.3)	keyword	Energy.txt#25	1
+bm25+vec cluster all(l=0.3)	keyword	Energy.txt#51	1
+bm25+vec cluster all(l=0.3)	keyword	Evolution.txt#37	1
+bm25+vec cluster all(l=0.3)	keyword	Evolution.txt#74	1
+bm25+vec cluster all(l=0.3)	keyword	Film.txt#28	1
+bm25+vec cluster all(l=0.3)	keyword	Film.txt#56	2
+bm25+vec cluster all(l=0.3)	keyword	Football.txt#42	1
+bm25+vec cluster all(l=0.3)	keyword	Football.txt#85	1
+bm25+vec cluster all(l=0.3)	keyword	France.txt#49	1
+bm25+vec cluster all(l=0.3)	keyword	France.txt#98	1
+bm25+vec cluster all(l=0.3)	keyword	French_Revolution.txt#47	1
+bm25+vec cluster all(l=0.3)	keyword	French_Revolution.txt#94	1
+bm25+vec cluster all(l=0.3)	keyword	Germany.txt#32	1
+bm25+vec cluster all(l=0.3)	keyword	Germany.txt#65	1
+bm25+vec cluster all(l=0.3)	keyword	Heart.txt#43	2
+bm25+vec cluster all(l=0.3)	keyword	Heart.txt#87	1
+bm25+vec cluster all(l=0.3)	keyword	Horse.txt#33	1
+bm25+vec cluster all(l=0.3)	keyword	Horse.txt#66	1
+bm25+vec cluster all(l=0.3)	keyword	Human_brain.txt#44	1
+bm25+vec cluster all(l=0.3)	keyword	Human_brain.txt#88	1
+bm25+vec cluster all(l=0.3)	keyword	Internet.txt#36	1
+bm25+vec cluster all(l=0.3)	keyword	Internet.txt#72	1
+bm25+vec cluster all(l=0.3)	keyword	Isaac_Newton.txt#43	1
+bm25+vec cluster all(l=0.3)	keyword	Isaac_Newton.txt#86	1
+bm25+vec cluster all(l=0.3)	keyword	Language.txt#38	1
+bm25+vec cluster all(l=0.3)	keyword	Language.txt#76	1
+bm25+vec cluster all(l=0.3)	keyword	London.txt#37	1
+bm25+vec cluster all(l=0.3)	keyword	London.txt#74	1
+bm25+vec cluster all(l=0.3)	keyword	Mars.txt#33	1
+bm25+vec cluster all(l=0.3)	keyword	Mars.txt#66	1
+bm25+vec cluster all(l=0.3)	keyword	Mathematics.txt#35	1
+bm25+vec cluster all(l=0.3)	keyword	Mathematics.txt#70	1
+bm25+vec cluster all(l=0.3)	keyword	Medicine.txt#47	1
+bm25+vec cluster all(l=0.3)	keyword	Medicine.txt#95	1
+bm25+vec cluster all(l=0.3)	keyword	Money.txt#21	1
+bm25+vec cluster all(l=0.3)	keyword	Money.txt#43	1
+bm25+vec cluster all(l=0.3)	keyword	Moon.txt#44	1
+bm25+vec cluster all(l=0.3)	keyword	Moon.txt#88	1
+bm25+vec cluster all(l=0.3)	keyword	Mountain.txt#12	1
+bm25+vec cluster all(l=0.3)	keyword	Mountain.txt#24	1
+bm25+vec cluster all(l=0.3)	keyword	Music.txt#36	1
+bm25+vec cluster all(l=0.3)	keyword	Music.txt#72	1
+bm25+vec cluster all(l=0.3)	keyword	Ocean.txt#34	1
+bm25+vec cluster all(l=0.3)	keyword	Ocean.txt#68	1
+bm25+vec cluster all(l=0.3)	keyword	Olympic_Games.txt#38	1
+bm25+vec cluster all(l=0.3)	keyword	Olympic_Games.txt#76	1
+bm25+vec cluster all(l=0.3)	keyword	Painting.txt#25	1
+bm25+vec cluster all(l=0.3)	keyword	Painting.txt#50	1
+bm25+vec cluster all(l=0.3)	keyword	Paris.txt#55	1
+bm25+vec cluster all(l=0.3)	keyword	Paris.txt#110	1
+bm25+vec cluster all(l=0.3)	keyword	Philosophy.txt#23	1
+bm25+vec cluster all(l=0.3)	keyword	Philosophy.txt#46	1
+bm25+vec cluster all(l=0.3)	keyword	Photosynthesis.txt#27	1
+bm25+vec cluster all(l=0.3)	keyword	Photosynthesis.txt#54	1
+bm25+vec cluster all(l=0.3)	keyword	Piano.txt#35	1
+bm25+vec cluster all(l=0.3)	keyword	Piano.txt#70	1
+bm25+vec cluster all(l=0.3)	keyword	Prime_number.txt#33	1
+bm25+vec cluster all(l=0.3)	keyword	Prime_number.txt#66	1
+bm25+vec cluster all(l=0.3)	keyword	Programming_language.txt#24	1
+bm25+vec cluster all(l=0.3)	keyword	Programming_language.txt#48	1
+bm25+vec cluster all(l=0.3)	keyword	Railway.txt#39	1
+bm25+vec cluster all(l=0.3)	keyword	Railway.txt#78	1
+bm25+vec cluster all(l=0.3)	keyword	River.txt#16	1
+bm25+vec cluster all(l=0.3)	keyword	River.txt#32	1
+bm25+vec cluster all(l=0.3)	keyword	Roman_Empire.txt#50	1
+bm25+vec cluster all(l=0.3)	keyword	Roman_Empire.txt#100	1
+bm25+vec cluster all(l=0.3)	keyword	Shakespeare.txt#19	1
+bm25+vec cluster all(l=0.3)	keyword	Shakespeare.txt#39	1
+bm25+vec cluster all(l=0.3)	keyword	Solar_System.txt#41	1
+bm25+vec cluster all(l=0.3)	keyword	Solar_System.txt#82	1
+bm25+vec cluster all(l=0.3)	keyword	Tree.txt#26	1
+bm25+vec cluster all(l=0.3)	keyword	Tree.txt#53	1
+bm25+vec cluster all(l=0.3)	keyword	United_States.txt#49	1
+bm25+vec cluster all(l=0.3)	keyword	United_States.txt#98	1
+bm25+vec cluster all(l=0.3)	keyword	Water.txt#43	1
+bm25+vec cluster all(l=0.3)	keyword	Water.txt#87	1
+bm25+vec cluster all(l=0.3)	keyword	Wine.txt#21	1
+bm25+vec cluster all(l=0.3)	keyword	Wine.txt#43	1
+bm25+vec cluster all(l=0.3)	keyword	World_War_II.txt#42	1
+bm25+vec cluster all(l=0.3)	keyword	World_War_II.txt#84	1
+bm25+vec cluster all(l=0.3)	paraphrase	Aircraft.txt#22	1
+bm25+vec cluster all(l=0.3)	paraphrase	Aircraft.txt#45	1
+bm25+vec cluster all(l=0.3)	paraphrase	Albert_Einstein.txt#52	3
+bm25+vec cluster all(l=0.3)	paraphrase	Albert_Einstein.txt#104	26
+bm25+vec cluster all(l=0.3)	paraphrase	Ancient_Egypt.txt#42	1
+bm25+vec cluster all(l=0.3)	paraphrase	Ancient_Egypt.txt#85	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Apple.txt#28	1
+bm25+vec cluster all(l=0.3)	paraphrase	Apple.txt#57	17
+bm25+vec cluster all(l=0.3)	paraphrase	Apple_Inc..txt#49	8
+bm25+vec cluster all(l=0.3)	paraphrase	Apple_Inc..txt#98	77
+bm25+vec cluster all(l=0.3)	paraphrase	Biology.txt#7	17
+bm25+vec cluster all(l=0.3)	paraphrase	Biology.txt#15	1
+bm25+vec cluster all(l=0.3)	paraphrase	Bird.txt#43	1
+bm25+vec cluster all(l=0.3)	paraphrase	Bird.txt#87	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Bread.txt#17	1
+bm25+vec cluster all(l=0.3)	paraphrase	Bread.txt#34	2
+bm25+vec cluster all(l=0.3)	paraphrase	Cat.txt#32	1
+bm25+vec cluster all(l=0.3)	paraphrase	Cat.txt#64	23
+bm25+vec cluster all(l=0.3)	paraphrase	Chemistry.txt#30	1
+bm25+vec cluster all(l=0.3)	paraphrase	Chemistry.txt#61	9
+bm25+vec cluster all(l=0.3)	paraphrase	Chess.txt#59	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Chess.txt#119	1
+bm25+vec cluster all(l=0.3)	paraphrase	Climate_change.txt#34	12
+bm25+vec cluster all(l=0.3)	paraphrase	Climate_change.txt#68	1
+bm25+vec cluster all(l=0.3)	paraphrase	Coffee.txt#38	1
+bm25+vec cluster all(l=0.3)	paraphrase	Coffee.txt#76	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Computer.txt#31	1
+bm25+vec cluster all(l=0.3)	paraphrase	Computer.txt#63	1
+bm25+vec cluster all(l=0.3)	paraphrase	DNA.txt#29	10
+bm25+vec cluster all(l=0.3)	paraphrase	DNA.txt#59	1
+bm25+vec cluster all(l=0.3)	paraphrase	Dog.txt#24	10
+bm25+vec cluster all(l=0.3)	paraphrase	Dog.txt#48	1
+bm25+vec cluster all(l=0.3)	paraphrase	Earth.txt#31	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Earth.txt#62	1
+bm25+vec cluster all(l=0.3)	paraphrase	Economics.txt#50	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Economics.txt#100	4
+bm25+vec cluster all(l=0.3)	paraphrase	Electricity.txt#24	2
+bm25+vec cluster all(l=0.3)	paraphrase	Electricity.txt#48	1
+bm25+vec cluster all(l=0.3)	paraphrase	Energy.txt#25	1
+bm25+vec cluster all(l=0.3)	paraphrase	Energy.txt#51	1
+bm25+vec cluster all(l=0.3)	paraphrase	Evolution.txt#37	8
+bm25+vec cluster all(l=0.3)	paraphrase	Evolution.txt#74	1
+bm25+vec cluster all(l=0.3)	paraphrase	Film.txt#28	1
+bm25+vec cluster all(l=0.3)	paraphrase	Film.txt#56	3
+bm25+vec cluster all(l=0.3)	paraphrase	Football.txt#42	1
+bm25+vec cluster all(l=0.3)	paraphrase	Football.txt#85	1000
+bm25+vec cluster all(l=0.3)	paraphrase	France.txt#49	1
+bm25+vec cluster all(l=0.3)	paraphrase	France.txt#98	75
+bm25+vec cluster all(l=0.3)	paraphrase	French_Revolution.txt#47	1000
+bm25+vec cluster all(l=0.3)	paraphrase	French_Revolution.txt#94	1
+bm25+vec cluster all(l=0.3)	paraphrase	Germany.txt#32	14
+bm25+vec cluster all(l=0.3)	paraphrase	Germany.txt#65	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Heart.txt#43	1
+bm25+vec cluster all(l=0.3)	paraphrase	Heart.txt#87	1
+bm25+vec cluster all(l=0.3)	paraphrase	Horse.txt#33	22
+bm25+vec cluster all(l=0.3)	paraphrase	Horse.txt#66	61
+bm25+vec cluster all(l=0.3)	paraphrase	Human_brain.txt#44	1
+bm25+vec cluster all(l=0.3)	paraphrase	Human_brain.txt#88	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Internet.txt#36	8
+bm25+vec cluster all(l=0.3)	paraphrase	Internet.txt#72	3
+bm25+vec cluster all(l=0.3)	paraphrase	Isaac_Newton.txt#43	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Isaac_Newton.txt#86	1
+bm25+vec cluster all(l=0.3)	paraphrase	Language.txt#38	1
+bm25+vec cluster all(l=0.3)	paraphrase	Language.txt#76	1
+bm25+vec cluster all(l=0.3)	paraphrase	London.txt#37	10
+bm25+vec cluster all(l=0.3)	paraphrase	London.txt#74	1
+bm25+vec cluster all(l=0.3)	paraphrase	Mars.txt#33	1
+bm25+vec cluster all(l=0.3)	paraphrase	Mars.txt#66	2
+bm25+vec cluster all(l=0.3)	paraphrase	Mathematics.txt#35	1
+bm25+vec cluster all(l=0.3)	paraphrase	Mathematics.txt#70	4
+bm25+vec cluster all(l=0.3)	paraphrase	Medicine.txt#47	1
+bm25+vec cluster all(l=0.3)	paraphrase	Medicine.txt#95	1
+bm25+vec cluster all(l=0.3)	paraphrase	Money.txt#21	4
+bm25+vec cluster all(l=0.3)	paraphrase	Money.txt#43	1
+bm25+vec cluster all(l=0.3)	paraphrase	Moon.txt#44	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Moon.txt#88	1
+bm25+vec cluster all(l=0.3)	paraphrase	Mountain.txt#12	1
+bm25+vec cluster all(l=0.3)	paraphrase	Mountain.txt#24	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Music.txt#36	1
+bm25+vec cluster all(l=0.3)	paraphrase	Music.txt#72	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Ocean.txt#34	23
+bm25+vec cluster all(l=0.3)	paraphrase	Ocean.txt#68	4
+bm25+vec cluster all(l=0.3)	paraphrase	Olympic_Games.txt#38	1
+bm25+vec cluster all(l=0.3)	paraphrase	Olympic_Games.txt#76	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Painting.txt#25	8
+bm25+vec cluster all(l=0.3)	paraphrase	Painting.txt#50	1
+bm25+vec cluster all(l=0.3)	paraphrase	Paris.txt#55	1
+bm25+vec cluster all(l=0.3)	paraphrase	Paris.txt#110	1
+bm25+vec cluster all(l=0.3)	paraphrase	Philosophy.txt#23	1
+bm25+vec cluster all(l=0.3)	paraphrase	Philosophy.txt#46	1
+bm25+vec cluster all(l=0.3)	paraphrase	Photosynthesis.txt#27	1
+bm25+vec cluster all(l=0.3)	paraphrase	Photosynthesis.txt#54	1
+bm25+vec cluster all(l=0.3)	paraphrase	Piano.txt#35	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Piano.txt#70	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Prime_number.txt#33	4
+bm25+vec cluster all(l=0.3)	paraphrase	Prime_number.txt#66	4
+bm25+vec cluster all(l=0.3)	paraphrase	Programming_language.txt#24	1
+bm25+vec cluster all(l=0.3)	paraphrase	Programming_language.txt#48	52
+bm25+vec cluster all(l=0.3)	paraphrase	Railway.txt#39	1
+bm25+vec cluster all(l=0.3)	paraphrase	Railway.txt#78	39
+bm25+vec cluster all(l=0.3)	paraphrase	River.txt#16	1
+bm25+vec cluster all(l=0.3)	paraphrase	River.txt#32	2
+bm25+vec cluster all(l=0.3)	paraphrase	Roman_Empire.txt#50	1
+bm25+vec cluster all(l=0.3)	paraphrase	Roman_Empire.txt#100	3
+bm25+vec cluster all(l=0.3)	paraphrase	Shakespeare.txt#19	1
+bm25+vec cluster all(l=0.3)	paraphrase	Shakespeare.txt#39	4
+bm25+vec cluster all(l=0.3)	paraphrase	Solar_System.txt#41	4
+bm25+vec cluster all(l=0.3)	paraphrase	Solar_System.txt#82	1
+bm25+vec cluster all(l=0.3)	paraphrase	Tree.txt#26	1
+bm25+vec cluster all(l=0.3)	paraphrase	Tree.txt#53	1000
+bm25+vec cluster all(l=0.3)	paraphrase	United_States.txt#49	1
+bm25+vec cluster all(l=0.3)	paraphrase	United_States.txt#98	1
+bm25+vec cluster all(l=0.3)	paraphrase	Water.txt#43	1000
+bm25+vec cluster all(l=0.3)	paraphrase	Water.txt#87	1
+bm25+vec cluster all(l=0.3)	paraphrase	Wine.txt#21	7
+bm25+vec cluster all(l=0.3)	paraphrase	Wine.txt#43	1
+bm25+vec cluster all(l=0.3)	paraphrase	World_War_II.txt#42	2
+bm25+vec cluster all(l=0.3)	paraphrase	World_War_II.txt#84	2
+bm25+vec ppmi(l=0.3)	keyword	Aircraft.txt#22	1
+bm25+vec ppmi(l=0.3)	keyword	Aircraft.txt#45	1
+bm25+vec ppmi(l=0.3)	keyword	Albert_Einstein.txt#52	1
+bm25+vec ppmi(l=0.3)	keyword	Albert_Einstein.txt#104	1
+bm25+vec ppmi(l=0.3)	keyword	Ancient_Egypt.txt#42	1
+bm25+vec ppmi(l=0.3)	keyword	Ancient_Egypt.txt#85	2
+bm25+vec ppmi(l=0.3)	keyword	Apple.txt#28	3
+bm25+vec ppmi(l=0.3)	keyword	Apple.txt#57	1
+bm25+vec ppmi(l=0.3)	keyword	Apple_Inc..txt#49	1
+bm25+vec ppmi(l=0.3)	keyword	Apple_Inc..txt#98	1
+bm25+vec ppmi(l=0.3)	keyword	Biology.txt#7	1
+bm25+vec ppmi(l=0.3)	keyword	Biology.txt#15	1
+bm25+vec ppmi(l=0.3)	keyword	Bird.txt#43	1
+bm25+vec ppmi(l=0.3)	keyword	Bird.txt#87	1
+bm25+vec ppmi(l=0.3)	keyword	Bread.txt#17	1
+bm25+vec ppmi(l=0.3)	keyword	Bread.txt#34	1
+bm25+vec ppmi(l=0.3)	keyword	Cat.txt#32	1
+bm25+vec ppmi(l=0.3)	keyword	Cat.txt#64	1
+bm25+vec ppmi(l=0.3)	keyword	Chemistry.txt#30	1
+bm25+vec ppmi(l=0.3)	keyword	Chemistry.txt#61	1
+bm25+vec ppmi(l=0.3)	keyword	Chess.txt#59	1
+bm25+vec ppmi(l=0.3)	keyword	Chess.txt#119	1
+bm25+vec ppmi(l=0.3)	keyword	Climate_change.txt#34	1
+bm25+vec ppmi(l=0.3)	keyword	Climate_change.txt#68	1
+bm25+vec ppmi(l=0.3)	keyword	Coffee.txt#38	1
+bm25+vec ppmi(l=0.3)	keyword	Coffee.txt#76	1
+bm25+vec ppmi(l=0.3)	keyword	Computer.txt#31	1
+bm25+vec ppmi(l=0.3)	keyword	Computer.txt#63	1
+bm25+vec ppmi(l=0.3)	keyword	DNA.txt#29	1
+bm25+vec ppmi(l=0.3)	keyword	DNA.txt#59	1
+bm25+vec ppmi(l=0.3)	keyword	Dog.txt#24	1
+bm25+vec ppmi(l=0.3)	keyword	Dog.txt#48	1
+bm25+vec ppmi(l=0.3)	keyword	Earth.txt#31	1
+bm25+vec ppmi(l=0.3)	keyword	Earth.txt#62	1
+bm25+vec ppmi(l=0.3)	keyword	Economics.txt#50	1
+bm25+vec ppmi(l=0.3)	keyword	Economics.txt#100	1
+bm25+vec ppmi(l=0.3)	keyword	Electricity.txt#24	1
+bm25+vec ppmi(l=0.3)	keyword	Electricity.txt#48	1
+bm25+vec ppmi(l=0.3)	keyword	Energy.txt#25	1
+bm25+vec ppmi(l=0.3)	keyword	Energy.txt#51	1
+bm25+vec ppmi(l=0.3)	keyword	Evolution.txt#37	1
+bm25+vec ppmi(l=0.3)	keyword	Evolution.txt#74	1
+bm25+vec ppmi(l=0.3)	keyword	Film.txt#28	1
+bm25+vec ppmi(l=0.3)	keyword	Film.txt#56	2
+bm25+vec ppmi(l=0.3)	keyword	Football.txt#42	1
+bm25+vec ppmi(l=0.3)	keyword	Football.txt#85	1
+bm25+vec ppmi(l=0.3)	keyword	France.txt#49	1
+bm25+vec ppmi(l=0.3)	keyword	France.txt#98	1
+bm25+vec ppmi(l=0.3)	keyword	French_Revolution.txt#47	1
+bm25+vec ppmi(l=0.3)	keyword	French_Revolution.txt#94	1
+bm25+vec ppmi(l=0.3)	keyword	Germany.txt#32	1
+bm25+vec ppmi(l=0.3)	keyword	Germany.txt#65	1
+bm25+vec ppmi(l=0.3)	keyword	Heart.txt#43	2
+bm25+vec ppmi(l=0.3)	keyword	Heart.txt#87	1
+bm25+vec ppmi(l=0.3)	keyword	Horse.txt#33	1
+bm25+vec ppmi(l=0.3)	keyword	Horse.txt#66	1
+bm25+vec ppmi(l=0.3)	keyword	Human_brain.txt#44	1
+bm25+vec ppmi(l=0.3)	keyword	Human_brain.txt#88	1
+bm25+vec ppmi(l=0.3)	keyword	Internet.txt#36	1
+bm25+vec ppmi(l=0.3)	keyword	Internet.txt#72	1
+bm25+vec ppmi(l=0.3)	keyword	Isaac_Newton.txt#43	1
+bm25+vec ppmi(l=0.3)	keyword	Isaac_Newton.txt#86	1
+bm25+vec ppmi(l=0.3)	keyword	Language.txt#38	1
+bm25+vec ppmi(l=0.3)	keyword	Language.txt#76	1
+bm25+vec ppmi(l=0.3)	keyword	London.txt#37	1
+bm25+vec ppmi(l=0.3)	keyword	London.txt#74	1
+bm25+vec ppmi(l=0.3)	keyword	Mars.txt#33	1
+bm25+vec ppmi(l=0.3)	keyword	Mars.txt#66	1
+bm25+vec ppmi(l=0.3)	keyword	Mathematics.txt#35	1
+bm25+vec ppmi(l=0.3)	keyword	Mathematics.txt#70	1
+bm25+vec ppmi(l=0.3)	keyword	Medicine.txt#47	1
+bm25+vec ppmi(l=0.3)	keyword	Medicine.txt#95	1
+bm25+vec ppmi(l=0.3)	keyword	Money.txt#21	1
+bm25+vec ppmi(l=0.3)	keyword	Money.txt#43	1
+bm25+vec ppmi(l=0.3)	keyword	Moon.txt#44	1
+bm25+vec ppmi(l=0.3)	keyword	Moon.txt#88	1
+bm25+vec ppmi(l=0.3)	keyword	Mountain.txt#12	1
+bm25+vec ppmi(l=0.3)	keyword	Mountain.txt#24	1
+bm25+vec ppmi(l=0.3)	keyword	Music.txt#36	1
+bm25+vec ppmi(l=0.3)	keyword	Music.txt#72	1
+bm25+vec ppmi(l=0.3)	keyword	Ocean.txt#34	1
+bm25+vec ppmi(l=0.3)	keyword	Ocean.txt#68	1
+bm25+vec ppmi(l=0.3)	keyword	Olympic_Games.txt#38	1
+bm25+vec ppmi(l=0.3)	keyword	Olympic_Games.txt#76	1
+bm25+vec ppmi(l=0.3)	keyword	Painting.txt#25	1
+bm25+vec ppmi(l=0.3)	keyword	Painting.txt#50	1
+bm25+vec ppmi(l=0.3)	keyword	Paris.txt#55	1
+bm25+vec ppmi(l=0.3)	keyword	Paris.txt#110	1
+bm25+vec ppmi(l=0.3)	keyword	Philosophy.txt#23	1
+bm25+vec ppmi(l=0.3)	keyword	Philosophy.txt#46	1
+bm25+vec ppmi(l=0.3)	keyword	Photosynthesis.txt#27	1
+bm25+vec ppmi(l=0.3)	keyword	Photosynthesis.txt#54	1
+bm25+vec ppmi(l=0.3)	keyword	Piano.txt#35	1
+bm25+vec ppmi(l=0.3)	keyword	Piano.txt#70	1
+bm25+vec ppmi(l=0.3)	keyword	Prime_number.txt#33	1
+bm25+vec ppmi(l=0.3)	keyword	Prime_number.txt#66	1
+bm25+vec ppmi(l=0.3)	keyword	Programming_language.txt#24	1
+bm25+vec ppmi(l=0.3)	keyword	Programming_language.txt#48	1
+bm25+vec ppmi(l=0.3)	keyword	Railway.txt#39	1
+bm25+vec ppmi(l=0.3)	keyword	Railway.txt#78	1
+bm25+vec ppmi(l=0.3)	keyword	River.txt#16	1
+bm25+vec ppmi(l=0.3)	keyword	River.txt#32	1
+bm25+vec ppmi(l=0.3)	keyword	Roman_Empire.txt#50	1
+bm25+vec ppmi(l=0.3)	keyword	Roman_Empire.txt#100	1
+bm25+vec ppmi(l=0.3)	keyword	Shakespeare.txt#19	1
+bm25+vec ppmi(l=0.3)	keyword	Shakespeare.txt#39	1
+bm25+vec ppmi(l=0.3)	keyword	Solar_System.txt#41	1
+bm25+vec ppmi(l=0.3)	keyword	Solar_System.txt#82	1
+bm25+vec ppmi(l=0.3)	keyword	Tree.txt#26	1
+bm25+vec ppmi(l=0.3)	keyword	Tree.txt#53	1
+bm25+vec ppmi(l=0.3)	keyword	United_States.txt#49	1
+bm25+vec ppmi(l=0.3)	keyword	United_States.txt#98	1
+bm25+vec ppmi(l=0.3)	keyword	Water.txt#43	1
+bm25+vec ppmi(l=0.3)	keyword	Water.txt#87	1
+bm25+vec ppmi(l=0.3)	keyword	Wine.txt#21	1
+bm25+vec ppmi(l=0.3)	keyword	Wine.txt#43	1
+bm25+vec ppmi(l=0.3)	keyword	World_War_II.txt#42	1
+bm25+vec ppmi(l=0.3)	keyword	World_War_II.txt#84	1
+bm25+vec ppmi(l=0.3)	paraphrase	Aircraft.txt#22	1
+bm25+vec ppmi(l=0.3)	paraphrase	Aircraft.txt#45	1
+bm25+vec ppmi(l=0.3)	paraphrase	Albert_Einstein.txt#52	3
+bm25+vec ppmi(l=0.3)	paraphrase	Albert_Einstein.txt#104	25
+bm25+vec ppmi(l=0.3)	paraphrase	Ancient_Egypt.txt#42	1
+bm25+vec ppmi(l=0.3)	paraphrase	Ancient_Egypt.txt#85	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Apple.txt#28	1
+bm25+vec ppmi(l=0.3)	paraphrase	Apple.txt#57	13
+bm25+vec ppmi(l=0.3)	paraphrase	Apple_Inc..txt#49	8
+bm25+vec ppmi(l=0.3)	paraphrase	Apple_Inc..txt#98	81
+bm25+vec ppmi(l=0.3)	paraphrase	Biology.txt#7	18
+bm25+vec ppmi(l=0.3)	paraphrase	Biology.txt#15	1
+bm25+vec ppmi(l=0.3)	paraphrase	Bird.txt#43	1
+bm25+vec ppmi(l=0.3)	paraphrase	Bird.txt#87	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Bread.txt#17	1
+bm25+vec ppmi(l=0.3)	paraphrase	Bread.txt#34	2
+bm25+vec ppmi(l=0.3)	paraphrase	Cat.txt#32	1
+bm25+vec ppmi(l=0.3)	paraphrase	Cat.txt#64	26
+bm25+vec ppmi(l=0.3)	paraphrase	Chemistry.txt#30	1
+bm25+vec ppmi(l=0.3)	paraphrase	Chemistry.txt#61	10
+bm25+vec ppmi(l=0.3)	paraphrase	Chess.txt#59	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Chess.txt#119	1
+bm25+vec ppmi(l=0.3)	paraphrase	Climate_change.txt#34	10
+bm25+vec ppmi(l=0.3)	paraphrase	Climate_change.txt#68	1
+bm25+vec ppmi(l=0.3)	paraphrase	Coffee.txt#38	1
+bm25+vec ppmi(l=0.3)	paraphrase	Coffee.txt#76	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Computer.txt#31	1
+bm25+vec ppmi(l=0.3)	paraphrase	Computer.txt#63	1
+bm25+vec ppmi(l=0.3)	paraphrase	DNA.txt#29	10
+bm25+vec ppmi(l=0.3)	paraphrase	DNA.txt#59	1
+bm25+vec ppmi(l=0.3)	paraphrase	Dog.txt#24	10
+bm25+vec ppmi(l=0.3)	paraphrase	Dog.txt#48	1
+bm25+vec ppmi(l=0.3)	paraphrase	Earth.txt#31	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Earth.txt#62	1
+bm25+vec ppmi(l=0.3)	paraphrase	Economics.txt#50	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Economics.txt#100	4
+bm25+vec ppmi(l=0.3)	paraphrase	Electricity.txt#24	2
+bm25+vec ppmi(l=0.3)	paraphrase	Electricity.txt#48	1
+bm25+vec ppmi(l=0.3)	paraphrase	Energy.txt#25	1
+bm25+vec ppmi(l=0.3)	paraphrase	Energy.txt#51	1
+bm25+vec ppmi(l=0.3)	paraphrase	Evolution.txt#37	8
+bm25+vec ppmi(l=0.3)	paraphrase	Evolution.txt#74	1
+bm25+vec ppmi(l=0.3)	paraphrase	Film.txt#28	1
+bm25+vec ppmi(l=0.3)	paraphrase	Film.txt#56	3
+bm25+vec ppmi(l=0.3)	paraphrase	Football.txt#42	1
+bm25+vec ppmi(l=0.3)	paraphrase	Football.txt#85	1000
+bm25+vec ppmi(l=0.3)	paraphrase	France.txt#49	1
+bm25+vec ppmi(l=0.3)	paraphrase	France.txt#98	95
+bm25+vec ppmi(l=0.3)	paraphrase	French_Revolution.txt#47	1000
+bm25+vec ppmi(l=0.3)	paraphrase	French_Revolution.txt#94	1
+bm25+vec ppmi(l=0.3)	paraphrase	Germany.txt#32	14
+bm25+vec ppmi(l=0.3)	paraphrase	Germany.txt#65	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Heart.txt#43	1
+bm25+vec ppmi(l=0.3)	paraphrase	Heart.txt#87	1
+bm25+vec ppmi(l=0.3)	paraphrase	Horse.txt#33	30
+bm25+vec ppmi(l=0.3)	paraphrase	Horse.txt#66	51
+bm25+vec ppmi(l=0.3)	paraphrase	Human_brain.txt#44	1
+bm25+vec ppmi(l=0.3)	paraphrase	Human_brain.txt#88	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Internet.txt#36	8
+bm25+vec ppmi(l=0.3)	paraphrase	Internet.txt#72	3
+bm25+vec ppmi(l=0.3)	paraphrase	Isaac_Newton.txt#43	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Isaac_Newton.txt#86	1
+bm25+vec ppmi(l=0.3)	paraphrase	Language.txt#38	1
+bm25+vec ppmi(l=0.3)	paraphrase	Language.txt#76	1
+bm25+vec ppmi(l=0.3)	paraphrase	London.txt#37	14
+bm25+vec ppmi(l=0.3)	paraphrase	London.txt#74	1
+bm25+vec ppmi(l=0.3)	paraphrase	Mars.txt#33	1
+bm25+vec ppmi(l=0.3)	paraphrase	Mars.txt#66	2
+bm25+vec ppmi(l=0.3)	paraphrase	Mathematics.txt#35	1
+bm25+vec ppmi(l=0.3)	paraphrase	Mathematics.txt#70	5
+bm25+vec ppmi(l=0.3)	paraphrase	Medicine.txt#47	1
+bm25+vec ppmi(l=0.3)	paraphrase	Medicine.txt#95	1
+bm25+vec ppmi(l=0.3)	paraphrase	Money.txt#21	4
+bm25+vec ppmi(l=0.3)	paraphrase	Money.txt#43	1
+bm25+vec ppmi(l=0.3)	paraphrase	Moon.txt#44	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Moon.txt#88	1
+bm25+vec ppmi(l=0.3)	paraphrase	Mountain.txt#12	1
+bm25+vec ppmi(l=0.3)	paraphrase	Mountain.txt#24	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Music.txt#36	1
+bm25+vec ppmi(l=0.3)	paraphrase	Music.txt#72	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Ocean.txt#34	25
+bm25+vec ppmi(l=0.3)	paraphrase	Ocean.txt#68	4
+bm25+vec ppmi(l=0.3)	paraphrase	Olympic_Games.txt#38	1
+bm25+vec ppmi(l=0.3)	paraphrase	Olympic_Games.txt#76	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Painting.txt#25	8
+bm25+vec ppmi(l=0.3)	paraphrase	Painting.txt#50	1
+bm25+vec ppmi(l=0.3)	paraphrase	Paris.txt#55	1
+bm25+vec ppmi(l=0.3)	paraphrase	Paris.txt#110	1
+bm25+vec ppmi(l=0.3)	paraphrase	Philosophy.txt#23	1
+bm25+vec ppmi(l=0.3)	paraphrase	Philosophy.txt#46	1
+bm25+vec ppmi(l=0.3)	paraphrase	Photosynthesis.txt#27	1
+bm25+vec ppmi(l=0.3)	paraphrase	Photosynthesis.txt#54	1
+bm25+vec ppmi(l=0.3)	paraphrase	Piano.txt#35	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Piano.txt#70	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Prime_number.txt#33	5
+bm25+vec ppmi(l=0.3)	paraphrase	Prime_number.txt#66	4
+bm25+vec ppmi(l=0.3)	paraphrase	Programming_language.txt#24	1
+bm25+vec ppmi(l=0.3)	paraphrase	Programming_language.txt#48	47
+bm25+vec ppmi(l=0.3)	paraphrase	Railway.txt#39	1
+bm25+vec ppmi(l=0.3)	paraphrase	Railway.txt#78	37
+bm25+vec ppmi(l=0.3)	paraphrase	River.txt#16	1
+bm25+vec ppmi(l=0.3)	paraphrase	River.txt#32	2
+bm25+vec ppmi(l=0.3)	paraphrase	Roman_Empire.txt#50	1
+bm25+vec ppmi(l=0.3)	paraphrase	Roman_Empire.txt#100	2
+bm25+vec ppmi(l=0.3)	paraphrase	Shakespeare.txt#19	1
+bm25+vec ppmi(l=0.3)	paraphrase	Shakespeare.txt#39	4
+bm25+vec ppmi(l=0.3)	paraphrase	Solar_System.txt#41	4
+bm25+vec ppmi(l=0.3)	paraphrase	Solar_System.txt#82	1
+bm25+vec ppmi(l=0.3)	paraphrase	Tree.txt#26	1
+bm25+vec ppmi(l=0.3)	paraphrase	Tree.txt#53	1000
+bm25+vec ppmi(l=0.3)	paraphrase	United_States.txt#49	1
+bm25+vec ppmi(l=0.3)	paraphrase	United_States.txt#98	1
+bm25+vec ppmi(l=0.3)	paraphrase	Water.txt#43	1000
+bm25+vec ppmi(l=0.3)	paraphrase	Water.txt#87	1
+bm25+vec ppmi(l=0.3)	paraphrase	Wine.txt#21	8
+bm25+vec ppmi(l=0.3)	paraphrase	Wine.txt#43	1
+bm25+vec ppmi(l=0.3)	paraphrase	World_War_II.txt#42	2
+bm25+vec ppmi(l=0.3)	paraphrase	World_War_II.txt#84	2
+route cluster(R=10)	keyword	Aircraft.txt#22	1
+route cluster(R=10)	keyword	Aircraft.txt#45	1
+route cluster(R=10)	keyword	Albert_Einstein.txt#52	1
+route cluster(R=10)	keyword	Albert_Einstein.txt#104	1
+route cluster(R=10)	keyword	Ancient_Egypt.txt#42	1
+route cluster(R=10)	keyword	Ancient_Egypt.txt#85	2
+route cluster(R=10)	keyword	Apple.txt#28	3
+route cluster(R=10)	keyword	Apple.txt#57	1
+route cluster(R=10)	keyword	Apple_Inc..txt#49	1
+route cluster(R=10)	keyword	Apple_Inc..txt#98	1
+route cluster(R=10)	keyword	Biology.txt#7	1
+route cluster(R=10)	keyword	Biology.txt#15	1
+route cluster(R=10)	keyword	Bird.txt#43	1
+route cluster(R=10)	keyword	Bird.txt#87	1
+route cluster(R=10)	keyword	Bread.txt#17	1
+route cluster(R=10)	keyword	Bread.txt#34	1
+route cluster(R=10)	keyword	Cat.txt#32	1
+route cluster(R=10)	keyword	Cat.txt#64	1
+route cluster(R=10)	keyword	Chemistry.txt#30	1
+route cluster(R=10)	keyword	Chemistry.txt#61	1
+route cluster(R=10)	keyword	Chess.txt#59	1
+route cluster(R=10)	keyword	Chess.txt#119	1
+route cluster(R=10)	keyword	Climate_change.txt#34	1
+route cluster(R=10)	keyword	Climate_change.txt#68	1
+route cluster(R=10)	keyword	Coffee.txt#38	1
+route cluster(R=10)	keyword	Coffee.txt#76	1
+route cluster(R=10)	keyword	Computer.txt#31	1
+route cluster(R=10)	keyword	Computer.txt#63	1
+route cluster(R=10)	keyword	DNA.txt#29	1
+route cluster(R=10)	keyword	DNA.txt#59	1
+route cluster(R=10)	keyword	Dog.txt#24	1
+route cluster(R=10)	keyword	Dog.txt#48	1
+route cluster(R=10)	keyword	Earth.txt#31	1
+route cluster(R=10)	keyword	Earth.txt#62	1
+route cluster(R=10)	keyword	Economics.txt#50	1
+route cluster(R=10)	keyword	Economics.txt#100	1
+route cluster(R=10)	keyword	Electricity.txt#24	1
+route cluster(R=10)	keyword	Electricity.txt#48	1
+route cluster(R=10)	keyword	Energy.txt#25	1
+route cluster(R=10)	keyword	Energy.txt#51	1
+route cluster(R=10)	keyword	Evolution.txt#37	1
+route cluster(R=10)	keyword	Evolution.txt#74	1
+route cluster(R=10)	keyword	Film.txt#28	1
+route cluster(R=10)	keyword	Film.txt#56	2
+route cluster(R=10)	keyword	Football.txt#42	1
+route cluster(R=10)	keyword	Football.txt#85	1
+route cluster(R=10)	keyword	France.txt#49	1
+route cluster(R=10)	keyword	France.txt#98	1
+route cluster(R=10)	keyword	French_Revolution.txt#47	1
+route cluster(R=10)	keyword	French_Revolution.txt#94	1
+route cluster(R=10)	keyword	Germany.txt#32	1
+route cluster(R=10)	keyword	Germany.txt#65	1
+route cluster(R=10)	keyword	Heart.txt#43	2
+route cluster(R=10)	keyword	Heart.txt#87	1
+route cluster(R=10)	keyword	Horse.txt#33	1
+route cluster(R=10)	keyword	Horse.txt#66	1
+route cluster(R=10)	keyword	Human_brain.txt#44	1
+route cluster(R=10)	keyword	Human_brain.txt#88	1
+route cluster(R=10)	keyword	Internet.txt#36	1
+route cluster(R=10)	keyword	Internet.txt#72	1
+route cluster(R=10)	keyword	Isaac_Newton.txt#43	1
+route cluster(R=10)	keyword	Isaac_Newton.txt#86	1
+route cluster(R=10)	keyword	Language.txt#38	1
+route cluster(R=10)	keyword	Language.txt#76	1
+route cluster(R=10)	keyword	London.txt#37	1
+route cluster(R=10)	keyword	London.txt#74	1
+route cluster(R=10)	keyword	Mars.txt#33	1
+route cluster(R=10)	keyword	Mars.txt#66	1
+route cluster(R=10)	keyword	Mathematics.txt#35	1
+route cluster(R=10)	keyword	Mathematics.txt#70	1
+route cluster(R=10)	keyword	Medicine.txt#47	1
+route cluster(R=10)	keyword	Medicine.txt#95	1
+route cluster(R=10)	keyword	Money.txt#21	1
+route cluster(R=10)	keyword	Money.txt#43	1
+route cluster(R=10)	keyword	Moon.txt#44	1
+route cluster(R=10)	keyword	Moon.txt#88	1
+route cluster(R=10)	keyword	Mountain.txt#12	1
+route cluster(R=10)	keyword	Mountain.txt#24	1
+route cluster(R=10)	keyword	Music.txt#36	1
+route cluster(R=10)	keyword	Music.txt#72	1
+route cluster(R=10)	keyword	Ocean.txt#34	1
+route cluster(R=10)	keyword	Ocean.txt#68	1
+route cluster(R=10)	keyword	Olympic_Games.txt#38	1
+route cluster(R=10)	keyword	Olympic_Games.txt#76	1
+route cluster(R=10)	keyword	Painting.txt#25	1
+route cluster(R=10)	keyword	Painting.txt#50	1
+route cluster(R=10)	keyword	Paris.txt#55	1
+route cluster(R=10)	keyword	Paris.txt#110	1
+route cluster(R=10)	keyword	Philosophy.txt#23	1
+route cluster(R=10)	keyword	Philosophy.txt#46	1
+route cluster(R=10)	keyword	Photosynthesis.txt#27	1
+route cluster(R=10)	keyword	Photosynthesis.txt#54	1
+route cluster(R=10)	keyword	Piano.txt#35	1
+route cluster(R=10)	keyword	Piano.txt#70	1
+route cluster(R=10)	keyword	Prime_number.txt#33	1
+route cluster(R=10)	keyword	Prime_number.txt#66	1
+route cluster(R=10)	keyword	Programming_language.txt#24	1
+route cluster(R=10)	keyword	Programming_language.txt#48	1
+route cluster(R=10)	keyword	Railway.txt#39	1
+route cluster(R=10)	keyword	Railway.txt#78	1
+route cluster(R=10)	keyword	River.txt#16	1
+route cluster(R=10)	keyword	River.txt#32	1
+route cluster(R=10)	keyword	Roman_Empire.txt#50	1
+route cluster(R=10)	keyword	Roman_Empire.txt#100	1
+route cluster(R=10)	keyword	Shakespeare.txt#19	1
+route cluster(R=10)	keyword	Shakespeare.txt#39	1
+route cluster(R=10)	keyword	Solar_System.txt#41	1
+route cluster(R=10)	keyword	Solar_System.txt#82	1
+route cluster(R=10)	keyword	Tree.txt#26	1
+route cluster(R=10)	keyword	Tree.txt#53	1
+route cluster(R=10)	keyword	United_States.txt#49	1
+route cluster(R=10)	keyword	United_States.txt#98	1
+route cluster(R=10)	keyword	Water.txt#43	1
+route cluster(R=10)	keyword	Water.txt#87	1
+route cluster(R=10)	keyword	Wine.txt#21	1
+route cluster(R=10)	keyword	Wine.txt#43	1
+route cluster(R=10)	keyword	World_War_II.txt#42	1
+route cluster(R=10)	keyword	World_War_II.txt#84	1
+route cluster(R=10)	paraphrase	Aircraft.txt#22	1
+route cluster(R=10)	paraphrase	Aircraft.txt#45	1
+route cluster(R=10)	paraphrase	Albert_Einstein.txt#52	2
+route cluster(R=10)	paraphrase	Albert_Einstein.txt#104	19
+route cluster(R=10)	paraphrase	Ancient_Egypt.txt#42	1
+route cluster(R=10)	paraphrase	Ancient_Egypt.txt#85	93
+route cluster(R=10)	paraphrase	Apple.txt#28	1
+route cluster(R=10)	paraphrase	Apple.txt#57	10
+route cluster(R=10)	paraphrase	Apple_Inc..txt#49	6
+route cluster(R=10)	paraphrase	Apple_Inc..txt#98	50
+route cluster(R=10)	paraphrase	Biology.txt#7	1000
+route cluster(R=10)	paraphrase	Biology.txt#15	1000
+route cluster(R=10)	paraphrase	Bird.txt#43	1
+route cluster(R=10)	paraphrase	Bird.txt#87	1000
+route cluster(R=10)	paraphrase	Bread.txt#17	1
+route cluster(R=10)	paraphrase	Bread.txt#34	2
+route cluster(R=10)	paraphrase	Cat.txt#32	1
+route cluster(R=10)	paraphrase	Cat.txt#64	14
+route cluster(R=10)	paraphrase	Chemistry.txt#30	1
+route cluster(R=10)	paraphrase	Chemistry.txt#61	6
+route cluster(R=10)	paraphrase	Chess.txt#59	1000
+route cluster(R=10)	paraphrase	Chess.txt#119	1
+route cluster(R=10)	paraphrase	Climate_change.txt#34	9
+route cluster(R=10)	paraphrase	Climate_change.txt#68	1
+route cluster(R=10)	paraphrase	Coffee.txt#38	1
+route cluster(R=10)	paraphrase	Coffee.txt#76	54
+route cluster(R=10)	paraphrase	Computer.txt#31	1
+route cluster(R=10)	paraphrase	Computer.txt#63	1
+route cluster(R=10)	paraphrase	DNA.txt#29	10
+route cluster(R=10)	paraphrase	DNA.txt#59	1
+route cluster(R=10)	paraphrase	Dog.txt#24	9
+route cluster(R=10)	paraphrase	Dog.txt#48	1
+route cluster(R=10)	paraphrase	Earth.txt#31	69
+route cluster(R=10)	paraphrase	Earth.txt#62	1
+route cluster(R=10)	paraphrase	Economics.txt#50	1000
+route cluster(R=10)	paraphrase	Economics.txt#100	4
+route cluster(R=10)	paraphrase	Electricity.txt#24	1
+route cluster(R=10)	paraphrase	Electricity.txt#48	1000
+route cluster(R=10)	paraphrase	Energy.txt#25	1
+route cluster(R=10)	paraphrase	Energy.txt#51	1
+route cluster(R=10)	paraphrase	Evolution.txt#37	8
+route cluster(R=10)	paraphrase	Evolution.txt#74	1
+route cluster(R=10)	paraphrase	Film.txt#28	1
+route cluster(R=10)	paraphrase	Film.txt#56	3
+route cluster(R=10)	paraphrase	Football.txt#42	1
+route cluster(R=10)	paraphrase	Football.txt#85	1000
+route cluster(R=10)	paraphrase	France.txt#49	1
+route cluster(R=10)	paraphrase	France.txt#98	62
+route cluster(R=10)	paraphrase	French_Revolution.txt#47	1000
+route cluster(R=10)	paraphrase	French_Revolution.txt#94	1
+route cluster(R=10)	paraphrase	Germany.txt#32	1000
+route cluster(R=10)	paraphrase	Germany.txt#65	1000
+route cluster(R=10)	paraphrase	Heart.txt#43	1
+route cluster(R=10)	paraphrase	Heart.txt#87	1
+route cluster(R=10)	paraphrase	Horse.txt#33	21
+route cluster(R=10)	paraphrase	Horse.txt#66	29
+route cluster(R=10)	paraphrase	Human_brain.txt#44	1
+route cluster(R=10)	paraphrase	Human_brain.txt#88	1000
+route cluster(R=10)	paraphrase	Internet.txt#36	6
+route cluster(R=10)	paraphrase	Internet.txt#72	3
+route cluster(R=10)	paraphrase	Isaac_Newton.txt#43	1000
+route cluster(R=10)	paraphrase	Isaac_Newton.txt#86	1
+route cluster(R=10)	paraphrase	Language.txt#38	1
+route cluster(R=10)	paraphrase	Language.txt#76	1
+route cluster(R=10)	paraphrase	London.txt#37	7
+route cluster(R=10)	paraphrase	London.txt#74	1
+route cluster(R=10)	paraphrase	Mars.txt#33	1
+route cluster(R=10)	paraphrase	Mars.txt#66	2
+route cluster(R=10)	paraphrase	Mathematics.txt#35	1
+route cluster(R=10)	paraphrase	Mathematics.txt#70	4
+route cluster(R=10)	paraphrase	Medicine.txt#47	1
+route cluster(R=10)	paraphrase	Medicine.txt#95	1
+route cluster(R=10)	paraphrase	Money.txt#21	4
+route cluster(R=10)	paraphrase	Money.txt#43	1
+route cluster(R=10)	paraphrase	Moon.txt#44	1000
+route cluster(R=10)	paraphrase	Moon.txt#88	1
+route cluster(R=10)	paraphrase	Mountain.txt#12	1
+route cluster(R=10)	paraphrase	Mountain.txt#24	1000
+route cluster(R=10)	paraphrase	Music.txt#36	1
+route cluster(R=10)	paraphrase	Music.txt#72	81
+route cluster(R=10)	paraphrase	Ocean.txt#34	17
+route cluster(R=10)	paraphrase	Ocean.txt#68	3
+route cluster(R=10)	paraphrase	Olympic_Games.txt#38	1
+route cluster(R=10)	paraphrase	Olympic_Games.txt#76	1000
+route cluster(R=10)	paraphrase	Painting.txt#25	6
+route cluster(R=10)	paraphrase	Painting.txt#50	1
+route cluster(R=10)	paraphrase	Paris.txt#55	1
+route cluster(R=10)	paraphrase	Paris.txt#110	1
+route cluster(R=10)	paraphrase	Philosophy.txt#23	1
+route cluster(R=10)	paraphrase	Philosophy.txt#46	1
+route cluster(R=10)	paraphrase	Photosynthesis.txt#27	1
+route cluster(R=10)	paraphrase	Photosynthesis.txt#54	1000
+route cluster(R=10)	paraphrase	Piano.txt#35	1000
+route cluster(R=10)	paraphrase	Piano.txt#70	79
+route cluster(R=10)	paraphrase	Prime_number.txt#33	4
+route cluster(R=10)	paraphrase	Prime_number.txt#66	4
+route cluster(R=10)	paraphrase	Programming_language.txt#24	1
+route cluster(R=10)	paraphrase	Programming_language.txt#48	1000
+route cluster(R=10)	paraphrase	Railway.txt#39	1
+route cluster(R=10)	paraphrase	Railway.txt#78	29
+route cluster(R=10)	paraphrase	River.txt#16	1
+route cluster(R=10)	paraphrase	River.txt#32	2
+route cluster(R=10)	paraphrase	Roman_Empire.txt#50	1
+route cluster(R=10)	paraphrase	Roman_Empire.txt#100	4
+route cluster(R=10)	paraphrase	Shakespeare.txt#19	1
+route cluster(R=10)	paraphrase	Shakespeare.txt#39	4
+route cluster(R=10)	paraphrase	Solar_System.txt#41	4
+route cluster(R=10)	paraphrase	Solar_System.txt#82	1
+route cluster(R=10)	paraphrase	Tree.txt#26	1
+route cluster(R=10)	paraphrase	Tree.txt#53	1000
+route cluster(R=10)	paraphrase	United_States.txt#49	1
+route cluster(R=10)	paraphrase	United_States.txt#98	1
+route cluster(R=10)	paraphrase	Water.txt#43	1000
+route cluster(R=10)	paraphrase	Water.txt#87	1
+route cluster(R=10)	paraphrase	Wine.txt#21	6
+route cluster(R=10)	paraphrase	Wine.txt#43	1
+route cluster(R=10)	paraphrase	World_War_II.txt#42	2
+route cluster(R=10)	paraphrase	World_War_II.txt#84	2
+route words(R=10)	keyword	Aircraft.txt#22	1
+route words(R=10)	keyword	Aircraft.txt#45	1
+route words(R=10)	keyword	Albert_Einstein.txt#52	1
+route words(R=10)	keyword	Albert_Einstein.txt#104	1
+route words(R=10)	keyword	Ancient_Egypt.txt#42	1
+route words(R=10)	keyword	Ancient_Egypt.txt#85	2
+route words(R=10)	keyword	Apple.txt#28	3
+route words(R=10)	keyword	Apple.txt#57	1
+route words(R=10)	keyword	Apple_Inc..txt#49	1
+route words(R=10)	keyword	Apple_Inc..txt#98	1
+route words(R=10)	keyword	Biology.txt#7	1
+route words(R=10)	keyword	Biology.txt#15	1
+route words(R=10)	keyword	Bird.txt#43	1
+route words(R=10)	keyword	Bird.txt#87	1
+route words(R=10)	keyword	Bread.txt#17	1
+route words(R=10)	keyword	Bread.txt#34	1
+route words(R=10)	keyword	Cat.txt#32	1
+route words(R=10)	keyword	Cat.txt#64	1
+route words(R=10)	keyword	Chemistry.txt#30	1
+route words(R=10)	keyword	Chemistry.txt#61	1
+route words(R=10)	keyword	Chess.txt#59	1
+route words(R=10)	keyword	Chess.txt#119	1
+route words(R=10)	keyword	Climate_change.txt#34	1
+route words(R=10)	keyword	Climate_change.txt#68	1
+route words(R=10)	keyword	Coffee.txt#38	1
+route words(R=10)	keyword	Coffee.txt#76	1
+route words(R=10)	keyword	Computer.txt#31	1
+route words(R=10)	keyword	Computer.txt#63	1
+route words(R=10)	keyword	DNA.txt#29	1
+route words(R=10)	keyword	DNA.txt#59	1
+route words(R=10)	keyword	Dog.txt#24	1
+route words(R=10)	keyword	Dog.txt#48	1
+route words(R=10)	keyword	Earth.txt#31	1
+route words(R=10)	keyword	Earth.txt#62	1
+route words(R=10)	keyword	Economics.txt#50	1
+route words(R=10)	keyword	Economics.txt#100	1
+route words(R=10)	keyword	Electricity.txt#24	1
+route words(R=10)	keyword	Electricity.txt#48	1
+route words(R=10)	keyword	Energy.txt#25	1
+route words(R=10)	keyword	Energy.txt#51	1
+route words(R=10)	keyword	Evolution.txt#37	1
+route words(R=10)	keyword	Evolution.txt#74	1
+route words(R=10)	keyword	Film.txt#28	1
+route words(R=10)	keyword	Film.txt#56	2
+route words(R=10)	keyword	Football.txt#42	1
+route words(R=10)	keyword	Football.txt#85	1
+route words(R=10)	keyword	France.txt#49	1
+route words(R=10)	keyword	France.txt#98	1
+route words(R=10)	keyword	French_Revolution.txt#47	1
+route words(R=10)	keyword	French_Revolution.txt#94	1
+route words(R=10)	keyword	Germany.txt#32	1
+route words(R=10)	keyword	Germany.txt#65	1
+route words(R=10)	keyword	Heart.txt#43	2
+route words(R=10)	keyword	Heart.txt#87	1
+route words(R=10)	keyword	Horse.txt#33	1
+route words(R=10)	keyword	Horse.txt#66	1
+route words(R=10)	keyword	Human_brain.txt#44	1
+route words(R=10)	keyword	Human_brain.txt#88	1
+route words(R=10)	keyword	Internet.txt#36	1
+route words(R=10)	keyword	Internet.txt#72	1
+route words(R=10)	keyword	Isaac_Newton.txt#43	1
+route words(R=10)	keyword	Isaac_Newton.txt#86	1
+route words(R=10)	keyword	Language.txt#38	1
+route words(R=10)	keyword	Language.txt#76	1
+route words(R=10)	keyword	London.txt#37	1
+route words(R=10)	keyword	London.txt#74	1
+route words(R=10)	keyword	Mars.txt#33	1
+route words(R=10)	keyword	Mars.txt#66	1
+route words(R=10)	keyword	Mathematics.txt#35	1
+route words(R=10)	keyword	Mathematics.txt#70	1
+route words(R=10)	keyword	Medicine.txt#47	1
+route words(R=10)	keyword	Medicine.txt#95	1
+route words(R=10)	keyword	Money.txt#21	1
+route words(R=10)	keyword	Money.txt#43	1
+route words(R=10)	keyword	Moon.txt#44	1
+route words(R=10)	keyword	Moon.txt#88	1
+route words(R=10)	keyword	Mountain.txt#12	1
+route words(R=10)	keyword	Mountain.txt#24	1
+route words(R=10)	keyword	Music.txt#36	1
+route words(R=10)	keyword	Music.txt#72	1
+route words(R=10)	keyword	Ocean.txt#34	1
+route words(R=10)	keyword	Ocean.txt#68	1
+route words(R=10)	keyword	Olympic_Games.txt#38	1
+route words(R=10)	keyword	Olympic_Games.txt#76	1
+route words(R=10)	keyword	Painting.txt#25	1
+route words(R=10)	keyword	Painting.txt#50	1
+route words(R=10)	keyword	Paris.txt#55	1
+route words(R=10)	keyword	Paris.txt#110	1
+route words(R=10)	keyword	Philosophy.txt#23	1
+route words(R=10)	keyword	Philosophy.txt#46	1
+route words(R=10)	keyword	Photosynthesis.txt#27	1
+route words(R=10)	keyword	Photosynthesis.txt#54	1
+route words(R=10)	keyword	Piano.txt#35	1
+route words(R=10)	keyword	Piano.txt#70	1
+route words(R=10)	keyword	Prime_number.txt#33	1
+route words(R=10)	keyword	Prime_number.txt#66	1
+route words(R=10)	keyword	Programming_language.txt#24	1
+route words(R=10)	keyword	Programming_language.txt#48	1
+route words(R=10)	keyword	Railway.txt#39	1
+route words(R=10)	keyword	Railway.txt#78	1
+route words(R=10)	keyword	River.txt#16	1
+route words(R=10)	keyword	River.txt#32	1
+route words(R=10)	keyword	Roman_Empire.txt#50	1
+route words(R=10)	keyword	Roman_Empire.txt#100	1
+route words(R=10)	keyword	Shakespeare.txt#19	1
+route words(R=10)	keyword	Shakespeare.txt#39	1
+route words(R=10)	keyword	Solar_System.txt#41	1
+route words(R=10)	keyword	Solar_System.txt#82	1
+route words(R=10)	keyword	Tree.txt#26	1
+route words(R=10)	keyword	Tree.txt#53	1
+route words(R=10)	keyword	United_States.txt#49	1
+route words(R=10)	keyword	United_States.txt#98	1
+route words(R=10)	keyword	Water.txt#43	1
+route words(R=10)	keyword	Water.txt#87	1
+route words(R=10)	keyword	Wine.txt#21	1
+route words(R=10)	keyword	Wine.txt#43	1
+route words(R=10)	keyword	World_War_II.txt#42	1
+route words(R=10)	keyword	World_War_II.txt#84	1
+route words(R=10)	paraphrase	Aircraft.txt#22	1
+route words(R=10)	paraphrase	Aircraft.txt#45	1
+route words(R=10)	paraphrase	Albert_Einstein.txt#52	2
+route words(R=10)	paraphrase	Albert_Einstein.txt#104	20
+route words(R=10)	paraphrase	Ancient_Egypt.txt#42	1
+route words(R=10)	paraphrase	Ancient_Egypt.txt#85	87
+route words(R=10)	paraphrase	Apple.txt#28	1
+route words(R=10)	paraphrase	Apple.txt#57	11
+route words(R=10)	paraphrase	Apple_Inc..txt#49	6
+route words(R=10)	paraphrase	Apple_Inc..txt#98	39
+route words(R=10)	paraphrase	Biology.txt#7	1000
+route words(R=10)	paraphrase	Biology.txt#15	1
+route words(R=10)	paraphrase	Bird.txt#43	1
+route words(R=10)	paraphrase	Bird.txt#87	1000
+route words(R=10)	paraphrase	Bread.txt#17	1
+route words(R=10)	paraphrase	Bread.txt#34	2
+route words(R=10)	paraphrase	Cat.txt#32	1
+route words(R=10)	paraphrase	Cat.txt#64	17
+route words(R=10)	paraphrase	Chemistry.txt#30	1
+route words(R=10)	paraphrase	Chemistry.txt#61	7
+route words(R=10)	paraphrase	Chess.txt#59	1000
+route words(R=10)	paraphrase	Chess.txt#119	1
+route words(R=10)	paraphrase	Climate_change.txt#34	9
+route words(R=10)	paraphrase	Climate_change.txt#68	1
+route words(R=10)	paraphrase	Coffee.txt#38	1
+route words(R=10)	paraphrase	Coffee.txt#76	45
+route words(R=10)	paraphrase	Computer.txt#31	1
+route words(R=10)	paraphrase	Computer.txt#63	1
+route words(R=10)	paraphrase	DNA.txt#29	10
+route words(R=10)	paraphrase	DNA.txt#59	1
+route words(R=10)	paraphrase	Dog.txt#24	9
+route words(R=10)	paraphrase	Dog.txt#48	1
+route words(R=10)	paraphrase	Earth.txt#31	57
+route words(R=10)	paraphrase	Earth.txt#62	1000
+route words(R=10)	paraphrase	Economics.txt#50	1000
+route words(R=10)	paraphrase	Economics.txt#100	4
+route words(R=10)	paraphrase	Electricity.txt#24	1
+route words(R=10)	paraphrase	Electricity.txt#48	1000
+route words(R=10)	paraphrase	Energy.txt#25	1
+route words(R=10)	paraphrase	Energy.txt#51	1
+route words(R=10)	paraphrase	Evolution.txt#37	8
+route words(R=10)	paraphrase	Evolution.txt#74	1
+route words(R=10)	paraphrase	Film.txt#28	1
+route words(R=10)	paraphrase	Film.txt#56	3
+route words(R=10)	paraphrase	Football.txt#42	1
+route words(R=10)	paraphrase	Football.txt#85	1000
+route words(R=10)	paraphrase	France.txt#49	1
+route words(R=10)	paraphrase	France.txt#98	57
+route words(R=10)	paraphrase	French_Revolution.txt#47	1000
+route words(R=10)	paraphrase	French_Revolution.txt#94	1
+route words(R=10)	paraphrase	Germany.txt#32	11
+route words(R=10)	paraphrase	Germany.txt#65	1000
+route words(R=10)	paraphrase	Heart.txt#43	1
+route words(R=10)	paraphrase	Heart.txt#87	1
+route words(R=10)	paraphrase	Horse.txt#33	22
+route words(R=10)	paraphrase	Horse.txt#66	22
+route words(R=10)	paraphrase	Human_brain.txt#44	1
+route words(R=10)	paraphrase	Human_brain.txt#88	1000
+route words(R=10)	paraphrase	Internet.txt#36	6
+route words(R=10)	paraphrase	Internet.txt#72	3
+route words(R=10)	paraphrase	Isaac_Newton.txt#43	1000
+route words(R=10)	paraphrase	Isaac_Newton.txt#86	1
+route words(R=10)	paraphrase	Language.txt#38	1
+route words(R=10)	paraphrase	Language.txt#76	1
+route words(R=10)	paraphrase	London.txt#37	7
+route words(R=10)	paraphrase	London.txt#74	1
+route words(R=10)	paraphrase	Mars.txt#33	1
+route words(R=10)	paraphrase	Mars.txt#66	2
+route words(R=10)	paraphrase	Mathematics.txt#35	1
+route words(R=10)	paraphrase	Mathematics.txt#70	1000
+route words(R=10)	paraphrase	Medicine.txt#47	1
+route words(R=10)	paraphrase	Medicine.txt#95	1
+route words(R=10)	paraphrase	Money.txt#21	4
+route words(R=10)	paraphrase	Money.txt#43	1
+route words(R=10)	paraphrase	Moon.txt#44	1000
+route words(R=10)	paraphrase	Moon.txt#88	1
+route words(R=10)	paraphrase	Mountain.txt#12	1
+route words(R=10)	paraphrase	Mountain.txt#24	1000
+route words(R=10)	paraphrase	Music.txt#36	1
+route words(R=10)	paraphrase	Music.txt#72	69
+route words(R=10)	paraphrase	Ocean.txt#34	16
+route words(R=10)	paraphrase	Ocean.txt#68	3
+route words(R=10)	paraphrase	Olympic_Games.txt#38	1
+route words(R=10)	paraphrase	Olympic_Games.txt#76	1000
+route words(R=10)	paraphrase	Painting.txt#25	7
+route words(R=10)	paraphrase	Painting.txt#50	1
+route words(R=10)	paraphrase	Paris.txt#55	1
+route words(R=10)	paraphrase	Paris.txt#110	1
+route words(R=10)	paraphrase	Philosophy.txt#23	1
+route words(R=10)	paraphrase	Philosophy.txt#46	1
+route words(R=10)	paraphrase	Photosynthesis.txt#27	1
+route words(R=10)	paraphrase	Photosynthesis.txt#54	1000
+route words(R=10)	paraphrase	Piano.txt#35	1000
+route words(R=10)	paraphrase	Piano.txt#70	1000
+route words(R=10)	paraphrase	Prime_number.txt#33	4
+route words(R=10)	paraphrase	Prime_number.txt#66	4
+route words(R=10)	paraphrase	Programming_language.txt#24	1
+route words(R=10)	paraphrase	Programming_language.txt#48	1000
+route words(R=10)	paraphrase	Railway.txt#39	1
+route words(R=10)	paraphrase	Railway.txt#78	28
+route words(R=10)	paraphrase	River.txt#16	1
+route words(R=10)	paraphrase	River.txt#32	2
+route words(R=10)	paraphrase	Roman_Empire.txt#50	1
+route words(R=10)	paraphrase	Roman_Empire.txt#100	4
+route words(R=10)	paraphrase	Shakespeare.txt#19	1
+route words(R=10)	paraphrase	Shakespeare.txt#39	4
+route words(R=10)	paraphrase	Solar_System.txt#41	4
+route words(R=10)	paraphrase	Solar_System.txt#82	1
+route words(R=10)	paraphrase	Tree.txt#26	1
+route words(R=10)	paraphrase	Tree.txt#53	1000
+route words(R=10)	paraphrase	United_States.txt#49	1
+route words(R=10)	paraphrase	United_States.txt#98	1
+route words(R=10)	paraphrase	Water.txt#43	1000
+route words(R=10)	paraphrase	Water.txt#87	1
+route words(R=10)	paraphrase	Wine.txt#21	5
+route words(R=10)	paraphrase	Wine.txt#43	1
+route words(R=10)	paraphrase	World_War_II.txt#42	2
+route words(R=10)	paraphrase	World_War_II.txt#84	2

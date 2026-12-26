@@ -1,0 +1,59 @@
+cluster	final	1	Microsoft Google also build computers	and:156.8,software:66.8735,.:64.8,Microsoft:39.2,Google:39.2,also:39.2,build:39.2,computers:39.2,apple:9.40408,of:3.2,faster:3.2,chip:3.2	tech_0,tech_1,tech_2
+cluster	final	1	needs butter , flour	.:92.5714,The:52.0714,pie:41.1429,and:31.5,needs:31.5,butter:31.5,,:31.5,flour:31.5,sugar:31.5,the:5.16071,Our:2.57143,for:1.14286	fruit_0,fruit_1,fruit_2
+cluster	final	1	Cider are pressed harvest	the:23.338,from:20.1667,juice:13.5,.:13.5,and:13.5,Cider:13.5,are:13.5,pressed:13.5,harvest:13.5,apple:2.66667,old:1.5,tree:1.5	fruit_0,fruit_1
+cluster	final	1	Bees visit blossom every	the:48,.:27,tree:27,fruit:27,Bees:27,visit:27,blossom:27,of:27,every:27,apple:10.7037,sweet:4.89815,into:3	fruit_0,fruit_1,fruit_2
+cluster	final	1	every Engineers test release	.:54,the:54,before:13.5,every:13.5,update:13.5,Engineers:13.5,test:13.5,release:13.5,apple:6,for:6,next:6,keynote:6	tech_1,tech_2
+cluster	final	1	blossoms spring ripens	in:40,the:23.5111,tree:19.6,.:12.8444,The:10,blossoms:10,spring:10,and:10,fruit:10,ripens:10,autumn:5.37778,market:1.6	fruit_0,fruit_1,fruit_2
+cluster	final	1	Developers write phone	the:40.5,for:12.5,software:12.5,and:8,Developers:8,write:8,phone:8,laptop:2.72222,.:2,apple:0.888889,in:0.5,of:0.5	tech_0,tech_1,tech_2
+cluster	final	1	shows operating system	the:37.5556,new:9.38889,and:8,keynote:8,chip:8,shows:8,operating:8,system:8,.:5.55556,The:3.55556,a:1.38889,with:0.888889	tech_0,tech_2
+cluster	final	1	shows better camera	apple:25.4737,a:19,the:19,.:13.4737,with:13.4737,better:13.4737,camera:13.4737,The:5.26316,programs:5.26316,new:4.26316,an:2.57895,laptop:1.89474	tech_0,tech_1,tech_2
+cluster	final	1	sells charger cable	a:20.8333,The:8.53333,the:6.53333,with:5.63333,store:5.63333,and:4.8,device:4.8,sells:4.8,charger:4.8,.:2.7,cable:1.2,designs:0.3	tech_0,tech_1,tech_2
+cosine	apple	apple	1
+cosine	apple	pie	0.0127852
+cosine	apple	juice	0.164812
+cosine	apple	tree	0.293233
+cosine	apple	iphone	0.330307
+cosine	apple	software	0.316925
+cosine	apple	laptop	0.581375
+cosine	pie	apple	0.0127852
+cosine	pie	pie	1
+cosine	pie	juice	0.0819323
+cosine	pie	tree	0.0208682
+cosine	pie	iphone	0
+cosine	pie	software	0
+cosine	pie	laptop	0
+cosine	juice	apple	0.164812
+cosine	juice	pie	0.0819323
+cosine	juice	juice	1
+cosine	juice	tree	0.219835
+cosine	juice	iphone	0
+cosine	juice	software	0
+cosine	juice	laptop	0
+cosine	tree	apple	0.293233
+cosine	tree	pie	0.0208682
+cosine	tree	juice	0.219835
+cosine	tree	tree	1
+cosine	tree	iphone	0
+cosine	tree	software	0
+cosine	tree	laptop	0
+cosine	iphone	apple	0.330307
+cosine	iphone	pie	0
+cosine	iphone	juice	0
+cosine	iphone	tree	0
+cosine	iphone	iphone	1
+cosine	iphone	software	0.000480999
+cosine	iphone	laptop	0.0846926
+cosine	software	apple	0.316925
+cosine	software	pie	0
+cosine	software	juice	0
+cosine	software	tree	0
+cosine	software	iphone	0.000480999
+cosine	software	software	1
+cosine	software	laptop	0.440886
+cosine	laptop	apple	0.581375
+cosine	laptop	pie	0
+cosine	laptop	juice	0
+cosine	laptop	tree	0
+cosine	laptop	iphone	0.0846926
+cosine	laptop	software	0.440886
+cosine	laptop	laptop	1
