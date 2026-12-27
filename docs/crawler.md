@@ -21,14 +21,15 @@ There were two causes:
 
 ## What the crawler does now
 
-- **`include/htmltree.hpp`** builds the tree with the HTML rules that matter in practice:
+- **The HTML parser (TinyHTML++, repaired)** builds the tree with the HTML rules that matter in practice:
   - quoted attributes may contain `>`,
   - void elements (`br`, `img`, …) have no children,
   - `script`, `style` and `title` hold raw text,
   - `</p>`, `</li>`, `</td>` and similar end tags are implied,
   - an end tag closes the nearest open element with that name, and a stray end tag is ignored.
 
-  It runs in linear time. TinyHTML++ itself is unchanged.
+  It runs in linear time. These rules now live in TinyHTML++ itself (submodule commit `1876223`, branch
+  `robust-parser`, with its own tests: `cd libs/tinyhtmlpp && make test`); `include/htmltree.hpp` only calls it.
 - **`include/siteprofile.hpp`**: a *site profile* says where the article is and how it becomes paragraphs:
 
 | key | meaning | Wikipedia | MedlinePlus |
