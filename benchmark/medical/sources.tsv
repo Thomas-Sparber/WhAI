@@ -1,0 +1,200 @@
+file	url	profile	status	content_found	paragraphs	title
+asthma__wikipedia.txt	https://en.wikipedia.org/wiki/Asthma	wikipedia	200	1	79	Asthma
+asthma__medlineplus.txt	https://medlineplus.gov/asthma.html	medlineplus	200	1	27	Asthma | Asthma Attack
+pneumonia__wikipedia.txt	https://en.wikipedia.org/wiki/Pneumonia	wikipedia	200	1	79	Pneumonia
+pneumonia__medlineplus.txt	https://medlineplus.gov/pneumonia.html	medlineplus	200	1	32	Pneumonia | Bronchopneumonia
+influenza__wikipedia.txt	https://en.wikipedia.org/wiki/Influenza	wikipedia	200	1	96	Influenza
+influenza__medlineplus.txt	https://medlineplus.gov/flu.html	medlineplus	200	1	16	Flu | Flu Symptoms | Stomach Flu | Influenza
+common_cold__wikipedia.txt	https://en.wikipedia.org/wiki/Common_cold	wikipedia	200	1	34	Common cold
+common_cold__medlineplus.txt	https://medlineplus.gov/commoncold.html	medlineplus	200	1	15	Common Cold | Viral Infection
+tuberculosis__wikipedia.txt	https://en.wikipedia.org/wiki/Tuberculosis	wikipedia	200	1	117	Tuberculosis
+tuberculosis__medlineplus.txt	https://medlineplus.gov/tuberculosis.html	medlineplus	200	1	35	Tuberculosis | TB
+bronchitis__wikipedia.txt	https://en.wikipedia.org/wiki/Bronchitis	wikipedia	200	1	32	Bronchitis
+bronchitis__medlineplus.txt	https://medlineplus.gov/acutebronchitis.html	medlineplus	200	1	6	Acute Bronchitis
+copd__wikipedia.txt	https://en.wikipedia.org/wiki/Chronic_obstructive_pulmonary_disease	wikipedia	200	1	155	Chronic obstructive pulmonary disease
+copd__medlineplus.txt	https://medlineplus.gov/copd.html	medlineplus	200	1	25	COPD | Chronic Obstructive Pulmonary Disease
+covid19__wikipedia.txt	https://en.wikipedia.org/wiki/COVID-19	wikipedia	200	1	145	COVID-19
+covid19__medlineplus.txt	https://medlineplus.gov/covid19coronavirusdisease2019.html	medlineplus	200	1	2	COVID-19 | Coronavirus Disease 2019
+sinusitis__wikipedia.txt	https://en.wikipedia.org/wiki/Sinusitis	wikipedia	200	1	64	Sinusitis
+sinusitis__medlineplus.txt	https://medlineplus.gov/sinusitis.html	medlineplus	200	1	4	Sinus Infection | Sinusitis | Sinus infection Symptoms
+strep_throat__wikipedia.txt	https://en.wikipedia.org/wiki/Streptococcal_pharyngitis	wikipedia	200	1	27	Streptococcal pharyngitis
+tonsillitis__wikipedia.txt	https://en.wikipedia.org/wiki/Tonsillitis	wikipedia	200	1	33	Tonsillitis
+tonsillitis__medlineplus.txt	https://medlineplus.gov/tonsillitis.html	medlineplus	200	1	16	Tonsillitis | Tonsillitis Symptoms | Tonsillitis Treatment
+ear_infection__wikipedia.txt	https://en.wikipedia.org/wiki/Otitis_media	wikipedia	200	1	47	Otitis media
+ear_infection__medlineplus.txt	https://medlineplus.gov/earinfections.html	medlineplus	200	1	7	Ear Infections | Otitis Media
+conjunctivitis__wikipedia.txt	https://en.wikipedia.org/wiki/Conjunctivitis	wikipedia	200	1	47	Conjunctivitis
+conjunctivitis__medlineplus.txt	https://medlineplus.gov/pinkeye.html	medlineplus	200	1	3	Conjunctivitis | Pink Eye
+allergic_rhinitis__wikipedia.txt	https://en.wikipedia.org/wiki/Allergic_rhinitis	wikipedia	200	1	53	Allergic rhinitis
+allergic_rhinitis__medlineplus.txt	https://medlineplus.gov/hayfever.html	medlineplus	200	1	3	Hay Fever | Pollen | Allergies
+appendicitis__wikipedia.txt	https://en.wikipedia.org/wiki/Appendicitis	wikipedia	200	1	73	Appendicitis
+appendicitis__medlineplus.txt	https://medlineplus.gov/appendicitis.html	medlineplus	200	1	5	Appendicitis
+gallstones__wikipedia.txt	https://en.wikipedia.org/wiki/Gallstone	wikipedia	200	1	37	Gallstone
+gallstones__medlineplus.txt	https://medlineplus.gov/gallstones.html	medlineplus	200	1	5	Gallstones | Cholelithiasis
+pancreatitis__wikipedia.txt	https://en.wikipedia.org/wiki/Pancreatitis	wikipedia	200	1	44	Pancreatitis
+pancreatitis__medlineplus.txt	https://medlineplus.gov/pancreatitis.html	medlineplus	200	1	5	Pancreatitis | Chronic Pancreatitis
+gastroenteritis__wikipedia.txt	https://en.wikipedia.org/wiki/Gastroenteritis	wikipedia	200	1	39	Gastroenteritis
+gastroenteritis__medlineplus.txt	https://medlineplus.gov/gastroenteritis.html	medlineplus	200	1	15	Gastroenteritis | Stomach Flu
+peptic_ulcer__wikipedia.txt	https://en.wikipedia.org/wiki/Peptic_ulcer_disease	wikipedia	200	1	73	Peptic ulcer disease
+peptic_ulcer__medlineplus.txt	https://medlineplus.gov/pepticulcer.html	medlineplus	200	1	5	Stomach Ulcer | Peptic Ulcer
+gerd__wikipedia.txt	https://en.wikipedia.org/wiki/Gastroesophageal_reflux_disease	wikipedia	200	1	63	Gastroesophageal reflux disease
+gerd__medlineplus.txt	https://medlineplus.gov/gerd.html	medlineplus	200	1	14	GERD | Gastroesophageal Reflux Disease
+ibs__wikipedia.txt	https://en.wikipedia.org/wiki/Irritable_bowel_syndrome	wikipedia	200	1	88	Irritable bowel syndrome
+ibs__medlineplus.txt	https://medlineplus.gov/irritablebowelsyndrome.html	medlineplus	200	1	3	Irritable Bowel Syndrome | IBS
+crohns__wikipedia.txt	https://en.wikipedia.org/wiki/Crohn%27s_disease	wikipedia	200	1	117	Crohn's disease
+crohns__medlineplus.txt	https://medlineplus.gov/crohnsdisease.html	medlineplus	200	1	26	Crohn's Disease
+ulcerative_colitis__wikipedia.txt	https://en.wikipedia.org/wiki/Ulcerative_colitis	wikipedia	200	1	113	Ulcerative colitis
+ulcerative_colitis__medlineplus.txt	https://medlineplus.gov/ulcerativecolitis.html	medlineplus	200	1	5	Ulcerative Colitis | UC
+celiac__wikipedia.txt	https://en.wikipedia.org/wiki/Coeliac_disease	wikipedia	200	1	83	Coeliac disease
+celiac__medlineplus.txt	https://medlineplus.gov/celiacdisease.html	medlineplus	200	1	15	Celiac Disease | Celiac Sprue
+hepatitis__wikipedia.txt	https://en.wikipedia.org/wiki/Hepatitis	wikipedia	200	1	157	Hepatitis
+hepatitis__medlineplus.txt	https://medlineplus.gov/hepatitis.html	medlineplus	200	1	18	Hepatitis | Viral Hepatitis
+cirrhosis__wikipedia.txt	https://en.wikipedia.org/wiki/Cirrhosis	wikipedia	200	1	139	Cirrhosis
+cirrhosis__medlineplus.txt	https://medlineplus.gov/cirrhosis.html	medlineplus	200	1	5	Cirrhosis | Cirrhosis of the Liver
+hemorrhoids__wikipedia.txt	https://en.wikipedia.org/wiki/Hemorrhoid	wikipedia	200	1	43	Hemorrhoid
+hemorrhoids__medlineplus.txt	https://medlineplus.gov/hemorrhoids.html	medlineplus	200	1	27	Hemorrhoids | Piles
+kidney_stones__wikipedia.txt	https://en.wikipedia.org/wiki/Kidney_stone_disease	wikipedia	200	1	112	Kidney stone disease
+kidney_stones__medlineplus.txt	https://medlineplus.gov/kidneystones.html	medlineplus	200	1	5	Kidney Stones | Kidney Stone Symptoms | Nephrolithiasis
+uti__wikipedia.txt	https://en.wikipedia.org/wiki/Urinary_tract_infection	wikipedia	200	1	57	Urinary tract infection
+uti__medlineplus.txt	https://medlineplus.gov/urinarytractinfections.html	medlineplus	200	1	5	Urinary Tract Infections | UTI | UTI Symptoms
+chronic_kidney_disease__wikipedia.txt	https://en.wikipedia.org/wiki/Chronic_kidney_disease	wikipedia	200	1	88	Chronic kidney disease
+chronic_kidney_disease__medlineplus.txt	https://medlineplus.gov/chronickidneydisease.html	medlineplus	200	1	6	Chronic Kidney Disease | CKD
+bph__wikipedia.txt	https://en.wikipedia.org/wiki/Benign_prostatic_hyperplasia	wikipedia	200	1	66	Benign prostatic hyperplasia
+bph__medlineplus.txt	https://medlineplus.gov/enlargedprostatebph.html	medlineplus	200	1	32	Enlarged Prostate (BPH)
+type2_diabetes__wikipedia.txt	https://en.wikipedia.org/wiki/Type_2_diabetes	wikipedia	200	1	60	Type 2 diabetes
+type2_diabetes__medlineplus.txt	https://medlineplus.gov/diabetestype2.html	medlineplus	200	1	17	Type 2 Diabetes | Diabetes Type 2
+type1_diabetes__wikipedia.txt	https://en.wikipedia.org/wiki/Type_1_diabetes	wikipedia	200	1	89	Type 1 diabetes
+type1_diabetes__medlineplus.txt	https://medlineplus.gov/diabetestype1.html	medlineplus	200	1	12	Type 1 Diabetes | Juvenile Diabetes
+hypothyroidism__wikipedia.txt	https://en.wikipedia.org/wiki/Hypothyroidism	wikipedia	200	1	57	Hypothyroidism
+hypothyroidism__medlineplus.txt	https://medlineplus.gov/hypothyroidism.html	medlineplus	200	1	17	Hypothyroidism | Hashimoto's Disease
+hyperthyroidism__wikipedia.txt	https://en.wikipedia.org/wiki/Hyperthyroidism	wikipedia	200	1	68	Hyperthyroidism
+hyperthyroidism__medlineplus.txt	https://medlineplus.gov/hyperthyroidism.html	medlineplus	200	1	22	Hyperthyroidism | Overactive Thyroid
+anemia__wikipedia.txt	https://en.wikipedia.org/wiki/Anemia	wikipedia	200	1	68	Anemia
+anemia__medlineplus.txt	https://medlineplus.gov/anemia.html	medlineplus	200	1	6	Anemia
+hypertension__wikipedia.txt	https://en.wikipedia.org/wiki/Hypertension	wikipedia	200	1	75	Hypertension
+hypertension__medlineplus.txt	https://medlineplus.gov/highbloodpressure.html	medlineplus	200	1	13	High Blood Pressure | Hypertension
+heart_attack__wikipedia.txt	https://en.wikipedia.org/wiki/Myocardial_infarction	wikipedia	200	1	90	Myocardial infarction
+heart_attack__medlineplus.txt	https://medlineplus.gov/heartattack.html	medlineplus	200	1	18	Heart Attack | Myocardial Infarction
+heart_failure__wikipedia.txt	https://en.wikipedia.org/wiki/Heart_failure	wikipedia	200	1	113	Heart failure
+heart_failure__medlineplus.txt	https://medlineplus.gov/heartfailure.html	medlineplus	200	1	33	Heart Failure | Congestive Heart Failure | CHF
+atrial_fibrillation__wikipedia.txt	https://en.wikipedia.org/wiki/Atrial_fibrillation	wikipedia	200	1	109	Atrial fibrillation
+atrial_fibrillation__medlineplus.txt	https://medlineplus.gov/atrialfibrillation.html	medlineplus	200	1	28	Atrial Fibrillation | AF | AFib
+angina__wikipedia.txt	https://en.wikipedia.org/wiki/Angina	wikipedia	200	1	58	Angina
+angina__medlineplus.txt	https://medlineplus.gov/chestpain.html	medlineplus	200	1	2	Chest Pain
+stroke__wikipedia.txt	https://en.wikipedia.org/wiki/Stroke	wikipedia	200	1	149	Stroke
+stroke__medlineplus.txt	https://medlineplus.gov/stroke.html	medlineplus	200	1	30	Stroke | CVA | Cerebrovascular Accident
+dvt__wikipedia.txt	https://en.wikipedia.org/wiki/Deep_vein_thrombosis	wikipedia	200	1	68	Deep vein thrombosis
+dvt__medlineplus.txt	https://medlineplus.gov/deepveinthrombosis.html	medlineplus	200	1	3	Deep Vein Thrombosis | DVT
+pulmonary_embolism__wikipedia.txt	https://en.wikipedia.org/wiki/Pulmonary_embolism	wikipedia	200	1	79	Pulmonary embolism
+pulmonary_embolism__medlineplus.txt	https://medlineplus.gov/pulmonaryembolism.html	medlineplus	200	1	20	Pulmonary Embolism | Deep Vein Thrombosis
+varicose_veins__wikipedia.txt	https://en.wikipedia.org/wiki/Varicose_veins	wikipedia	200	1	55	Varicose veins
+varicose_veins__medlineplus.txt	https://medlineplus.gov/varicoseveins.html	medlineplus	200	1	6	Varicose Veins | Spider Veins
+migraine__wikipedia.txt	https://en.wikipedia.org/wiki/Migraine	wikipedia	200	1	84	Migraine
+migraine__medlineplus.txt	https://medlineplus.gov/migraine.html	medlineplus	200	1	24	Migraine
+epilepsy__wikipedia.txt	https://en.wikipedia.org/wiki/Epilepsy	wikipedia	200	1	118	Epilepsy
+epilepsy__medlineplus.txt	https://medlineplus.gov/epilepsy.html	medlineplus	200	1	4	Epilepsy
+parkinsons__wikipedia.txt	https://en.wikipedia.org/wiki/Parkinson%27s_disease	wikipedia	200	1	80	Parkinson's disease
+parkinsons__medlineplus.txt	https://medlineplus.gov/parkinsonsdisease.html	medlineplus	200	1	6	Parkinson's Disease | PD
+alzheimers__wikipedia.txt	https://en.wikipedia.org/wiki/Alzheimer%27s_disease	wikipedia	200	1	123	Alzheimer's disease
+alzheimers__medlineplus.txt	https://medlineplus.gov/alzheimersdisease.html	medlineplus	200	1	12	Alzheimer's Disease | AD
+multiple_sclerosis__wikipedia.txt	https://en.wikipedia.org/wiki/Multiple_sclerosis	wikipedia	200	1	90	Multiple sclerosis
+multiple_sclerosis__medlineplus.txt	https://medlineplus.gov/multiplesclerosis.html	medlineplus	200	1	20	Multiple Sclerosis | MS
+meningitis__wikipedia.txt	https://en.wikipedia.org/wiki/Meningitis	wikipedia	200	1	66	Meningitis
+meningitis__medlineplus.txt	https://medlineplus.gov/meningitis.html	medlineplus	200	1	5	Meningitis | Spinal Meningitis
+concussion__wikipedia.txt	https://en.wikipedia.org/wiki/Concussion	wikipedia	200	1	76	Concussion
+concussion__medlineplus.txt	https://medlineplus.gov/concussion.html	medlineplus	200	1	7	Concussion
+bell_palsy__wikipedia.txt	https://en.wikipedia.org/wiki/Bell%27s_palsy	wikipedia	200	1	43	Bell's palsy
+bell_palsy__medlineplus.txt	https://medlineplus.gov/bellspalsy.html	medlineplus	200	1	4	Bell's Palsy
+vertigo__wikipedia.txt	https://en.wikipedia.org/wiki/Benign_paroxysmal_positional_vertigo	wikipedia	200	1	55	Benign paroxysmal positional vertigo
+vertigo__medlineplus.txt	https://medlineplus.gov/dizzinessandvertigo.html	medlineplus	200	1	11	Dizziness | Vertigo
+tinnitus__wikipedia.txt	https://en.wikipedia.org/wiki/Tinnitus	wikipedia	200	1	68	Tinnitus
+tinnitus__medlineplus.txt	https://medlineplus.gov/tinnitus.html	medlineplus	200	1	5	Tinnitus | Tinnitus Treatment
+depression__wikipedia.txt	https://en.wikipedia.org/wiki/Major_depressive_disorder	wikipedia	200	1	108	Major depressive disorder
+depression__medlineplus.txt	https://medlineplus.gov/depression.html	medlineplus	200	1	30	Depression | Major Depressive Disorder
+anxiety__wikipedia.txt	https://en.wikipedia.org/wiki/Generalized_anxiety_disorder	wikipedia	200	1	95	Generalized anxiety disorder
+anxiety__medlineplus.txt	https://medlineplus.gov/anxiety.html	medlineplus	200	1	20	Anxiety: MedlinePlus
+bipolar__wikipedia.txt	https://en.wikipedia.org/wiki/Bipolar_disorder	wikipedia	200	1	123	Bipolar disorder
+bipolar__medlineplus.txt	https://medlineplus.gov/bipolardisorder.html	medlineplus	200	1	23	Bipolar Disorder
+schizophrenia__wikipedia.txt	https://en.wikipedia.org/wiki/Schizophrenia	wikipedia	200	1	96	Schizophrenia
+schizophrenia__medlineplus.txt	https://medlineplus.gov/schizophrenia.html	medlineplus	200	1	8	Schizophrenia: MedlinePlus
+adhd__wikipedia.txt	https://en.wikipedia.org/wiki/Attention_deficit_hyperactivity_disorder	wikipedia	200	1	135	Attention deficit hyperactivity disorder
+adhd__medlineplus.txt	https://medlineplus.gov/attentiondeficithyperactivitydisorder.html	medlineplus	200	1	22	Attention Deficit Hyperactivity Disorder | ADHD
+insomnia__wikipedia.txt	https://en.wikipedia.org/wiki/Insomnia	wikipedia	200	1	115	Insomnia
+insomnia__medlineplus.txt	https://medlineplus.gov/insomnia.html	medlineplus	200	1	21	Insomnia
+sleep_apnea__wikipedia.txt	https://en.wikipedia.org/wiki/Sleep_apnea	wikipedia	200	1	76	Sleep apnea
+sleep_apnea__medlineplus.txt	https://medlineplus.gov/sleepapnea.html	medlineplus	200	1	6	Sleep Apnea
+rheumatoid_arthritis__wikipedia.txt	https://en.wikipedia.org/wiki/Rheumatoid_arthritis	wikipedia	200	1	130	Rheumatoid arthritis
+rheumatoid_arthritis__medlineplus.txt	https://medlineplus.gov/rheumatoidarthritis.html	medlineplus	200	1	26	Rheumatoid Arthritis | RA
+osteoarthritis__wikipedia.txt	https://en.wikipedia.org/wiki/Osteoarthritis	wikipedia	200	1	90	Osteoarthritis
+osteoarthritis__medlineplus.txt	https://medlineplus.gov/osteoarthritis.html	medlineplus	200	1	19	Osteoarthritis | OA
+gout__wikipedia.txt	https://en.wikipedia.org/wiki/Gout	wikipedia	200	1	50	Gout
+gout__medlineplus.txt	https://medlineplus.gov/gout.html	medlineplus	200	1	30	Gout | Gouty Arthritis
+osteoporosis__wikipedia.txt	https://en.wikipedia.org/wiki/Osteoporosis	wikipedia	200	1	109	Osteoporosis
+osteoporosis__medlineplus.txt	https://medlineplus.gov/osteoporosis.html	medlineplus	200	1	29	Osteoporosis
+lupus__wikipedia.txt	https://en.wikipedia.org/wiki/Lupus	wikipedia	200	1	128	Lupus
+lupus__medlineplus.txt	https://medlineplus.gov/lupus.html	medlineplus	200	1	25	Lupus | Lupus Symptoms | SLE
+fibromyalgia__wikipedia.txt	https://en.wikipedia.org/wiki/Fibromyalgia	wikipedia	200	1	161	Fibromyalgia
+fibromyalgia__medlineplus.txt	https://medlineplus.gov/fibromyalgia.html	medlineplus	200	1	18	Fibromyalgia | FMS
+carpal_tunnel__wikipedia.txt	https://en.wikipedia.org/wiki/Carpal_tunnel_syndrome	wikipedia	200	1	76	Carpal tunnel syndrome
+carpal_tunnel__medlineplus.txt	https://medlineplus.gov/carpaltunnelsyndrome.html	medlineplus	200	1	27	Carpal Tunnel Syndrome
+sciatica__wikipedia.txt	https://en.wikipedia.org/wiki/Sciatica	wikipedia	200	1	34	Sciatica
+sciatica__medlineplus.txt	https://medlineplus.gov/sciatica.html	medlineplus	200	1	4	Sciatica
+psoriasis__wikipedia.txt	https://en.wikipedia.org/wiki/Psoriasis	wikipedia	200	1	89	Psoriasis
+psoriasis__medlineplus.txt	https://medlineplus.gov/psoriasis.html	medlineplus	200	1	6	Psoriasis | Psoriatic Arthritis
+eczema__wikipedia.txt	https://en.wikipedia.org/wiki/Atopic_dermatitis	wikipedia	200	1	70	Atopic dermatitis
+eczema__medlineplus.txt	https://medlineplus.gov/eczema.html	medlineplus	200	1	5	Eczema | Atopic Dermatitis
+acne__wikipedia.txt	https://en.wikipedia.org/wiki/Acne	wikipedia	200	1	96	Acne
+acne__medlineplus.txt	https://medlineplus.gov/acne.html	medlineplus	200	1	5	Acne | Blackheads | Pimple | Zits
+shingles__wikipedia.txt	https://en.wikipedia.org/wiki/Shingles	wikipedia	200	1	56	Shingles
+shingles__medlineplus.txt	https://medlineplus.gov/shingles.html	medlineplus	200	1	25	Shingles | Herpes Zoster
+chickenpox__wikipedia.txt	https://en.wikipedia.org/wiki/Chickenpox	wikipedia	200	1	48	Chickenpox
+chickenpox__medlineplus.txt	https://medlineplus.gov/chickenpox.html	medlineplus	200	1	6	Chickenpox | Varicella
+measles__wikipedia.txt	https://en.wikipedia.org/wiki/Measles	wikipedia	200	1	80	Measles
+measles__medlineplus.txt	https://medlineplus.gov/measles.html	medlineplus	200	1	4	Measles | Rubeola
+mumps__wikipedia.txt	https://en.wikipedia.org/wiki/Mumps	wikipedia	200	1	73	Mumps
+mumps__medlineplus.txt	https://medlineplus.gov/mumps.html	medlineplus	200	1	5	Mumps: MedlinePlus
+mononucleosis__wikipedia.txt	https://en.wikipedia.org/wiki/Infectious_mononucleosis	wikipedia	200	1	62	Infectious mononucleosis
+mononucleosis__medlineplus.txt	https://medlineplus.gov/infectiousmononucleosis.html	medlineplus	200	1	14	Infectious Mononucleosis | Mono | Mono Symptoms
+lyme_disease__wikipedia.txt	https://en.wikipedia.org/wiki/Lyme_disease	wikipedia	200	1	158	Lyme disease
+lyme_disease__medlineplus.txt	https://medlineplus.gov/lymedisease.html	medlineplus	200	1	27	Lyme Disease | Borreliosis
+malaria__wikipedia.txt	https://en.wikipedia.org/wiki/Malaria	wikipedia	200	1	136	Malaria
+malaria__medlineplus.txt	https://medlineplus.gov/malaria.html	medlineplus	200	1	4	Malaria
+dengue__wikipedia.txt	https://en.wikipedia.org/wiki/Dengue_fever	wikipedia	200	1	63	Dengue fever
+dengue__medlineplus.txt	https://medlineplus.gov/dengue.html	medlineplus	200	1	15	Dengue: MedlinePlus
+hiv__wikipedia.txt	https://en.wikipedia.org/wiki/HIV/AIDS	wikipedia	200	1	115	HIV/AIDS
+hiv__medlineplus.txt	https://medlineplus.gov/hiv.html	medlineplus	200	1	29	HIV | Human Immunodeficiency Virus | AIDS
+sepsis__wikipedia.txt	https://en.wikipedia.org/wiki/Sepsis	wikipedia	200	1	95	Sepsis
+sepsis__medlineplus.txt	https://medlineplus.gov/sepsis.html	medlineplus	200	1	13	Sepsis: MedlinePlus
+food_poisoning__wikipedia.txt	https://en.wikipedia.org/wiki/Foodborne_illness	wikipedia	200	1	147	Foodborne illness
+food_poisoning__medlineplus.txt	https://medlineplus.gov/foodborneillness.html	medlineplus	200	1	6	Food Poisoning | Foodborne Illness
+anaphylaxis__wikipedia.txt	https://en.wikipedia.org/wiki/Anaphylaxis	wikipedia	200	1	57	Anaphylaxis
+anaphylaxis__medlineplus.txt	https://medlineplus.gov/anaphylaxis.html	medlineplus	200	1	20	Anaphylaxis | Anaphylactic Shock
+glaucoma__wikipedia.txt	https://en.wikipedia.org/wiki/Glaucoma	wikipedia	200	1	97	Glaucoma
+glaucoma__medlineplus.txt	https://medlineplus.gov/glaucoma.html	medlineplus	200	1	16	Glaucoma | Blindness
+cataract__wikipedia.txt	https://en.wikipedia.org/wiki/Cataract	wikipedia	200	1	50	Cataract
+cataract__medlineplus.txt	https://medlineplus.gov/cataract.html	medlineplus	200	1	12	Cataracts | Cataract Surgery
+macular_degeneration__wikipedia.txt	https://en.wikipedia.org/wiki/Macular_degeneration	wikipedia	200	1	89	Macular degeneration
+macular_degeneration__medlineplus.txt	https://medlineplus.gov/maculardegeneration.html	medlineplus	200	1	16	Macular Degeneration | Age-related Macular Degeneration
+endometriosis__wikipedia.txt	https://en.wikipedia.org/wiki/Endometriosis	wikipedia	200	1	81	Endometriosis
+endometriosis__medlineplus.txt	https://medlineplus.gov/endometriosis.html	medlineplus	200	1	17	Endometriosis | Endo
+pcos__wikipedia.txt	https://en.wikipedia.org/wiki/Polyendocrine_metabolic_ovarian_syndrome	wikipedia	200	1	76	Polyendocrine metabolic ovarian syndrome
+pcos__medlineplus.txt	https://medlineplus.gov/polycysticovarysyndrome.html	medlineplus	200	1	29	PCOS | Polycystic Ovary Syndrome
+lung_cancer__wikipedia.txt	https://en.wikipedia.org/wiki/Lung_cancer	wikipedia	200	1	69	Lung cancer
+lung_cancer__medlineplus.txt	https://medlineplus.gov/lungcancer.html	medlineplus	200	1	30	Lung Cancer | Lung Cancer Symptoms
+breast_cancer__wikipedia.txt	https://en.wikipedia.org/wiki/Breast_cancer	wikipedia	200	1	99	Breast cancer
+breast_cancer__medlineplus.txt	https://medlineplus.gov/breastcancer.html	medlineplus	200	1	45	Breast Cancer | Breast Carcinoma
+colorectal_cancer__wikipedia.txt	https://en.wikipedia.org/wiki/Colorectal_cancer	wikipedia	200	1	115	Colorectal cancer
+colorectal_cancer__medlineplus.txt	https://medlineplus.gov/colorectalcancer.html	medlineplus	200	1	44	Colorectal Cancer | Colon Cancer | Rectal Cancer
+leukemia__wikipedia.txt	https://en.wikipedia.org/wiki/Leukemia	wikipedia	200	1	85	Leukemia
+leukemia__medlineplus.txt	https://medlineplus.gov/leukemia.html	medlineplus	200	1	19	Leukemia
+melanoma__wikipedia.txt	https://en.wikipedia.org/wiki/Melanoma	wikipedia	200	1	137	Melanoma
+melanoma__medlineplus.txt	https://medlineplus.gov/melanoma.html	medlineplus	200	1	4	Melanoma | Skin Cancer
+prostate_cancer__wikipedia.txt	https://en.wikipedia.org/wiki/Prostate_cancer	wikipedia	200	1	60	Prostate cancer
+prostate_cancer__medlineplus.txt	https://medlineplus.gov/prostatecancer.html	medlineplus	200	1	30	Prostate Cancer | Prostate Cancer Symptoms
+heat_stroke__wikipedia.txt	https://en.wikipedia.org/wiki/Heat_stroke	wikipedia	200	1	38	Heat stroke
+heat_stroke__medlineplus.txt	https://medlineplus.gov/heatillness.html	medlineplus	200	1	9	Heat Illness: MedlinePlus
+dehydration__wikipedia.txt	https://en.wikipedia.org/wiki/Dehydration	wikipedia	200	1	23	Dehydration
+dehydration__medlineplus.txt	https://medlineplus.gov/dehydration.html	medlineplus	200	1	18	Dehydration | Dehydration Symptoms
+scabies__wikipedia.txt	https://en.wikipedia.org/wiki/Scabies	wikipedia	200	1	43	Scabies
+scabies__medlineplus.txt	https://medlineplus.gov/scabies.html	medlineplus	200	1	5	Scabies | Scabies Treatment
+whooping_cough__wikipedia.txt	https://en.wikipedia.org/wiki/Whooping_cough	wikipedia	200	1	34	Whooping cough
+whooping_cough__medlineplus.txt	https://medlineplus.gov/whoopingcough.html	medlineplus	200	1	24	Whooping Cough | Pertussis | Whooping Cough Symptoms

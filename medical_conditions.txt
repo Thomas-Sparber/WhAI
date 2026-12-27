@@ -1,0 +1,101 @@
+# id | Wikipedia title | MedlinePlus search names (alternatives separated by ;)
+asthma | Asthma | asthma
+pneumonia | Pneumonia | pneumonia
+influenza | Influenza | flu; influenza
+common_cold | Common cold | common cold
+tuberculosis | Tuberculosis | tuberculosis
+bronchitis | Bronchitis | bronchitis; acute bronchitis
+copd | Chronic obstructive pulmonary disease | copd; chronic obstructive pulmonary disease
+covid19 | COVID-19 | covid-19; covid
+sinusitis | Sinusitis | sinusitis
+strep_throat | Streptococcal pharyngitis | strep throat
+tonsillitis | Tonsillitis | tonsillitis
+ear_infection | Otitis media | ear infections; ear infection
+conjunctivitis | Conjunctivitis | pink eye; conjunctivitis
+allergic_rhinitis | Allergic rhinitis | hay fever; allergic rhinitis
+appendicitis | Appendicitis | appendicitis
+gallstones | Gallstone | gallstones
+pancreatitis | Pancreatitis | pancreatitis
+gastroenteritis | Gastroenteritis | gastroenteritis; stomach flu
+peptic_ulcer | Peptic ulcer disease | peptic ulcer; ulcers
+gerd | Gastroesophageal reflux disease | gerd; gastroesophageal reflux; heartburn
+ibs | Irritable bowel syndrome | irritable bowel syndrome
+crohns | Crohn's disease | crohn's disease; crohn
+ulcerative_colitis | Ulcerative colitis | ulcerative colitis
+celiac | Coeliac disease | celiac disease
+hepatitis | Hepatitis | hepatitis
+cirrhosis | Cirrhosis | cirrhosis
+hemorrhoids | Hemorrhoid | hemorrhoids
+kidney_stones | Kidney stone disease | kidney stones
+uti | Urinary tract infection | urinary tract infections; urinary tract infection
+chronic_kidney_disease | Chronic kidney disease | chronic kidney disease
+bph | Benign prostatic hyperplasia | enlarged prostate; benign prostatic hyperplasia
+type2_diabetes | Type 2 diabetes | diabetes type 2; type 2 diabetes
+type1_diabetes | Type 1 diabetes | diabetes type 1; type 1 diabetes
+hypothyroidism | Hypothyroidism | hypothyroidism
+hyperthyroidism | Hyperthyroidism | hyperthyroidism
+anemia | Anemia | anemia
+hypertension | Hypertension | high blood pressure
+heart_attack | Myocardial infarction | heart attack
+heart_failure | Heart failure | heart failure
+atrial_fibrillation | Atrial fibrillation | atrial fibrillation
+angina | Angina | chest pain; angina
+stroke | Stroke | stroke
+dvt | Deep vein thrombosis | deep vein thrombosis
+pulmonary_embolism | Pulmonary embolism | pulmonary embolism
+varicose_veins | Varicose veins | varicose veins
+migraine | Migraine | migraine
+epilepsy | Epilepsy | epilepsy
+parkinsons | Parkinson's disease | parkinson's disease; parkinson
+alzheimers | Alzheimer's disease | alzheimer's disease; alzheimer
+multiple_sclerosis | Multiple sclerosis | multiple sclerosis
+meningitis | Meningitis | meningitis
+concussion | Concussion | concussion
+bell_palsy | Bell's palsy | bell's palsy
+vertigo | Benign paroxysmal positional vertigo | dizziness and vertigo; vertigo
+tinnitus | Tinnitus | tinnitus
+depression | Major depressive disorder | depression
+anxiety | Generalized anxiety disorder | anxiety
+bipolar | Bipolar disorder | bipolar disorder
+schizophrenia | Schizophrenia | schizophrenia
+adhd | Attention deficit hyperactivity disorder | attention deficit hyperactivity disorder; adhd
+insomnia | Insomnia | insomnia
+sleep_apnea | Sleep apnea | sleep apnea
+rheumatoid_arthritis | Rheumatoid arthritis | rheumatoid arthritis
+osteoarthritis | Osteoarthritis | osteoarthritis
+gout | Gout | gout
+osteoporosis | Osteoporosis | osteoporosis
+lupus | Systemic lupus erythematosus | lupus
+fibromyalgia | Fibromyalgia | fibromyalgia
+carpal_tunnel | Carpal tunnel syndrome | carpal tunnel syndrome
+sciatica | Sciatica | sciatica
+psoriasis | Psoriasis | psoriasis
+eczema | Atopic dermatitis | eczema; atopic dermatitis
+acne | Acne | acne
+shingles | Shingles | shingles
+chickenpox | Chickenpox | chickenpox
+measles | Measles | measles
+mumps | Mumps | mumps
+mononucleosis | Infectious mononucleosis | infectious mononucleosis; mononucleosis
+lyme_disease | Lyme disease | lyme disease
+malaria | Malaria | malaria
+dengue | Dengue fever | dengue
+hiv | HIV/AIDS | hiv; hiv/aids
+sepsis | Sepsis | sepsis
+food_poisoning | Foodborne illness | foodborne illness; food poisoning
+anaphylaxis | Anaphylaxis | anaphylaxis
+glaucoma | Glaucoma | glaucoma
+cataract | Cataract | cataract
+macular_degeneration | Macular degeneration | macular degeneration
+endometriosis | Endometriosis | endometriosis
+pcos | Polycystic ovary syndrome | polycystic ovary syndrome
+lung_cancer | Lung cancer | lung cancer
+breast_cancer | Breast cancer | breast cancer
+colorectal_cancer | Colorectal cancer | colorectal cancer
+leukemia | Leukemia | leukemia
+melanoma | Melanoma | melanoma
+prostate_cancer | Prostate cancer | prostate cancer
+heat_stroke | Heat stroke | heat illness; heat stroke
+dehydration | Dehydration | dehydration
+scabies | Scabies | scabies
+whooping_cough | Whooping cough | whooping cough
