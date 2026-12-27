@@ -1,0 +1,2674 @@
+method	type	query	rank
+bm25	article	asthma__wikipedia.txt#q0	26
+bm25	article	asthma__wikipedia.txt#q1	17
+bm25	article	asthma__wikipedia.txt#q2	2
+bm25	article	pneumonia__wikipedia.txt#q3	4
+bm25	article	pneumonia__wikipedia.txt#q4	4
+bm25	article	pneumonia__wikipedia.txt#q5	1
+bm25	article	influenza__wikipedia.txt#q6	21
+bm25	article	influenza__wikipedia.txt#q7	8
+bm25	article	influenza__wikipedia.txt#q8	11
+bm25	article	common_cold__wikipedia.txt#q9	2
+bm25	article	common_cold__wikipedia.txt#q10	1
+bm25	article	common_cold__wikipedia.txt#q11	2
+bm25	article	tuberculosis__wikipedia.txt#q12	40
+bm25	article	tuberculosis__wikipedia.txt#q13	5
+bm25	article	tuberculosis__wikipedia.txt#q14	1
+bm25	article	bronchitis__wikipedia.txt#q15	1
+bm25	article	bronchitis__wikipedia.txt#q16	5
+bm25	article	bronchitis__wikipedia.txt#q17	1
+bm25	article	copd__wikipedia.txt#q18	1
+bm25	article	copd__wikipedia.txt#q19	11
+bm25	article	copd__wikipedia.txt#q20	1
+bm25	article	covid19__wikipedia.txt#q21	4
+bm25	article	covid19__wikipedia.txt#q22	7
+bm25	article	covid19__wikipedia.txt#q23	1
+bm25	article	sinusitis__wikipedia.txt#q24	1
+bm25	article	sinusitis__wikipedia.txt#q25	1
+bm25	article	sinusitis__wikipedia.txt#q26	1
+bm25	article	strep_throat__wikipedia.txt#q27	7
+bm25	article	strep_throat__wikipedia.txt#q28	4
+bm25	article	strep_throat__wikipedia.txt#q29	2
+bm25	article	tonsillitis__wikipedia.txt#q30	2
+bm25	article	tonsillitis__wikipedia.txt#q31	2
+bm25	article	tonsillitis__wikipedia.txt#q32	1
+bm25	article	ear_infection__wikipedia.txt#q33	11
+bm25	article	ear_infection__wikipedia.txt#q34	37
+bm25	article	ear_infection__wikipedia.txt#q35	1
+bm25	article	conjunctivitis__wikipedia.txt#q36	3
+bm25	article	conjunctivitis__wikipedia.txt#q37	23
+bm25	article	conjunctivitis__wikipedia.txt#q38	4
+bm25	article	allergic_rhinitis__wikipedia.txt#q39	1
+bm25	article	allergic_rhinitis__wikipedia.txt#q40	2
+bm25	article	allergic_rhinitis__wikipedia.txt#q41	1
+bm25	article	appendicitis__wikipedia.txt#q42	3
+bm25	article	appendicitis__wikipedia.txt#q43	9
+bm25	article	appendicitis__wikipedia.txt#q44	1
+bm25	article	gallstones__wikipedia.txt#q45	1
+bm25	article	gallstones__wikipedia.txt#q46	7
+bm25	article	gallstones__wikipedia.txt#q47	1
+bm25	article	pancreatitis__wikipedia.txt#q48	6
+bm25	article	pancreatitis__wikipedia.txt#q49	2
+bm25	article	pancreatitis__wikipedia.txt#q50	1
+bm25	article	gastroenteritis__wikipedia.txt#q51	1000
+bm25	article	gastroenteritis__wikipedia.txt#q52	1000
+bm25	article	gastroenteritis__wikipedia.txt#q53	4
+bm25	article	peptic_ulcer__wikipedia.txt#q54	1
+bm25	article	peptic_ulcer__wikipedia.txt#q55	22
+bm25	article	peptic_ulcer__wikipedia.txt#q56	1
+bm25	article	gerd__wikipedia.txt#q57	5
+bm25	article	gerd__wikipedia.txt#q58	22
+bm25	article	gerd__wikipedia.txt#q59	2
+bm25	article	ibs__wikipedia.txt#q60	1000
+bm25	article	ibs__wikipedia.txt#q61	1000
+bm25	article	ibs__wikipedia.txt#q62	1
+bm25	article	crohns__wikipedia.txt#q63	9
+bm25	article	crohns__wikipedia.txt#q64	26
+bm25	article	crohns__wikipedia.txt#q65	5
+bm25	article	ulcerative_colitis__wikipedia.txt#q66	1000
+bm25	article	ulcerative_colitis__wikipedia.txt#q67	3
+bm25	article	ulcerative_colitis__wikipedia.txt#q68	1
+bm25	article	celiac__wikipedia.txt#q69	23
+bm25	article	celiac__wikipedia.txt#q70	5
+bm25	article	celiac__wikipedia.txt#q71	1
+bm25	article	hepatitis__wikipedia.txt#q72	7
+bm25	article	hepatitis__wikipedia.txt#q73	2
+bm25	article	hepatitis__wikipedia.txt#q74	4
+bm25	article	cirrhosis__wikipedia.txt#q75	64
+bm25	article	cirrhosis__wikipedia.txt#q76	55
+bm25	article	cirrhosis__wikipedia.txt#q77	1
+bm25	article	hemorrhoids__wikipedia.txt#q78	2
+bm25	article	hemorrhoids__wikipedia.txt#q79	8
+bm25	article	hemorrhoids__wikipedia.txt#q80	1
+bm25	article	kidney_stones__wikipedia.txt#q81	3
+bm25	article	kidney_stones__wikipedia.txt#q82	12
+bm25	article	kidney_stones__wikipedia.txt#q83	1
+bm25	article	uti__wikipedia.txt#q84	15
+bm25	article	uti__wikipedia.txt#q85	23
+bm25	article	uti__wikipedia.txt#q86	3
+bm25	article	chronic_kidney_disease__wikipedia.txt#q87	18
+bm25	article	chronic_kidney_disease__wikipedia.txt#q88	28
+bm25	article	chronic_kidney_disease__wikipedia.txt#q89	1
+bm25	article	bph__wikipedia.txt#q90	4
+bm25	article	bph__wikipedia.txt#q91	3
+bm25	article	bph__wikipedia.txt#q92	1
+bm25	article	type2_diabetes__wikipedia.txt#q93	29
+bm25	article	type2_diabetes__wikipedia.txt#q94	8
+bm25	article	type2_diabetes__wikipedia.txt#q95	1
+bm25	article	type1_diabetes__wikipedia.txt#q96	19
+bm25	article	type1_diabetes__wikipedia.txt#q97	12
+bm25	article	type1_diabetes__wikipedia.txt#q98	4
+bm25	article	hypothyroidism__wikipedia.txt#q99	23
+bm25	article	hypothyroidism__wikipedia.txt#q100	10
+bm25	article	hypothyroidism__wikipedia.txt#q101	1
+bm25	article	hyperthyroidism__wikipedia.txt#q102	1000
+bm25	article	hyperthyroidism__wikipedia.txt#q103	32
+bm25	article	hyperthyroidism__wikipedia.txt#q104	1
+bm25	article	anemia__wikipedia.txt#q105	9
+bm25	article	anemia__wikipedia.txt#q106	18
+bm25	article	anemia__wikipedia.txt#q107	1
+bm25	article	hypertension__wikipedia.txt#q108	30
+bm25	article	hypertension__wikipedia.txt#q109	1000
+bm25	article	hypertension__wikipedia.txt#q110	4
+bm25	article	heart_attack__wikipedia.txt#q111	4
+bm25	article	heart_attack__wikipedia.txt#q112	1
+bm25	article	heart_attack__wikipedia.txt#q113	3
+bm25	article	heart_failure__wikipedia.txt#q114	3
+bm25	article	heart_failure__wikipedia.txt#q115	28
+bm25	article	heart_failure__wikipedia.txt#q116	2
+bm25	article	atrial_fibrillation__wikipedia.txt#q117	2
+bm25	article	atrial_fibrillation__wikipedia.txt#q118	1
+bm25	article	atrial_fibrillation__wikipedia.txt#q119	1
+bm25	article	angina__wikipedia.txt#q120	1
+bm25	article	angina__wikipedia.txt#q121	37
+bm25	article	angina__wikipedia.txt#q122	1
+bm25	article	stroke__wikipedia.txt#q123	44
+bm25	article	stroke__wikipedia.txt#q124	24
+bm25	article	stroke__wikipedia.txt#q125	3
+bm25	article	dvt__wikipedia.txt#q126	13
+bm25	article	dvt__wikipedia.txt#q127	1
+bm25	article	dvt__wikipedia.txt#q128	1
+bm25	article	pulmonary_embolism__wikipedia.txt#q129	8
+bm25	article	pulmonary_embolism__wikipedia.txt#q130	3
+bm25	article	pulmonary_embolism__wikipedia.txt#q131	1
+bm25	article	varicose_veins__wikipedia.txt#q132	8
+bm25	article	varicose_veins__wikipedia.txt#q133	3
+bm25	article	varicose_veins__wikipedia.txt#q134	1
+bm25	article	migraine__wikipedia.txt#q135	2
+bm25	article	migraine__wikipedia.txt#q136	9
+bm25	article	migraine__wikipedia.txt#q137	1
+bm25	article	epilepsy__wikipedia.txt#q138	23
+bm25	article	epilepsy__wikipedia.txt#q139	1
+bm25	article	epilepsy__wikipedia.txt#q140	1
+bm25	article	parkinsons__wikipedia.txt#q141	6
+bm25	article	parkinsons__wikipedia.txt#q142	8
+bm25	article	parkinsons__wikipedia.txt#q143	1
+bm25	article	alzheimers__wikipedia.txt#q144	29
+bm25	article	alzheimers__wikipedia.txt#q145	7
+bm25	article	alzheimers__wikipedia.txt#q146	1
+bm25	article	multiple_sclerosis__wikipedia.txt#q147	5
+bm25	article	multiple_sclerosis__wikipedia.txt#q148	2
+bm25	article	multiple_sclerosis__wikipedia.txt#q149	2
+bm25	article	meningitis__wikipedia.txt#q150	20
+bm25	article	meningitis__wikipedia.txt#q151	1
+bm25	article	meningitis__wikipedia.txt#q152	1
+bm25	article	concussion__wikipedia.txt#q153	33
+bm25	article	concussion__wikipedia.txt#q154	11
+bm25	article	concussion__wikipedia.txt#q155	1
+bm25	article	bell_palsy__wikipedia.txt#q156	5
+bm25	article	bell_palsy__wikipedia.txt#q157	8
+bm25	article	bell_palsy__wikipedia.txt#q158	1
+bm25	article	vertigo__wikipedia.txt#q159	12
+bm25	article	vertigo__wikipedia.txt#q160	13
+bm25	article	vertigo__wikipedia.txt#q161	1
+bm25	article	tinnitus__wikipedia.txt#q162	2
+bm25	article	tinnitus__wikipedia.txt#q163	1
+bm25	article	tinnitus__wikipedia.txt#q164	1
+bm25	article	depression__wikipedia.txt#q165	25
+bm25	article	depression__wikipedia.txt#q166	8
+bm25	article	depression__wikipedia.txt#q167	1
+bm25	article	anxiety__wikipedia.txt#q168	12
+bm25	article	anxiety__wikipedia.txt#q169	33
+bm25	article	anxiety__wikipedia.txt#q170	1
+bm25	article	bipolar__wikipedia.txt#q171	9
+bm25	article	bipolar__wikipedia.txt#q172	6
+bm25	article	bipolar__wikipedia.txt#q173	1
+bm25	article	schizophrenia__wikipedia.txt#q174	4
+bm25	article	schizophrenia__wikipedia.txt#q175	23
+bm25	article	schizophrenia__wikipedia.txt#q176	1
+bm25	article	adhd__wikipedia.txt#q177	38
+bm25	article	adhd__wikipedia.txt#q178	13
+bm25	article	adhd__wikipedia.txt#q179	1
+bm25	article	insomnia__wikipedia.txt#q180	4
+bm25	article	insomnia__wikipedia.txt#q181	1
+bm25	article	insomnia__wikipedia.txt#q182	1
+bm25	article	sleep_apnea__wikipedia.txt#q183	6
+bm25	article	sleep_apnea__wikipedia.txt#q184	16
+bm25	article	sleep_apnea__wikipedia.txt#q185	1
+bm25	article	rheumatoid_arthritis__wikipedia.txt#q186	2
+bm25	article	rheumatoid_arthritis__wikipedia.txt#q187	2
+bm25	article	rheumatoid_arthritis__wikipedia.txt#q188	1
+bm25	article	osteoarthritis__wikipedia.txt#q189	4
+bm25	article	osteoarthritis__wikipedia.txt#q190	19
+bm25	article	osteoarthritis__wikipedia.txt#q191	1
+bm25	article	gout__wikipedia.txt#q192	1
+bm25	article	gout__wikipedia.txt#q193	8
+bm25	article	gout__wikipedia.txt#q194	1
+bm25	article	osteoporosis__wikipedia.txt#q195	3
+bm25	article	osteoporosis__wikipedia.txt#q196	5
+bm25	article	osteoporosis__wikipedia.txt#q197	1
+bm25	article	lupus__wikipedia.txt#q198	3
+bm25	article	lupus__wikipedia.txt#q199	3
+bm25	article	lupus__wikipedia.txt#q200	1
+bm25	article	fibromyalgia__wikipedia.txt#q201	33
+bm25	article	fibromyalgia__wikipedia.txt#q202	34
+bm25	article	fibromyalgia__wikipedia.txt#q203	1
+bm25	article	carpal_tunnel__wikipedia.txt#q204	1
+bm25	article	carpal_tunnel__wikipedia.txt#q205	12
+bm25	article	carpal_tunnel__wikipedia.txt#q206	1
+bm25	article	sciatica__wikipedia.txt#q207	2
+bm25	article	sciatica__wikipedia.txt#q208	2
+bm25	article	sciatica__wikipedia.txt#q209	3
+bm25	article	psoriasis__wikipedia.txt#q210	2
+bm25	article	psoriasis__wikipedia.txt#q211	2
+bm25	article	psoriasis__wikipedia.txt#q212	1
+bm25	article	eczema__wikipedia.txt#q213	3
+bm25	article	eczema__wikipedia.txt#q214	23
+bm25	article	eczema__wikipedia.txt#q215	1
+bm25	article	shingles__wikipedia.txt#q216	4
+bm25	article	shingles__wikipedia.txt#q217	14
+bm25	article	shingles__wikipedia.txt#q218	1
+bm25	article	chickenpox__wikipedia.txt#q219	2
+bm25	article	chickenpox__wikipedia.txt#q220	2
+bm25	article	chickenpox__wikipedia.txt#q221	3
+bm25	article	measles__wikipedia.txt#q222	2
+bm25	article	measles__wikipedia.txt#q223	3
+bm25	article	measles__wikipedia.txt#q224	1
+bm25	article	mumps__wikipedia.txt#q225	21
+bm25	article	mumps__wikipedia.txt#q226	1
+bm25	article	mumps__wikipedia.txt#q227	2
+bm25	article	mononucleosis__wikipedia.txt#q228	2
+bm25	article	mononucleosis__wikipedia.txt#q229	4
+bm25	article	mononucleosis__wikipedia.txt#q230	1
+bm25	article	lyme_disease__wikipedia.txt#q231	10
+bm25	article	lyme_disease__wikipedia.txt#q232	1
+bm25	article	lyme_disease__wikipedia.txt#q233	1
+bm25	article	malaria__wikipedia.txt#q234	1
+bm25	article	malaria__wikipedia.txt#q235	4
+bm25	article	malaria__wikipedia.txt#q236	1
+bm25	article	dengue__wikipedia.txt#q237	3
+bm25	article	dengue__wikipedia.txt#q238	1
+bm25	article	dengue__wikipedia.txt#q239	9
+bm25	article	hiv__wikipedia.txt#q240	5
+bm25	article	hiv__wikipedia.txt#q241	11
+bm25	article	hiv__wikipedia.txt#q242	1
+bm25	article	sepsis__wikipedia.txt#q243	17
+bm25	article	sepsis__wikipedia.txt#q244	1
+bm25	article	sepsis__wikipedia.txt#q245	1
+bm25	article	food_poisoning__wikipedia.txt#q246	8
+bm25	article	food_poisoning__wikipedia.txt#q247	15
+bm25	article	food_poisoning__wikipedia.txt#q248	33
+bm25	article	anaphylaxis__wikipedia.txt#q249	14
+bm25	article	anaphylaxis__wikipedia.txt#q250	47
+bm25	article	anaphylaxis__wikipedia.txt#q251	2
+bm25	article	glaucoma__wikipedia.txt#q252	4
+bm25	article	glaucoma__wikipedia.txt#q253	1
+bm25	article	glaucoma__wikipedia.txt#q254	1
+bm25	article	cataract__wikipedia.txt#q255	2
+bm25	article	cataract__wikipedia.txt#q256	4
+bm25	article	cataract__wikipedia.txt#q257	1
+bm25	article	macular_degeneration__wikipedia.txt#q258	2
+bm25	article	macular_degeneration__wikipedia.txt#q259	23
+bm25	article	macular_degeneration__wikipedia.txt#q260	1
+bm25	article	endometriosis__wikipedia.txt#q261	2
+bm25	article	endometriosis__wikipedia.txt#q262	2
+bm25	article	endometriosis__wikipedia.txt#q263	2
+bm25	article	pcos__wikipedia.txt#q264	4
+bm25	article	pcos__wikipedia.txt#q265	2
+bm25	article	pcos__wikipedia.txt#q266	1
+bm25	article	lung_cancer__wikipedia.txt#q267	3
+bm25	article	lung_cancer__wikipedia.txt#q268	1
+bm25	article	lung_cancer__wikipedia.txt#q269	2
+bm25	article	breast_cancer__wikipedia.txt#q270	2
+bm25	article	breast_cancer__wikipedia.txt#q271	2
+bm25	article	breast_cancer__wikipedia.txt#q272	1
+bm25	article	colorectal_cancer__wikipedia.txt#q273	2
+bm25	article	colorectal_cancer__wikipedia.txt#q274	29
+bm25	article	colorectal_cancer__wikipedia.txt#q275	1
+bm25	article	leukemia__wikipedia.txt#q276	2
+bm25	article	leukemia__wikipedia.txt#q277	2
+bm25	article	leukemia__wikipedia.txt#q278	1
+bm25	article	melanoma__wikipedia.txt#q279	2
+bm25	article	melanoma__wikipedia.txt#q280	12
+bm25	article	melanoma__wikipedia.txt#q281	1
+bm25	article	prostate_cancer__wikipedia.txt#q282	2
+bm25	article	prostate_cancer__wikipedia.txt#q283	4
+bm25	article	prostate_cancer__wikipedia.txt#q284	1
+bm25	article	heat_stroke__wikipedia.txt#q285	10
+bm25	article	heat_stroke__wikipedia.txt#q286	3
+bm25	article	heat_stroke__wikipedia.txt#q287	1
+bm25	article	dehydration__wikipedia.txt#q288	1000
+bm25	article	dehydration__wikipedia.txt#q289	4
+bm25	article	dehydration__wikipedia.txt#q290	1
+bm25	article	scabies__wikipedia.txt#q291	5
+bm25	article	scabies__wikipedia.txt#q292	7
+bm25	article	scabies__wikipedia.txt#q293	1
+bm25	article	whooping_cough__wikipedia.txt#q294	1
+bm25	article	whooping_cough__wikipedia.txt#q295	5
+bm25	article	whooping_cough__wikipedia.txt#q296	1
+bm25+ppmi(k=3,a=0.3)	article	asthma__wikipedia.txt#q0	27
+bm25+ppmi(k=3,a=0.3)	article	asthma__wikipedia.txt#q1	17
+bm25+ppmi(k=3,a=0.3)	article	asthma__wikipedia.txt#q2	2
+bm25+ppmi(k=3,a=0.3)	article	pneumonia__wikipedia.txt#q3	4
+bm25+ppmi(k=3,a=0.3)	article	pneumonia__wikipedia.txt#q4	4
+bm25+ppmi(k=3,a=0.3)	article	pneumonia__wikipedia.txt#q5	1
+bm25+ppmi(k=3,a=0.3)	article	influenza__wikipedia.txt#q6	14
+bm25+ppmi(k=3,a=0.3)	article	influenza__wikipedia.txt#q7	6
+bm25+ppmi(k=3,a=0.3)	article	influenza__wikipedia.txt#q8	9
+bm25+ppmi(k=3,a=0.3)	article	common_cold__wikipedia.txt#q9	3
+bm25+ppmi(k=3,a=0.3)	article	common_cold__wikipedia.txt#q10	1
+bm25+ppmi(k=3,a=0.3)	article	common_cold__wikipedia.txt#q11	2
+bm25+ppmi(k=3,a=0.3)	article	tuberculosis__wikipedia.txt#q12	41
+bm25+ppmi(k=3,a=0.3)	article	tuberculosis__wikipedia.txt#q13	4
+bm25+ppmi(k=3,a=0.3)	article	tuberculosis__wikipedia.txt#q14	1
+bm25+ppmi(k=3,a=0.3)	article	bronchitis__wikipedia.txt#q15	1
+bm25+ppmi(k=3,a=0.3)	article	bronchitis__wikipedia.txt#q16	5
+bm25+ppmi(k=3,a=0.3)	article	bronchitis__wikipedia.txt#q17	1
+bm25+ppmi(k=3,a=0.3)	article	copd__wikipedia.txt#q18	1
+bm25+ppmi(k=3,a=0.3)	article	copd__wikipedia.txt#q19	12
+bm25+ppmi(k=3,a=0.3)	article	copd__wikipedia.txt#q20	1
+bm25+ppmi(k=3,a=0.3)	article	covid19__wikipedia.txt#q21	3
+bm25+ppmi(k=3,a=0.3)	article	covid19__wikipedia.txt#q22	7
+bm25+ppmi(k=3,a=0.3)	article	covid19__wikipedia.txt#q23	1
+bm25+ppmi(k=3,a=0.3)	article	sinusitis__wikipedia.txt#q24	1
+bm25+ppmi(k=3,a=0.3)	article	sinusitis__wikipedia.txt#q25	2
+bm25+ppmi(k=3,a=0.3)	article	sinusitis__wikipedia.txt#q26	1
+bm25+ppmi(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q27	7
+bm25+ppmi(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q28	4
+bm25+ppmi(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q29	1
+bm25+ppmi(k=3,a=0.3)	article	tonsillitis__wikipedia.txt#q30	1
+bm25+ppmi(k=3,a=0.3)	article	tonsillitis__wikipedia.txt#q31	2
+bm25+ppmi(k=3,a=0.3)	article	tonsillitis__wikipedia.txt#q32	1
+bm25+ppmi(k=3,a=0.3)	article	ear_infection__wikipedia.txt#q33	15
+bm25+ppmi(k=3,a=0.3)	article	ear_infection__wikipedia.txt#q34	44
+bm25+ppmi(k=3,a=0.3)	article	ear_infection__wikipedia.txt#q35	1
+bm25+ppmi(k=3,a=0.3)	article	conjunctivitis__wikipedia.txt#q36	4
+bm25+ppmi(k=3,a=0.3)	article	conjunctivitis__wikipedia.txt#q37	23
+bm25+ppmi(k=3,a=0.3)	article	conjunctivitis__wikipedia.txt#q38	5
+bm25+ppmi(k=3,a=0.3)	article	allergic_rhinitis__wikipedia.txt#q39	1
+bm25+ppmi(k=3,a=0.3)	article	allergic_rhinitis__wikipedia.txt#q40	2
+bm25+ppmi(k=3,a=0.3)	article	allergic_rhinitis__wikipedia.txt#q41	1
+bm25+ppmi(k=3,a=0.3)	article	appendicitis__wikipedia.txt#q42	3
+bm25+ppmi(k=3,a=0.3)	article	appendicitis__wikipedia.txt#q43	9
+bm25+ppmi(k=3,a=0.3)	article	appendicitis__wikipedia.txt#q44	1
+bm25+ppmi(k=3,a=0.3)	article	gallstones__wikipedia.txt#q45	1
+bm25+ppmi(k=3,a=0.3)	article	gallstones__wikipedia.txt#q46	8
+bm25+ppmi(k=3,a=0.3)	article	gallstones__wikipedia.txt#q47	1
+bm25+ppmi(k=3,a=0.3)	article	pancreatitis__wikipedia.txt#q48	6
+bm25+ppmi(k=3,a=0.3)	article	pancreatitis__wikipedia.txt#q49	2
+bm25+ppmi(k=3,a=0.3)	article	pancreatitis__wikipedia.txt#q50	1
+bm25+ppmi(k=3,a=0.3)	article	gastroenteritis__wikipedia.txt#q51	1000
+bm25+ppmi(k=3,a=0.3)	article	gastroenteritis__wikipedia.txt#q52	1000
+bm25+ppmi(k=3,a=0.3)	article	gastroenteritis__wikipedia.txt#q53	6
+bm25+ppmi(k=3,a=0.3)	article	peptic_ulcer__wikipedia.txt#q54	1
+bm25+ppmi(k=3,a=0.3)	article	peptic_ulcer__wikipedia.txt#q55	27
+bm25+ppmi(k=3,a=0.3)	article	peptic_ulcer__wikipedia.txt#q56	1
+bm25+ppmi(k=3,a=0.3)	article	gerd__wikipedia.txt#q57	5
+bm25+ppmi(k=3,a=0.3)	article	gerd__wikipedia.txt#q58	22
+bm25+ppmi(k=3,a=0.3)	article	gerd__wikipedia.txt#q59	2
+bm25+ppmi(k=3,a=0.3)	article	ibs__wikipedia.txt#q60	1000
+bm25+ppmi(k=3,a=0.3)	article	ibs__wikipedia.txt#q61	1000
+bm25+ppmi(k=3,a=0.3)	article	ibs__wikipedia.txt#q62	1
+bm25+ppmi(k=3,a=0.3)	article	crohns__wikipedia.txt#q63	7
+bm25+ppmi(k=3,a=0.3)	article	crohns__wikipedia.txt#q64	27
+bm25+ppmi(k=3,a=0.3)	article	crohns__wikipedia.txt#q65	5
+bm25+ppmi(k=3,a=0.3)	article	ulcerative_colitis__wikipedia.txt#q66	1000
+bm25+ppmi(k=3,a=0.3)	article	ulcerative_colitis__wikipedia.txt#q67	1
+bm25+ppmi(k=3,a=0.3)	article	ulcerative_colitis__wikipedia.txt#q68	1
+bm25+ppmi(k=3,a=0.3)	article	celiac__wikipedia.txt#q69	17
+bm25+ppmi(k=3,a=0.3)	article	celiac__wikipedia.txt#q70	4
+bm25+ppmi(k=3,a=0.3)	article	celiac__wikipedia.txt#q71	1
+bm25+ppmi(k=3,a=0.3)	article	hepatitis__wikipedia.txt#q72	8
+bm25+ppmi(k=3,a=0.3)	article	hepatitis__wikipedia.txt#q73	2
+bm25+ppmi(k=3,a=0.3)	article	hepatitis__wikipedia.txt#q74	4
+bm25+ppmi(k=3,a=0.3)	article	cirrhosis__wikipedia.txt#q75	1000
+bm25+ppmi(k=3,a=0.3)	article	cirrhosis__wikipedia.txt#q76	56
+bm25+ppmi(k=3,a=0.3)	article	cirrhosis__wikipedia.txt#q77	1
+bm25+ppmi(k=3,a=0.3)	article	hemorrhoids__wikipedia.txt#q78	2
+bm25+ppmi(k=3,a=0.3)	article	hemorrhoids__wikipedia.txt#q79	9
+bm25+ppmi(k=3,a=0.3)	article	hemorrhoids__wikipedia.txt#q80	1
+bm25+ppmi(k=3,a=0.3)	article	kidney_stones__wikipedia.txt#q81	3
+bm25+ppmi(k=3,a=0.3)	article	kidney_stones__wikipedia.txt#q82	12
+bm25+ppmi(k=3,a=0.3)	article	kidney_stones__wikipedia.txt#q83	1
+bm25+ppmi(k=3,a=0.3)	article	uti__wikipedia.txt#q84	16
+bm25+ppmi(k=3,a=0.3)	article	uti__wikipedia.txt#q85	26
+bm25+ppmi(k=3,a=0.3)	article	uti__wikipedia.txt#q86	3
+bm25+ppmi(k=3,a=0.3)	article	chronic_kidney_disease__wikipedia.txt#q87	20
+bm25+ppmi(k=3,a=0.3)	article	chronic_kidney_disease__wikipedia.txt#q88	30
+bm25+ppmi(k=3,a=0.3)	article	chronic_kidney_disease__wikipedia.txt#q89	1
+bm25+ppmi(k=3,a=0.3)	article	bph__wikipedia.txt#q90	4
+bm25+ppmi(k=3,a=0.3)	article	bph__wikipedia.txt#q91	3
+bm25+ppmi(k=3,a=0.3)	article	bph__wikipedia.txt#q92	1
+bm25+ppmi(k=3,a=0.3)	article	type2_diabetes__wikipedia.txt#q93	31
+bm25+ppmi(k=3,a=0.3)	article	type2_diabetes__wikipedia.txt#q94	6
+bm25+ppmi(k=3,a=0.3)	article	type2_diabetes__wikipedia.txt#q95	1
+bm25+ppmi(k=3,a=0.3)	article	type1_diabetes__wikipedia.txt#q96	17
+bm25+ppmi(k=3,a=0.3)	article	type1_diabetes__wikipedia.txt#q97	16
+bm25+ppmi(k=3,a=0.3)	article	type1_diabetes__wikipedia.txt#q98	5
+bm25+ppmi(k=3,a=0.3)	article	hypothyroidism__wikipedia.txt#q99	27
+bm25+ppmi(k=3,a=0.3)	article	hypothyroidism__wikipedia.txt#q100	10
+bm25+ppmi(k=3,a=0.3)	article	hypothyroidism__wikipedia.txt#q101	1
+bm25+ppmi(k=3,a=0.3)	article	hyperthyroidism__wikipedia.txt#q102	1000
+bm25+ppmi(k=3,a=0.3)	article	hyperthyroidism__wikipedia.txt#q103	23
+bm25+ppmi(k=3,a=0.3)	article	hyperthyroidism__wikipedia.txt#q104	1
+bm25+ppmi(k=3,a=0.3)	article	anemia__wikipedia.txt#q105	9
+bm25+ppmi(k=3,a=0.3)	article	anemia__wikipedia.txt#q106	16
+bm25+ppmi(k=3,a=0.3)	article	anemia__wikipedia.txt#q107	1
+bm25+ppmi(k=3,a=0.3)	article	hypertension__wikipedia.txt#q108	20
+bm25+ppmi(k=3,a=0.3)	article	hypertension__wikipedia.txt#q109	1000
+bm25+ppmi(k=3,a=0.3)	article	hypertension__wikipedia.txt#q110	5
+bm25+ppmi(k=3,a=0.3)	article	heart_attack__wikipedia.txt#q111	4
+bm25+ppmi(k=3,a=0.3)	article	heart_attack__wikipedia.txt#q112	1
+bm25+ppmi(k=3,a=0.3)	article	heart_attack__wikipedia.txt#q113	3
+bm25+ppmi(k=3,a=0.3)	article	heart_failure__wikipedia.txt#q114	3
+bm25+ppmi(k=3,a=0.3)	article	heart_failure__wikipedia.txt#q115	33
+bm25+ppmi(k=3,a=0.3)	article	heart_failure__wikipedia.txt#q116	2
+bm25+ppmi(k=3,a=0.3)	article	atrial_fibrillation__wikipedia.txt#q117	2
+bm25+ppmi(k=3,a=0.3)	article	atrial_fibrillation__wikipedia.txt#q118	2
+bm25+ppmi(k=3,a=0.3)	article	atrial_fibrillation__wikipedia.txt#q119	1
+bm25+ppmi(k=3,a=0.3)	article	angina__wikipedia.txt#q120	1
+bm25+ppmi(k=3,a=0.3)	article	angina__wikipedia.txt#q121	38
+bm25+ppmi(k=3,a=0.3)	article	angina__wikipedia.txt#q122	1
+bm25+ppmi(k=3,a=0.3)	article	stroke__wikipedia.txt#q123	45
+bm25+ppmi(k=3,a=0.3)	article	stroke__wikipedia.txt#q124	24
+bm25+ppmi(k=3,a=0.3)	article	stroke__wikipedia.txt#q125	2
+bm25+ppmi(k=3,a=0.3)	article	dvt__wikipedia.txt#q126	13
+bm25+ppmi(k=3,a=0.3)	article	dvt__wikipedia.txt#q127	1
+bm25+ppmi(k=3,a=0.3)	article	dvt__wikipedia.txt#q128	1
+bm25+ppmi(k=3,a=0.3)	article	pulmonary_embolism__wikipedia.txt#q129	8
+bm25+ppmi(k=3,a=0.3)	article	pulmonary_embolism__wikipedia.txt#q130	3
+bm25+ppmi(k=3,a=0.3)	article	pulmonary_embolism__wikipedia.txt#q131	1
+bm25+ppmi(k=3,a=0.3)	article	varicose_veins__wikipedia.txt#q132	8
+bm25+ppmi(k=3,a=0.3)	article	varicose_veins__wikipedia.txt#q133	2
+bm25+ppmi(k=3,a=0.3)	article	varicose_veins__wikipedia.txt#q134	1
+bm25+ppmi(k=3,a=0.3)	article	migraine__wikipedia.txt#q135	2
+bm25+ppmi(k=3,a=0.3)	article	migraine__wikipedia.txt#q136	9
+bm25+ppmi(k=3,a=0.3)	article	migraine__wikipedia.txt#q137	1
+bm25+ppmi(k=3,a=0.3)	article	epilepsy__wikipedia.txt#q138	25
+bm25+ppmi(k=3,a=0.3)	article	epilepsy__wikipedia.txt#q139	1
+bm25+ppmi(k=3,a=0.3)	article	epilepsy__wikipedia.txt#q140	1
+bm25+ppmi(k=3,a=0.3)	article	parkinsons__wikipedia.txt#q141	8
+bm25+ppmi(k=3,a=0.3)	article	parkinsons__wikipedia.txt#q142	8
+bm25+ppmi(k=3,a=0.3)	article	parkinsons__wikipedia.txt#q143	1
+bm25+ppmi(k=3,a=0.3)	article	alzheimers__wikipedia.txt#q144	30
+bm25+ppmi(k=3,a=0.3)	article	alzheimers__wikipedia.txt#q145	8
+bm25+ppmi(k=3,a=0.3)	article	alzheimers__wikipedia.txt#q146	1
+bm25+ppmi(k=3,a=0.3)	article	multiple_sclerosis__wikipedia.txt#q147	5
+bm25+ppmi(k=3,a=0.3)	article	multiple_sclerosis__wikipedia.txt#q148	2
+bm25+ppmi(k=3,a=0.3)	article	multiple_sclerosis__wikipedia.txt#q149	2
+bm25+ppmi(k=3,a=0.3)	article	meningitis__wikipedia.txt#q150	19
+bm25+ppmi(k=3,a=0.3)	article	meningitis__wikipedia.txt#q151	2
+bm25+ppmi(k=3,a=0.3)	article	meningitis__wikipedia.txt#q152	1
+bm25+ppmi(k=3,a=0.3)	article	concussion__wikipedia.txt#q153	34
+bm25+ppmi(k=3,a=0.3)	article	concussion__wikipedia.txt#q154	12
+bm25+ppmi(k=3,a=0.3)	article	concussion__wikipedia.txt#q155	1
+bm25+ppmi(k=3,a=0.3)	article	bell_palsy__wikipedia.txt#q156	6
+bm25+ppmi(k=3,a=0.3)	article	bell_palsy__wikipedia.txt#q157	8
+bm25+ppmi(k=3,a=0.3)	article	bell_palsy__wikipedia.txt#q158	1
+bm25+ppmi(k=3,a=0.3)	article	vertigo__wikipedia.txt#q159	13
+bm25+ppmi(k=3,a=0.3)	article	vertigo__wikipedia.txt#q160	13
+bm25+ppmi(k=3,a=0.3)	article	vertigo__wikipedia.txt#q161	1
+bm25+ppmi(k=3,a=0.3)	article	tinnitus__wikipedia.txt#q162	2
+bm25+ppmi(k=3,a=0.3)	article	tinnitus__wikipedia.txt#q163	1
+bm25+ppmi(k=3,a=0.3)	article	tinnitus__wikipedia.txt#q164	1
+bm25+ppmi(k=3,a=0.3)	article	depression__wikipedia.txt#q165	23
+bm25+ppmi(k=3,a=0.3)	article	depression__wikipedia.txt#q166	7
+bm25+ppmi(k=3,a=0.3)	article	depression__wikipedia.txt#q167	1
+bm25+ppmi(k=3,a=0.3)	article	anxiety__wikipedia.txt#q168	14
+bm25+ppmi(k=3,a=0.3)	article	anxiety__wikipedia.txt#q169	18
+bm25+ppmi(k=3,a=0.3)	article	anxiety__wikipedia.txt#q170	1
+bm25+ppmi(k=3,a=0.3)	article	bipolar__wikipedia.txt#q171	9
+bm25+ppmi(k=3,a=0.3)	article	bipolar__wikipedia.txt#q172	6
+bm25+ppmi(k=3,a=0.3)	article	bipolar__wikipedia.txt#q173	1
+bm25+ppmi(k=3,a=0.3)	article	schizophrenia__wikipedia.txt#q174	7
+bm25+ppmi(k=3,a=0.3)	article	schizophrenia__wikipedia.txt#q175	22
+bm25+ppmi(k=3,a=0.3)	article	schizophrenia__wikipedia.txt#q176	1
+bm25+ppmi(k=3,a=0.3)	article	adhd__wikipedia.txt#q177	38
+bm25+ppmi(k=3,a=0.3)	article	adhd__wikipedia.txt#q178	14
+bm25+ppmi(k=3,a=0.3)	article	adhd__wikipedia.txt#q179	1
+bm25+ppmi(k=3,a=0.3)	article	insomnia__wikipedia.txt#q180	3
+bm25+ppmi(k=3,a=0.3)	article	insomnia__wikipedia.txt#q181	1
+bm25+ppmi(k=3,a=0.3)	article	insomnia__wikipedia.txt#q182	1
+bm25+ppmi(k=3,a=0.3)	article	sleep_apnea__wikipedia.txt#q183	4
+bm25+ppmi(k=3,a=0.3)	article	sleep_apnea__wikipedia.txt#q184	17
+bm25+ppmi(k=3,a=0.3)	article	sleep_apnea__wikipedia.txt#q185	1
+bm25+ppmi(k=3,a=0.3)	article	rheumatoid_arthritis__wikipedia.txt#q186	2
+bm25+ppmi(k=3,a=0.3)	article	rheumatoid_arthritis__wikipedia.txt#q187	2
+bm25+ppmi(k=3,a=0.3)	article	rheumatoid_arthritis__wikipedia.txt#q188	1
+bm25+ppmi(k=3,a=0.3)	article	osteoarthritis__wikipedia.txt#q189	3
+bm25+ppmi(k=3,a=0.3)	article	osteoarthritis__wikipedia.txt#q190	19
+bm25+ppmi(k=3,a=0.3)	article	osteoarthritis__wikipedia.txt#q191	1
+bm25+ppmi(k=3,a=0.3)	article	gout__wikipedia.txt#q192	1
+bm25+ppmi(k=3,a=0.3)	article	gout__wikipedia.txt#q193	7
+bm25+ppmi(k=3,a=0.3)	article	gout__wikipedia.txt#q194	1
+bm25+ppmi(k=3,a=0.3)	article	osteoporosis__wikipedia.txt#q195	3
+bm25+ppmi(k=3,a=0.3)	article	osteoporosis__wikipedia.txt#q196	3
+bm25+ppmi(k=3,a=0.3)	article	osteoporosis__wikipedia.txt#q197	1
+bm25+ppmi(k=3,a=0.3)	article	lupus__wikipedia.txt#q198	3
+bm25+ppmi(k=3,a=0.3)	article	lupus__wikipedia.txt#q199	3
+bm25+ppmi(k=3,a=0.3)	article	lupus__wikipedia.txt#q200	1
+bm25+ppmi(k=3,a=0.3)	article	fibromyalgia__wikipedia.txt#q201	37
+bm25+ppmi(k=3,a=0.3)	article	fibromyalgia__wikipedia.txt#q202	36
+bm25+ppmi(k=3,a=0.3)	article	fibromyalgia__wikipedia.txt#q203	1
+bm25+ppmi(k=3,a=0.3)	article	carpal_tunnel__wikipedia.txt#q204	1
+bm25+ppmi(k=3,a=0.3)	article	carpal_tunnel__wikipedia.txt#q205	13
+bm25+ppmi(k=3,a=0.3)	article	carpal_tunnel__wikipedia.txt#q206	1
+bm25+ppmi(k=3,a=0.3)	article	sciatica__wikipedia.txt#q207	2
+bm25+ppmi(k=3,a=0.3)	article	sciatica__wikipedia.txt#q208	2
+bm25+ppmi(k=3,a=0.3)	article	sciatica__wikipedia.txt#q209	3
+bm25+ppmi(k=3,a=0.3)	article	psoriasis__wikipedia.txt#q210	2
+bm25+ppmi(k=3,a=0.3)	article	psoriasis__wikipedia.txt#q211	2
+bm25+ppmi(k=3,a=0.3)	article	psoriasis__wikipedia.txt#q212	1
+bm25+ppmi(k=3,a=0.3)	article	eczema__wikipedia.txt#q213	3
+bm25+ppmi(k=3,a=0.3)	article	eczema__wikipedia.txt#q214	22
+bm25+ppmi(k=3,a=0.3)	article	eczema__wikipedia.txt#q215	1
+bm25+ppmi(k=3,a=0.3)	article	shingles__wikipedia.txt#q216	4
+bm25+ppmi(k=3,a=0.3)	article	shingles__wikipedia.txt#q217	14
+bm25+ppmi(k=3,a=0.3)	article	shingles__wikipedia.txt#q218	1
+bm25+ppmi(k=3,a=0.3)	article	chickenpox__wikipedia.txt#q219	2
+bm25+ppmi(k=3,a=0.3)	article	chickenpox__wikipedia.txt#q220	2
+bm25+ppmi(k=3,a=0.3)	article	chickenpox__wikipedia.txt#q221	3
+bm25+ppmi(k=3,a=0.3)	article	measles__wikipedia.txt#q222	2
+bm25+ppmi(k=3,a=0.3)	article	measles__wikipedia.txt#q223	3
+bm25+ppmi(k=3,a=0.3)	article	measles__wikipedia.txt#q224	1
+bm25+ppmi(k=3,a=0.3)	article	mumps__wikipedia.txt#q225	25
+bm25+ppmi(k=3,a=0.3)	article	mumps__wikipedia.txt#q226	1
+bm25+ppmi(k=3,a=0.3)	article	mumps__wikipedia.txt#q227	2
+bm25+ppmi(k=3,a=0.3)	article	mononucleosis__wikipedia.txt#q228	2
+bm25+ppmi(k=3,a=0.3)	article	mononucleosis__wikipedia.txt#q229	4
+bm25+ppmi(k=3,a=0.3)	article	mononucleosis__wikipedia.txt#q230	1
+bm25+ppmi(k=3,a=0.3)	article	lyme_disease__wikipedia.txt#q231	10
+bm25+ppmi(k=3,a=0.3)	article	lyme_disease__wikipedia.txt#q232	1
+bm25+ppmi(k=3,a=0.3)	article	lyme_disease__wikipedia.txt#q233	1
+bm25+ppmi(k=3,a=0.3)	article	malaria__wikipedia.txt#q234	2
+bm25+ppmi(k=3,a=0.3)	article	malaria__wikipedia.txt#q235	4
+bm25+ppmi(k=3,a=0.3)	article	malaria__wikipedia.txt#q236	1
+bm25+ppmi(k=3,a=0.3)	article	dengue__wikipedia.txt#q237	3
+bm25+ppmi(k=3,a=0.3)	article	dengue__wikipedia.txt#q238	2
+bm25+ppmi(k=3,a=0.3)	article	dengue__wikipedia.txt#q239	9
+bm25+ppmi(k=3,a=0.3)	article	hiv__wikipedia.txt#q240	7
+bm25+ppmi(k=3,a=0.3)	article	hiv__wikipedia.txt#q241	11
+bm25+ppmi(k=3,a=0.3)	article	hiv__wikipedia.txt#q242	1
+bm25+ppmi(k=3,a=0.3)	article	sepsis__wikipedia.txt#q243	17
+bm25+ppmi(k=3,a=0.3)	article	sepsis__wikipedia.txt#q244	1
+bm25+ppmi(k=3,a=0.3)	article	sepsis__wikipedia.txt#q245	1
+bm25+ppmi(k=3,a=0.3)	article	food_poisoning__wikipedia.txt#q246	8
+bm25+ppmi(k=3,a=0.3)	article	food_poisoning__wikipedia.txt#q247	14
+bm25+ppmi(k=3,a=0.3)	article	food_poisoning__wikipedia.txt#q248	33
+bm25+ppmi(k=3,a=0.3)	article	anaphylaxis__wikipedia.txt#q249	14
+bm25+ppmi(k=3,a=0.3)	article	anaphylaxis__wikipedia.txt#q250	44
+bm25+ppmi(k=3,a=0.3)	article	anaphylaxis__wikipedia.txt#q251	2
+bm25+ppmi(k=3,a=0.3)	article	glaucoma__wikipedia.txt#q252	4
+bm25+ppmi(k=3,a=0.3)	article	glaucoma__wikipedia.txt#q253	1
+bm25+ppmi(k=3,a=0.3)	article	glaucoma__wikipedia.txt#q254	1
+bm25+ppmi(k=3,a=0.3)	article	cataract__wikipedia.txt#q255	2
+bm25+ppmi(k=3,a=0.3)	article	cataract__wikipedia.txt#q256	4
+bm25+ppmi(k=3,a=0.3)	article	cataract__wikipedia.txt#q257	1
+bm25+ppmi(k=3,a=0.3)	article	macular_degeneration__wikipedia.txt#q258	2
+bm25+ppmi(k=3,a=0.3)	article	macular_degeneration__wikipedia.txt#q259	15
+bm25+ppmi(k=3,a=0.3)	article	macular_degeneration__wikipedia.txt#q260	1
+bm25+ppmi(k=3,a=0.3)	article	endometriosis__wikipedia.txt#q261	2
+bm25+ppmi(k=3,a=0.3)	article	endometriosis__wikipedia.txt#q262	2
+bm25+ppmi(k=3,a=0.3)	article	endometriosis__wikipedia.txt#q263	2
+bm25+ppmi(k=3,a=0.3)	article	pcos__wikipedia.txt#q264	5
+bm25+ppmi(k=3,a=0.3)	article	pcos__wikipedia.txt#q265	2
+bm25+ppmi(k=3,a=0.3)	article	pcos__wikipedia.txt#q266	1
+bm25+ppmi(k=3,a=0.3)	article	lung_cancer__wikipedia.txt#q267	3
+bm25+ppmi(k=3,a=0.3)	article	lung_cancer__wikipedia.txt#q268	1
+bm25+ppmi(k=3,a=0.3)	article	lung_cancer__wikipedia.txt#q269	2
+bm25+ppmi(k=3,a=0.3)	article	breast_cancer__wikipedia.txt#q270	2
+bm25+ppmi(k=3,a=0.3)	article	breast_cancer__wikipedia.txt#q271	2
+bm25+ppmi(k=3,a=0.3)	article	breast_cancer__wikipedia.txt#q272	1
+bm25+ppmi(k=3,a=0.3)	article	colorectal_cancer__wikipedia.txt#q273	2
+bm25+ppmi(k=3,a=0.3)	article	colorectal_cancer__wikipedia.txt#q274	28
+bm25+ppmi(k=3,a=0.3)	article	colorectal_cancer__wikipedia.txt#q275	1
+bm25+ppmi(k=3,a=0.3)	article	leukemia__wikipedia.txt#q276	1
+bm25+ppmi(k=3,a=0.3)	article	leukemia__wikipedia.txt#q277	1
+bm25+ppmi(k=3,a=0.3)	article	leukemia__wikipedia.txt#q278	1
+bm25+ppmi(k=3,a=0.3)	article	melanoma__wikipedia.txt#q279	2
+bm25+ppmi(k=3,a=0.3)	article	melanoma__wikipedia.txt#q280	14
+bm25+ppmi(k=3,a=0.3)	article	melanoma__wikipedia.txt#q281	1
+bm25+ppmi(k=3,a=0.3)	article	prostate_cancer__wikipedia.txt#q282	2
+bm25+ppmi(k=3,a=0.3)	article	prostate_cancer__wikipedia.txt#q283	4
+bm25+ppmi(k=3,a=0.3)	article	prostate_cancer__wikipedia.txt#q284	1
+bm25+ppmi(k=3,a=0.3)	article	heat_stroke__wikipedia.txt#q285	10
+bm25+ppmi(k=3,a=0.3)	article	heat_stroke__wikipedia.txt#q286	4
+bm25+ppmi(k=3,a=0.3)	article	heat_stroke__wikipedia.txt#q287	1
+bm25+ppmi(k=3,a=0.3)	article	dehydration__wikipedia.txt#q288	1000
+bm25+ppmi(k=3,a=0.3)	article	dehydration__wikipedia.txt#q289	4
+bm25+ppmi(k=3,a=0.3)	article	dehydration__wikipedia.txt#q290	1
+bm25+ppmi(k=3,a=0.3)	article	scabies__wikipedia.txt#q291	5
+bm25+ppmi(k=3,a=0.3)	article	scabies__wikipedia.txt#q292	7
+bm25+ppmi(k=3,a=0.3)	article	scabies__wikipedia.txt#q293	1
+bm25+ppmi(k=3,a=0.3)	article	whooping_cough__wikipedia.txt#q294	1
+bm25+ppmi(k=3,a=0.3)	article	whooping_cough__wikipedia.txt#q295	5
+bm25+ppmi(k=3,a=0.3)	article	whooping_cough__wikipedia.txt#q296	1
+bm25+cluster all(k=3,a=0.3)	article	asthma__wikipedia.txt#q0	24
+bm25+cluster all(k=3,a=0.3)	article	asthma__wikipedia.txt#q1	18
+bm25+cluster all(k=3,a=0.3)	article	asthma__wikipedia.txt#q2	1
+bm25+cluster all(k=3,a=0.3)	article	pneumonia__wikipedia.txt#q3	4
+bm25+cluster all(k=3,a=0.3)	article	pneumonia__wikipedia.txt#q4	4
+bm25+cluster all(k=3,a=0.3)	article	pneumonia__wikipedia.txt#q5	1
+bm25+cluster all(k=3,a=0.3)	article	influenza__wikipedia.txt#q6	16
+bm25+cluster all(k=3,a=0.3)	article	influenza__wikipedia.txt#q7	12
+bm25+cluster all(k=3,a=0.3)	article	influenza__wikipedia.txt#q8	9
+bm25+cluster all(k=3,a=0.3)	article	common_cold__wikipedia.txt#q9	2
+bm25+cluster all(k=3,a=0.3)	article	common_cold__wikipedia.txt#q10	2
+bm25+cluster all(k=3,a=0.3)	article	common_cold__wikipedia.txt#q11	2
+bm25+cluster all(k=3,a=0.3)	article	tuberculosis__wikipedia.txt#q12	51
+bm25+cluster all(k=3,a=0.3)	article	tuberculosis__wikipedia.txt#q13	4
+bm25+cluster all(k=3,a=0.3)	article	tuberculosis__wikipedia.txt#q14	1
+bm25+cluster all(k=3,a=0.3)	article	bronchitis__wikipedia.txt#q15	1
+bm25+cluster all(k=3,a=0.3)	article	bronchitis__wikipedia.txt#q16	4
+bm25+cluster all(k=3,a=0.3)	article	bronchitis__wikipedia.txt#q17	1
+bm25+cluster all(k=3,a=0.3)	article	copd__wikipedia.txt#q18	1
+bm25+cluster all(k=3,a=0.3)	article	copd__wikipedia.txt#q19	15
+bm25+cluster all(k=3,a=0.3)	article	copd__wikipedia.txt#q20	1
+bm25+cluster all(k=3,a=0.3)	article	covid19__wikipedia.txt#q21	7
+bm25+cluster all(k=3,a=0.3)	article	covid19__wikipedia.txt#q22	7
+bm25+cluster all(k=3,a=0.3)	article	covid19__wikipedia.txt#q23	1
+bm25+cluster all(k=3,a=0.3)	article	sinusitis__wikipedia.txt#q24	1
+bm25+cluster all(k=3,a=0.3)	article	sinusitis__wikipedia.txt#q25	3
+bm25+cluster all(k=3,a=0.3)	article	sinusitis__wikipedia.txt#q26	1
+bm25+cluster all(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q27	9
+bm25+cluster all(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q28	4
+bm25+cluster all(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q29	1
+bm25+cluster all(k=3,a=0.3)	article	tonsillitis__wikipedia.txt#q30	1
+bm25+cluster all(k=3,a=0.3)	article	tonsillitis__wikipedia.txt#q31	3
+bm25+cluster all(k=3,a=0.3)	article	tonsillitis__wikipedia.txt#q32	2
+bm25+cluster all(k=3,a=0.3)	article	ear_infection__wikipedia.txt#q33	10
+bm25+cluster all(k=3,a=0.3)	article	ear_infection__wikipedia.txt#q34	38
+bm25+cluster all(k=3,a=0.3)	article	ear_infection__wikipedia.txt#q35	1
+bm25+cluster all(k=3,a=0.3)	article	conjunctivitis__wikipedia.txt#q36	4
+bm25+cluster all(k=3,a=0.3)	article	conjunctivitis__wikipedia.txt#q37	24
+bm25+cluster all(k=3,a=0.3)	article	conjunctivitis__wikipedia.txt#q38	4
+bm25+cluster all(k=3,a=0.3)	article	allergic_rhinitis__wikipedia.txt#q39	1
+bm25+cluster all(k=3,a=0.3)	article	allergic_rhinitis__wikipedia.txt#q40	2
+bm25+cluster all(k=3,a=0.3)	article	allergic_rhinitis__wikipedia.txt#q41	1
+bm25+cluster all(k=3,a=0.3)	article	appendicitis__wikipedia.txt#q42	3
+bm25+cluster all(k=3,a=0.3)	article	appendicitis__wikipedia.txt#q43	5
+bm25+cluster all(k=3,a=0.3)	article	appendicitis__wikipedia.txt#q44	1
+bm25+cluster all(k=3,a=0.3)	article	gallstones__wikipedia.txt#q45	1
+bm25+cluster all(k=3,a=0.3)	article	gallstones__wikipedia.txt#q46	9
+bm25+cluster all(k=3,a=0.3)	article	gallstones__wikipedia.txt#q47	1
+bm25+cluster all(k=3,a=0.3)	article	pancreatitis__wikipedia.txt#q48	9
+bm25+cluster all(k=3,a=0.3)	article	pancreatitis__wikipedia.txt#q49	5
+bm25+cluster all(k=3,a=0.3)	article	pancreatitis__wikipedia.txt#q50	1
+bm25+cluster all(k=3,a=0.3)	article	gastroenteritis__wikipedia.txt#q51	1000
+bm25+cluster all(k=3,a=0.3)	article	gastroenteritis__wikipedia.txt#q52	1000
+bm25+cluster all(k=3,a=0.3)	article	gastroenteritis__wikipedia.txt#q53	7
+bm25+cluster all(k=3,a=0.3)	article	peptic_ulcer__wikipedia.txt#q54	1
+bm25+cluster all(k=3,a=0.3)	article	peptic_ulcer__wikipedia.txt#q55	17
+bm25+cluster all(k=3,a=0.3)	article	peptic_ulcer__wikipedia.txt#q56	1
+bm25+cluster all(k=3,a=0.3)	article	gerd__wikipedia.txt#q57	4
+bm25+cluster all(k=3,a=0.3)	article	gerd__wikipedia.txt#q58	14
+bm25+cluster all(k=3,a=0.3)	article	gerd__wikipedia.txt#q59	2
+bm25+cluster all(k=3,a=0.3)	article	ibs__wikipedia.txt#q60	1000
+bm25+cluster all(k=3,a=0.3)	article	ibs__wikipedia.txt#q61	1000
+bm25+cluster all(k=3,a=0.3)	article	ibs__wikipedia.txt#q62	1
+bm25+cluster all(k=3,a=0.3)	article	crohns__wikipedia.txt#q63	5
+bm25+cluster all(k=3,a=0.3)	article	crohns__wikipedia.txt#q64	28
+bm25+cluster all(k=3,a=0.3)	article	crohns__wikipedia.txt#q65	5
+bm25+cluster all(k=3,a=0.3)	article	ulcerative_colitis__wikipedia.txt#q66	1000
+bm25+cluster all(k=3,a=0.3)	article	ulcerative_colitis__wikipedia.txt#q67	6
+bm25+cluster all(k=3,a=0.3)	article	ulcerative_colitis__wikipedia.txt#q68	1
+bm25+cluster all(k=3,a=0.3)	article	celiac__wikipedia.txt#q69	14
+bm25+cluster all(k=3,a=0.3)	article	celiac__wikipedia.txt#q70	7
+bm25+cluster all(k=3,a=0.3)	article	celiac__wikipedia.txt#q71	1
+bm25+cluster all(k=3,a=0.3)	article	hepatitis__wikipedia.txt#q72	8
+bm25+cluster all(k=3,a=0.3)	article	hepatitis__wikipedia.txt#q73	2
+bm25+cluster all(k=3,a=0.3)	article	hepatitis__wikipedia.txt#q74	3
+bm25+cluster all(k=3,a=0.3)	article	cirrhosis__wikipedia.txt#q75	1000
+bm25+cluster all(k=3,a=0.3)	article	cirrhosis__wikipedia.txt#q76	46
+bm25+cluster all(k=3,a=0.3)	article	cirrhosis__wikipedia.txt#q77	1
+bm25+cluster all(k=3,a=0.3)	article	hemorrhoids__wikipedia.txt#q78	2
+bm25+cluster all(k=3,a=0.3)	article	hemorrhoids__wikipedia.txt#q79	10
+bm25+cluster all(k=3,a=0.3)	article	hemorrhoids__wikipedia.txt#q80	1
+bm25+cluster all(k=3,a=0.3)	article	kidney_stones__wikipedia.txt#q81	3
+bm25+cluster all(k=3,a=0.3)	article	kidney_stones__wikipedia.txt#q82	17
+bm25+cluster all(k=3,a=0.3)	article	kidney_stones__wikipedia.txt#q83	1
+bm25+cluster all(k=3,a=0.3)	article	uti__wikipedia.txt#q84	15
+bm25+cluster all(k=3,a=0.3)	article	uti__wikipedia.txt#q85	29
+bm25+cluster all(k=3,a=0.3)	article	uti__wikipedia.txt#q86	3
+bm25+cluster all(k=3,a=0.3)	article	chronic_kidney_disease__wikipedia.txt#q87	17
+bm25+cluster all(k=3,a=0.3)	article	chronic_kidney_disease__wikipedia.txt#q88	26
+bm25+cluster all(k=3,a=0.3)	article	chronic_kidney_disease__wikipedia.txt#q89	1
+bm25+cluster all(k=3,a=0.3)	article	bph__wikipedia.txt#q90	3
+bm25+cluster all(k=3,a=0.3)	article	bph__wikipedia.txt#q91	1
+bm25+cluster all(k=3,a=0.3)	article	bph__wikipedia.txt#q92	1
+bm25+cluster all(k=3,a=0.3)	article	type2_diabetes__wikipedia.txt#q93	30
+bm25+cluster all(k=3,a=0.3)	article	type2_diabetes__wikipedia.txt#q94	12
+bm25+cluster all(k=3,a=0.3)	article	type2_diabetes__wikipedia.txt#q95	1
+bm25+cluster all(k=3,a=0.3)	article	type1_diabetes__wikipedia.txt#q96	12
+bm25+cluster all(k=3,a=0.3)	article	type1_diabetes__wikipedia.txt#q97	18
+bm25+cluster all(k=3,a=0.3)	article	type1_diabetes__wikipedia.txt#q98	4
+bm25+cluster all(k=3,a=0.3)	article	hypothyroidism__wikipedia.txt#q99	19
+bm25+cluster all(k=3,a=0.3)	article	hypothyroidism__wikipedia.txt#q100	10
+bm25+cluster all(k=3,a=0.3)	article	hypothyroidism__wikipedia.txt#q101	1
+bm25+cluster all(k=3,a=0.3)	article	hyperthyroidism__wikipedia.txt#q102	1000
+bm25+cluster all(k=3,a=0.3)	article	hyperthyroidism__wikipedia.txt#q103	17
+bm25+cluster all(k=3,a=0.3)	article	hyperthyroidism__wikipedia.txt#q104	1
+bm25+cluster all(k=3,a=0.3)	article	anemia__wikipedia.txt#q105	13
+bm25+cluster all(k=3,a=0.3)	article	anemia__wikipedia.txt#q106	26
+bm25+cluster all(k=3,a=0.3)	article	anemia__wikipedia.txt#q107	1
+bm25+cluster all(k=3,a=0.3)	article	hypertension__wikipedia.txt#q108	33
+bm25+cluster all(k=3,a=0.3)	article	hypertension__wikipedia.txt#q109	1000
+bm25+cluster all(k=3,a=0.3)	article	hypertension__wikipedia.txt#q110	3
+bm25+cluster all(k=3,a=0.3)	article	heart_attack__wikipedia.txt#q111	4
+bm25+cluster all(k=3,a=0.3)	article	heart_attack__wikipedia.txt#q112	3
+bm25+cluster all(k=3,a=0.3)	article	heart_attack__wikipedia.txt#q113	3
+bm25+cluster all(k=3,a=0.3)	article	heart_failure__wikipedia.txt#q114	4
+bm25+cluster all(k=3,a=0.3)	article	heart_failure__wikipedia.txt#q115	41
+bm25+cluster all(k=3,a=0.3)	article	heart_failure__wikipedia.txt#q116	2
+bm25+cluster all(k=3,a=0.3)	article	atrial_fibrillation__wikipedia.txt#q117	4
+bm25+cluster all(k=3,a=0.3)	article	atrial_fibrillation__wikipedia.txt#q118	1
+bm25+cluster all(k=3,a=0.3)	article	atrial_fibrillation__wikipedia.txt#q119	1
+bm25+cluster all(k=3,a=0.3)	article	angina__wikipedia.txt#q120	1
+bm25+cluster all(k=3,a=0.3)	article	angina__wikipedia.txt#q121	34
+bm25+cluster all(k=3,a=0.3)	article	angina__wikipedia.txt#q122	1
+bm25+cluster all(k=3,a=0.3)	article	stroke__wikipedia.txt#q123	47
+bm25+cluster all(k=3,a=0.3)	article	stroke__wikipedia.txt#q124	27
+bm25+cluster all(k=3,a=0.3)	article	stroke__wikipedia.txt#q125	3
+bm25+cluster all(k=3,a=0.3)	article	dvt__wikipedia.txt#q126	6
+bm25+cluster all(k=3,a=0.3)	article	dvt__wikipedia.txt#q127	1
+bm25+cluster all(k=3,a=0.3)	article	dvt__wikipedia.txt#q128	1
+bm25+cluster all(k=3,a=0.3)	article	pulmonary_embolism__wikipedia.txt#q129	10
+bm25+cluster all(k=3,a=0.3)	article	pulmonary_embolism__wikipedia.txt#q130	3
+bm25+cluster all(k=3,a=0.3)	article	pulmonary_embolism__wikipedia.txt#q131	1
+bm25+cluster all(k=3,a=0.3)	article	varicose_veins__wikipedia.txt#q132	5
+bm25+cluster all(k=3,a=0.3)	article	varicose_veins__wikipedia.txt#q133	1
+bm25+cluster all(k=3,a=0.3)	article	varicose_veins__wikipedia.txt#q134	1
+bm25+cluster all(k=3,a=0.3)	article	migraine__wikipedia.txt#q135	2
+bm25+cluster all(k=3,a=0.3)	article	migraine__wikipedia.txt#q136	11
+bm25+cluster all(k=3,a=0.3)	article	migraine__wikipedia.txt#q137	1
+bm25+cluster all(k=3,a=0.3)	article	epilepsy__wikipedia.txt#q138	28
+bm25+cluster all(k=3,a=0.3)	article	epilepsy__wikipedia.txt#q139	1
+bm25+cluster all(k=3,a=0.3)	article	epilepsy__wikipedia.txt#q140	1
+bm25+cluster all(k=3,a=0.3)	article	parkinsons__wikipedia.txt#q141	5
+bm25+cluster all(k=3,a=0.3)	article	parkinsons__wikipedia.txt#q142	9
+bm25+cluster all(k=3,a=0.3)	article	parkinsons__wikipedia.txt#q143	1
+bm25+cluster all(k=3,a=0.3)	article	alzheimers__wikipedia.txt#q144	30
+bm25+cluster all(k=3,a=0.3)	article	alzheimers__wikipedia.txt#q145	9
+bm25+cluster all(k=3,a=0.3)	article	alzheimers__wikipedia.txt#q146	2
+bm25+cluster all(k=3,a=0.3)	article	multiple_sclerosis__wikipedia.txt#q147	6
+bm25+cluster all(k=3,a=0.3)	article	multiple_sclerosis__wikipedia.txt#q148	1
+bm25+cluster all(k=3,a=0.3)	article	multiple_sclerosis__wikipedia.txt#q149	2
+bm25+cluster all(k=3,a=0.3)	article	meningitis__wikipedia.txt#q150	17
+bm25+cluster all(k=3,a=0.3)	article	meningitis__wikipedia.txt#q151	2
+bm25+cluster all(k=3,a=0.3)	article	meningitis__wikipedia.txt#q152	1
+bm25+cluster all(k=3,a=0.3)	article	concussion__wikipedia.txt#q153	35
+bm25+cluster all(k=3,a=0.3)	article	concussion__wikipedia.txt#q154	12
+bm25+cluster all(k=3,a=0.3)	article	concussion__wikipedia.txt#q155	1
+bm25+cluster all(k=3,a=0.3)	article	bell_palsy__wikipedia.txt#q156	6
+bm25+cluster all(k=3,a=0.3)	article	bell_palsy__wikipedia.txt#q157	14
+bm25+cluster all(k=3,a=0.3)	article	bell_palsy__wikipedia.txt#q158	1
+bm25+cluster all(k=3,a=0.3)	article	vertigo__wikipedia.txt#q159	14
+bm25+cluster all(k=3,a=0.3)	article	vertigo__wikipedia.txt#q160	13
+bm25+cluster all(k=3,a=0.3)	article	vertigo__wikipedia.txt#q161	1
+bm25+cluster all(k=3,a=0.3)	article	tinnitus__wikipedia.txt#q162	2
+bm25+cluster all(k=3,a=0.3)	article	tinnitus__wikipedia.txt#q163	3
+bm25+cluster all(k=3,a=0.3)	article	tinnitus__wikipedia.txt#q164	1
+bm25+cluster all(k=3,a=0.3)	article	depression__wikipedia.txt#q165	24
+bm25+cluster all(k=3,a=0.3)	article	depression__wikipedia.txt#q166	10
+bm25+cluster all(k=3,a=0.3)	article	depression__wikipedia.txt#q167	1
+bm25+cluster all(k=3,a=0.3)	article	anxiety__wikipedia.txt#q168	8
+bm25+cluster all(k=3,a=0.3)	article	anxiety__wikipedia.txt#q169	26
+bm25+cluster all(k=3,a=0.3)	article	anxiety__wikipedia.txt#q170	1
+bm25+cluster all(k=3,a=0.3)	article	bipolar__wikipedia.txt#q171	13
+bm25+cluster all(k=3,a=0.3)	article	bipolar__wikipedia.txt#q172	5
+bm25+cluster all(k=3,a=0.3)	article	bipolar__wikipedia.txt#q173	1
+bm25+cluster all(k=3,a=0.3)	article	schizophrenia__wikipedia.txt#q174	8
+bm25+cluster all(k=3,a=0.3)	article	schizophrenia__wikipedia.txt#q175	27
+bm25+cluster all(k=3,a=0.3)	article	schizophrenia__wikipedia.txt#q176	1
+bm25+cluster all(k=3,a=0.3)	article	adhd__wikipedia.txt#q177	35
+bm25+cluster all(k=3,a=0.3)	article	adhd__wikipedia.txt#q178	14
+bm25+cluster all(k=3,a=0.3)	article	adhd__wikipedia.txt#q179	1
+bm25+cluster all(k=3,a=0.3)	article	insomnia__wikipedia.txt#q180	3
+bm25+cluster all(k=3,a=0.3)	article	insomnia__wikipedia.txt#q181	1
+bm25+cluster all(k=3,a=0.3)	article	insomnia__wikipedia.txt#q182	1
+bm25+cluster all(k=3,a=0.3)	article	sleep_apnea__wikipedia.txt#q183	5
+bm25+cluster all(k=3,a=0.3)	article	sleep_apnea__wikipedia.txt#q184	8
+bm25+cluster all(k=3,a=0.3)	article	sleep_apnea__wikipedia.txt#q185	1
+bm25+cluster all(k=3,a=0.3)	article	rheumatoid_arthritis__wikipedia.txt#q186	2
+bm25+cluster all(k=3,a=0.3)	article	rheumatoid_arthritis__wikipedia.txt#q187	2
+bm25+cluster all(k=3,a=0.3)	article	rheumatoid_arthritis__wikipedia.txt#q188	1
+bm25+cluster all(k=3,a=0.3)	article	osteoarthritis__wikipedia.txt#q189	3
+bm25+cluster all(k=3,a=0.3)	article	osteoarthritis__wikipedia.txt#q190	18
+bm25+cluster all(k=3,a=0.3)	article	osteoarthritis__wikipedia.txt#q191	1
+bm25+cluster all(k=3,a=0.3)	article	gout__wikipedia.txt#q192	1
+bm25+cluster all(k=3,a=0.3)	article	gout__wikipedia.txt#q193	7
+bm25+cluster all(k=3,a=0.3)	article	gout__wikipedia.txt#q194	1
+bm25+cluster all(k=3,a=0.3)	article	osteoporosis__wikipedia.txt#q195	3
+bm25+cluster all(k=3,a=0.3)	article	osteoporosis__wikipedia.txt#q196	4
+bm25+cluster all(k=3,a=0.3)	article	osteoporosis__wikipedia.txt#q197	1
+bm25+cluster all(k=3,a=0.3)	article	lupus__wikipedia.txt#q198	3
+bm25+cluster all(k=3,a=0.3)	article	lupus__wikipedia.txt#q199	3
+bm25+cluster all(k=3,a=0.3)	article	lupus__wikipedia.txt#q200	1
+bm25+cluster all(k=3,a=0.3)	article	fibromyalgia__wikipedia.txt#q201	60
+bm25+cluster all(k=3,a=0.3)	article	fibromyalgia__wikipedia.txt#q202	36
+bm25+cluster all(k=3,a=0.3)	article	fibromyalgia__wikipedia.txt#q203	1
+bm25+cluster all(k=3,a=0.3)	article	carpal_tunnel__wikipedia.txt#q204	1
+bm25+cluster all(k=3,a=0.3)	article	carpal_tunnel__wikipedia.txt#q205	14
+bm25+cluster all(k=3,a=0.3)	article	carpal_tunnel__wikipedia.txt#q206	1
+bm25+cluster all(k=3,a=0.3)	article	sciatica__wikipedia.txt#q207	2
+bm25+cluster all(k=3,a=0.3)	article	sciatica__wikipedia.txt#q208	3
+bm25+cluster all(k=3,a=0.3)	article	sciatica__wikipedia.txt#q209	3
+bm25+cluster all(k=3,a=0.3)	article	psoriasis__wikipedia.txt#q210	2
+bm25+cluster all(k=3,a=0.3)	article	psoriasis__wikipedia.txt#q211	2
+bm25+cluster all(k=3,a=0.3)	article	psoriasis__wikipedia.txt#q212	1
+bm25+cluster all(k=3,a=0.3)	article	eczema__wikipedia.txt#q213	3
+bm25+cluster all(k=3,a=0.3)	article	eczema__wikipedia.txt#q214	28
+bm25+cluster all(k=3,a=0.3)	article	eczema__wikipedia.txt#q215	1
+bm25+cluster all(k=3,a=0.3)	article	shingles__wikipedia.txt#q216	4
+bm25+cluster all(k=3,a=0.3)	article	shingles__wikipedia.txt#q217	19
+bm25+cluster all(k=3,a=0.3)	article	shingles__wikipedia.txt#q218	1
+bm25+cluster all(k=3,a=0.3)	article	chickenpox__wikipedia.txt#q219	2
+bm25+cluster all(k=3,a=0.3)	article	chickenpox__wikipedia.txt#q220	2
+bm25+cluster all(k=3,a=0.3)	article	chickenpox__wikipedia.txt#q221	3
+bm25+cluster all(k=3,a=0.3)	article	measles__wikipedia.txt#q222	2
+bm25+cluster all(k=3,a=0.3)	article	measles__wikipedia.txt#q223	3
+bm25+cluster all(k=3,a=0.3)	article	measles__wikipedia.txt#q224	1
+bm25+cluster all(k=3,a=0.3)	article	mumps__wikipedia.txt#q225	24
+bm25+cluster all(k=3,a=0.3)	article	mumps__wikipedia.txt#q226	1
+bm25+cluster all(k=3,a=0.3)	article	mumps__wikipedia.txt#q227	1
+bm25+cluster all(k=3,a=0.3)	article	mononucleosis__wikipedia.txt#q228	2
+bm25+cluster all(k=3,a=0.3)	article	mononucleosis__wikipedia.txt#q229	4
+bm25+cluster all(k=3,a=0.3)	article	mononucleosis__wikipedia.txt#q230	1
+bm25+cluster all(k=3,a=0.3)	article	lyme_disease__wikipedia.txt#q231	8
+bm25+cluster all(k=3,a=0.3)	article	lyme_disease__wikipedia.txt#q232	1
+bm25+cluster all(k=3,a=0.3)	article	lyme_disease__wikipedia.txt#q233	1
+bm25+cluster all(k=3,a=0.3)	article	malaria__wikipedia.txt#q234	3
+bm25+cluster all(k=3,a=0.3)	article	malaria__wikipedia.txt#q235	4
+bm25+cluster all(k=3,a=0.3)	article	malaria__wikipedia.txt#q236	1
+bm25+cluster all(k=3,a=0.3)	article	dengue__wikipedia.txt#q237	3
+bm25+cluster all(k=3,a=0.3)	article	dengue__wikipedia.txt#q238	2
+bm25+cluster all(k=3,a=0.3)	article	dengue__wikipedia.txt#q239	11
+bm25+cluster all(k=3,a=0.3)	article	hiv__wikipedia.txt#q240	7
+bm25+cluster all(k=3,a=0.3)	article	hiv__wikipedia.txt#q241	20
+bm25+cluster all(k=3,a=0.3)	article	hiv__wikipedia.txt#q242	1
+bm25+cluster all(k=3,a=0.3)	article	sepsis__wikipedia.txt#q243	17
+bm25+cluster all(k=3,a=0.3)	article	sepsis__wikipedia.txt#q244	1
+bm25+cluster all(k=3,a=0.3)	article	sepsis__wikipedia.txt#q245	1
+bm25+cluster all(k=3,a=0.3)	article	food_poisoning__wikipedia.txt#q246	9
+bm25+cluster all(k=3,a=0.3)	article	food_poisoning__wikipedia.txt#q247	16
+bm25+cluster all(k=3,a=0.3)	article	food_poisoning__wikipedia.txt#q248	35
+bm25+cluster all(k=3,a=0.3)	article	anaphylaxis__wikipedia.txt#q249	14
+bm25+cluster all(k=3,a=0.3)	article	anaphylaxis__wikipedia.txt#q250	53
+bm25+cluster all(k=3,a=0.3)	article	anaphylaxis__wikipedia.txt#q251	2
+bm25+cluster all(k=3,a=0.3)	article	glaucoma__wikipedia.txt#q252	4
+bm25+cluster all(k=3,a=0.3)	article	glaucoma__wikipedia.txt#q253	1
+bm25+cluster all(k=3,a=0.3)	article	glaucoma__wikipedia.txt#q254	1
+bm25+cluster all(k=3,a=0.3)	article	cataract__wikipedia.txt#q255	2
+bm25+cluster all(k=3,a=0.3)	article	cataract__wikipedia.txt#q256	5
+bm25+cluster all(k=3,a=0.3)	article	cataract__wikipedia.txt#q257	1
+bm25+cluster all(k=3,a=0.3)	article	macular_degeneration__wikipedia.txt#q258	2
+bm25+cluster all(k=3,a=0.3)	article	macular_degeneration__wikipedia.txt#q259	17
+bm25+cluster all(k=3,a=0.3)	article	macular_degeneration__wikipedia.txt#q260	1
+bm25+cluster all(k=3,a=0.3)	article	endometriosis__wikipedia.txt#q261	2
+bm25+cluster all(k=3,a=0.3)	article	endometriosis__wikipedia.txt#q262	2
+bm25+cluster all(k=3,a=0.3)	article	endometriosis__wikipedia.txt#q263	3
+bm25+cluster all(k=3,a=0.3)	article	pcos__wikipedia.txt#q264	5
+bm25+cluster all(k=3,a=0.3)	article	pcos__wikipedia.txt#q265	2
+bm25+cluster all(k=3,a=0.3)	article	pcos__wikipedia.txt#q266	1
+bm25+cluster all(k=3,a=0.3)	article	lung_cancer__wikipedia.txt#q267	4
+bm25+cluster all(k=3,a=0.3)	article	lung_cancer__wikipedia.txt#q268	1
+bm25+cluster all(k=3,a=0.3)	article	lung_cancer__wikipedia.txt#q269	2
+bm25+cluster all(k=3,a=0.3)	article	breast_cancer__wikipedia.txt#q270	2
+bm25+cluster all(k=3,a=0.3)	article	breast_cancer__wikipedia.txt#q271	2
+bm25+cluster all(k=3,a=0.3)	article	breast_cancer__wikipedia.txt#q272	1
+bm25+cluster all(k=3,a=0.3)	article	colorectal_cancer__wikipedia.txt#q273	3
+bm25+cluster all(k=3,a=0.3)	article	colorectal_cancer__wikipedia.txt#q274	29
+bm25+cluster all(k=3,a=0.3)	article	colorectal_cancer__wikipedia.txt#q275	1
+bm25+cluster all(k=3,a=0.3)	article	leukemia__wikipedia.txt#q276	2
+bm25+cluster all(k=3,a=0.3)	article	leukemia__wikipedia.txt#q277	1
+bm25+cluster all(k=3,a=0.3)	article	leukemia__wikipedia.txt#q278	1
+bm25+cluster all(k=3,a=0.3)	article	melanoma__wikipedia.txt#q279	2
+bm25+cluster all(k=3,a=0.3)	article	melanoma__wikipedia.txt#q280	6
+bm25+cluster all(k=3,a=0.3)	article	melanoma__wikipedia.txt#q281	1
+bm25+cluster all(k=3,a=0.3)	article	prostate_cancer__wikipedia.txt#q282	2
+bm25+cluster all(k=3,a=0.3)	article	prostate_cancer__wikipedia.txt#q283	4
+bm25+cluster all(k=3,a=0.3)	article	prostate_cancer__wikipedia.txt#q284	2
+bm25+cluster all(k=3,a=0.3)	article	heat_stroke__wikipedia.txt#q285	12
+bm25+cluster all(k=3,a=0.3)	article	heat_stroke__wikipedia.txt#q286	1
+bm25+cluster all(k=3,a=0.3)	article	heat_stroke__wikipedia.txt#q287	1
+bm25+cluster all(k=3,a=0.3)	article	dehydration__wikipedia.txt#q288	1000
+bm25+cluster all(k=3,a=0.3)	article	dehydration__wikipedia.txt#q289	4
+bm25+cluster all(k=3,a=0.3)	article	dehydration__wikipedia.txt#q290	1
+bm25+cluster all(k=3,a=0.3)	article	scabies__wikipedia.txt#q291	5
+bm25+cluster all(k=3,a=0.3)	article	scabies__wikipedia.txt#q292	5
+bm25+cluster all(k=3,a=0.3)	article	scabies__wikipedia.txt#q293	1
+bm25+cluster all(k=3,a=0.3)	article	whooping_cough__wikipedia.txt#q294	1
+bm25+cluster all(k=3,a=0.3)	article	whooping_cough__wikipedia.txt#q295	4
+bm25+cluster all(k=3,a=0.3)	article	whooping_cough__wikipedia.txt#q296	1
+bm25+cluster L2(k=3,a=0.3)	article	asthma__wikipedia.txt#q0	25
+bm25+cluster L2(k=3,a=0.3)	article	asthma__wikipedia.txt#q1	5
+bm25+cluster L2(k=3,a=0.3)	article	asthma__wikipedia.txt#q2	1
+bm25+cluster L2(k=3,a=0.3)	article	pneumonia__wikipedia.txt#q3	3
+bm25+cluster L2(k=3,a=0.3)	article	pneumonia__wikipedia.txt#q4	4
+bm25+cluster L2(k=3,a=0.3)	article	pneumonia__wikipedia.txt#q5	1
+bm25+cluster L2(k=3,a=0.3)	article	influenza__wikipedia.txt#q6	16
+bm25+cluster L2(k=3,a=0.3)	article	influenza__wikipedia.txt#q7	13
+bm25+cluster L2(k=3,a=0.3)	article	influenza__wikipedia.txt#q8	10
+bm25+cluster L2(k=3,a=0.3)	article	common_cold__wikipedia.txt#q9	2
+bm25+cluster L2(k=3,a=0.3)	article	common_cold__wikipedia.txt#q10	1
+bm25+cluster L2(k=3,a=0.3)	article	common_cold__wikipedia.txt#q11	2
+bm25+cluster L2(k=3,a=0.3)	article	tuberculosis__wikipedia.txt#q12	49
+bm25+cluster L2(k=3,a=0.3)	article	tuberculosis__wikipedia.txt#q13	4
+bm25+cluster L2(k=3,a=0.3)	article	tuberculosis__wikipedia.txt#q14	1
+bm25+cluster L2(k=3,a=0.3)	article	bronchitis__wikipedia.txt#q15	1
+bm25+cluster L2(k=3,a=0.3)	article	bronchitis__wikipedia.txt#q16	4
+bm25+cluster L2(k=3,a=0.3)	article	bronchitis__wikipedia.txt#q17	2
+bm25+cluster L2(k=3,a=0.3)	article	copd__wikipedia.txt#q18	1
+bm25+cluster L2(k=3,a=0.3)	article	copd__wikipedia.txt#q19	13
+bm25+cluster L2(k=3,a=0.3)	article	copd__wikipedia.txt#q20	1
+bm25+cluster L2(k=3,a=0.3)	article	covid19__wikipedia.txt#q21	6
+bm25+cluster L2(k=3,a=0.3)	article	covid19__wikipedia.txt#q22	8
+bm25+cluster L2(k=3,a=0.3)	article	covid19__wikipedia.txt#q23	1
+bm25+cluster L2(k=3,a=0.3)	article	sinusitis__wikipedia.txt#q24	1
+bm25+cluster L2(k=3,a=0.3)	article	sinusitis__wikipedia.txt#q25	3
+bm25+cluster L2(k=3,a=0.3)	article	sinusitis__wikipedia.txt#q26	1
+bm25+cluster L2(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q27	7
+bm25+cluster L2(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q28	4
+bm25+cluster L2(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q29	1
+bm25+cluster L2(k=3,a=0.3)	article	tonsillitis__wikipedia.txt#q30	1
+bm25+cluster L2(k=3,a=0.3)	article	tonsillitis__wikipedia.txt#q31	3
+bm25+cluster L2(k=3,a=0.3)	article	tonsillitis__wikipedia.txt#q32	2
+bm25+cluster L2(k=3,a=0.3)	article	ear_infection__wikipedia.txt#q33	10
+bm25+cluster L2(k=3,a=0.3)	article	ear_infection__wikipedia.txt#q34	36
+bm25+cluster L2(k=3,a=0.3)	article	ear_infection__wikipedia.txt#q35	1
+bm25+cluster L2(k=3,a=0.3)	article	conjunctivitis__wikipedia.txt#q36	4
+bm25+cluster L2(k=3,a=0.3)	article	conjunctivitis__wikipedia.txt#q37	24
+bm25+cluster L2(k=3,a=0.3)	article	conjunctivitis__wikipedia.txt#q38	4
+bm25+cluster L2(k=3,a=0.3)	article	allergic_rhinitis__wikipedia.txt#q39	2
+bm25+cluster L2(k=3,a=0.3)	article	allergic_rhinitis__wikipedia.txt#q40	2
+bm25+cluster L2(k=3,a=0.3)	article	allergic_rhinitis__wikipedia.txt#q41	1
+bm25+cluster L2(k=3,a=0.3)	article	appendicitis__wikipedia.txt#q42	2
+bm25+cluster L2(k=3,a=0.3)	article	appendicitis__wikipedia.txt#q43	5
+bm25+cluster L2(k=3,a=0.3)	article	appendicitis__wikipedia.txt#q44	1
+bm25+cluster L2(k=3,a=0.3)	article	gallstones__wikipedia.txt#q45	1
+bm25+cluster L2(k=3,a=0.3)	article	gallstones__wikipedia.txt#q46	9
+bm25+cluster L2(k=3,a=0.3)	article	gallstones__wikipedia.txt#q47	1
+bm25+cluster L2(k=3,a=0.3)	article	pancreatitis__wikipedia.txt#q48	9
+bm25+cluster L2(k=3,a=0.3)	article	pancreatitis__wikipedia.txt#q49	6
+bm25+cluster L2(k=3,a=0.3)	article	pancreatitis__wikipedia.txt#q50	1
+bm25+cluster L2(k=3,a=0.3)	article	gastroenteritis__wikipedia.txt#q51	1000
+bm25+cluster L2(k=3,a=0.3)	article	gastroenteritis__wikipedia.txt#q52	1000
+bm25+cluster L2(k=3,a=0.3)	article	gastroenteritis__wikipedia.txt#q53	6
+bm25+cluster L2(k=3,a=0.3)	article	peptic_ulcer__wikipedia.txt#q54	1
+bm25+cluster L2(k=3,a=0.3)	article	peptic_ulcer__wikipedia.txt#q55	19
+bm25+cluster L2(k=3,a=0.3)	article	peptic_ulcer__wikipedia.txt#q56	2
+bm25+cluster L2(k=3,a=0.3)	article	gerd__wikipedia.txt#q57	4
+bm25+cluster L2(k=3,a=0.3)	article	gerd__wikipedia.txt#q58	14
+bm25+cluster L2(k=3,a=0.3)	article	gerd__wikipedia.txt#q59	2
+bm25+cluster L2(k=3,a=0.3)	article	ibs__wikipedia.txt#q60	1000
+bm25+cluster L2(k=3,a=0.3)	article	ibs__wikipedia.txt#q61	1000
+bm25+cluster L2(k=3,a=0.3)	article	ibs__wikipedia.txt#q62	1
+bm25+cluster L2(k=3,a=0.3)	article	crohns__wikipedia.txt#q63	6
+bm25+cluster L2(k=3,a=0.3)	article	crohns__wikipedia.txt#q64	26
+bm25+cluster L2(k=3,a=0.3)	article	crohns__wikipedia.txt#q65	5
+bm25+cluster L2(k=3,a=0.3)	article	ulcerative_colitis__wikipedia.txt#q66	1000
+bm25+cluster L2(k=3,a=0.3)	article	ulcerative_colitis__wikipedia.txt#q67	6
+bm25+cluster L2(k=3,a=0.3)	article	ulcerative_colitis__wikipedia.txt#q68	1
+bm25+cluster L2(k=3,a=0.3)	article	celiac__wikipedia.txt#q69	14
+bm25+cluster L2(k=3,a=0.3)	article	celiac__wikipedia.txt#q70	6
+bm25+cluster L2(k=3,a=0.3)	article	celiac__wikipedia.txt#q71	1
+bm25+cluster L2(k=3,a=0.3)	article	hepatitis__wikipedia.txt#q72	8
+bm25+cluster L2(k=3,a=0.3)	article	hepatitis__wikipedia.txt#q73	1
+bm25+cluster L2(k=3,a=0.3)	article	hepatitis__wikipedia.txt#q74	4
+bm25+cluster L2(k=3,a=0.3)	article	cirrhosis__wikipedia.txt#q75	50
+bm25+cluster L2(k=3,a=0.3)	article	cirrhosis__wikipedia.txt#q76	45
+bm25+cluster L2(k=3,a=0.3)	article	cirrhosis__wikipedia.txt#q77	1
+bm25+cluster L2(k=3,a=0.3)	article	hemorrhoids__wikipedia.txt#q78	2
+bm25+cluster L2(k=3,a=0.3)	article	hemorrhoids__wikipedia.txt#q79	10
+bm25+cluster L2(k=3,a=0.3)	article	hemorrhoids__wikipedia.txt#q80	1
+bm25+cluster L2(k=3,a=0.3)	article	kidney_stones__wikipedia.txt#q81	3
+bm25+cluster L2(k=3,a=0.3)	article	kidney_stones__wikipedia.txt#q82	13
+bm25+cluster L2(k=3,a=0.3)	article	kidney_stones__wikipedia.txt#q83	1
+bm25+cluster L2(k=3,a=0.3)	article	uti__wikipedia.txt#q84	16
+bm25+cluster L2(k=3,a=0.3)	article	uti__wikipedia.txt#q85	35
+bm25+cluster L2(k=3,a=0.3)	article	uti__wikipedia.txt#q86	2
+bm25+cluster L2(k=3,a=0.3)	article	chronic_kidney_disease__wikipedia.txt#q87	19
+bm25+cluster L2(k=3,a=0.3)	article	chronic_kidney_disease__wikipedia.txt#q88	27
+bm25+cluster L2(k=3,a=0.3)	article	chronic_kidney_disease__wikipedia.txt#q89	1
+bm25+cluster L2(k=3,a=0.3)	article	bph__wikipedia.txt#q90	3
+bm25+cluster L2(k=3,a=0.3)	article	bph__wikipedia.txt#q91	2
+bm25+cluster L2(k=3,a=0.3)	article	bph__wikipedia.txt#q92	1
+bm25+cluster L2(k=3,a=0.3)	article	type2_diabetes__wikipedia.txt#q93	28
+bm25+cluster L2(k=3,a=0.3)	article	type2_diabetes__wikipedia.txt#q94	11
+bm25+cluster L2(k=3,a=0.3)	article	type2_diabetes__wikipedia.txt#q95	1
+bm25+cluster L2(k=3,a=0.3)	article	type1_diabetes__wikipedia.txt#q96	11
+bm25+cluster L2(k=3,a=0.3)	article	type1_diabetes__wikipedia.txt#q97	20
+bm25+cluster L2(k=3,a=0.3)	article	type1_diabetes__wikipedia.txt#q98	5
+bm25+cluster L2(k=3,a=0.3)	article	hypothyroidism__wikipedia.txt#q99	21
+bm25+cluster L2(k=3,a=0.3)	article	hypothyroidism__wikipedia.txt#q100	10
+bm25+cluster L2(k=3,a=0.3)	article	hypothyroidism__wikipedia.txt#q101	1
+bm25+cluster L2(k=3,a=0.3)	article	hyperthyroidism__wikipedia.txt#q102	1000
+bm25+cluster L2(k=3,a=0.3)	article	hyperthyroidism__wikipedia.txt#q103	18
+bm25+cluster L2(k=3,a=0.3)	article	hyperthyroidism__wikipedia.txt#q104	1
+bm25+cluster L2(k=3,a=0.3)	article	anemia__wikipedia.txt#q105	13
+bm25+cluster L2(k=3,a=0.3)	article	anemia__wikipedia.txt#q106	20
+bm25+cluster L2(k=3,a=0.3)	article	anemia__wikipedia.txt#q107	1
+bm25+cluster L2(k=3,a=0.3)	article	hypertension__wikipedia.txt#q108	32
+bm25+cluster L2(k=3,a=0.3)	article	hypertension__wikipedia.txt#q109	1000
+bm25+cluster L2(k=3,a=0.3)	article	hypertension__wikipedia.txt#q110	4
+bm25+cluster L2(k=3,a=0.3)	article	heart_attack__wikipedia.txt#q111	4
+bm25+cluster L2(k=3,a=0.3)	article	heart_attack__wikipedia.txt#q112	3
+bm25+cluster L2(k=3,a=0.3)	article	heart_attack__wikipedia.txt#q113	3
+bm25+cluster L2(k=3,a=0.3)	article	heart_failure__wikipedia.txt#q114	3
+bm25+cluster L2(k=3,a=0.3)	article	heart_failure__wikipedia.txt#q115	34
+bm25+cluster L2(k=3,a=0.3)	article	heart_failure__wikipedia.txt#q116	2
+bm25+cluster L2(k=3,a=0.3)	article	atrial_fibrillation__wikipedia.txt#q117	7
+bm25+cluster L2(k=3,a=0.3)	article	atrial_fibrillation__wikipedia.txt#q118	3
+bm25+cluster L2(k=3,a=0.3)	article	atrial_fibrillation__wikipedia.txt#q119	1
+bm25+cluster L2(k=3,a=0.3)	article	angina__wikipedia.txt#q120	1
+bm25+cluster L2(k=3,a=0.3)	article	angina__wikipedia.txt#q121	31
+bm25+cluster L2(k=3,a=0.3)	article	angina__wikipedia.txt#q122	1
+bm25+cluster L2(k=3,a=0.3)	article	stroke__wikipedia.txt#q123	37
+bm25+cluster L2(k=3,a=0.3)	article	stroke__wikipedia.txt#q124	26
+bm25+cluster L2(k=3,a=0.3)	article	stroke__wikipedia.txt#q125	3
+bm25+cluster L2(k=3,a=0.3)	article	dvt__wikipedia.txt#q126	6
+bm25+cluster L2(k=3,a=0.3)	article	dvt__wikipedia.txt#q127	1
+bm25+cluster L2(k=3,a=0.3)	article	dvt__wikipedia.txt#q128	1
+bm25+cluster L2(k=3,a=0.3)	article	pulmonary_embolism__wikipedia.txt#q129	9
+bm25+cluster L2(k=3,a=0.3)	article	pulmonary_embolism__wikipedia.txt#q130	3
+bm25+cluster L2(k=3,a=0.3)	article	pulmonary_embolism__wikipedia.txt#q131	1
+bm25+cluster L2(k=3,a=0.3)	article	varicose_veins__wikipedia.txt#q132	6
+bm25+cluster L2(k=3,a=0.3)	article	varicose_veins__wikipedia.txt#q133	1
+bm25+cluster L2(k=3,a=0.3)	article	varicose_veins__wikipedia.txt#q134	1
+bm25+cluster L2(k=3,a=0.3)	article	migraine__wikipedia.txt#q135	2
+bm25+cluster L2(k=3,a=0.3)	article	migraine__wikipedia.txt#q136	10
+bm25+cluster L2(k=3,a=0.3)	article	migraine__wikipedia.txt#q137	1
+bm25+cluster L2(k=3,a=0.3)	article	epilepsy__wikipedia.txt#q138	27
+bm25+cluster L2(k=3,a=0.3)	article	epilepsy__wikipedia.txt#q139	1
+bm25+cluster L2(k=3,a=0.3)	article	epilepsy__wikipedia.txt#q140	1
+bm25+cluster L2(k=3,a=0.3)	article	parkinsons__wikipedia.txt#q141	5
+bm25+cluster L2(k=3,a=0.3)	article	parkinsons__wikipedia.txt#q142	9
+bm25+cluster L2(k=3,a=0.3)	article	parkinsons__wikipedia.txt#q143	1
+bm25+cluster L2(k=3,a=0.3)	article	alzheimers__wikipedia.txt#q144	29
+bm25+cluster L2(k=3,a=0.3)	article	alzheimers__wikipedia.txt#q145	9
+bm25+cluster L2(k=3,a=0.3)	article	alzheimers__wikipedia.txt#q146	2
+bm25+cluster L2(k=3,a=0.3)	article	multiple_sclerosis__wikipedia.txt#q147	6
+bm25+cluster L2(k=3,a=0.3)	article	multiple_sclerosis__wikipedia.txt#q148	1
+bm25+cluster L2(k=3,a=0.3)	article	multiple_sclerosis__wikipedia.txt#q149	2
+bm25+cluster L2(k=3,a=0.3)	article	meningitis__wikipedia.txt#q150	17
+bm25+cluster L2(k=3,a=0.3)	article	meningitis__wikipedia.txt#q151	4
+bm25+cluster L2(k=3,a=0.3)	article	meningitis__wikipedia.txt#q152	1
+bm25+cluster L2(k=3,a=0.3)	article	concussion__wikipedia.txt#q153	36
+bm25+cluster L2(k=3,a=0.3)	article	concussion__wikipedia.txt#q154	14
+bm25+cluster L2(k=3,a=0.3)	article	concussion__wikipedia.txt#q155	1
+bm25+cluster L2(k=3,a=0.3)	article	bell_palsy__wikipedia.txt#q156	6
+bm25+cluster L2(k=3,a=0.3)	article	bell_palsy__wikipedia.txt#q157	11
+bm25+cluster L2(k=3,a=0.3)	article	bell_palsy__wikipedia.txt#q158	1
+bm25+cluster L2(k=3,a=0.3)	article	vertigo__wikipedia.txt#q159	15
+bm25+cluster L2(k=3,a=0.3)	article	vertigo__wikipedia.txt#q160	8
+bm25+cluster L2(k=3,a=0.3)	article	vertigo__wikipedia.txt#q161	1
+bm25+cluster L2(k=3,a=0.3)	article	tinnitus__wikipedia.txt#q162	2
+bm25+cluster L2(k=3,a=0.3)	article	tinnitus__wikipedia.txt#q163	3
+bm25+cluster L2(k=3,a=0.3)	article	tinnitus__wikipedia.txt#q164	1
+bm25+cluster L2(k=3,a=0.3)	article	depression__wikipedia.txt#q165	29
+bm25+cluster L2(k=3,a=0.3)	article	depression__wikipedia.txt#q166	10
+bm25+cluster L2(k=3,a=0.3)	article	depression__wikipedia.txt#q167	1
+bm25+cluster L2(k=3,a=0.3)	article	anxiety__wikipedia.txt#q168	8
+bm25+cluster L2(k=3,a=0.3)	article	anxiety__wikipedia.txt#q169	24
+bm25+cluster L2(k=3,a=0.3)	article	anxiety__wikipedia.txt#q170	1
+bm25+cluster L2(k=3,a=0.3)	article	bipolar__wikipedia.txt#q171	12
+bm25+cluster L2(k=3,a=0.3)	article	bipolar__wikipedia.txt#q172	7
+bm25+cluster L2(k=3,a=0.3)	article	bipolar__wikipedia.txt#q173	1
+bm25+cluster L2(k=3,a=0.3)	article	schizophrenia__wikipedia.txt#q174	6
+bm25+cluster L2(k=3,a=0.3)	article	schizophrenia__wikipedia.txt#q175	21
+bm25+cluster L2(k=3,a=0.3)	article	schizophrenia__wikipedia.txt#q176	1
+bm25+cluster L2(k=3,a=0.3)	article	adhd__wikipedia.txt#q177	32
+bm25+cluster L2(k=3,a=0.3)	article	adhd__wikipedia.txt#q178	14
+bm25+cluster L2(k=3,a=0.3)	article	adhd__wikipedia.txt#q179	1
+bm25+cluster L2(k=3,a=0.3)	article	insomnia__wikipedia.txt#q180	5
+bm25+cluster L2(k=3,a=0.3)	article	insomnia__wikipedia.txt#q181	1
+bm25+cluster L2(k=3,a=0.3)	article	insomnia__wikipedia.txt#q182	1
+bm25+cluster L2(k=3,a=0.3)	article	sleep_apnea__wikipedia.txt#q183	4
+bm25+cluster L2(k=3,a=0.3)	article	sleep_apnea__wikipedia.txt#q184	9
+bm25+cluster L2(k=3,a=0.3)	article	sleep_apnea__wikipedia.txt#q185	1
+bm25+cluster L2(k=3,a=0.3)	article	rheumatoid_arthritis__wikipedia.txt#q186	2
+bm25+cluster L2(k=3,a=0.3)	article	rheumatoid_arthritis__wikipedia.txt#q187	2
+bm25+cluster L2(k=3,a=0.3)	article	rheumatoid_arthritis__wikipedia.txt#q188	1
+bm25+cluster L2(k=3,a=0.3)	article	osteoarthritis__wikipedia.txt#q189	3
+bm25+cluster L2(k=3,a=0.3)	article	osteoarthritis__wikipedia.txt#q190	21
+bm25+cluster L2(k=3,a=0.3)	article	osteoarthritis__wikipedia.txt#q191	1
+bm25+cluster L2(k=3,a=0.3)	article	gout__wikipedia.txt#q192	1
+bm25+cluster L2(k=3,a=0.3)	article	gout__wikipedia.txt#q193	7
+bm25+cluster L2(k=3,a=0.3)	article	gout__wikipedia.txt#q194	1
+bm25+cluster L2(k=3,a=0.3)	article	osteoporosis__wikipedia.txt#q195	3
+bm25+cluster L2(k=3,a=0.3)	article	osteoporosis__wikipedia.txt#q196	3
+bm25+cluster L2(k=3,a=0.3)	article	osteoporosis__wikipedia.txt#q197	1
+bm25+cluster L2(k=3,a=0.3)	article	lupus__wikipedia.txt#q198	3
+bm25+cluster L2(k=3,a=0.3)	article	lupus__wikipedia.txt#q199	3
+bm25+cluster L2(k=3,a=0.3)	article	lupus__wikipedia.txt#q200	1
+bm25+cluster L2(k=3,a=0.3)	article	fibromyalgia__wikipedia.txt#q201	40
+bm25+cluster L2(k=3,a=0.3)	article	fibromyalgia__wikipedia.txt#q202	39
+bm25+cluster L2(k=3,a=0.3)	article	fibromyalgia__wikipedia.txt#q203	1
+bm25+cluster L2(k=3,a=0.3)	article	carpal_tunnel__wikipedia.txt#q204	1
+bm25+cluster L2(k=3,a=0.3)	article	carpal_tunnel__wikipedia.txt#q205	14
+bm25+cluster L2(k=3,a=0.3)	article	carpal_tunnel__wikipedia.txt#q206	1
+bm25+cluster L2(k=3,a=0.3)	article	sciatica__wikipedia.txt#q207	2
+bm25+cluster L2(k=3,a=0.3)	article	sciatica__wikipedia.txt#q208	3
+bm25+cluster L2(k=3,a=0.3)	article	sciatica__wikipedia.txt#q209	3
+bm25+cluster L2(k=3,a=0.3)	article	psoriasis__wikipedia.txt#q210	2
+bm25+cluster L2(k=3,a=0.3)	article	psoriasis__wikipedia.txt#q211	2
+bm25+cluster L2(k=3,a=0.3)	article	psoriasis__wikipedia.txt#q212	1
+bm25+cluster L2(k=3,a=0.3)	article	eczema__wikipedia.txt#q213	3
+bm25+cluster L2(k=3,a=0.3)	article	eczema__wikipedia.txt#q214	25
+bm25+cluster L2(k=3,a=0.3)	article	eczema__wikipedia.txt#q215	1
+bm25+cluster L2(k=3,a=0.3)	article	shingles__wikipedia.txt#q216	4
+bm25+cluster L2(k=3,a=0.3)	article	shingles__wikipedia.txt#q217	19
+bm25+cluster L2(k=3,a=0.3)	article	shingles__wikipedia.txt#q218	1
+bm25+cluster L2(k=3,a=0.3)	article	chickenpox__wikipedia.txt#q219	2
+bm25+cluster L2(k=3,a=0.3)	article	chickenpox__wikipedia.txt#q220	2
+bm25+cluster L2(k=3,a=0.3)	article	chickenpox__wikipedia.txt#q221	3
+bm25+cluster L2(k=3,a=0.3)	article	measles__wikipedia.txt#q222	2
+bm25+cluster L2(k=3,a=0.3)	article	measles__wikipedia.txt#q223	3
+bm25+cluster L2(k=3,a=0.3)	article	measles__wikipedia.txt#q224	1
+bm25+cluster L2(k=3,a=0.3)	article	mumps__wikipedia.txt#q225	29
+bm25+cluster L2(k=3,a=0.3)	article	mumps__wikipedia.txt#q226	1
+bm25+cluster L2(k=3,a=0.3)	article	mumps__wikipedia.txt#q227	1
+bm25+cluster L2(k=3,a=0.3)	article	mononucleosis__wikipedia.txt#q228	2
+bm25+cluster L2(k=3,a=0.3)	article	mononucleosis__wikipedia.txt#q229	4
+bm25+cluster L2(k=3,a=0.3)	article	mononucleosis__wikipedia.txt#q230	1
+bm25+cluster L2(k=3,a=0.3)	article	lyme_disease__wikipedia.txt#q231	9
+bm25+cluster L2(k=3,a=0.3)	article	lyme_disease__wikipedia.txt#q232	2
+bm25+cluster L2(k=3,a=0.3)	article	lyme_disease__wikipedia.txt#q233	1
+bm25+cluster L2(k=3,a=0.3)	article	malaria__wikipedia.txt#q234	4
+bm25+cluster L2(k=3,a=0.3)	article	malaria__wikipedia.txt#q235	4
+bm25+cluster L2(k=3,a=0.3)	article	malaria__wikipedia.txt#q236	1
+bm25+cluster L2(k=3,a=0.3)	article	dengue__wikipedia.txt#q237	5
+bm25+cluster L2(k=3,a=0.3)	article	dengue__wikipedia.txt#q238	2
+bm25+cluster L2(k=3,a=0.3)	article	dengue__wikipedia.txt#q239	11
+bm25+cluster L2(k=3,a=0.3)	article	hiv__wikipedia.txt#q240	7
+bm25+cluster L2(k=3,a=0.3)	article	hiv__wikipedia.txt#q241	9
+bm25+cluster L2(k=3,a=0.3)	article	hiv__wikipedia.txt#q242	1
+bm25+cluster L2(k=3,a=0.3)	article	sepsis__wikipedia.txt#q243	20
+bm25+cluster L2(k=3,a=0.3)	article	sepsis__wikipedia.txt#q244	1
+bm25+cluster L2(k=3,a=0.3)	article	sepsis__wikipedia.txt#q245	1
+bm25+cluster L2(k=3,a=0.3)	article	food_poisoning__wikipedia.txt#q246	9
+bm25+cluster L2(k=3,a=0.3)	article	food_poisoning__wikipedia.txt#q247	20
+bm25+cluster L2(k=3,a=0.3)	article	food_poisoning__wikipedia.txt#q248	36
+bm25+cluster L2(k=3,a=0.3)	article	anaphylaxis__wikipedia.txt#q249	16
+bm25+cluster L2(k=3,a=0.3)	article	anaphylaxis__wikipedia.txt#q250	52
+bm25+cluster L2(k=3,a=0.3)	article	anaphylaxis__wikipedia.txt#q251	2
+bm25+cluster L2(k=3,a=0.3)	article	glaucoma__wikipedia.txt#q252	4
+bm25+cluster L2(k=3,a=0.3)	article	glaucoma__wikipedia.txt#q253	1
+bm25+cluster L2(k=3,a=0.3)	article	glaucoma__wikipedia.txt#q254	1
+bm25+cluster L2(k=3,a=0.3)	article	cataract__wikipedia.txt#q255	2
+bm25+cluster L2(k=3,a=0.3)	article	cataract__wikipedia.txt#q256	6
+bm25+cluster L2(k=3,a=0.3)	article	cataract__wikipedia.txt#q257	1
+bm25+cluster L2(k=3,a=0.3)	article	macular_degeneration__wikipedia.txt#q258	2
+bm25+cluster L2(k=3,a=0.3)	article	macular_degeneration__wikipedia.txt#q259	17
+bm25+cluster L2(k=3,a=0.3)	article	macular_degeneration__wikipedia.txt#q260	1
+bm25+cluster L2(k=3,a=0.3)	article	endometriosis__wikipedia.txt#q261	2
+bm25+cluster L2(k=3,a=0.3)	article	endometriosis__wikipedia.txt#q262	1
+bm25+cluster L2(k=3,a=0.3)	article	endometriosis__wikipedia.txt#q263	3
+bm25+cluster L2(k=3,a=0.3)	article	pcos__wikipedia.txt#q264	7
+bm25+cluster L2(k=3,a=0.3)	article	pcos__wikipedia.txt#q265	2
+bm25+cluster L2(k=3,a=0.3)	article	pcos__wikipedia.txt#q266	1
+bm25+cluster L2(k=3,a=0.3)	article	lung_cancer__wikipedia.txt#q267	4
+bm25+cluster L2(k=3,a=0.3)	article	lung_cancer__wikipedia.txt#q268	1
+bm25+cluster L2(k=3,a=0.3)	article	lung_cancer__wikipedia.txt#q269	2
+bm25+cluster L2(k=3,a=0.3)	article	breast_cancer__wikipedia.txt#q270	2
+bm25+cluster L2(k=3,a=0.3)	article	breast_cancer__wikipedia.txt#q271	3
+bm25+cluster L2(k=3,a=0.3)	article	breast_cancer__wikipedia.txt#q272	1
+bm25+cluster L2(k=3,a=0.3)	article	colorectal_cancer__wikipedia.txt#q273	4
+bm25+cluster L2(k=3,a=0.3)	article	colorectal_cancer__wikipedia.txt#q274	31
+bm25+cluster L2(k=3,a=0.3)	article	colorectal_cancer__wikipedia.txt#q275	1
+bm25+cluster L2(k=3,a=0.3)	article	leukemia__wikipedia.txt#q276	2
+bm25+cluster L2(k=3,a=0.3)	article	leukemia__wikipedia.txt#q277	3
+bm25+cluster L2(k=3,a=0.3)	article	leukemia__wikipedia.txt#q278	1
+bm25+cluster L2(k=3,a=0.3)	article	melanoma__wikipedia.txt#q279	2
+bm25+cluster L2(k=3,a=0.3)	article	melanoma__wikipedia.txt#q280	4
+bm25+cluster L2(k=3,a=0.3)	article	melanoma__wikipedia.txt#q281	1
+bm25+cluster L2(k=3,a=0.3)	article	prostate_cancer__wikipedia.txt#q282	2
+bm25+cluster L2(k=3,a=0.3)	article	prostate_cancer__wikipedia.txt#q283	4
+bm25+cluster L2(k=3,a=0.3)	article	prostate_cancer__wikipedia.txt#q284	1
+bm25+cluster L2(k=3,a=0.3)	article	heat_stroke__wikipedia.txt#q285	11
+bm25+cluster L2(k=3,a=0.3)	article	heat_stroke__wikipedia.txt#q286	1
+bm25+cluster L2(k=3,a=0.3)	article	heat_stroke__wikipedia.txt#q287	1
+bm25+cluster L2(k=3,a=0.3)	article	dehydration__wikipedia.txt#q288	1000
+bm25+cluster L2(k=3,a=0.3)	article	dehydration__wikipedia.txt#q289	4
+bm25+cluster L2(k=3,a=0.3)	article	dehydration__wikipedia.txt#q290	1
+bm25+cluster L2(k=3,a=0.3)	article	scabies__wikipedia.txt#q291	5
+bm25+cluster L2(k=3,a=0.3)	article	scabies__wikipedia.txt#q292	5
+bm25+cluster L2(k=3,a=0.3)	article	scabies__wikipedia.txt#q293	1
+bm25+cluster L2(k=3,a=0.3)	article	whooping_cough__wikipedia.txt#q294	1
+bm25+cluster L2(k=3,a=0.3)	article	whooping_cough__wikipedia.txt#q295	4
+bm25+cluster L2(k=3,a=0.3)	article	whooping_cough__wikipedia.txt#q296	1
+bm25+vec cluster L2(l=0.3)	article	asthma__wikipedia.txt#q0	25
+bm25+vec cluster L2(l=0.3)	article	asthma__wikipedia.txt#q1	17
+bm25+vec cluster L2(l=0.3)	article	asthma__wikipedia.txt#q2	2
+bm25+vec cluster L2(l=0.3)	article	pneumonia__wikipedia.txt#q3	4
+bm25+vec cluster L2(l=0.3)	article	pneumonia__wikipedia.txt#q4	4
+bm25+vec cluster L2(l=0.3)	article	pneumonia__wikipedia.txt#q5	1
+bm25+vec cluster L2(l=0.3)	article	influenza__wikipedia.txt#q6	20
+bm25+vec cluster L2(l=0.3)	article	influenza__wikipedia.txt#q7	10
+bm25+vec cluster L2(l=0.3)	article	influenza__wikipedia.txt#q8	11
+bm25+vec cluster L2(l=0.3)	article	common_cold__wikipedia.txt#q9	2
+bm25+vec cluster L2(l=0.3)	article	common_cold__wikipedia.txt#q10	1
+bm25+vec cluster L2(l=0.3)	article	common_cold__wikipedia.txt#q11	2
+bm25+vec cluster L2(l=0.3)	article	tuberculosis__wikipedia.txt#q12	42
+bm25+vec cluster L2(l=0.3)	article	tuberculosis__wikipedia.txt#q13	4
+bm25+vec cluster L2(l=0.3)	article	tuberculosis__wikipedia.txt#q14	1
+bm25+vec cluster L2(l=0.3)	article	bronchitis__wikipedia.txt#q15	1
+bm25+vec cluster L2(l=0.3)	article	bronchitis__wikipedia.txt#q16	5
+bm25+vec cluster L2(l=0.3)	article	bronchitis__wikipedia.txt#q17	1
+bm25+vec cluster L2(l=0.3)	article	copd__wikipedia.txt#q18	1
+bm25+vec cluster L2(l=0.3)	article	copd__wikipedia.txt#q19	11
+bm25+vec cluster L2(l=0.3)	article	copd__wikipedia.txt#q20	1
+bm25+vec cluster L2(l=0.3)	article	covid19__wikipedia.txt#q21	4
+bm25+vec cluster L2(l=0.3)	article	covid19__wikipedia.txt#q22	8
+bm25+vec cluster L2(l=0.3)	article	covid19__wikipedia.txt#q23	1
+bm25+vec cluster L2(l=0.3)	article	sinusitis__wikipedia.txt#q24	1
+bm25+vec cluster L2(l=0.3)	article	sinusitis__wikipedia.txt#q25	3
+bm25+vec cluster L2(l=0.3)	article	sinusitis__wikipedia.txt#q26	1
+bm25+vec cluster L2(l=0.3)	article	strep_throat__wikipedia.txt#q27	7
+bm25+vec cluster L2(l=0.3)	article	strep_throat__wikipedia.txt#q28	4
+bm25+vec cluster L2(l=0.3)	article	strep_throat__wikipedia.txt#q29	2
+bm25+vec cluster L2(l=0.3)	article	tonsillitis__wikipedia.txt#q30	3
+bm25+vec cluster L2(l=0.3)	article	tonsillitis__wikipedia.txt#q31	2
+bm25+vec cluster L2(l=0.3)	article	tonsillitis__wikipedia.txt#q32	1
+bm25+vec cluster L2(l=0.3)	article	ear_infection__wikipedia.txt#q33	13
+bm25+vec cluster L2(l=0.3)	article	ear_infection__wikipedia.txt#q34	37
+bm25+vec cluster L2(l=0.3)	article	ear_infection__wikipedia.txt#q35	1
+bm25+vec cluster L2(l=0.3)	article	conjunctivitis__wikipedia.txt#q36	2
+bm25+vec cluster L2(l=0.3)	article	conjunctivitis__wikipedia.txt#q37	22
+bm25+vec cluster L2(l=0.3)	article	conjunctivitis__wikipedia.txt#q38	3
+bm25+vec cluster L2(l=0.3)	article	allergic_rhinitis__wikipedia.txt#q39	1
+bm25+vec cluster L2(l=0.3)	article	allergic_rhinitis__wikipedia.txt#q40	2
+bm25+vec cluster L2(l=0.3)	article	allergic_rhinitis__wikipedia.txt#q41	1
+bm25+vec cluster L2(l=0.3)	article	appendicitis__wikipedia.txt#q42	3
+bm25+vec cluster L2(l=0.3)	article	appendicitis__wikipedia.txt#q43	9
+bm25+vec cluster L2(l=0.3)	article	appendicitis__wikipedia.txt#q44	1
+bm25+vec cluster L2(l=0.3)	article	gallstones__wikipedia.txt#q45	1
+bm25+vec cluster L2(l=0.3)	article	gallstones__wikipedia.txt#q46	7
+bm25+vec cluster L2(l=0.3)	article	gallstones__wikipedia.txt#q47	1
+bm25+vec cluster L2(l=0.3)	article	pancreatitis__wikipedia.txt#q48	6
+bm25+vec cluster L2(l=0.3)	article	pancreatitis__wikipedia.txt#q49	2
+bm25+vec cluster L2(l=0.3)	article	pancreatitis__wikipedia.txt#q50	1
+bm25+vec cluster L2(l=0.3)	article	gastroenteritis__wikipedia.txt#q51	1000
+bm25+vec cluster L2(l=0.3)	article	gastroenteritis__wikipedia.txt#q52	1000
+bm25+vec cluster L2(l=0.3)	article	gastroenteritis__wikipedia.txt#q53	4
+bm25+vec cluster L2(l=0.3)	article	peptic_ulcer__wikipedia.txt#q54	1
+bm25+vec cluster L2(l=0.3)	article	peptic_ulcer__wikipedia.txt#q55	22
+bm25+vec cluster L2(l=0.3)	article	peptic_ulcer__wikipedia.txt#q56	1
+bm25+vec cluster L2(l=0.3)	article	gerd__wikipedia.txt#q57	5
+bm25+vec cluster L2(l=0.3)	article	gerd__wikipedia.txt#q58	18
+bm25+vec cluster L2(l=0.3)	article	gerd__wikipedia.txt#q59	2
+bm25+vec cluster L2(l=0.3)	article	ibs__wikipedia.txt#q60	1000
+bm25+vec cluster L2(l=0.3)	article	ibs__wikipedia.txt#q61	1000
+bm25+vec cluster L2(l=0.3)	article	ibs__wikipedia.txt#q62	1
+bm25+vec cluster L2(l=0.3)	article	crohns__wikipedia.txt#q63	8
+bm25+vec cluster L2(l=0.3)	article	crohns__wikipedia.txt#q64	26
+bm25+vec cluster L2(l=0.3)	article	crohns__wikipedia.txt#q65	5
+bm25+vec cluster L2(l=0.3)	article	ulcerative_colitis__wikipedia.txt#q66	1000
+bm25+vec cluster L2(l=0.3)	article	ulcerative_colitis__wikipedia.txt#q67	2
+bm25+vec cluster L2(l=0.3)	article	ulcerative_colitis__wikipedia.txt#q68	1
+bm25+vec cluster L2(l=0.3)	article	celiac__wikipedia.txt#q69	23
+bm25+vec cluster L2(l=0.3)	article	celiac__wikipedia.txt#q70	5
+bm25+vec cluster L2(l=0.3)	article	celiac__wikipedia.txt#q71	1
+bm25+vec cluster L2(l=0.3)	article	hepatitis__wikipedia.txt#q72	7
+bm25+vec cluster L2(l=0.3)	article	hepatitis__wikipedia.txt#q73	2
+bm25+vec cluster L2(l=0.3)	article	hepatitis__wikipedia.txt#q74	4
+bm25+vec cluster L2(l=0.3)	article	cirrhosis__wikipedia.txt#q75	1000
+bm25+vec cluster L2(l=0.3)	article	cirrhosis__wikipedia.txt#q76	52
+bm25+vec cluster L2(l=0.3)	article	cirrhosis__wikipedia.txt#q77	1
+bm25+vec cluster L2(l=0.3)	article	hemorrhoids__wikipedia.txt#q78	2
+bm25+vec cluster L2(l=0.3)	article	hemorrhoids__wikipedia.txt#q79	6
+bm25+vec cluster L2(l=0.3)	article	hemorrhoids__wikipedia.txt#q80	1
+bm25+vec cluster L2(l=0.3)	article	kidney_stones__wikipedia.txt#q81	3
+bm25+vec cluster L2(l=0.3)	article	kidney_stones__wikipedia.txt#q82	12
+bm25+vec cluster L2(l=0.3)	article	kidney_stones__wikipedia.txt#q83	1
+bm25+vec cluster L2(l=0.3)	article	uti__wikipedia.txt#q84	16
+bm25+vec cluster L2(l=0.3)	article	uti__wikipedia.txt#q85	25
+bm25+vec cluster L2(l=0.3)	article	uti__wikipedia.txt#q86	3
+bm25+vec cluster L2(l=0.3)	article	chronic_kidney_disease__wikipedia.txt#q87	18
+bm25+vec cluster L2(l=0.3)	article	chronic_kidney_disease__wikipedia.txt#q88	29
+bm25+vec cluster L2(l=0.3)	article	chronic_kidney_disease__wikipedia.txt#q89	1
+bm25+vec cluster L2(l=0.3)	article	bph__wikipedia.txt#q90	4
+bm25+vec cluster L2(l=0.3)	article	bph__wikipedia.txt#q91	3
+bm25+vec cluster L2(l=0.3)	article	bph__wikipedia.txt#q92	1
+bm25+vec cluster L2(l=0.3)	article	type2_diabetes__wikipedia.txt#q93	27
+bm25+vec cluster L2(l=0.3)	article	type2_diabetes__wikipedia.txt#q94	8
+bm25+vec cluster L2(l=0.3)	article	type2_diabetes__wikipedia.txt#q95	1
+bm25+vec cluster L2(l=0.3)	article	type1_diabetes__wikipedia.txt#q96	19
+bm25+vec cluster L2(l=0.3)	article	type1_diabetes__wikipedia.txt#q97	13
+bm25+vec cluster L2(l=0.3)	article	type1_diabetes__wikipedia.txt#q98	4
+bm25+vec cluster L2(l=0.3)	article	hypothyroidism__wikipedia.txt#q99	25
+bm25+vec cluster L2(l=0.3)	article	hypothyroidism__wikipedia.txt#q100	10
+bm25+vec cluster L2(l=0.3)	article	hypothyroidism__wikipedia.txt#q101	1
+bm25+vec cluster L2(l=0.3)	article	hyperthyroidism__wikipedia.txt#q102	1000
+bm25+vec cluster L2(l=0.3)	article	hyperthyroidism__wikipedia.txt#q103	25
+bm25+vec cluster L2(l=0.3)	article	hyperthyroidism__wikipedia.txt#q104	1
+bm25+vec cluster L2(l=0.3)	article	anemia__wikipedia.txt#q105	9
+bm25+vec cluster L2(l=0.3)	article	anemia__wikipedia.txt#q106	17
+bm25+vec cluster L2(l=0.3)	article	anemia__wikipedia.txt#q107	1
+bm25+vec cluster L2(l=0.3)	article	hypertension__wikipedia.txt#q108	27
+bm25+vec cluster L2(l=0.3)	article	hypertension__wikipedia.txt#q109	1000
+bm25+vec cluster L2(l=0.3)	article	hypertension__wikipedia.txt#q110	5
+bm25+vec cluster L2(l=0.3)	article	heart_attack__wikipedia.txt#q111	4
+bm25+vec cluster L2(l=0.3)	article	heart_attack__wikipedia.txt#q112	1
+bm25+vec cluster L2(l=0.3)	article	heart_attack__wikipedia.txt#q113	3
+bm25+vec cluster L2(l=0.3)	article	heart_failure__wikipedia.txt#q114	3
+bm25+vec cluster L2(l=0.3)	article	heart_failure__wikipedia.txt#q115	28
+bm25+vec cluster L2(l=0.3)	article	heart_failure__wikipedia.txt#q116	2
+bm25+vec cluster L2(l=0.3)	article	atrial_fibrillation__wikipedia.txt#q117	5
+bm25+vec cluster L2(l=0.3)	article	atrial_fibrillation__wikipedia.txt#q118	1
+bm25+vec cluster L2(l=0.3)	article	atrial_fibrillation__wikipedia.txt#q119	1
+bm25+vec cluster L2(l=0.3)	article	angina__wikipedia.txt#q120	2
+bm25+vec cluster L2(l=0.3)	article	angina__wikipedia.txt#q121	37
+bm25+vec cluster L2(l=0.3)	article	angina__wikipedia.txt#q122	1
+bm25+vec cluster L2(l=0.3)	article	stroke__wikipedia.txt#q123	46
+bm25+vec cluster L2(l=0.3)	article	stroke__wikipedia.txt#q124	25
+bm25+vec cluster L2(l=0.3)	article	stroke__wikipedia.txt#q125	3
+bm25+vec cluster L2(l=0.3)	article	dvt__wikipedia.txt#q126	10
+bm25+vec cluster L2(l=0.3)	article	dvt__wikipedia.txt#q127	1
+bm25+vec cluster L2(l=0.3)	article	dvt__wikipedia.txt#q128	1
+bm25+vec cluster L2(l=0.3)	article	pulmonary_embolism__wikipedia.txt#q129	8
+bm25+vec cluster L2(l=0.3)	article	pulmonary_embolism__wikipedia.txt#q130	3
+bm25+vec cluster L2(l=0.3)	article	pulmonary_embolism__wikipedia.txt#q131	1
+bm25+vec cluster L2(l=0.3)	article	varicose_veins__wikipedia.txt#q132	8
+bm25+vec cluster L2(l=0.3)	article	varicose_veins__wikipedia.txt#q133	2
+bm25+vec cluster L2(l=0.3)	article	varicose_veins__wikipedia.txt#q134	1
+bm25+vec cluster L2(l=0.3)	article	migraine__wikipedia.txt#q135	2
+bm25+vec cluster L2(l=0.3)	article	migraine__wikipedia.txt#q136	10
+bm25+vec cluster L2(l=0.3)	article	migraine__wikipedia.txt#q137	1
+bm25+vec cluster L2(l=0.3)	article	epilepsy__wikipedia.txt#q138	23
+bm25+vec cluster L2(l=0.3)	article	epilepsy__wikipedia.txt#q139	1
+bm25+vec cluster L2(l=0.3)	article	epilepsy__wikipedia.txt#q140	1
+bm25+vec cluster L2(l=0.3)	article	parkinsons__wikipedia.txt#q141	6
+bm25+vec cluster L2(l=0.3)	article	parkinsons__wikipedia.txt#q142	8
+bm25+vec cluster L2(l=0.3)	article	parkinsons__wikipedia.txt#q143	1
+bm25+vec cluster L2(l=0.3)	article	alzheimers__wikipedia.txt#q144	29
+bm25+vec cluster L2(l=0.3)	article	alzheimers__wikipedia.txt#q145	7
+bm25+vec cluster L2(l=0.3)	article	alzheimers__wikipedia.txt#q146	2
+bm25+vec cluster L2(l=0.3)	article	multiple_sclerosis__wikipedia.txt#q147	5
+bm25+vec cluster L2(l=0.3)	article	multiple_sclerosis__wikipedia.txt#q148	2
+bm25+vec cluster L2(l=0.3)	article	multiple_sclerosis__wikipedia.txt#q149	2
+bm25+vec cluster L2(l=0.3)	article	meningitis__wikipedia.txt#q150	19
+bm25+vec cluster L2(l=0.3)	article	meningitis__wikipedia.txt#q151	3
+bm25+vec cluster L2(l=0.3)	article	meningitis__wikipedia.txt#q152	1
+bm25+vec cluster L2(l=0.3)	article	concussion__wikipedia.txt#q153	32
+bm25+vec cluster L2(l=0.3)	article	concussion__wikipedia.txt#q154	10
+bm25+vec cluster L2(l=0.3)	article	concussion__wikipedia.txt#q155	1
+bm25+vec cluster L2(l=0.3)	article	bell_palsy__wikipedia.txt#q156	5
+bm25+vec cluster L2(l=0.3)	article	bell_palsy__wikipedia.txt#q157	8
+bm25+vec cluster L2(l=0.3)	article	bell_palsy__wikipedia.txt#q158	1
+bm25+vec cluster L2(l=0.3)	article	vertigo__wikipedia.txt#q159	10
+bm25+vec cluster L2(l=0.3)	article	vertigo__wikipedia.txt#q160	13
+bm25+vec cluster L2(l=0.3)	article	vertigo__wikipedia.txt#q161	1
+bm25+vec cluster L2(l=0.3)	article	tinnitus__wikipedia.txt#q162	2
+bm25+vec cluster L2(l=0.3)	article	tinnitus__wikipedia.txt#q163	1
+bm25+vec cluster L2(l=0.3)	article	tinnitus__wikipedia.txt#q164	1
+bm25+vec cluster L2(l=0.3)	article	depression__wikipedia.txt#q165	22
+bm25+vec cluster L2(l=0.3)	article	depression__wikipedia.txt#q166	8
+bm25+vec cluster L2(l=0.3)	article	depression__wikipedia.txt#q167	1
+bm25+vec cluster L2(l=0.3)	article	anxiety__wikipedia.txt#q168	10
+bm25+vec cluster L2(l=0.3)	article	anxiety__wikipedia.txt#q169	28
+bm25+vec cluster L2(l=0.3)	article	anxiety__wikipedia.txt#q170	1
+bm25+vec cluster L2(l=0.3)	article	bipolar__wikipedia.txt#q171	9
+bm25+vec cluster L2(l=0.3)	article	bipolar__wikipedia.txt#q172	5
+bm25+vec cluster L2(l=0.3)	article	bipolar__wikipedia.txt#q173	1
+bm25+vec cluster L2(l=0.3)	article	schizophrenia__wikipedia.txt#q174	5
+bm25+vec cluster L2(l=0.3)	article	schizophrenia__wikipedia.txt#q175	22
+bm25+vec cluster L2(l=0.3)	article	schizophrenia__wikipedia.txt#q176	1
+bm25+vec cluster L2(l=0.3)	article	adhd__wikipedia.txt#q177	38
+bm25+vec cluster L2(l=0.3)	article	adhd__wikipedia.txt#q178	14
+bm25+vec cluster L2(l=0.3)	article	adhd__wikipedia.txt#q179	1
+bm25+vec cluster L2(l=0.3)	article	insomnia__wikipedia.txt#q180	5
+bm25+vec cluster L2(l=0.3)	article	insomnia__wikipedia.txt#q181	1
+bm25+vec cluster L2(l=0.3)	article	insomnia__wikipedia.txt#q182	1
+bm25+vec cluster L2(l=0.3)	article	sleep_apnea__wikipedia.txt#q183	5
+bm25+vec cluster L2(l=0.3)	article	sleep_apnea__wikipedia.txt#q184	13
+bm25+vec cluster L2(l=0.3)	article	sleep_apnea__wikipedia.txt#q185	1
+bm25+vec cluster L2(l=0.3)	article	rheumatoid_arthritis__wikipedia.txt#q186	2
+bm25+vec cluster L2(l=0.3)	article	rheumatoid_arthritis__wikipedia.txt#q187	2
+bm25+vec cluster L2(l=0.3)	article	rheumatoid_arthritis__wikipedia.txt#q188	1
+bm25+vec cluster L2(l=0.3)	article	osteoarthritis__wikipedia.txt#q189	3
+bm25+vec cluster L2(l=0.3)	article	osteoarthritis__wikipedia.txt#q190	18
+bm25+vec cluster L2(l=0.3)	article	osteoarthritis__wikipedia.txt#q191	1
+bm25+vec cluster L2(l=0.3)	article	gout__wikipedia.txt#q192	1
+bm25+vec cluster L2(l=0.3)	article	gout__wikipedia.txt#q193	8
+bm25+vec cluster L2(l=0.3)	article	gout__wikipedia.txt#q194	1
+bm25+vec cluster L2(l=0.3)	article	osteoporosis__wikipedia.txt#q195	3
+bm25+vec cluster L2(l=0.3)	article	osteoporosis__wikipedia.txt#q196	5
+bm25+vec cluster L2(l=0.3)	article	osteoporosis__wikipedia.txt#q197	1
+bm25+vec cluster L2(l=0.3)	article	lupus__wikipedia.txt#q198	3
+bm25+vec cluster L2(l=0.3)	article	lupus__wikipedia.txt#q199	3
+bm25+vec cluster L2(l=0.3)	article	lupus__wikipedia.txt#q200	1
+bm25+vec cluster L2(l=0.3)	article	fibromyalgia__wikipedia.txt#q201	36
+bm25+vec cluster L2(l=0.3)	article	fibromyalgia__wikipedia.txt#q202	36
+bm25+vec cluster L2(l=0.3)	article	fibromyalgia__wikipedia.txt#q203	1
+bm25+vec cluster L2(l=0.3)	article	carpal_tunnel__wikipedia.txt#q204	1
+bm25+vec cluster L2(l=0.3)	article	carpal_tunnel__wikipedia.txt#q205	11
+bm25+vec cluster L2(l=0.3)	article	carpal_tunnel__wikipedia.txt#q206	1
+bm25+vec cluster L2(l=0.3)	article	sciatica__wikipedia.txt#q207	2
+bm25+vec cluster L2(l=0.3)	article	sciatica__wikipedia.txt#q208	2
+bm25+vec cluster L2(l=0.3)	article	sciatica__wikipedia.txt#q209	3
+bm25+vec cluster L2(l=0.3)	article	psoriasis__wikipedia.txt#q210	2
+bm25+vec cluster L2(l=0.3)	article	psoriasis__wikipedia.txt#q211	2
+bm25+vec cluster L2(l=0.3)	article	psoriasis__wikipedia.txt#q212	1
+bm25+vec cluster L2(l=0.3)	article	eczema__wikipedia.txt#q213	3
+bm25+vec cluster L2(l=0.3)	article	eczema__wikipedia.txt#q214	23
+bm25+vec cluster L2(l=0.3)	article	eczema__wikipedia.txt#q215	1
+bm25+vec cluster L2(l=0.3)	article	shingles__wikipedia.txt#q216	4
+bm25+vec cluster L2(l=0.3)	article	shingles__wikipedia.txt#q217	14
+bm25+vec cluster L2(l=0.3)	article	shingles__wikipedia.txt#q218	1
+bm25+vec cluster L2(l=0.3)	article	chickenpox__wikipedia.txt#q219	2
+bm25+vec cluster L2(l=0.3)	article	chickenpox__wikipedia.txt#q220	2
+bm25+vec cluster L2(l=0.3)	article	chickenpox__wikipedia.txt#q221	3
+bm25+vec cluster L2(l=0.3)	article	measles__wikipedia.txt#q222	2
+bm25+vec cluster L2(l=0.3)	article	measles__wikipedia.txt#q223	3
+bm25+vec cluster L2(l=0.3)	article	measles__wikipedia.txt#q224	1
+bm25+vec cluster L2(l=0.3)	article	mumps__wikipedia.txt#q225	20
+bm25+vec cluster L2(l=0.3)	article	mumps__wikipedia.txt#q226	1
+bm25+vec cluster L2(l=0.3)	article	mumps__wikipedia.txt#q227	2
+bm25+vec cluster L2(l=0.3)	article	mononucleosis__wikipedia.txt#q228	2
+bm25+vec cluster L2(l=0.3)	article	mononucleosis__wikipedia.txt#q229	4
+bm25+vec cluster L2(l=0.3)	article	mononucleosis__wikipedia.txt#q230	1
+bm25+vec cluster L2(l=0.3)	article	lyme_disease__wikipedia.txt#q231	10
+bm25+vec cluster L2(l=0.3)	article	lyme_disease__wikipedia.txt#q232	1
+bm25+vec cluster L2(l=0.3)	article	lyme_disease__wikipedia.txt#q233	1
+bm25+vec cluster L2(l=0.3)	article	malaria__wikipedia.txt#q234	1
+bm25+vec cluster L2(l=0.3)	article	malaria__wikipedia.txt#q235	4
+bm25+vec cluster L2(l=0.3)	article	malaria__wikipedia.txt#q236	1
+bm25+vec cluster L2(l=0.3)	article	dengue__wikipedia.txt#q237	3
+bm25+vec cluster L2(l=0.3)	article	dengue__wikipedia.txt#q238	2
+bm25+vec cluster L2(l=0.3)	article	dengue__wikipedia.txt#q239	9
+bm25+vec cluster L2(l=0.3)	article	hiv__wikipedia.txt#q240	8
+bm25+vec cluster L2(l=0.3)	article	hiv__wikipedia.txt#q241	12
+bm25+vec cluster L2(l=0.3)	article	hiv__wikipedia.txt#q242	1
+bm25+vec cluster L2(l=0.3)	article	sepsis__wikipedia.txt#q243	17
+bm25+vec cluster L2(l=0.3)	article	sepsis__wikipedia.txt#q244	1
+bm25+vec cluster L2(l=0.3)	article	sepsis__wikipedia.txt#q245	1
+bm25+vec cluster L2(l=0.3)	article	food_poisoning__wikipedia.txt#q246	8
+bm25+vec cluster L2(l=0.3)	article	food_poisoning__wikipedia.txt#q247	15
+bm25+vec cluster L2(l=0.3)	article	food_poisoning__wikipedia.txt#q248	33
+bm25+vec cluster L2(l=0.3)	article	anaphylaxis__wikipedia.txt#q249	15
+bm25+vec cluster L2(l=0.3)	article	anaphylaxis__wikipedia.txt#q250	45
+bm25+vec cluster L2(l=0.3)	article	anaphylaxis__wikipedia.txt#q251	2
+bm25+vec cluster L2(l=0.3)	article	glaucoma__wikipedia.txt#q252	4
+bm25+vec cluster L2(l=0.3)	article	glaucoma__wikipedia.txt#q253	1
+bm25+vec cluster L2(l=0.3)	article	glaucoma__wikipedia.txt#q254	1
+bm25+vec cluster L2(l=0.3)	article	cataract__wikipedia.txt#q255	2
+bm25+vec cluster L2(l=0.3)	article	cataract__wikipedia.txt#q256	4
+bm25+vec cluster L2(l=0.3)	article	cataract__wikipedia.txt#q257	1
+bm25+vec cluster L2(l=0.3)	article	macular_degeneration__wikipedia.txt#q258	2
+bm25+vec cluster L2(l=0.3)	article	macular_degeneration__wikipedia.txt#q259	22
+bm25+vec cluster L2(l=0.3)	article	macular_degeneration__wikipedia.txt#q260	1
+bm25+vec cluster L2(l=0.3)	article	endometriosis__wikipedia.txt#q261	2
+bm25+vec cluster L2(l=0.3)	article	endometriosis__wikipedia.txt#q262	2
+bm25+vec cluster L2(l=0.3)	article	endometriosis__wikipedia.txt#q263	2
+bm25+vec cluster L2(l=0.3)	article	pcos__wikipedia.txt#q264	4
+bm25+vec cluster L2(l=0.3)	article	pcos__wikipedia.txt#q265	3
+bm25+vec cluster L2(l=0.3)	article	pcos__wikipedia.txt#q266	1
+bm25+vec cluster L2(l=0.3)	article	lung_cancer__wikipedia.txt#q267	3
+bm25+vec cluster L2(l=0.3)	article	lung_cancer__wikipedia.txt#q268	1
+bm25+vec cluster L2(l=0.3)	article	lung_cancer__wikipedia.txt#q269	2
+bm25+vec cluster L2(l=0.3)	article	breast_cancer__wikipedia.txt#q270	2
+bm25+vec cluster L2(l=0.3)	article	breast_cancer__wikipedia.txt#q271	2
+bm25+vec cluster L2(l=0.3)	article	breast_cancer__wikipedia.txt#q272	1
+bm25+vec cluster L2(l=0.3)	article	colorectal_cancer__wikipedia.txt#q273	2
+bm25+vec cluster L2(l=0.3)	article	colorectal_cancer__wikipedia.txt#q274	28
+bm25+vec cluster L2(l=0.3)	article	colorectal_cancer__wikipedia.txt#q275	1
+bm25+vec cluster L2(l=0.3)	article	leukemia__wikipedia.txt#q276	2
+bm25+vec cluster L2(l=0.3)	article	leukemia__wikipedia.txt#q277	2
+bm25+vec cluster L2(l=0.3)	article	leukemia__wikipedia.txt#q278	1
+bm25+vec cluster L2(l=0.3)	article	melanoma__wikipedia.txt#q279	2
+bm25+vec cluster L2(l=0.3)	article	melanoma__wikipedia.txt#q280	8
+bm25+vec cluster L2(l=0.3)	article	melanoma__wikipedia.txt#q281	1
+bm25+vec cluster L2(l=0.3)	article	prostate_cancer__wikipedia.txt#q282	2
+bm25+vec cluster L2(l=0.3)	article	prostate_cancer__wikipedia.txt#q283	4
+bm25+vec cluster L2(l=0.3)	article	prostate_cancer__wikipedia.txt#q284	1
+bm25+vec cluster L2(l=0.3)	article	heat_stroke__wikipedia.txt#q285	10
+bm25+vec cluster L2(l=0.3)	article	heat_stroke__wikipedia.txt#q286	2
+bm25+vec cluster L2(l=0.3)	article	heat_stroke__wikipedia.txt#q287	1
+bm25+vec cluster L2(l=0.3)	article	dehydration__wikipedia.txt#q288	1000
+bm25+vec cluster L2(l=0.3)	article	dehydration__wikipedia.txt#q289	4
+bm25+vec cluster L2(l=0.3)	article	dehydration__wikipedia.txt#q290	1
+bm25+vec cluster L2(l=0.3)	article	scabies__wikipedia.txt#q291	5
+bm25+vec cluster L2(l=0.3)	article	scabies__wikipedia.txt#q292	7
+bm25+vec cluster L2(l=0.3)	article	scabies__wikipedia.txt#q293	1
+bm25+vec cluster L2(l=0.3)	article	whooping_cough__wikipedia.txt#q294	1
+bm25+vec cluster L2(l=0.3)	article	whooping_cough__wikipedia.txt#q295	5
+bm25+vec cluster L2(l=0.3)	article	whooping_cough__wikipedia.txt#q296	1
+route cluster(R=3)	article	asthma__wikipedia.txt#q0	1000
+route cluster(R=3)	article	asthma__wikipedia.txt#q1	1000
+route cluster(R=3)	article	asthma__wikipedia.txt#q2	2
+route cluster(R=3)	article	pneumonia__wikipedia.txt#q3	1
+route cluster(R=3)	article	pneumonia__wikipedia.txt#q4	1000
+route cluster(R=3)	article	pneumonia__wikipedia.txt#q5	1
+route cluster(R=3)	article	influenza__wikipedia.txt#q6	1000
+route cluster(R=3)	article	influenza__wikipedia.txt#q7	2
+route cluster(R=3)	article	influenza__wikipedia.txt#q8	2
+route cluster(R=3)	article	common_cold__wikipedia.txt#q9	1
+route cluster(R=3)	article	common_cold__wikipedia.txt#q10	1000
+route cluster(R=3)	article	common_cold__wikipedia.txt#q11	1000
+route cluster(R=3)	article	tuberculosis__wikipedia.txt#q12	1000
+route cluster(R=3)	article	tuberculosis__wikipedia.txt#q13	1000
+route cluster(R=3)	article	tuberculosis__wikipedia.txt#q14	1
+route cluster(R=3)	article	bronchitis__wikipedia.txt#q15	1000
+route cluster(R=3)	article	bronchitis__wikipedia.txt#q16	1000
+route cluster(R=3)	article	bronchitis__wikipedia.txt#q17	1000
+route cluster(R=3)	article	copd__wikipedia.txt#q18	1
+route cluster(R=3)	article	copd__wikipedia.txt#q19	2
+route cluster(R=3)	article	copd__wikipedia.txt#q20	1
+route cluster(R=3)	article	covid19__wikipedia.txt#q21	1
+route cluster(R=3)	article	covid19__wikipedia.txt#q22	1000
+route cluster(R=3)	article	covid19__wikipedia.txt#q23	1
+route cluster(R=3)	article	sinusitis__wikipedia.txt#q24	1000
+route cluster(R=3)	article	sinusitis__wikipedia.txt#q25	1000
+route cluster(R=3)	article	sinusitis__wikipedia.txt#q26	1
+route cluster(R=3)	article	strep_throat__wikipedia.txt#q27	1000
+route cluster(R=3)	article	strep_throat__wikipedia.txt#q28	1000
+route cluster(R=3)	article	strep_throat__wikipedia.txt#q29	2
+route cluster(R=3)	article	tonsillitis__wikipedia.txt#q30	1000
+route cluster(R=3)	article	tonsillitis__wikipedia.txt#q31	1000
+route cluster(R=3)	article	tonsillitis__wikipedia.txt#q32	1000
+route cluster(R=3)	article	ear_infection__wikipedia.txt#q33	1000
+route cluster(R=3)	article	ear_infection__wikipedia.txt#q34	1000
+route cluster(R=3)	article	ear_infection__wikipedia.txt#q35	1000
+route cluster(R=3)	article	conjunctivitis__wikipedia.txt#q36	1000
+route cluster(R=3)	article	conjunctivitis__wikipedia.txt#q37	1000
+route cluster(R=3)	article	conjunctivitis__wikipedia.txt#q38	1000
+route cluster(R=3)	article	allergic_rhinitis__wikipedia.txt#q39	1000
+route cluster(R=3)	article	allergic_rhinitis__wikipedia.txt#q40	1000
+route cluster(R=3)	article	allergic_rhinitis__wikipedia.txt#q41	1
+route cluster(R=3)	article	appendicitis__wikipedia.txt#q42	1000
+route cluster(R=3)	article	appendicitis__wikipedia.txt#q43	1000
+route cluster(R=3)	article	appendicitis__wikipedia.txt#q44	1
+route cluster(R=3)	article	gallstones__wikipedia.txt#q45	1000
+route cluster(R=3)	article	gallstones__wikipedia.txt#q46	1000
+route cluster(R=3)	article	gallstones__wikipedia.txt#q47	1
+route cluster(R=3)	article	pancreatitis__wikipedia.txt#q48	1000
+route cluster(R=3)	article	pancreatitis__wikipedia.txt#q49	1000
+route cluster(R=3)	article	pancreatitis__wikipedia.txt#q50	1
+route cluster(R=3)	article	gastroenteritis__wikipedia.txt#q51	1000
+route cluster(R=3)	article	gastroenteritis__wikipedia.txt#q52	1000
+route cluster(R=3)	article	gastroenteritis__wikipedia.txt#q53	1000
+route cluster(R=3)	article	peptic_ulcer__wikipedia.txt#q54	1
+route cluster(R=3)	article	peptic_ulcer__wikipedia.txt#q55	1000
+route cluster(R=3)	article	peptic_ulcer__wikipedia.txt#q56	1
+route cluster(R=3)	article	gerd__wikipedia.txt#q57	1000
+route cluster(R=3)	article	gerd__wikipedia.txt#q58	1000
+route cluster(R=3)	article	gerd__wikipedia.txt#q59	1000
+route cluster(R=3)	article	ibs__wikipedia.txt#q60	1000
+route cluster(R=3)	article	ibs__wikipedia.txt#q61	1000
+route cluster(R=3)	article	ibs__wikipedia.txt#q62	1000
+route cluster(R=3)	article	crohns__wikipedia.txt#q63	1
+route cluster(R=3)	article	crohns__wikipedia.txt#q64	1000
+route cluster(R=3)	article	crohns__wikipedia.txt#q65	2
+route cluster(R=3)	article	ulcerative_colitis__wikipedia.txt#q66	1000
+route cluster(R=3)	article	ulcerative_colitis__wikipedia.txt#q67	1000
+route cluster(R=3)	article	ulcerative_colitis__wikipedia.txt#q68	1
+route cluster(R=3)	article	celiac__wikipedia.txt#q69	1000
+route cluster(R=3)	article	celiac__wikipedia.txt#q70	1000
+route cluster(R=3)	article	celiac__wikipedia.txt#q71	1
+route cluster(R=3)	article	hepatitis__wikipedia.txt#q72	1
+route cluster(R=3)	article	hepatitis__wikipedia.txt#q73	1000
+route cluster(R=3)	article	hepatitis__wikipedia.txt#q74	3
+route cluster(R=3)	article	cirrhosis__wikipedia.txt#q75	1000
+route cluster(R=3)	article	cirrhosis__wikipedia.txt#q76	1000
+route cluster(R=3)	article	cirrhosis__wikipedia.txt#q77	1
+route cluster(R=3)	article	hemorrhoids__wikipedia.txt#q78	1000
+route cluster(R=3)	article	hemorrhoids__wikipedia.txt#q79	1000
+route cluster(R=3)	article	hemorrhoids__wikipedia.txt#q80	1
+route cluster(R=3)	article	kidney_stones__wikipedia.txt#q81	1000
+route cluster(R=3)	article	kidney_stones__wikipedia.txt#q82	1000
+route cluster(R=3)	article	kidney_stones__wikipedia.txt#q83	1
+route cluster(R=3)	article	uti__wikipedia.txt#q84	1000
+route cluster(R=3)	article	uti__wikipedia.txt#q85	1000
+route cluster(R=3)	article	uti__wikipedia.txt#q86	1
+route cluster(R=3)	article	chronic_kidney_disease__wikipedia.txt#q87	1000
+route cluster(R=3)	article	chronic_kidney_disease__wikipedia.txt#q88	1000
+route cluster(R=3)	article	chronic_kidney_disease__wikipedia.txt#q89	1
+route cluster(R=3)	article	bph__wikipedia.txt#q90	1000
+route cluster(R=3)	article	bph__wikipedia.txt#q91	1000
+route cluster(R=3)	article	bph__wikipedia.txt#q92	1
+route cluster(R=3)	article	type2_diabetes__wikipedia.txt#q93	1000
+route cluster(R=3)	article	type2_diabetes__wikipedia.txt#q94	1
+route cluster(R=3)	article	type2_diabetes__wikipedia.txt#q95	1
+route cluster(R=3)	article	type1_diabetes__wikipedia.txt#q96	1000
+route cluster(R=3)	article	type1_diabetes__wikipedia.txt#q97	1000
+route cluster(R=3)	article	type1_diabetes__wikipedia.txt#q98	2
+route cluster(R=3)	article	hypothyroidism__wikipedia.txt#q99	1000
+route cluster(R=3)	article	hypothyroidism__wikipedia.txt#q100	1000
+route cluster(R=3)	article	hypothyroidism__wikipedia.txt#q101	1
+route cluster(R=3)	article	hyperthyroidism__wikipedia.txt#q102	1000
+route cluster(R=3)	article	hyperthyroidism__wikipedia.txt#q103	1000
+route cluster(R=3)	article	hyperthyroidism__wikipedia.txt#q104	1
+route cluster(R=3)	article	anemia__wikipedia.txt#q105	1000
+route cluster(R=3)	article	anemia__wikipedia.txt#q106	1000
+route cluster(R=3)	article	anemia__wikipedia.txt#q107	1
+route cluster(R=3)	article	hypertension__wikipedia.txt#q108	1000
+route cluster(R=3)	article	hypertension__wikipedia.txt#q109	1000
+route cluster(R=3)	article	hypertension__wikipedia.txt#q110	2
+route cluster(R=3)	article	heart_attack__wikipedia.txt#q111	1
+route cluster(R=3)	article	heart_attack__wikipedia.txt#q112	1
+route cluster(R=3)	article	heart_attack__wikipedia.txt#q113	2
+route cluster(R=3)	article	heart_failure__wikipedia.txt#q114	2
+route cluster(R=3)	article	heart_failure__wikipedia.txt#q115	1000
+route cluster(R=3)	article	heart_failure__wikipedia.txt#q116	1
+route cluster(R=3)	article	atrial_fibrillation__wikipedia.txt#q117	1000
+route cluster(R=3)	article	atrial_fibrillation__wikipedia.txt#q118	1000
+route cluster(R=3)	article	atrial_fibrillation__wikipedia.txt#q119	1
+route cluster(R=3)	article	angina__wikipedia.txt#q120	1000
+route cluster(R=3)	article	angina__wikipedia.txt#q121	1000
+route cluster(R=3)	article	angina__wikipedia.txt#q122	1000
+route cluster(R=3)	article	stroke__wikipedia.txt#q123	2
+route cluster(R=3)	article	stroke__wikipedia.txt#q124	2
+route cluster(R=3)	article	stroke__wikipedia.txt#q125	2
+route cluster(R=3)	article	dvt__wikipedia.txt#q126	3
+route cluster(R=3)	article	dvt__wikipedia.txt#q127	1
+route cluster(R=3)	article	dvt__wikipedia.txt#q128	1
+route cluster(R=3)	article	pulmonary_embolism__wikipedia.txt#q129	1000
+route cluster(R=3)	article	pulmonary_embolism__wikipedia.txt#q130	1000
+route cluster(R=3)	article	pulmonary_embolism__wikipedia.txt#q131	1
+route cluster(R=3)	article	varicose_veins__wikipedia.txt#q132	1000
+route cluster(R=3)	article	varicose_veins__wikipedia.txt#q133	1
+route cluster(R=3)	article	varicose_veins__wikipedia.txt#q134	1
+route cluster(R=3)	article	migraine__wikipedia.txt#q135	1
+route cluster(R=3)	article	migraine__wikipedia.txt#q136	1000
+route cluster(R=3)	article	migraine__wikipedia.txt#q137	1
+route cluster(R=3)	article	epilepsy__wikipedia.txt#q138	1000
+route cluster(R=3)	article	epilepsy__wikipedia.txt#q139	1000
+route cluster(R=3)	article	epilepsy__wikipedia.txt#q140	1
+route cluster(R=3)	article	parkinsons__wikipedia.txt#q141	1000
+route cluster(R=3)	article	parkinsons__wikipedia.txt#q142	1
+route cluster(R=3)	article	parkinsons__wikipedia.txt#q143	1
+route cluster(R=3)	article	alzheimers__wikipedia.txt#q144	1000
+route cluster(R=3)	article	alzheimers__wikipedia.txt#q145	1000
+route cluster(R=3)	article	alzheimers__wikipedia.txt#q146	1
+route cluster(R=3)	article	multiple_sclerosis__wikipedia.txt#q147	1000
+route cluster(R=3)	article	multiple_sclerosis__wikipedia.txt#q148	1000
+route cluster(R=3)	article	multiple_sclerosis__wikipedia.txt#q149	2
+route cluster(R=3)	article	meningitis__wikipedia.txt#q150	1000
+route cluster(R=3)	article	meningitis__wikipedia.txt#q151	1000
+route cluster(R=3)	article	meningitis__wikipedia.txt#q152	1
+route cluster(R=3)	article	concussion__wikipedia.txt#q153	3
+route cluster(R=3)	article	concussion__wikipedia.txt#q154	3
+route cluster(R=3)	article	concussion__wikipedia.txt#q155	1
+route cluster(R=3)	article	bell_palsy__wikipedia.txt#q156	1000
+route cluster(R=3)	article	bell_palsy__wikipedia.txt#q157	1000
+route cluster(R=3)	article	bell_palsy__wikipedia.txt#q158	1
+route cluster(R=3)	article	vertigo__wikipedia.txt#q159	1000
+route cluster(R=3)	article	vertigo__wikipedia.txt#q160	1000
+route cluster(R=3)	article	vertigo__wikipedia.txt#q161	1
+route cluster(R=3)	article	tinnitus__wikipedia.txt#q162	1
+route cluster(R=3)	article	tinnitus__wikipedia.txt#q163	1
+route cluster(R=3)	article	tinnitus__wikipedia.txt#q164	1
+route cluster(R=3)	article	depression__wikipedia.txt#q165	3
+route cluster(R=3)	article	depression__wikipedia.txt#q166	1000
+route cluster(R=3)	article	depression__wikipedia.txt#q167	1
+route cluster(R=3)	article	anxiety__wikipedia.txt#q168	2
+route cluster(R=3)	article	anxiety__wikipedia.txt#q169	1000
+route cluster(R=3)	article	anxiety__wikipedia.txt#q170	1
+route cluster(R=3)	article	bipolar__wikipedia.txt#q171	1
+route cluster(R=3)	article	bipolar__wikipedia.txt#q172	1000
+route cluster(R=3)	article	bipolar__wikipedia.txt#q173	1
+route cluster(R=3)	article	schizophrenia__wikipedia.txt#q174	1000
+route cluster(R=3)	article	schizophrenia__wikipedia.txt#q175	1000
+route cluster(R=3)	article	schizophrenia__wikipedia.txt#q176	1
+route cluster(R=3)	article	adhd__wikipedia.txt#q177	2
+route cluster(R=3)	article	adhd__wikipedia.txt#q178	3
+route cluster(R=3)	article	adhd__wikipedia.txt#q179	1
+route cluster(R=3)	article	insomnia__wikipedia.txt#q180	1
+route cluster(R=3)	article	insomnia__wikipedia.txt#q181	1
+route cluster(R=3)	article	insomnia__wikipedia.txt#q182	1
+route cluster(R=3)	article	sleep_apnea__wikipedia.txt#q183	2
+route cluster(R=3)	article	sleep_apnea__wikipedia.txt#q184	1000
+route cluster(R=3)	article	sleep_apnea__wikipedia.txt#q185	1
+route cluster(R=3)	article	rheumatoid_arthritis__wikipedia.txt#q186	1
+route cluster(R=3)	article	rheumatoid_arthritis__wikipedia.txt#q187	1
+route cluster(R=3)	article	rheumatoid_arthritis__wikipedia.txt#q188	1
+route cluster(R=3)	article	osteoarthritis__wikipedia.txt#q189	1
+route cluster(R=3)	article	osteoarthritis__wikipedia.txt#q190	2
+route cluster(R=3)	article	osteoarthritis__wikipedia.txt#q191	1
+route cluster(R=3)	article	gout__wikipedia.txt#q192	1000
+route cluster(R=3)	article	gout__wikipedia.txt#q193	1000
+route cluster(R=3)	article	gout__wikipedia.txt#q194	1
+route cluster(R=3)	article	osteoporosis__wikipedia.txt#q195	1
+route cluster(R=3)	article	osteoporosis__wikipedia.txt#q196	1
+route cluster(R=3)	article	osteoporosis__wikipedia.txt#q197	1
+route cluster(R=3)	article	lupus__wikipedia.txt#q198	1
+route cluster(R=3)	article	lupus__wikipedia.txt#q199	1000
+route cluster(R=3)	article	lupus__wikipedia.txt#q200	1
+route cluster(R=3)	article	fibromyalgia__wikipedia.txt#q201	1000
+route cluster(R=3)	article	fibromyalgia__wikipedia.txt#q202	2
+route cluster(R=3)	article	fibromyalgia__wikipedia.txt#q203	1
+route cluster(R=3)	article	carpal_tunnel__wikipedia.txt#q204	1000
+route cluster(R=3)	article	carpal_tunnel__wikipedia.txt#q205	2
+route cluster(R=3)	article	carpal_tunnel__wikipedia.txt#q206	1
+route cluster(R=3)	article	sciatica__wikipedia.txt#q207	1000
+route cluster(R=3)	article	sciatica__wikipedia.txt#q208	1000
+route cluster(R=3)	article	sciatica__wikipedia.txt#q209	1000
+route cluster(R=3)	article	psoriasis__wikipedia.txt#q210	1
+route cluster(R=3)	article	psoriasis__wikipedia.txt#q211	1
+route cluster(R=3)	article	psoriasis__wikipedia.txt#q212	1
+route cluster(R=3)	article	eczema__wikipedia.txt#q213	1000
+route cluster(R=3)	article	eczema__wikipedia.txt#q214	1000
+route cluster(R=3)	article	eczema__wikipedia.txt#q215	1
+route cluster(R=3)	article	shingles__wikipedia.txt#q216	1000
+route cluster(R=3)	article	shingles__wikipedia.txt#q217	1000
+route cluster(R=3)	article	shingles__wikipedia.txt#q218	1
+route cluster(R=3)	article	chickenpox__wikipedia.txt#q219	1000
+route cluster(R=3)	article	chickenpox__wikipedia.txt#q220	1
+route cluster(R=3)	article	chickenpox__wikipedia.txt#q221	1000
+route cluster(R=3)	article	measles__wikipedia.txt#q222	1
+route cluster(R=3)	article	measles__wikipedia.txt#q223	1000
+route cluster(R=3)	article	measles__wikipedia.txt#q224	1
+route cluster(R=3)	article	mumps__wikipedia.txt#q225	1000
+route cluster(R=3)	article	mumps__wikipedia.txt#q226	1000
+route cluster(R=3)	article	mumps__wikipedia.txt#q227	1
+route cluster(R=3)	article	mononucleosis__wikipedia.txt#q228	1000
+route cluster(R=3)	article	mononucleosis__wikipedia.txt#q229	1000
+route cluster(R=3)	article	mononucleosis__wikipedia.txt#q230	1
+route cluster(R=3)	article	lyme_disease__wikipedia.txt#q231	1
+route cluster(R=3)	article	lyme_disease__wikipedia.txt#q232	1
+route cluster(R=3)	article	lyme_disease__wikipedia.txt#q233	1
+route cluster(R=3)	article	malaria__wikipedia.txt#q234	1
+route cluster(R=3)	article	malaria__wikipedia.txt#q235	1
+route cluster(R=3)	article	malaria__wikipedia.txt#q236	1
+route cluster(R=3)	article	dengue__wikipedia.txt#q237	1000
+route cluster(R=3)	article	dengue__wikipedia.txt#q238	1
+route cluster(R=3)	article	dengue__wikipedia.txt#q239	1000
+route cluster(R=3)	article	hiv__wikipedia.txt#q240	1
+route cluster(R=3)	article	hiv__wikipedia.txt#q241	1
+route cluster(R=3)	article	hiv__wikipedia.txt#q242	1
+route cluster(R=3)	article	sepsis__wikipedia.txt#q243	1000
+route cluster(R=3)	article	sepsis__wikipedia.txt#q244	1000
+route cluster(R=3)	article	sepsis__wikipedia.txt#q245	1
+route cluster(R=3)	article	food_poisoning__wikipedia.txt#q246	2
+route cluster(R=3)	article	food_poisoning__wikipedia.txt#q247	1
+route cluster(R=3)	article	food_poisoning__wikipedia.txt#q248	1000
+route cluster(R=3)	article	anaphylaxis__wikipedia.txt#q249	1000
+route cluster(R=3)	article	anaphylaxis__wikipedia.txt#q250	1000
+route cluster(R=3)	article	anaphylaxis__wikipedia.txt#q251	1
+route cluster(R=3)	article	glaucoma__wikipedia.txt#q252	1000
+route cluster(R=3)	article	glaucoma__wikipedia.txt#q253	1
+route cluster(R=3)	article	glaucoma__wikipedia.txt#q254	1
+route cluster(R=3)	article	cataract__wikipedia.txt#q255	1
+route cluster(R=3)	article	cataract__wikipedia.txt#q256	1000
+route cluster(R=3)	article	cataract__wikipedia.txt#q257	1
+route cluster(R=3)	article	macular_degeneration__wikipedia.txt#q258	1
+route cluster(R=3)	article	macular_degeneration__wikipedia.txt#q259	1000
+route cluster(R=3)	article	macular_degeneration__wikipedia.txt#q260	1
+route cluster(R=3)	article	endometriosis__wikipedia.txt#q261	1
+route cluster(R=3)	article	endometriosis__wikipedia.txt#q262	1
+route cluster(R=3)	article	endometriosis__wikipedia.txt#q263	1
+route cluster(R=3)	article	pcos__wikipedia.txt#q264	1
+route cluster(R=3)	article	pcos__wikipedia.txt#q265	1
+route cluster(R=3)	article	pcos__wikipedia.txt#q266	1
+route cluster(R=3)	article	lung_cancer__wikipedia.txt#q267	1
+route cluster(R=3)	article	lung_cancer__wikipedia.txt#q268	1000
+route cluster(R=3)	article	lung_cancer__wikipedia.txt#q269	1
+route cluster(R=3)	article	breast_cancer__wikipedia.txt#q270	2
+route cluster(R=3)	article	breast_cancer__wikipedia.txt#q271	1
+route cluster(R=3)	article	breast_cancer__wikipedia.txt#q272	1
+route cluster(R=3)	article	colorectal_cancer__wikipedia.txt#q273	1000
+route cluster(R=3)	article	colorectal_cancer__wikipedia.txt#q274	1000
+route cluster(R=3)	article	colorectal_cancer__wikipedia.txt#q275	1
+route cluster(R=3)	article	leukemia__wikipedia.txt#q276	1000
+route cluster(R=3)	article	leukemia__wikipedia.txt#q277	1
+route cluster(R=3)	article	leukemia__wikipedia.txt#q278	1
+route cluster(R=3)	article	melanoma__wikipedia.txt#q279	1
+route cluster(R=3)	article	melanoma__wikipedia.txt#q280	3
+route cluster(R=3)	article	melanoma__wikipedia.txt#q281	1
+route cluster(R=3)	article	prostate_cancer__wikipedia.txt#q282	1
+route cluster(R=3)	article	prostate_cancer__wikipedia.txt#q283	2
+route cluster(R=3)	article	prostate_cancer__wikipedia.txt#q284	1
+route cluster(R=3)	article	heat_stroke__wikipedia.txt#q285	1000
+route cluster(R=3)	article	heat_stroke__wikipedia.txt#q286	1000
+route cluster(R=3)	article	heat_stroke__wikipedia.txt#q287	1
+route cluster(R=3)	article	dehydration__wikipedia.txt#q288	1000
+route cluster(R=3)	article	dehydration__wikipedia.txt#q289	1000
+route cluster(R=3)	article	dehydration__wikipedia.txt#q290	1000
+route cluster(R=3)	article	scabies__wikipedia.txt#q291	1000
+route cluster(R=3)	article	scabies__wikipedia.txt#q292	1000
+route cluster(R=3)	article	scabies__wikipedia.txt#q293	1000
+route cluster(R=3)	article	whooping_cough__wikipedia.txt#q294	1
+route cluster(R=3)	article	whooping_cough__wikipedia.txt#q295	1
+route cluster(R=3)	article	whooping_cough__wikipedia.txt#q296	1
+route words(R=3)	article	asthma__wikipedia.txt#q0	1000
+route words(R=3)	article	asthma__wikipedia.txt#q1	1000
+route words(R=3)	article	asthma__wikipedia.txt#q2	2
+route words(R=3)	article	pneumonia__wikipedia.txt#q3	1
+route words(R=3)	article	pneumonia__wikipedia.txt#q4	1000
+route words(R=3)	article	pneumonia__wikipedia.txt#q5	1
+route words(R=3)	article	influenza__wikipedia.txt#q6	1000
+route words(R=3)	article	influenza__wikipedia.txt#q7	1000
+route words(R=3)	article	influenza__wikipedia.txt#q8	1000
+route words(R=3)	article	common_cold__wikipedia.txt#q9	1000
+route words(R=3)	article	common_cold__wikipedia.txt#q10	1000
+route words(R=3)	article	common_cold__wikipedia.txt#q11	1000
+route words(R=3)	article	tuberculosis__wikipedia.txt#q12	1000
+route words(R=3)	article	tuberculosis__wikipedia.txt#q13	1000
+route words(R=3)	article	tuberculosis__wikipedia.txt#q14	1
+route words(R=3)	article	bronchitis__wikipedia.txt#q15	1000
+route words(R=3)	article	bronchitis__wikipedia.txt#q16	1000
+route words(R=3)	article	bronchitis__wikipedia.txt#q17	1000
+route words(R=3)	article	copd__wikipedia.txt#q18	1000
+route words(R=3)	article	copd__wikipedia.txt#q19	2
+route words(R=3)	article	copd__wikipedia.txt#q20	1
+route words(R=3)	article	covid19__wikipedia.txt#q21	1000
+route words(R=3)	article	covid19__wikipedia.txt#q22	1000
+route words(R=3)	article	covid19__wikipedia.txt#q23	1
+route words(R=3)	article	sinusitis__wikipedia.txt#q24	1000
+route words(R=3)	article	sinusitis__wikipedia.txt#q25	1000
+route words(R=3)	article	sinusitis__wikipedia.txt#q26	1
+route words(R=3)	article	strep_throat__wikipedia.txt#q27	1000
+route words(R=3)	article	strep_throat__wikipedia.txt#q28	1000
+route words(R=3)	article	strep_throat__wikipedia.txt#q29	1
+route words(R=3)	article	tonsillitis__wikipedia.txt#q30	1000
+route words(R=3)	article	tonsillitis__wikipedia.txt#q31	1000
+route words(R=3)	article	tonsillitis__wikipedia.txt#q32	1000
+route words(R=3)	article	ear_infection__wikipedia.txt#q33	1000
+route words(R=3)	article	ear_infection__wikipedia.txt#q34	1000
+route words(R=3)	article	ear_infection__wikipedia.txt#q35	1
+route words(R=3)	article	conjunctivitis__wikipedia.txt#q36	1
+route words(R=3)	article	conjunctivitis__wikipedia.txt#q37	1000
+route words(R=3)	article	conjunctivitis__wikipedia.txt#q38	1
+route words(R=3)	article	allergic_rhinitis__wikipedia.txt#q39	1000
+route words(R=3)	article	allergic_rhinitis__wikipedia.txt#q40	1000
+route words(R=3)	article	allergic_rhinitis__wikipedia.txt#q41	1
+route words(R=3)	article	appendicitis__wikipedia.txt#q42	1000
+route words(R=3)	article	appendicitis__wikipedia.txt#q43	1000
+route words(R=3)	article	appendicitis__wikipedia.txt#q44	1
+route words(R=3)	article	gallstones__wikipedia.txt#q45	1000
+route words(R=3)	article	gallstones__wikipedia.txt#q46	1000
+route words(R=3)	article	gallstones__wikipedia.txt#q47	1
+route words(R=3)	article	pancreatitis__wikipedia.txt#q48	1000
+route words(R=3)	article	pancreatitis__wikipedia.txt#q49	1000
+route words(R=3)	article	pancreatitis__wikipedia.txt#q50	1
+route words(R=3)	article	gastroenteritis__wikipedia.txt#q51	1000
+route words(R=3)	article	gastroenteritis__wikipedia.txt#q52	1000
+route words(R=3)	article	gastroenteritis__wikipedia.txt#q53	1000
+route words(R=3)	article	peptic_ulcer__wikipedia.txt#q54	1
+route words(R=3)	article	peptic_ulcer__wikipedia.txt#q55	1
+route words(R=3)	article	peptic_ulcer__wikipedia.txt#q56	1
+route words(R=3)	article	gerd__wikipedia.txt#q57	1000
+route words(R=3)	article	gerd__wikipedia.txt#q58	1000
+route words(R=3)	article	gerd__wikipedia.txt#q59	2
+route words(R=3)	article	ibs__wikipedia.txt#q60	1000
+route words(R=3)	article	ibs__wikipedia.txt#q61	1000
+route words(R=3)	article	ibs__wikipedia.txt#q62	1
+route words(R=3)	article	crohns__wikipedia.txt#q63	1000
+route words(R=3)	article	crohns__wikipedia.txt#q64	1000
+route words(R=3)	article	crohns__wikipedia.txt#q65	3
+route words(R=3)	article	ulcerative_colitis__wikipedia.txt#q66	1000
+route words(R=3)	article	ulcerative_colitis__wikipedia.txt#q67	1000
+route words(R=3)	article	ulcerative_colitis__wikipedia.txt#q68	1
+route words(R=3)	article	celiac__wikipedia.txt#q69	3
+route words(R=3)	article	celiac__wikipedia.txt#q70	2
+route words(R=3)	article	celiac__wikipedia.txt#q71	1
+route words(R=3)	article	hepatitis__wikipedia.txt#q72	3
+route words(R=3)	article	hepatitis__wikipedia.txt#q73	1000
+route words(R=3)	article	hepatitis__wikipedia.txt#q74	3
+route words(R=3)	article	cirrhosis__wikipedia.txt#q75	1000
+route words(R=3)	article	cirrhosis__wikipedia.txt#q76	2
+route words(R=3)	article	cirrhosis__wikipedia.txt#q77	1
+route words(R=3)	article	hemorrhoids__wikipedia.txt#q78	1
+route words(R=3)	article	hemorrhoids__wikipedia.txt#q79	1
+route words(R=3)	article	hemorrhoids__wikipedia.txt#q80	1
+route words(R=3)	article	kidney_stones__wikipedia.txt#q81	1000
+route words(R=3)	article	kidney_stones__wikipedia.txt#q82	1000
+route words(R=3)	article	kidney_stones__wikipedia.txt#q83	1
+route words(R=3)	article	uti__wikipedia.txt#q84	1000
+route words(R=3)	article	uti__wikipedia.txt#q85	1000
+route words(R=3)	article	uti__wikipedia.txt#q86	2
+route words(R=3)	article	chronic_kidney_disease__wikipedia.txt#q87	1000
+route words(R=3)	article	chronic_kidney_disease__wikipedia.txt#q88	1000
+route words(R=3)	article	chronic_kidney_disease__wikipedia.txt#q89	1
+route words(R=3)	article	bph__wikipedia.txt#q90	1000
+route words(R=3)	article	bph__wikipedia.txt#q91	1000
+route words(R=3)	article	bph__wikipedia.txt#q92	1
+route words(R=3)	article	type2_diabetes__wikipedia.txt#q93	1000
+route words(R=3)	article	type2_diabetes__wikipedia.txt#q94	1000
+route words(R=3)	article	type2_diabetes__wikipedia.txt#q95	1
+route words(R=3)	article	type1_diabetes__wikipedia.txt#q96	1
+route words(R=3)	article	type1_diabetes__wikipedia.txt#q97	3
+route words(R=3)	article	type1_diabetes__wikipedia.txt#q98	2
+route words(R=3)	article	hypothyroidism__wikipedia.txt#q99	1000
+route words(R=3)	article	hypothyroidism__wikipedia.txt#q100	1000
+route words(R=3)	article	hypothyroidism__wikipedia.txt#q101	1
+route words(R=3)	article	hyperthyroidism__wikipedia.txt#q102	1000
+route words(R=3)	article	hyperthyroidism__wikipedia.txt#q103	1000
+route words(R=3)	article	hyperthyroidism__wikipedia.txt#q104	1
+route words(R=3)	article	anemia__wikipedia.txt#q105	1000
+route words(R=3)	article	anemia__wikipedia.txt#q106	1000
+route words(R=3)	article	anemia__wikipedia.txt#q107	1
+route words(R=3)	article	hypertension__wikipedia.txt#q108	1000
+route words(R=3)	article	hypertension__wikipedia.txt#q109	1000
+route words(R=3)	article	hypertension__wikipedia.txt#q110	1
+route words(R=3)	article	heart_attack__wikipedia.txt#q111	1000
+route words(R=3)	article	heart_attack__wikipedia.txt#q112	1000
+route words(R=3)	article	heart_attack__wikipedia.txt#q113	3
+route words(R=3)	article	heart_failure__wikipedia.txt#q114	1000
+route words(R=3)	article	heart_failure__wikipedia.txt#q115	1000
+route words(R=3)	article	heart_failure__wikipedia.txt#q116	1
+route words(R=3)	article	atrial_fibrillation__wikipedia.txt#q117	1000
+route words(R=3)	article	atrial_fibrillation__wikipedia.txt#q118	1000
+route words(R=3)	article	atrial_fibrillation__wikipedia.txt#q119	1
+route words(R=3)	article	angina__wikipedia.txt#q120	1000
+route words(R=3)	article	angina__wikipedia.txt#q121	1000
+route words(R=3)	article	angina__wikipedia.txt#q122	1
+route words(R=3)	article	stroke__wikipedia.txt#q123	1000
+route words(R=3)	article	stroke__wikipedia.txt#q124	1000
+route words(R=3)	article	stroke__wikipedia.txt#q125	2
+route words(R=3)	article	dvt__wikipedia.txt#q126	1
+route words(R=3)	article	dvt__wikipedia.txt#q127	1
+route words(R=3)	article	dvt__wikipedia.txt#q128	1
+route words(R=3)	article	pulmonary_embolism__wikipedia.txt#q129	1000
+route words(R=3)	article	pulmonary_embolism__wikipedia.txt#q130	1000
+route words(R=3)	article	pulmonary_embolism__wikipedia.txt#q131	1
+route words(R=3)	article	varicose_veins__wikipedia.txt#q132	1000
+route words(R=3)	article	varicose_veins__wikipedia.txt#q133	1
+route words(R=3)	article	varicose_veins__wikipedia.txt#q134	1
+route words(R=3)	article	migraine__wikipedia.txt#q135	1000
+route words(R=3)	article	migraine__wikipedia.txt#q136	1000
+route words(R=3)	article	migraine__wikipedia.txt#q137	1
+route words(R=3)	article	epilepsy__wikipedia.txt#q138	1000
+route words(R=3)	article	epilepsy__wikipedia.txt#q139	1000
+route words(R=3)	article	epilepsy__wikipedia.txt#q140	1
+route words(R=3)	article	parkinsons__wikipedia.txt#q141	3
+route words(R=3)	article	parkinsons__wikipedia.txt#q142	1
+route words(R=3)	article	parkinsons__wikipedia.txt#q143	1
+route words(R=3)	article	alzheimers__wikipedia.txt#q144	1000
+route words(R=3)	article	alzheimers__wikipedia.txt#q145	2
+route words(R=3)	article	alzheimers__wikipedia.txt#q146	1
+route words(R=3)	article	multiple_sclerosis__wikipedia.txt#q147	1000
+route words(R=3)	article	multiple_sclerosis__wikipedia.txt#q148	1000
+route words(R=3)	article	multiple_sclerosis__wikipedia.txt#q149	2
+route words(R=3)	article	meningitis__wikipedia.txt#q150	1000
+route words(R=3)	article	meningitis__wikipedia.txt#q151	1000
+route words(R=3)	article	meningitis__wikipedia.txt#q152	1
+route words(R=3)	article	concussion__wikipedia.txt#q153	3
+route words(R=3)	article	concussion__wikipedia.txt#q154	1
+route words(R=3)	article	concussion__wikipedia.txt#q155	1
+route words(R=3)	article	bell_palsy__wikipedia.txt#q156	3
+route words(R=3)	article	bell_palsy__wikipedia.txt#q157	1
+route words(R=3)	article	bell_palsy__wikipedia.txt#q158	1
+route words(R=3)	article	vertigo__wikipedia.txt#q159	2
+route words(R=3)	article	vertigo__wikipedia.txt#q160	1000
+route words(R=3)	article	vertigo__wikipedia.txt#q161	1
+route words(R=3)	article	tinnitus__wikipedia.txt#q162	1
+route words(R=3)	article	tinnitus__wikipedia.txt#q163	1
+route words(R=3)	article	tinnitus__wikipedia.txt#q164	1
+route words(R=3)	article	depression__wikipedia.txt#q165	1000
+route words(R=3)	article	depression__wikipedia.txt#q166	1000
+route words(R=3)	article	depression__wikipedia.txt#q167	1
+route words(R=3)	article	anxiety__wikipedia.txt#q168	3
+route words(R=3)	article	anxiety__wikipedia.txt#q169	1000
+route words(R=3)	article	anxiety__wikipedia.txt#q170	1
+route words(R=3)	article	bipolar__wikipedia.txt#q171	1000
+route words(R=3)	article	bipolar__wikipedia.txt#q172	1000
+route words(R=3)	article	bipolar__wikipedia.txt#q173	1
+route words(R=3)	article	schizophrenia__wikipedia.txt#q174	1000
+route words(R=3)	article	schizophrenia__wikipedia.txt#q175	1000
+route words(R=3)	article	schizophrenia__wikipedia.txt#q176	1
+route words(R=3)	article	adhd__wikipedia.txt#q177	1000
+route words(R=3)	article	adhd__wikipedia.txt#q178	1
+route words(R=3)	article	adhd__wikipedia.txt#q179	1
+route words(R=3)	article	insomnia__wikipedia.txt#q180	2
+route words(R=3)	article	insomnia__wikipedia.txt#q181	1
+route words(R=3)	article	insomnia__wikipedia.txt#q182	1
+route words(R=3)	article	sleep_apnea__wikipedia.txt#q183	1000
+route words(R=3)	article	sleep_apnea__wikipedia.txt#q184	1000
+route words(R=3)	article	sleep_apnea__wikipedia.txt#q185	1
+route words(R=3)	article	rheumatoid_arthritis__wikipedia.txt#q186	1
+route words(R=3)	article	rheumatoid_arthritis__wikipedia.txt#q187	1
+route words(R=3)	article	rheumatoid_arthritis__wikipedia.txt#q188	1
+route words(R=3)	article	osteoarthritis__wikipedia.txt#q189	1
+route words(R=3)	article	osteoarthritis__wikipedia.txt#q190	1
+route words(R=3)	article	osteoarthritis__wikipedia.txt#q191	1
+route words(R=3)	article	gout__wikipedia.txt#q192	1
+route words(R=3)	article	gout__wikipedia.txt#q193	1000
+route words(R=3)	article	gout__wikipedia.txt#q194	1
+route words(R=3)	article	osteoporosis__wikipedia.txt#q195	1
+route words(R=3)	article	osteoporosis__wikipedia.txt#q196	1
+route words(R=3)	article	osteoporosis__wikipedia.txt#q197	1
+route words(R=3)	article	lupus__wikipedia.txt#q198	1
+route words(R=3)	article	lupus__wikipedia.txt#q199	1000
+route words(R=3)	article	lupus__wikipedia.txt#q200	1
+route words(R=3)	article	fibromyalgia__wikipedia.txt#q201	1000
+route words(R=3)	article	fibromyalgia__wikipedia.txt#q202	1000
+route words(R=3)	article	fibromyalgia__wikipedia.txt#q203	1
+route words(R=3)	article	carpal_tunnel__wikipedia.txt#q204	1000
+route words(R=3)	article	carpal_tunnel__wikipedia.txt#q205	2
+route words(R=3)	article	carpal_tunnel__wikipedia.txt#q206	1
+route words(R=3)	article	sciatica__wikipedia.txt#q207	1000
+route words(R=3)	article	sciatica__wikipedia.txt#q208	1
+route words(R=3)	article	sciatica__wikipedia.txt#q209	2
+route words(R=3)	article	psoriasis__wikipedia.txt#q210	1
+route words(R=3)	article	psoriasis__wikipedia.txt#q211	2
+route words(R=3)	article	psoriasis__wikipedia.txt#q212	1
+route words(R=3)	article	eczema__wikipedia.txt#q213	1
+route words(R=3)	article	eczema__wikipedia.txt#q214	1000
+route words(R=3)	article	eczema__wikipedia.txt#q215	1
+route words(R=3)	article	shingles__wikipedia.txt#q216	1000
+route words(R=3)	article	shingles__wikipedia.txt#q217	1000
+route words(R=3)	article	shingles__wikipedia.txt#q218	1
+route words(R=3)	article	chickenpox__wikipedia.txt#q219	1
+route words(R=3)	article	chickenpox__wikipedia.txt#q220	1
+route words(R=3)	article	chickenpox__wikipedia.txt#q221	1
+route words(R=3)	article	measles__wikipedia.txt#q222	1000
+route words(R=3)	article	measles__wikipedia.txt#q223	1000
+route words(R=3)	article	measles__wikipedia.txt#q224	1
+route words(R=3)	article	mumps__wikipedia.txt#q225	1000
+route words(R=3)	article	mumps__wikipedia.txt#q226	1000
+route words(R=3)	article	mumps__wikipedia.txt#q227	1
+route words(R=3)	article	mononucleosis__wikipedia.txt#q228	1000
+route words(R=3)	article	mononucleosis__wikipedia.txt#q229	1000
+route words(R=3)	article	mononucleosis__wikipedia.txt#q230	1
+route words(R=3)	article	lyme_disease__wikipedia.txt#q231	2
+route words(R=3)	article	lyme_disease__wikipedia.txt#q232	1
+route words(R=3)	article	lyme_disease__wikipedia.txt#q233	1
+route words(R=3)	article	malaria__wikipedia.txt#q234	1
+route words(R=3)	article	malaria__wikipedia.txt#q235	1
+route words(R=3)	article	malaria__wikipedia.txt#q236	1
+route words(R=3)	article	dengue__wikipedia.txt#q237	1000
+route words(R=3)	article	dengue__wikipedia.txt#q238	1000
+route words(R=3)	article	dengue__wikipedia.txt#q239	1000
+route words(R=3)	article	hiv__wikipedia.txt#q240	2
+route words(R=3)	article	hiv__wikipedia.txt#q241	2
+route words(R=3)	article	hiv__wikipedia.txt#q242	1
+route words(R=3)	article	sepsis__wikipedia.txt#q243	1000
+route words(R=3)	article	sepsis__wikipedia.txt#q244	1000
+route words(R=3)	article	sepsis__wikipedia.txt#q245	1
+route words(R=3)	article	food_poisoning__wikipedia.txt#q246	2
+route words(R=3)	article	food_poisoning__wikipedia.txt#q247	1000
+route words(R=3)	article	food_poisoning__wikipedia.txt#q248	1000
+route words(R=3)	article	anaphylaxis__wikipedia.txt#q249	1000
+route words(R=3)	article	anaphylaxis__wikipedia.txt#q250	1000
+route words(R=3)	article	anaphylaxis__wikipedia.txt#q251	1
+route words(R=3)	article	glaucoma__wikipedia.txt#q252	1000
+route words(R=3)	article	glaucoma__wikipedia.txt#q253	1
+route words(R=3)	article	glaucoma__wikipedia.txt#q254	1
+route words(R=3)	article	cataract__wikipedia.txt#q255	2
+route words(R=3)	article	cataract__wikipedia.txt#q256	1000
+route words(R=3)	article	cataract__wikipedia.txt#q257	1
+route words(R=3)	article	macular_degeneration__wikipedia.txt#q258	2
+route words(R=3)	article	macular_degeneration__wikipedia.txt#q259	1000
+route words(R=3)	article	macular_degeneration__wikipedia.txt#q260	1
+route words(R=3)	article	endometriosis__wikipedia.txt#q261	1000
+route words(R=3)	article	endometriosis__wikipedia.txt#q262	2
+route words(R=3)	article	endometriosis__wikipedia.txt#q263	1
+route words(R=3)	article	pcos__wikipedia.txt#q264	1000
+route words(R=3)	article	pcos__wikipedia.txt#q265	2
+route words(R=3)	article	pcos__wikipedia.txt#q266	1
+route words(R=3)	article	lung_cancer__wikipedia.txt#q267	1000
+route words(R=3)	article	lung_cancer__wikipedia.txt#q268	1000
+route words(R=3)	article	lung_cancer__wikipedia.txt#q269	1
+route words(R=3)	article	breast_cancer__wikipedia.txt#q270	2
+route words(R=3)	article	breast_cancer__wikipedia.txt#q271	2
+route words(R=3)	article	breast_cancer__wikipedia.txt#q272	1
+route words(R=3)	article	colorectal_cancer__wikipedia.txt#q273	1000
+route words(R=3)	article	colorectal_cancer__wikipedia.txt#q274	1000
+route words(R=3)	article	colorectal_cancer__wikipedia.txt#q275	1
+route words(R=3)	article	leukemia__wikipedia.txt#q276	1000
+route words(R=3)	article	leukemia__wikipedia.txt#q277	1
+route words(R=3)	article	leukemia__wikipedia.txt#q278	1
+route words(R=3)	article	melanoma__wikipedia.txt#q279	2
+route words(R=3)	article	melanoma__wikipedia.txt#q280	2
+route words(R=3)	article	melanoma__wikipedia.txt#q281	1
+route words(R=3)	article	prostate_cancer__wikipedia.txt#q282	1000
+route words(R=3)	article	prostate_cancer__wikipedia.txt#q283	1
+route words(R=3)	article	prostate_cancer__wikipedia.txt#q284	1
+route words(R=3)	article	heat_stroke__wikipedia.txt#q285	1000
+route words(R=3)	article	heat_stroke__wikipedia.txt#q286	1000
+route words(R=3)	article	heat_stroke__wikipedia.txt#q287	1
+route words(R=3)	article	dehydration__wikipedia.txt#q288	1000
+route words(R=3)	article	dehydration__wikipedia.txt#q289	1000
+route words(R=3)	article	dehydration__wikipedia.txt#q290	1
+route words(R=3)	article	scabies__wikipedia.txt#q291	1000
+route words(R=3)	article	scabies__wikipedia.txt#q292	2
+route words(R=3)	article	scabies__wikipedia.txt#q293	1
+route words(R=3)	article	whooping_cough__wikipedia.txt#q294	1
+route words(R=3)	article	whooping_cough__wikipedia.txt#q295	1000
+route words(R=3)	article	whooping_cough__wikipedia.txt#q296	1
+route cluster(R=10)	article	asthma__wikipedia.txt#q0	5
+route cluster(R=10)	article	asthma__wikipedia.txt#q1	1000
+route cluster(R=10)	article	asthma__wikipedia.txt#q2	2
+route cluster(R=10)	article	pneumonia__wikipedia.txt#q3	1
+route cluster(R=10)	article	pneumonia__wikipedia.txt#q4	1
+route cluster(R=10)	article	pneumonia__wikipedia.txt#q5	1
+route cluster(R=10)	article	influenza__wikipedia.txt#q6	2
+route cluster(R=10)	article	influenza__wikipedia.txt#q7	3
+route cluster(R=10)	article	influenza__wikipedia.txt#q8	5
+route cluster(R=10)	article	common_cold__wikipedia.txt#q9	1
+route cluster(R=10)	article	common_cold__wikipedia.txt#q10	1
+route cluster(R=10)	article	common_cold__wikipedia.txt#q11	1
+route cluster(R=10)	article	tuberculosis__wikipedia.txt#q12	1000
+route cluster(R=10)	article	tuberculosis__wikipedia.txt#q13	1
+route cluster(R=10)	article	tuberculosis__wikipedia.txt#q14	1
+route cluster(R=10)	article	bronchitis__wikipedia.txt#q15	1000
+route cluster(R=10)	article	bronchitis__wikipedia.txt#q16	1000
+route cluster(R=10)	article	bronchitis__wikipedia.txt#q17	1000
+route cluster(R=10)	article	copd__wikipedia.txt#q18	1
+route cluster(R=10)	article	copd__wikipedia.txt#q19	4
+route cluster(R=10)	article	copd__wikipedia.txt#q20	1
+route cluster(R=10)	article	covid19__wikipedia.txt#q21	2
+route cluster(R=10)	article	covid19__wikipedia.txt#q22	3
+route cluster(R=10)	article	covid19__wikipedia.txt#q23	1
+route cluster(R=10)	article	sinusitis__wikipedia.txt#q24	1000
+route cluster(R=10)	article	sinusitis__wikipedia.txt#q25	1000
+route cluster(R=10)	article	sinusitis__wikipedia.txt#q26	1
+route cluster(R=10)	article	strep_throat__wikipedia.txt#q27	3
+route cluster(R=10)	article	strep_throat__wikipedia.txt#q28	1000
+route cluster(R=10)	article	strep_throat__wikipedia.txt#q29	2
+route cluster(R=10)	article	tonsillitis__wikipedia.txt#q30	1000
+route cluster(R=10)	article	tonsillitis__wikipedia.txt#q31	1000
+route cluster(R=10)	article	tonsillitis__wikipedia.txt#q32	1000
+route cluster(R=10)	article	ear_infection__wikipedia.txt#q33	1000
+route cluster(R=10)	article	ear_infection__wikipedia.txt#q34	1000
+route cluster(R=10)	article	ear_infection__wikipedia.txt#q35	1
+route cluster(R=10)	article	conjunctivitis__wikipedia.txt#q36	1000
+route cluster(R=10)	article	conjunctivitis__wikipedia.txt#q37	5
+route cluster(R=10)	article	conjunctivitis__wikipedia.txt#q38	1000
+route cluster(R=10)	article	allergic_rhinitis__wikipedia.txt#q39	1000
+route cluster(R=10)	article	allergic_rhinitis__wikipedia.txt#q40	1
+route cluster(R=10)	article	allergic_rhinitis__wikipedia.txt#q41	1
+route cluster(R=10)	article	appendicitis__wikipedia.txt#q42	1000
+route cluster(R=10)	article	appendicitis__wikipedia.txt#q43	1000
+route cluster(R=10)	article	appendicitis__wikipedia.txt#q44	1
+route cluster(R=10)	article	gallstones__wikipedia.txt#q45	1000
+route cluster(R=10)	article	gallstones__wikipedia.txt#q46	1000
+route cluster(R=10)	article	gallstones__wikipedia.txt#q47	1
+route cluster(R=10)	article	pancreatitis__wikipedia.txt#q48	1000
+route cluster(R=10)	article	pancreatitis__wikipedia.txt#q49	1000
+route cluster(R=10)	article	pancreatitis__wikipedia.txt#q50	1
+route cluster(R=10)	article	gastroenteritis__wikipedia.txt#q51	1000
+route cluster(R=10)	article	gastroenteritis__wikipedia.txt#q52	10
+route cluster(R=10)	article	gastroenteritis__wikipedia.txt#q53	2
+route cluster(R=10)	article	peptic_ulcer__wikipedia.txt#q54	1
+route cluster(R=10)	article	peptic_ulcer__wikipedia.txt#q55	5
+route cluster(R=10)	article	peptic_ulcer__wikipedia.txt#q56	1
+route cluster(R=10)	article	gerd__wikipedia.txt#q57	1000
+route cluster(R=10)	article	gerd__wikipedia.txt#q58	1000
+route cluster(R=10)	article	gerd__wikipedia.txt#q59	1
+route cluster(R=10)	article	ibs__wikipedia.txt#q60	1000
+route cluster(R=10)	article	ibs__wikipedia.txt#q61	1000
+route cluster(R=10)	article	ibs__wikipedia.txt#q62	1
+route cluster(R=10)	article	crohns__wikipedia.txt#q63	2
+route cluster(R=10)	article	crohns__wikipedia.txt#q64	1000
+route cluster(R=10)	article	crohns__wikipedia.txt#q65	3
+route cluster(R=10)	article	ulcerative_colitis__wikipedia.txt#q66	1000
+route cluster(R=10)	article	ulcerative_colitis__wikipedia.txt#q67	1
+route cluster(R=10)	article	ulcerative_colitis__wikipedia.txt#q68	1
+route cluster(R=10)	article	celiac__wikipedia.txt#q69	7
+route cluster(R=10)	article	celiac__wikipedia.txt#q70	1
+route cluster(R=10)	article	celiac__wikipedia.txt#q71	1
+route cluster(R=10)	article	hepatitis__wikipedia.txt#q72	1
+route cluster(R=10)	article	hepatitis__wikipedia.txt#q73	1
+route cluster(R=10)	article	hepatitis__wikipedia.txt#q74	3
+route cluster(R=10)	article	cirrhosis__wikipedia.txt#q75	1000
+route cluster(R=10)	article	cirrhosis__wikipedia.txt#q76	1000
+route cluster(R=10)	article	cirrhosis__wikipedia.txt#q77	1
+route cluster(R=10)	article	hemorrhoids__wikipedia.txt#q78	2
+route cluster(R=10)	article	hemorrhoids__wikipedia.txt#q79	1000
+route cluster(R=10)	article	hemorrhoids__wikipedia.txt#q80	1
+route cluster(R=10)	article	kidney_stones__wikipedia.txt#q81	1
+route cluster(R=10)	article	kidney_stones__wikipedia.txt#q82	1000
+route cluster(R=10)	article	kidney_stones__wikipedia.txt#q83	1
+route cluster(R=10)	article	uti__wikipedia.txt#q84	1000
+route cluster(R=10)	article	uti__wikipedia.txt#q85	1000
+route cluster(R=10)	article	uti__wikipedia.txt#q86	3
+route cluster(R=10)	article	chronic_kidney_disease__wikipedia.txt#q87	1000
+route cluster(R=10)	article	chronic_kidney_disease__wikipedia.txt#q88	1000
+route cluster(R=10)	article	chronic_kidney_disease__wikipedia.txt#q89	1
+route cluster(R=10)	article	bph__wikipedia.txt#q90	1000
+route cluster(R=10)	article	bph__wikipedia.txt#q91	1
+route cluster(R=10)	article	bph__wikipedia.txt#q92	1
+route cluster(R=10)	article	type2_diabetes__wikipedia.txt#q93	1000
+route cluster(R=10)	article	type2_diabetes__wikipedia.txt#q94	2
+route cluster(R=10)	article	type2_diabetes__wikipedia.txt#q95	1
+route cluster(R=10)	article	type1_diabetes__wikipedia.txt#q96	2
+route cluster(R=10)	article	type1_diabetes__wikipedia.txt#q97	1000
+route cluster(R=10)	article	type1_diabetes__wikipedia.txt#q98	3
+route cluster(R=10)	article	hypothyroidism__wikipedia.txt#q99	1000
+route cluster(R=10)	article	hypothyroidism__wikipedia.txt#q100	1000
+route cluster(R=10)	article	hypothyroidism__wikipedia.txt#q101	1
+route cluster(R=10)	article	hyperthyroidism__wikipedia.txt#q102	1000
+route cluster(R=10)	article	hyperthyroidism__wikipedia.txt#q103	1000
+route cluster(R=10)	article	hyperthyroidism__wikipedia.txt#q104	1
+route cluster(R=10)	article	anemia__wikipedia.txt#q105	1000
+route cluster(R=10)	article	anemia__wikipedia.txt#q106	1000
+route cluster(R=10)	article	anemia__wikipedia.txt#q107	1
+route cluster(R=10)	article	hypertension__wikipedia.txt#q108	1000
+route cluster(R=10)	article	hypertension__wikipedia.txt#q109	1000
+route cluster(R=10)	article	hypertension__wikipedia.txt#q110	2
+route cluster(R=10)	article	heart_attack__wikipedia.txt#q111	1
+route cluster(R=10)	article	heart_attack__wikipedia.txt#q112	1
+route cluster(R=10)	article	heart_attack__wikipedia.txt#q113	3
+route cluster(R=10)	article	heart_failure__wikipedia.txt#q114	2
+route cluster(R=10)	article	heart_failure__wikipedia.txt#q115	1000
+route cluster(R=10)	article	heart_failure__wikipedia.txt#q116	2
+route cluster(R=10)	article	atrial_fibrillation__wikipedia.txt#q117	2
+route cluster(R=10)	article	atrial_fibrillation__wikipedia.txt#q118	1
+route cluster(R=10)	article	atrial_fibrillation__wikipedia.txt#q119	1
+route cluster(R=10)	article	angina__wikipedia.txt#q120	1000
+route cluster(R=10)	article	angina__wikipedia.txt#q121	1000
+route cluster(R=10)	article	angina__wikipedia.txt#q122	1
+route cluster(R=10)	article	stroke__wikipedia.txt#q123	4
+route cluster(R=10)	article	stroke__wikipedia.txt#q124	5
+route cluster(R=10)	article	stroke__wikipedia.txt#q125	2
+route cluster(R=10)	article	dvt__wikipedia.txt#q126	3
+route cluster(R=10)	article	dvt__wikipedia.txt#q127	1
+route cluster(R=10)	article	dvt__wikipedia.txt#q128	1
+route cluster(R=10)	article	pulmonary_embolism__wikipedia.txt#q129	1000
+route cluster(R=10)	article	pulmonary_embolism__wikipedia.txt#q130	1000
+route cluster(R=10)	article	pulmonary_embolism__wikipedia.txt#q131	1
+route cluster(R=10)	article	varicose_veins__wikipedia.txt#q132	1
+route cluster(R=10)	article	varicose_veins__wikipedia.txt#q133	2
+route cluster(R=10)	article	varicose_veins__wikipedia.txt#q134	1
+route cluster(R=10)	article	migraine__wikipedia.txt#q135	1
+route cluster(R=10)	article	migraine__wikipedia.txt#q136	1000
+route cluster(R=10)	article	migraine__wikipedia.txt#q137	1
+route cluster(R=10)	article	epilepsy__wikipedia.txt#q138	1000
+route cluster(R=10)	article	epilepsy__wikipedia.txt#q139	1000
+route cluster(R=10)	article	epilepsy__wikipedia.txt#q140	1
+route cluster(R=10)	article	parkinsons__wikipedia.txt#q141	1000
+route cluster(R=10)	article	parkinsons__wikipedia.txt#q142	1
+route cluster(R=10)	article	parkinsons__wikipedia.txt#q143	1
+route cluster(R=10)	article	alzheimers__wikipedia.txt#q144	1000
+route cluster(R=10)	article	alzheimers__wikipedia.txt#q145	1
+route cluster(R=10)	article	alzheimers__wikipedia.txt#q146	1
+route cluster(R=10)	article	multiple_sclerosis__wikipedia.txt#q147	1000
+route cluster(R=10)	article	multiple_sclerosis__wikipedia.txt#q148	1
+route cluster(R=10)	article	multiple_sclerosis__wikipedia.txt#q149	2
+route cluster(R=10)	article	meningitis__wikipedia.txt#q150	1000
+route cluster(R=10)	article	meningitis__wikipedia.txt#q151	1000
+route cluster(R=10)	article	meningitis__wikipedia.txt#q152	1
+route cluster(R=10)	article	concussion__wikipedia.txt#q153	7
+route cluster(R=10)	article	concussion__wikipedia.txt#q154	4
+route cluster(R=10)	article	concussion__wikipedia.txt#q155	1
+route cluster(R=10)	article	bell_palsy__wikipedia.txt#q156	1000
+route cluster(R=10)	article	bell_palsy__wikipedia.txt#q157	1000
+route cluster(R=10)	article	bell_palsy__wikipedia.txt#q158	1
+route cluster(R=10)	article	vertigo__wikipedia.txt#q159	1000
+route cluster(R=10)	article	vertigo__wikipedia.txt#q160	3
+route cluster(R=10)	article	vertigo__wikipedia.txt#q161	1
+route cluster(R=10)	article	tinnitus__wikipedia.txt#q162	2
+route cluster(R=10)	article	tinnitus__wikipedia.txt#q163	1
+route cluster(R=10)	article	tinnitus__wikipedia.txt#q164	1
+route cluster(R=10)	article	depression__wikipedia.txt#q165	7
+route cluster(R=10)	article	depression__wikipedia.txt#q166	5
+route cluster(R=10)	article	depression__wikipedia.txt#q167	1
+route cluster(R=10)	article	anxiety__wikipedia.txt#q168	4
+route cluster(R=10)	article	anxiety__wikipedia.txt#q169	1000
+route cluster(R=10)	article	anxiety__wikipedia.txt#q170	1
+route cluster(R=10)	article	bipolar__wikipedia.txt#q171	2
+route cluster(R=10)	article	bipolar__wikipedia.txt#q172	2
+route cluster(R=10)	article	bipolar__wikipedia.txt#q173	1
+route cluster(R=10)	article	schizophrenia__wikipedia.txt#q174	1000
+route cluster(R=10)	article	schizophrenia__wikipedia.txt#q175	1000
+route cluster(R=10)	article	schizophrenia__wikipedia.txt#q176	1
+route cluster(R=10)	article	adhd__wikipedia.txt#q177	6
+route cluster(R=10)	article	adhd__wikipedia.txt#q178	6
+route cluster(R=10)	article	adhd__wikipedia.txt#q179	1
+route cluster(R=10)	article	insomnia__wikipedia.txt#q180	1
+route cluster(R=10)	article	insomnia__wikipedia.txt#q181	1
+route cluster(R=10)	article	insomnia__wikipedia.txt#q182	1
+route cluster(R=10)	article	sleep_apnea__wikipedia.txt#q183	2
+route cluster(R=10)	article	sleep_apnea__wikipedia.txt#q184	6
+route cluster(R=10)	article	sleep_apnea__wikipedia.txt#q185	1
+route cluster(R=10)	article	rheumatoid_arthritis__wikipedia.txt#q186	1
+route cluster(R=10)	article	rheumatoid_arthritis__wikipedia.txt#q187	1
+route cluster(R=10)	article	rheumatoid_arthritis__wikipedia.txt#q188	1
+route cluster(R=10)	article	osteoarthritis__wikipedia.txt#q189	1
+route cluster(R=10)	article	osteoarthritis__wikipedia.txt#q190	7
+route cluster(R=10)	article	osteoarthritis__wikipedia.txt#q191	1
+route cluster(R=10)	article	gout__wikipedia.txt#q192	1
+route cluster(R=10)	article	gout__wikipedia.txt#q193	1000
+route cluster(R=10)	article	gout__wikipedia.txt#q194	1
+route cluster(R=10)	article	osteoporosis__wikipedia.txt#q195	1
+route cluster(R=10)	article	osteoporosis__wikipedia.txt#q196	1
+route cluster(R=10)	article	osteoporosis__wikipedia.txt#q197	1
+route cluster(R=10)	article	lupus__wikipedia.txt#q198	1
+route cluster(R=10)	article	lupus__wikipedia.txt#q199	1000
+route cluster(R=10)	article	lupus__wikipedia.txt#q200	1
+route cluster(R=10)	article	fibromyalgia__wikipedia.txt#q201	1000
+route cluster(R=10)	article	fibromyalgia__wikipedia.txt#q202	5
+route cluster(R=10)	article	fibromyalgia__wikipedia.txt#q203	1
+route cluster(R=10)	article	carpal_tunnel__wikipedia.txt#q204	1
+route cluster(R=10)	article	carpal_tunnel__wikipedia.txt#q205	3
+route cluster(R=10)	article	carpal_tunnel__wikipedia.txt#q206	1
+route cluster(R=10)	article	sciatica__wikipedia.txt#q207	1
+route cluster(R=10)	article	sciatica__wikipedia.txt#q208	1000
+route cluster(R=10)	article	sciatica__wikipedia.txt#q209	1000
+route cluster(R=10)	article	psoriasis__wikipedia.txt#q210	1
+route cluster(R=10)	article	psoriasis__wikipedia.txt#q211	1
+route cluster(R=10)	article	psoriasis__wikipedia.txt#q212	1
+route cluster(R=10)	article	eczema__wikipedia.txt#q213	1
+route cluster(R=10)	article	eczema__wikipedia.txt#q214	1000
+route cluster(R=10)	article	eczema__wikipedia.txt#q215	1
+route cluster(R=10)	article	shingles__wikipedia.txt#q216	2
+route cluster(R=10)	article	shingles__wikipedia.txt#q217	1000
+route cluster(R=10)	article	shingles__wikipedia.txt#q218	1
+route cluster(R=10)	article	chickenpox__wikipedia.txt#q219	1000
+route cluster(R=10)	article	chickenpox__wikipedia.txt#q220	1
+route cluster(R=10)	article	chickenpox__wikipedia.txt#q221	1000
+route cluster(R=10)	article	measles__wikipedia.txt#q222	1
+route cluster(R=10)	article	measles__wikipedia.txt#q223	1000
+route cluster(R=10)	article	measles__wikipedia.txt#q224	1
+route cluster(R=10)	article	mumps__wikipedia.txt#q225	3
+route cluster(R=10)	article	mumps__wikipedia.txt#q226	1000
+route cluster(R=10)	article	mumps__wikipedia.txt#q227	1
+route cluster(R=10)	article	mononucleosis__wikipedia.txt#q228	1000
+route cluster(R=10)	article	mononucleosis__wikipedia.txt#q229	1000
+route cluster(R=10)	article	mononucleosis__wikipedia.txt#q230	1
+route cluster(R=10)	article	lyme_disease__wikipedia.txt#q231	3
+route cluster(R=10)	article	lyme_disease__wikipedia.txt#q232	1
+route cluster(R=10)	article	lyme_disease__wikipedia.txt#q233	1
+route cluster(R=10)	article	malaria__wikipedia.txt#q234	1
+route cluster(R=10)	article	malaria__wikipedia.txt#q235	1
+route cluster(R=10)	article	malaria__wikipedia.txt#q236	1
+route cluster(R=10)	article	dengue__wikipedia.txt#q237	1000
+route cluster(R=10)	article	dengue__wikipedia.txt#q238	1
+route cluster(R=10)	article	dengue__wikipedia.txt#q239	1000
+route cluster(R=10)	article	hiv__wikipedia.txt#q240	1
+route cluster(R=10)	article	hiv__wikipedia.txt#q241	2
+route cluster(R=10)	article	hiv__wikipedia.txt#q242	1
+route cluster(R=10)	article	sepsis__wikipedia.txt#q243	1000
+route cluster(R=10)	article	sepsis__wikipedia.txt#q244	1
+route cluster(R=10)	article	sepsis__wikipedia.txt#q245	1
+route cluster(R=10)	article	food_poisoning__wikipedia.txt#q246	4
+route cluster(R=10)	article	food_poisoning__wikipedia.txt#q247	3
+route cluster(R=10)	article	food_poisoning__wikipedia.txt#q248	1000
+route cluster(R=10)	article	anaphylaxis__wikipedia.txt#q249	1000
+route cluster(R=10)	article	anaphylaxis__wikipedia.txt#q250	1000
+route cluster(R=10)	article	anaphylaxis__wikipedia.txt#q251	1
+route cluster(R=10)	article	glaucoma__wikipedia.txt#q252	1000
+route cluster(R=10)	article	glaucoma__wikipedia.txt#q253	1
+route cluster(R=10)	article	glaucoma__wikipedia.txt#q254	1
+route cluster(R=10)	article	cataract__wikipedia.txt#q255	2
+route cluster(R=10)	article	cataract__wikipedia.txt#q256	1000
+route cluster(R=10)	article	cataract__wikipedia.txt#q257	1
+route cluster(R=10)	article	macular_degeneration__wikipedia.txt#q258	1
+route cluster(R=10)	article	macular_degeneration__wikipedia.txt#q259	1000
+route cluster(R=10)	article	macular_degeneration__wikipedia.txt#q260	1
+route cluster(R=10)	article	endometriosis__wikipedia.txt#q261	1
+route cluster(R=10)	article	endometriosis__wikipedia.txt#q262	1
+route cluster(R=10)	article	endometriosis__wikipedia.txt#q263	2
+route cluster(R=10)	article	pcos__wikipedia.txt#q264	2
+route cluster(R=10)	article	pcos__wikipedia.txt#q265	2
+route cluster(R=10)	article	pcos__wikipedia.txt#q266	1
+route cluster(R=10)	article	lung_cancer__wikipedia.txt#q267	2
+route cluster(R=10)	article	lung_cancer__wikipedia.txt#q268	1000
+route cluster(R=10)	article	lung_cancer__wikipedia.txt#q269	1
+route cluster(R=10)	article	breast_cancer__wikipedia.txt#q270	2
+route cluster(R=10)	article	breast_cancer__wikipedia.txt#q271	1
+route cluster(R=10)	article	breast_cancer__wikipedia.txt#q272	1
+route cluster(R=10)	article	colorectal_cancer__wikipedia.txt#q273	1000
+route cluster(R=10)	article	colorectal_cancer__wikipedia.txt#q274	1000
+route cluster(R=10)	article	colorectal_cancer__wikipedia.txt#q275	1
+route cluster(R=10)	article	leukemia__wikipedia.txt#q276	1000
+route cluster(R=10)	article	leukemia__wikipedia.txt#q277	2
+route cluster(R=10)	article	leukemia__wikipedia.txt#q278	1
+route cluster(R=10)	article	melanoma__wikipedia.txt#q279	1
+route cluster(R=10)	article	melanoma__wikipedia.txt#q280	4
+route cluster(R=10)	article	melanoma__wikipedia.txt#q281	1
+route cluster(R=10)	article	prostate_cancer__wikipedia.txt#q282	1
+route cluster(R=10)	article	prostate_cancer__wikipedia.txt#q283	2
+route cluster(R=10)	article	prostate_cancer__wikipedia.txt#q284	1
+route cluster(R=10)	article	heat_stroke__wikipedia.txt#q285	1000
+route cluster(R=10)	article	heat_stroke__wikipedia.txt#q286	1000
+route cluster(R=10)	article	heat_stroke__wikipedia.txt#q287	1
+route cluster(R=10)	article	dehydration__wikipedia.txt#q288	1000
+route cluster(R=10)	article	dehydration__wikipedia.txt#q289	1000
+route cluster(R=10)	article	dehydration__wikipedia.txt#q290	1000
+route cluster(R=10)	article	scabies__wikipedia.txt#q291	1000
+route cluster(R=10)	article	scabies__wikipedia.txt#q292	1000
+route cluster(R=10)	article	scabies__wikipedia.txt#q293	1000
+route cluster(R=10)	article	whooping_cough__wikipedia.txt#q294	1
+route cluster(R=10)	article	whooping_cough__wikipedia.txt#q295	1
+route cluster(R=10)	article	whooping_cough__wikipedia.txt#q296	1
+route words(R=10)	article	asthma__wikipedia.txt#q0	3
+route words(R=10)	article	asthma__wikipedia.txt#q1	1000
+route words(R=10)	article	asthma__wikipedia.txt#q2	2
+route words(R=10)	article	pneumonia__wikipedia.txt#q3	2
+route words(R=10)	article	pneumonia__wikipedia.txt#q4	1000
+route words(R=10)	article	pneumonia__wikipedia.txt#q5	1
+route words(R=10)	article	influenza__wikipedia.txt#q6	1000
+route words(R=10)	article	influenza__wikipedia.txt#q7	2
+route words(R=10)	article	influenza__wikipedia.txt#q8	1000
+route words(R=10)	article	common_cold__wikipedia.txt#q9	2
+route words(R=10)	article	common_cold__wikipedia.txt#q10	1000
+route words(R=10)	article	common_cold__wikipedia.txt#q11	1000
+route words(R=10)	article	tuberculosis__wikipedia.txt#q12	1000
+route words(R=10)	article	tuberculosis__wikipedia.txt#q13	1000
+route words(R=10)	article	tuberculosis__wikipedia.txt#q14	1
+route words(R=10)	article	bronchitis__wikipedia.txt#q15	1000
+route words(R=10)	article	bronchitis__wikipedia.txt#q16	1000
+route words(R=10)	article	bronchitis__wikipedia.txt#q17	1000
+route words(R=10)	article	copd__wikipedia.txt#q18	1
+route words(R=10)	article	copd__wikipedia.txt#q19	6
+route words(R=10)	article	copd__wikipedia.txt#q20	1
+route words(R=10)	article	covid19__wikipedia.txt#q21	2
+route words(R=10)	article	covid19__wikipedia.txt#q22	1000
+route words(R=10)	article	covid19__wikipedia.txt#q23	1
+route words(R=10)	article	sinusitis__wikipedia.txt#q24	1
+route words(R=10)	article	sinusitis__wikipedia.txt#q25	1000
+route words(R=10)	article	sinusitis__wikipedia.txt#q26	1
+route words(R=10)	article	strep_throat__wikipedia.txt#q27	1000
+route words(R=10)	article	strep_throat__wikipedia.txt#q28	1000
+route words(R=10)	article	strep_throat__wikipedia.txt#q29	1
+route words(R=10)	article	tonsillitis__wikipedia.txt#q30	2
+route words(R=10)	article	tonsillitis__wikipedia.txt#q31	1000
+route words(R=10)	article	tonsillitis__wikipedia.txt#q32	1000
+route words(R=10)	article	ear_infection__wikipedia.txt#q33	1000
+route words(R=10)	article	ear_infection__wikipedia.txt#q34	1000
+route words(R=10)	article	ear_infection__wikipedia.txt#q35	1
+route words(R=10)	article	conjunctivitis__wikipedia.txt#q36	1
+route words(R=10)	article	conjunctivitis__wikipedia.txt#q37	6
+route words(R=10)	article	conjunctivitis__wikipedia.txt#q38	3
+route words(R=10)	article	allergic_rhinitis__wikipedia.txt#q39	1000
+route words(R=10)	article	allergic_rhinitis__wikipedia.txt#q40	2
+route words(R=10)	article	allergic_rhinitis__wikipedia.txt#q41	1
+route words(R=10)	article	appendicitis__wikipedia.txt#q42	1000
+route words(R=10)	article	appendicitis__wikipedia.txt#q43	1000
+route words(R=10)	article	appendicitis__wikipedia.txt#q44	1
+route words(R=10)	article	gallstones__wikipedia.txt#q45	1000
+route words(R=10)	article	gallstones__wikipedia.txt#q46	1000
+route words(R=10)	article	gallstones__wikipedia.txt#q47	1
+route words(R=10)	article	pancreatitis__wikipedia.txt#q48	1000
+route words(R=10)	article	pancreatitis__wikipedia.txt#q49	1000
+route words(R=10)	article	pancreatitis__wikipedia.txt#q50	1
+route words(R=10)	article	gastroenteritis__wikipedia.txt#q51	1000
+route words(R=10)	article	gastroenteritis__wikipedia.txt#q52	1000
+route words(R=10)	article	gastroenteritis__wikipedia.txt#q53	1000
+route words(R=10)	article	peptic_ulcer__wikipedia.txt#q54	1
+route words(R=10)	article	peptic_ulcer__wikipedia.txt#q55	4
+route words(R=10)	article	peptic_ulcer__wikipedia.txt#q56	1
+route words(R=10)	article	gerd__wikipedia.txt#q57	4
+route words(R=10)	article	gerd__wikipedia.txt#q58	1000
+route words(R=10)	article	gerd__wikipedia.txt#q59	2
+route words(R=10)	article	ibs__wikipedia.txt#q60	1000
+route words(R=10)	article	ibs__wikipedia.txt#q61	1000
+route words(R=10)	article	ibs__wikipedia.txt#q62	1
+route words(R=10)	article	crohns__wikipedia.txt#q63	3
+route words(R=10)	article	crohns__wikipedia.txt#q64	1000
+route words(R=10)	article	crohns__wikipedia.txt#q65	4
+route words(R=10)	article	ulcerative_colitis__wikipedia.txt#q66	1000
+route words(R=10)	article	ulcerative_colitis__wikipedia.txt#q67	2
+route words(R=10)	article	ulcerative_colitis__wikipedia.txt#q68	1
+route words(R=10)	article	celiac__wikipedia.txt#q69	8
+route words(R=10)	article	celiac__wikipedia.txt#q70	3
+route words(R=10)	article	celiac__wikipedia.txt#q71	1
+route words(R=10)	article	hepatitis__wikipedia.txt#q72	4
+route words(R=10)	article	hepatitis__wikipedia.txt#q73	1
+route words(R=10)	article	hepatitis__wikipedia.txt#q74	3
+route words(R=10)	article	cirrhosis__wikipedia.txt#q75	1000
+route words(R=10)	article	cirrhosis__wikipedia.txt#q76	6
+route words(R=10)	article	cirrhosis__wikipedia.txt#q77	1
+route words(R=10)	article	hemorrhoids__wikipedia.txt#q78	2
+route words(R=10)	article	hemorrhoids__wikipedia.txt#q79	3
+route words(R=10)	article	hemorrhoids__wikipedia.txt#q80	1
+route words(R=10)	article	kidney_stones__wikipedia.txt#q81	3
+route words(R=10)	article	kidney_stones__wikipedia.txt#q82	1000
+route words(R=10)	article	kidney_stones__wikipedia.txt#q83	1
+route words(R=10)	article	uti__wikipedia.txt#q84	1000
+route words(R=10)	article	uti__wikipedia.txt#q85	1000
+route words(R=10)	article	uti__wikipedia.txt#q86	2
+route words(R=10)	article	chronic_kidney_disease__wikipedia.txt#q87	1000
+route words(R=10)	article	chronic_kidney_disease__wikipedia.txt#q88	1000
+route words(R=10)	article	chronic_kidney_disease__wikipedia.txt#q89	1
+route words(R=10)	article	bph__wikipedia.txt#q90	3
+route words(R=10)	article	bph__wikipedia.txt#q91	1
+route words(R=10)	article	bph__wikipedia.txt#q92	1
+route words(R=10)	article	type2_diabetes__wikipedia.txt#q93	1000
+route words(R=10)	article	type2_diabetes__wikipedia.txt#q94	1000
+route words(R=10)	article	type2_diabetes__wikipedia.txt#q95	1
+route words(R=10)	article	type1_diabetes__wikipedia.txt#q96	4
+route words(R=10)	article	type1_diabetes__wikipedia.txt#q97	4
+route words(R=10)	article	type1_diabetes__wikipedia.txt#q98	4
+route words(R=10)	article	hypothyroidism__wikipedia.txt#q99	1000
+route words(R=10)	article	hypothyroidism__wikipedia.txt#q100	1000
+route words(R=10)	article	hypothyroidism__wikipedia.txt#q101	1
+route words(R=10)	article	hyperthyroidism__wikipedia.txt#q102	10
+route words(R=10)	article	hyperthyroidism__wikipedia.txt#q103	6
+route words(R=10)	article	hyperthyroidism__wikipedia.txt#q104	1
+route words(R=10)	article	anemia__wikipedia.txt#q105	1000
+route words(R=10)	article	anemia__wikipedia.txt#q106	1000
+route words(R=10)	article	anemia__wikipedia.txt#q107	1
+route words(R=10)	article	hypertension__wikipedia.txt#q108	1000
+route words(R=10)	article	hypertension__wikipedia.txt#q109	1000
+route words(R=10)	article	hypertension__wikipedia.txt#q110	2
+route words(R=10)	article	heart_attack__wikipedia.txt#q111	1000
+route words(R=10)	article	heart_attack__wikipedia.txt#q112	1000
+route words(R=10)	article	heart_attack__wikipedia.txt#q113	3
+route words(R=10)	article	heart_failure__wikipedia.txt#q114	3
+route words(R=10)	article	heart_failure__wikipedia.txt#q115	1000
+route words(R=10)	article	heart_failure__wikipedia.txt#q116	1
+route words(R=10)	article	atrial_fibrillation__wikipedia.txt#q117	1000
+route words(R=10)	article	atrial_fibrillation__wikipedia.txt#q118	1
+route words(R=10)	article	atrial_fibrillation__wikipedia.txt#q119	1
+route words(R=10)	article	angina__wikipedia.txt#q120	1000
+route words(R=10)	article	angina__wikipedia.txt#q121	1000
+route words(R=10)	article	angina__wikipedia.txt#q122	1
+route words(R=10)	article	stroke__wikipedia.txt#q123	1000
+route words(R=10)	article	stroke__wikipedia.txt#q124	1000
+route words(R=10)	article	stroke__wikipedia.txt#q125	3
+route words(R=10)	article	dvt__wikipedia.txt#q126	2
+route words(R=10)	article	dvt__wikipedia.txt#q127	1
+route words(R=10)	article	dvt__wikipedia.txt#q128	1
+route words(R=10)	article	pulmonary_embolism__wikipedia.txt#q129	1000
+route words(R=10)	article	pulmonary_embolism__wikipedia.txt#q130	1000
+route words(R=10)	article	pulmonary_embolism__wikipedia.txt#q131	1
+route words(R=10)	article	varicose_veins__wikipedia.txt#q132	4
+route words(R=10)	article	varicose_veins__wikipedia.txt#q133	2
+route words(R=10)	article	varicose_veins__wikipedia.txt#q134	1
+route words(R=10)	article	migraine__wikipedia.txt#q135	2
+route words(R=10)	article	migraine__wikipedia.txt#q136	1000
+route words(R=10)	article	migraine__wikipedia.txt#q137	1
+route words(R=10)	article	epilepsy__wikipedia.txt#q138	6
+route words(R=10)	article	epilepsy__wikipedia.txt#q139	1000
+route words(R=10)	article	epilepsy__wikipedia.txt#q140	1
+route words(R=10)	article	parkinsons__wikipedia.txt#q141	4
+route words(R=10)	article	parkinsons__wikipedia.txt#q142	4
+route words(R=10)	article	parkinsons__wikipedia.txt#q143	1
+route words(R=10)	article	alzheimers__wikipedia.txt#q144	1000
+route words(R=10)	article	alzheimers__wikipedia.txt#q145	4
+route words(R=10)	article	alzheimers__wikipedia.txt#q146	1
+route words(R=10)	article	multiple_sclerosis__wikipedia.txt#q147	1000
+route words(R=10)	article	multiple_sclerosis__wikipedia.txt#q148	1000
+route words(R=10)	article	multiple_sclerosis__wikipedia.txt#q149	2
+route words(R=10)	article	meningitis__wikipedia.txt#q150	7
+route words(R=10)	article	meningitis__wikipedia.txt#q151	1
+route words(R=10)	article	meningitis__wikipedia.txt#q152	1
+route words(R=10)	article	concussion__wikipedia.txt#q153	7
+route words(R=10)	article	concussion__wikipedia.txt#q154	3
+route words(R=10)	article	concussion__wikipedia.txt#q155	1
+route words(R=10)	article	bell_palsy__wikipedia.txt#q156	5
+route words(R=10)	article	bell_palsy__wikipedia.txt#q157	3
+route words(R=10)	article	bell_palsy__wikipedia.txt#q158	1
+route words(R=10)	article	vertigo__wikipedia.txt#q159	4
+route words(R=10)	article	vertigo__wikipedia.txt#q160	5
+route words(R=10)	article	vertigo__wikipedia.txt#q161	1
+route words(R=10)	article	tinnitus__wikipedia.txt#q162	1
+route words(R=10)	article	tinnitus__wikipedia.txt#q163	1
+route words(R=10)	article	tinnitus__wikipedia.txt#q164	1
+route words(R=10)	article	depression__wikipedia.txt#q165	6
+route words(R=10)	article	depression__wikipedia.txt#q166	1000
+route words(R=10)	article	depression__wikipedia.txt#q167	1
+route words(R=10)	article	anxiety__wikipedia.txt#q168	5
+route words(R=10)	article	anxiety__wikipedia.txt#q169	1000
+route words(R=10)	article	anxiety__wikipedia.txt#q170	1
+route words(R=10)	article	bipolar__wikipedia.txt#q171	4
+route words(R=10)	article	bipolar__wikipedia.txt#q172	4
+route words(R=10)	article	bipolar__wikipedia.txt#q173	1
+route words(R=10)	article	schizophrenia__wikipedia.txt#q174	3
+route words(R=10)	article	schizophrenia__wikipedia.txt#q175	1000
+route words(R=10)	article	schizophrenia__wikipedia.txt#q176	1
+route words(R=10)	article	adhd__wikipedia.txt#q177	1000
+route words(R=10)	article	adhd__wikipedia.txt#q178	5
+route words(R=10)	article	adhd__wikipedia.txt#q179	1
+route words(R=10)	article	insomnia__wikipedia.txt#q180	3
+route words(R=10)	article	insomnia__wikipedia.txt#q181	1
+route words(R=10)	article	insomnia__wikipedia.txt#q182	1
+route words(R=10)	article	sleep_apnea__wikipedia.txt#q183	3
+route words(R=10)	article	sleep_apnea__wikipedia.txt#q184	4
+route words(R=10)	article	sleep_apnea__wikipedia.txt#q185	1
+route words(R=10)	article	rheumatoid_arthritis__wikipedia.txt#q186	1
+route words(R=10)	article	rheumatoid_arthritis__wikipedia.txt#q187	1
+route words(R=10)	article	rheumatoid_arthritis__wikipedia.txt#q188	1
+route words(R=10)	article	osteoarthritis__wikipedia.txt#q189	2
+route words(R=10)	article	osteoarthritis__wikipedia.txt#q190	4
+route words(R=10)	article	osteoarthritis__wikipedia.txt#q191	1
+route words(R=10)	article	gout__wikipedia.txt#q192	1
+route words(R=10)	article	gout__wikipedia.txt#q193	1
+route words(R=10)	article	gout__wikipedia.txt#q194	1
+route words(R=10)	article	osteoporosis__wikipedia.txt#q195	3
+route words(R=10)	article	osteoporosis__wikipedia.txt#q196	1
+route words(R=10)	article	osteoporosis__wikipedia.txt#q197	1
+route words(R=10)	article	lupus__wikipedia.txt#q198	1
+route words(R=10)	article	lupus__wikipedia.txt#q199	1
+route words(R=10)	article	lupus__wikipedia.txt#q200	1
+route words(R=10)	article	fibromyalgia__wikipedia.txt#q201	1000
+route words(R=10)	article	fibromyalgia__wikipedia.txt#q202	4
+route words(R=10)	article	fibromyalgia__wikipedia.txt#q203	1
+route words(R=10)	article	carpal_tunnel__wikipedia.txt#q204	1
+route words(R=10)	article	carpal_tunnel__wikipedia.txt#q205	4
+route words(R=10)	article	carpal_tunnel__wikipedia.txt#q206	1
+route words(R=10)	article	sciatica__wikipedia.txt#q207	1
+route words(R=10)	article	sciatica__wikipedia.txt#q208	1
+route words(R=10)	article	sciatica__wikipedia.txt#q209	2
+route words(R=10)	article	psoriasis__wikipedia.txt#q210	2
+route words(R=10)	article	psoriasis__wikipedia.txt#q211	2
+route words(R=10)	article	psoriasis__wikipedia.txt#q212	1
+route words(R=10)	article	eczema__wikipedia.txt#q213	2
+route words(R=10)	article	eczema__wikipedia.txt#q214	1000
+route words(R=10)	article	eczema__wikipedia.txt#q215	1
+route words(R=10)	article	shingles__wikipedia.txt#q216	1
+route words(R=10)	article	shingles__wikipedia.txt#q217	1000
+route words(R=10)	article	shingles__wikipedia.txt#q218	1
+route words(R=10)	article	chickenpox__wikipedia.txt#q219	1
+route words(R=10)	article	chickenpox__wikipedia.txt#q220	1
+route words(R=10)	article	chickenpox__wikipedia.txt#q221	2
+route words(R=10)	article	measles__wikipedia.txt#q222	2
+route words(R=10)	article	measles__wikipedia.txt#q223	1000
+route words(R=10)	article	measles__wikipedia.txt#q224	1
+route words(R=10)	article	mumps__wikipedia.txt#q225	5
+route words(R=10)	article	mumps__wikipedia.txt#q226	1000
+route words(R=10)	article	mumps__wikipedia.txt#q227	1
+route words(R=10)	article	mononucleosis__wikipedia.txt#q228	1000
+route words(R=10)	article	mononucleosis__wikipedia.txt#q229	1000
+route words(R=10)	article	mononucleosis__wikipedia.txt#q230	1
+route words(R=10)	article	lyme_disease__wikipedia.txt#q231	3
+route words(R=10)	article	lyme_disease__wikipedia.txt#q232	1
+route words(R=10)	article	lyme_disease__wikipedia.txt#q233	1
+route words(R=10)	article	malaria__wikipedia.txt#q234	1
+route words(R=10)	article	malaria__wikipedia.txt#q235	1
+route words(R=10)	article	malaria__wikipedia.txt#q236	1
+route words(R=10)	article	dengue__wikipedia.txt#q237	1000
+route words(R=10)	article	dengue__wikipedia.txt#q238	1
+route words(R=10)	article	dengue__wikipedia.txt#q239	1000
+route words(R=10)	article	hiv__wikipedia.txt#q240	2
+route words(R=10)	article	hiv__wikipedia.txt#q241	2
+route words(R=10)	article	hiv__wikipedia.txt#q242	1
+route words(R=10)	article	sepsis__wikipedia.txt#q243	1000
+route words(R=10)	article	sepsis__wikipedia.txt#q244	1000
+route words(R=10)	article	sepsis__wikipedia.txt#q245	1
+route words(R=10)	article	food_poisoning__wikipedia.txt#q246	3
+route words(R=10)	article	food_poisoning__wikipedia.txt#q247	5
+route words(R=10)	article	food_poisoning__wikipedia.txt#q248	1000
+route words(R=10)	article	anaphylaxis__wikipedia.txt#q249	6
+route words(R=10)	article	anaphylaxis__wikipedia.txt#q250	1000
+route words(R=10)	article	anaphylaxis__wikipedia.txt#q251	1
+route words(R=10)	article	glaucoma__wikipedia.txt#q252	3
+route words(R=10)	article	glaucoma__wikipedia.txt#q253	1
+route words(R=10)	article	glaucoma__wikipedia.txt#q254	1
+route words(R=10)	article	cataract__wikipedia.txt#q255	2
+route words(R=10)	article	cataract__wikipedia.txt#q256	1000
+route words(R=10)	article	cataract__wikipedia.txt#q257	1
+route words(R=10)	article	macular_degeneration__wikipedia.txt#q258	2
+route words(R=10)	article	macular_degeneration__wikipedia.txt#q259	1000
+route words(R=10)	article	macular_degeneration__wikipedia.txt#q260	1
+route words(R=10)	article	endometriosis__wikipedia.txt#q261	1
+route words(R=10)	article	endometriosis__wikipedia.txt#q262	2
+route words(R=10)	article	endometriosis__wikipedia.txt#q263	2
+route words(R=10)	article	pcos__wikipedia.txt#q264	4
+route words(R=10)	article	pcos__wikipedia.txt#q265	2
+route words(R=10)	article	pcos__wikipedia.txt#q266	1
+route words(R=10)	article	lung_cancer__wikipedia.txt#q267	1
+route words(R=10)	article	lung_cancer__wikipedia.txt#q268	1000
+route words(R=10)	article	lung_cancer__wikipedia.txt#q269	1
+route words(R=10)	article	breast_cancer__wikipedia.txt#q270	2
+route words(R=10)	article	breast_cancer__wikipedia.txt#q271	2
+route words(R=10)	article	breast_cancer__wikipedia.txt#q272	1
+route words(R=10)	article	colorectal_cancer__wikipedia.txt#q273	2
+route words(R=10)	article	colorectal_cancer__wikipedia.txt#q274	1000
+route words(R=10)	article	colorectal_cancer__wikipedia.txt#q275	1
+route words(R=10)	article	leukemia__wikipedia.txt#q276	1000
+route words(R=10)	article	leukemia__wikipedia.txt#q277	1
+route words(R=10)	article	leukemia__wikipedia.txt#q278	1
+route words(R=10)	article	melanoma__wikipedia.txt#q279	2
+route words(R=10)	article	melanoma__wikipedia.txt#q280	3
+route words(R=10)	article	melanoma__wikipedia.txt#q281	1
+route words(R=10)	article	prostate_cancer__wikipedia.txt#q282	2
+route words(R=10)	article	prostate_cancer__wikipedia.txt#q283	3
+route words(R=10)	article	prostate_cancer__wikipedia.txt#q284	1
+route words(R=10)	article	heat_stroke__wikipedia.txt#q285	6
+route words(R=10)	article	heat_stroke__wikipedia.txt#q286	1000
+route words(R=10)	article	heat_stroke__wikipedia.txt#q287	1
+route words(R=10)	article	dehydration__wikipedia.txt#q288	1000
+route words(R=10)	article	dehydration__wikipedia.txt#q289	1000
+route words(R=10)	article	dehydration__wikipedia.txt#q290	1
+route words(R=10)	article	scabies__wikipedia.txt#q291	4
+route words(R=10)	article	scabies__wikipedia.txt#q292	2
+route words(R=10)	article	scabies__wikipedia.txt#q293	1
+route words(R=10)	article	whooping_cough__wikipedia.txt#q294	1
+route words(R=10)	article	whooping_cough__wikipedia.txt#q295	3
+route words(R=10)	article	whooping_cough__wikipedia.txt#q296	1

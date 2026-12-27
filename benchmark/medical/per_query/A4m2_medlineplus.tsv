@@ -1,0 +1,2674 @@
+method	type	query	rank
+bm25	article	asthma__medlineplus.txt#q0	15
+bm25	article	asthma__medlineplus.txt#q1	2
+bm25	article	asthma__medlineplus.txt#q2	12
+bm25	article	pneumonia__medlineplus.txt#q3	1
+bm25	article	pneumonia__medlineplus.txt#q4	56
+bm25	article	pneumonia__medlineplus.txt#q5	12
+bm25	article	influenza__medlineplus.txt#q6	6
+bm25	article	influenza__medlineplus.txt#q7	28
+bm25	article	influenza__medlineplus.txt#q8	1000
+bm25	article	common_cold__medlineplus.txt#q9	4
+bm25	article	common_cold__medlineplus.txt#q10	7
+bm25	article	common_cold__medlineplus.txt#q11	1
+bm25	article	tuberculosis__medlineplus.txt#q12	1000
+bm25	article	tuberculosis__medlineplus.txt#q13	1000
+bm25	article	tuberculosis__medlineplus.txt#q14	1000
+bm25	article	bronchitis__medlineplus.txt#q15	5
+bm25	article	bronchitis__medlineplus.txt#q16	8
+bm25	article	bronchitis__medlineplus.txt#q17	40
+bm25	article	copd__medlineplus.txt#q18	10
+bm25	article	copd__medlineplus.txt#q19	7
+bm25	article	copd__medlineplus.txt#q20	33
+bm25	article	covid19__medlineplus.txt#q21	1000
+bm25	article	covid19__medlineplus.txt#q22	1000
+bm25	article	covid19__medlineplus.txt#q23	1000
+bm25	article	sinusitis__medlineplus.txt#q24	12
+bm25	article	sinusitis__medlineplus.txt#q25	34
+bm25	article	sinusitis__medlineplus.txt#q26	23
+bm25	article	strep_throat__wikipedia.txt#q27	7
+bm25	article	strep_throat__wikipedia.txt#q28	4
+bm25	article	strep_throat__wikipedia.txt#q29	2
+bm25	article	tonsillitis__medlineplus.txt#q30	1
+bm25	article	tonsillitis__medlineplus.txt#q31	1
+bm25	article	tonsillitis__medlineplus.txt#q32	12
+bm25	article	ear_infection__medlineplus.txt#q33	3
+bm25	article	ear_infection__medlineplus.txt#q34	2
+bm25	article	ear_infection__medlineplus.txt#q35	1000
+bm25	article	conjunctivitis__medlineplus.txt#q36	11
+bm25	article	conjunctivitis__medlineplus.txt#q37	25
+bm25	article	conjunctivitis__medlineplus.txt#q38	1000
+bm25	article	allergic_rhinitis__medlineplus.txt#q39	8
+bm25	article	allergic_rhinitis__medlineplus.txt#q40	1
+bm25	article	allergic_rhinitis__medlineplus.txt#q41	2
+bm25	article	appendicitis__medlineplus.txt#q42	2
+bm25	article	appendicitis__medlineplus.txt#q43	7
+bm25	article	appendicitis__medlineplus.txt#q44	23
+bm25	article	gallstones__medlineplus.txt#q45	15
+bm25	article	gallstones__medlineplus.txt#q46	65
+bm25	article	gallstones__medlineplus.txt#q47	7
+bm25	article	pancreatitis__medlineplus.txt#q48	4
+bm25	article	pancreatitis__medlineplus.txt#q49	9
+bm25	article	pancreatitis__medlineplus.txt#q50	13
+bm25	article	gastroenteritis__medlineplus.txt#q51	1000
+bm25	article	gastroenteritis__medlineplus.txt#q52	1000
+bm25	article	gastroenteritis__medlineplus.txt#q53	1000
+bm25	article	peptic_ulcer__medlineplus.txt#q54	2
+bm25	article	peptic_ulcer__medlineplus.txt#q55	10
+bm25	article	peptic_ulcer__medlineplus.txt#q56	8
+bm25	article	gerd__medlineplus.txt#q57	1
+bm25	article	gerd__medlineplus.txt#q58	9
+bm25	article	gerd__medlineplus.txt#q59	6
+bm25	article	ibs__medlineplus.txt#q60	8
+bm25	article	ibs__medlineplus.txt#q61	1000
+bm25	article	ibs__medlineplus.txt#q62	1000
+bm25	article	crohns__medlineplus.txt#q63	7
+bm25	article	crohns__medlineplus.txt#q64	30
+bm25	article	crohns__medlineplus.txt#q65	16
+bm25	article	ulcerative_colitis__medlineplus.txt#q66	1000
+bm25	article	ulcerative_colitis__medlineplus.txt#q67	1000
+bm25	article	ulcerative_colitis__medlineplus.txt#q68	16
+bm25	article	celiac__medlineplus.txt#q69	16
+bm25	article	celiac__medlineplus.txt#q70	1
+bm25	article	celiac__medlineplus.txt#q71	2
+bm25	article	hepatitis__medlineplus.txt#q72	9
+bm25	article	hepatitis__medlineplus.txt#q73	11
+bm25	article	hepatitis__medlineplus.txt#q74	8
+bm25	article	cirrhosis__medlineplus.txt#q75	1000
+bm25	article	cirrhosis__medlineplus.txt#q76	1000
+bm25	article	cirrhosis__medlineplus.txt#q77	34
+bm25	article	hemorrhoids__medlineplus.txt#q78	1
+bm25	article	hemorrhoids__medlineplus.txt#q79	18
+bm25	article	hemorrhoids__medlineplus.txt#q80	2
+bm25	article	kidney_stones__medlineplus.txt#q81	4
+bm25	article	kidney_stones__medlineplus.txt#q82	1000
+bm25	article	kidney_stones__medlineplus.txt#q83	1000
+bm25	article	uti__medlineplus.txt#q84	2
+bm25	article	uti__medlineplus.txt#q85	1
+bm25	article	uti__medlineplus.txt#q86	1000
+bm25	article	chronic_kidney_disease__medlineplus.txt#q87	4
+bm25	article	chronic_kidney_disease__medlineplus.txt#q88	36
+bm25	article	chronic_kidney_disease__medlineplus.txt#q89	34
+bm25	article	bph__medlineplus.txt#q90	6
+bm25	article	bph__medlineplus.txt#q91	24
+bm25	article	bph__medlineplus.txt#q92	4
+bm25	article	type2_diabetes__medlineplus.txt#q93	5
+bm25	article	type2_diabetes__medlineplus.txt#q94	13
+bm25	article	type2_diabetes__medlineplus.txt#q95	5
+bm25	article	type1_diabetes__medlineplus.txt#q96	15
+bm25	article	type1_diabetes__medlineplus.txt#q97	1
+bm25	article	type1_diabetes__medlineplus.txt#q98	1000
+bm25	article	hypothyroidism__medlineplus.txt#q99	1
+bm25	article	hypothyroidism__medlineplus.txt#q100	2
+bm25	article	hypothyroidism__medlineplus.txt#q101	2
+bm25	article	hyperthyroidism__medlineplus.txt#q102	1000
+bm25	article	hyperthyroidism__medlineplus.txt#q103	2
+bm25	article	hyperthyroidism__medlineplus.txt#q104	3
+bm25	article	anemia__medlineplus.txt#q105	4
+bm25	article	anemia__medlineplus.txt#q106	1000
+bm25	article	anemia__medlineplus.txt#q107	1000
+bm25	article	hypertension__medlineplus.txt#q108	28
+bm25	article	hypertension__medlineplus.txt#q109	19
+bm25	article	hypertension__medlineplus.txt#q110	1000
+bm25	article	heart_attack__medlineplus.txt#q111	6
+bm25	article	heart_attack__medlineplus.txt#q112	2
+bm25	article	heart_attack__medlineplus.txt#q113	14
+bm25	article	heart_failure__medlineplus.txt#q114	9
+bm25	article	heart_failure__medlineplus.txt#q115	16
+bm25	article	heart_failure__medlineplus.txt#q116	1000
+bm25	article	atrial_fibrillation__medlineplus.txt#q117	9
+bm25	article	atrial_fibrillation__medlineplus.txt#q118	17
+bm25	article	atrial_fibrillation__medlineplus.txt#q119	17
+bm25	article	angina__medlineplus.txt#q120	18
+bm25	article	angina__medlineplus.txt#q121	1000
+bm25	article	angina__medlineplus.txt#q122	1000
+bm25	article	stroke__medlineplus.txt#q123	8
+bm25	article	stroke__medlineplus.txt#q124	30
+bm25	article	stroke__medlineplus.txt#q125	2
+bm25	article	dvt__medlineplus.txt#q126	1000
+bm25	article	dvt__medlineplus.txt#q127	1000
+bm25	article	dvt__medlineplus.txt#q128	2
+bm25	article	pulmonary_embolism__medlineplus.txt#q129	6
+bm25	article	pulmonary_embolism__medlineplus.txt#q130	36
+bm25	article	pulmonary_embolism__medlineplus.txt#q131	35
+bm25	article	varicose_veins__medlineplus.txt#q132	3
+bm25	article	varicose_veins__medlineplus.txt#q133	31
+bm25	article	varicose_veins__medlineplus.txt#q134	4
+bm25	article	migraine__medlineplus.txt#q135	1
+bm25	article	migraine__medlineplus.txt#q136	16
+bm25	article	migraine__medlineplus.txt#q137	7
+bm25	article	epilepsy__medlineplus.txt#q138	1000
+bm25	article	epilepsy__medlineplus.txt#q139	1000
+bm25	article	epilepsy__medlineplus.txt#q140	16
+bm25	article	parkinsons__medlineplus.txt#q141	1000
+bm25	article	parkinsons__medlineplus.txt#q142	1000
+bm25	article	parkinsons__medlineplus.txt#q143	1000
+bm25	article	alzheimers__medlineplus.txt#q144	8
+bm25	article	alzheimers__medlineplus.txt#q145	56
+bm25	article	alzheimers__medlineplus.txt#q146	1000
+bm25	article	multiple_sclerosis__medlineplus.txt#q147	4
+bm25	article	multiple_sclerosis__medlineplus.txt#q148	11
+bm25	article	multiple_sclerosis__medlineplus.txt#q149	17
+bm25	article	meningitis__medlineplus.txt#q150	3
+bm25	article	meningitis__medlineplus.txt#q151	38
+bm25	article	meningitis__medlineplus.txt#q152	4
+bm25	article	concussion__medlineplus.txt#q153	38
+bm25	article	concussion__medlineplus.txt#q154	15
+bm25	article	concussion__medlineplus.txt#q155	5
+bm25	article	bell_palsy__medlineplus.txt#q156	7
+bm25	article	bell_palsy__medlineplus.txt#q157	1
+bm25	article	bell_palsy__medlineplus.txt#q158	2
+bm25	article	vertigo__medlineplus.txt#q159	1000
+bm25	article	vertigo__medlineplus.txt#q160	11
+bm25	article	vertigo__medlineplus.txt#q161	13
+bm25	article	tinnitus__medlineplus.txt#q162	1
+bm25	article	tinnitus__medlineplus.txt#q163	3
+bm25	article	tinnitus__medlineplus.txt#q164	4
+bm25	article	depression__medlineplus.txt#q165	7
+bm25	article	depression__medlineplus.txt#q166	1000
+bm25	article	depression__medlineplus.txt#q167	1000
+bm25	article	anxiety__medlineplus.txt#q168	2
+bm25	article	anxiety__medlineplus.txt#q169	1000
+bm25	article	anxiety__medlineplus.txt#q170	2
+bm25	article	bipolar__medlineplus.txt#q171	6
+bm25	article	bipolar__medlineplus.txt#q172	1000
+bm25	article	bipolar__medlineplus.txt#q173	6
+bm25	article	schizophrenia__medlineplus.txt#q174	12
+bm25	article	schizophrenia__medlineplus.txt#q175	62
+bm25	article	schizophrenia__medlineplus.txt#q176	11
+bm25	article	adhd__medlineplus.txt#q177	2
+bm25	article	adhd__medlineplus.txt#q178	16
+bm25	article	adhd__medlineplus.txt#q179	2
+bm25	article	insomnia__medlineplus.txt#q180	9
+bm25	article	insomnia__medlineplus.txt#q181	4
+bm25	article	insomnia__medlineplus.txt#q182	1000
+bm25	article	sleep_apnea__medlineplus.txt#q183	1
+bm25	article	sleep_apnea__medlineplus.txt#q184	27
+bm25	article	sleep_apnea__medlineplus.txt#q185	5
+bm25	article	rheumatoid_arthritis__medlineplus.txt#q186	6
+bm25	article	rheumatoid_arthritis__medlineplus.txt#q187	30
+bm25	article	rheumatoid_arthritis__medlineplus.txt#q188	3
+bm25	article	osteoarthritis__medlineplus.txt#q189	1
+bm25	article	osteoarthritis__medlineplus.txt#q190	35
+bm25	article	osteoarthritis__medlineplus.txt#q191	4
+bm25	article	gout__medlineplus.txt#q192	2
+bm25	article	gout__medlineplus.txt#q193	1000
+bm25	article	gout__medlineplus.txt#q194	12
+bm25	article	osteoporosis__medlineplus.txt#q195	7
+bm25	article	osteoporosis__medlineplus.txt#q196	2
+bm25	article	osteoporosis__medlineplus.txt#q197	11
+bm25	article	lupus__medlineplus.txt#q198	1
+bm25	article	lupus__medlineplus.txt#q199	1
+bm25	article	lupus__medlineplus.txt#q200	4
+bm25	article	fibromyalgia__medlineplus.txt#q201	7
+bm25	article	fibromyalgia__medlineplus.txt#q202	7
+bm25	article	fibromyalgia__medlineplus.txt#q203	2
+bm25	article	carpal_tunnel__medlineplus.txt#q204	3
+bm25	article	carpal_tunnel__medlineplus.txt#q205	2
+bm25	article	carpal_tunnel__medlineplus.txt#q206	3
+bm25	article	sciatica__medlineplus.txt#q207	1
+bm25	article	sciatica__medlineplus.txt#q208	1
+bm25	article	sciatica__medlineplus.txt#q209	1
+bm25	article	psoriasis__medlineplus.txt#q210	1
+bm25	article	psoriasis__medlineplus.txt#q211	1
+bm25	article	psoriasis__medlineplus.txt#q212	4
+bm25	article	eczema__medlineplus.txt#q213	1
+bm25	article	eczema__medlineplus.txt#q214	25
+bm25	article	eczema__medlineplus.txt#q215	1000
+bm25	article	shingles__medlineplus.txt#q216	1
+bm25	article	shingles__medlineplus.txt#q217	51
+bm25	article	shingles__medlineplus.txt#q218	5
+bm25	article	chickenpox__medlineplus.txt#q219	1
+bm25	article	chickenpox__medlineplus.txt#q220	1
+bm25	article	chickenpox__medlineplus.txt#q221	49
+bm25	article	measles__medlineplus.txt#q222	1
+bm25	article	measles__medlineplus.txt#q223	1
+bm25	article	measles__medlineplus.txt#q224	2
+bm25	article	mumps__medlineplus.txt#q225	6
+bm25	article	mumps__medlineplus.txt#q226	47
+bm25	article	mumps__medlineplus.txt#q227	3
+bm25	article	mononucleosis__medlineplus.txt#q228	4
+bm25	article	mononucleosis__medlineplus.txt#q229	3
+bm25	article	mononucleosis__medlineplus.txt#q230	14
+bm25	article	lyme_disease__medlineplus.txt#q231	11
+bm25	article	lyme_disease__medlineplus.txt#q232	51
+bm25	article	lyme_disease__medlineplus.txt#q233	12
+bm25	article	malaria__medlineplus.txt#q234	60
+bm25	article	malaria__medlineplus.txt#q235	1000
+bm25	article	malaria__medlineplus.txt#q236	1000
+bm25	article	dengue__medlineplus.txt#q237	1
+bm25	article	dengue__medlineplus.txt#q238	2
+bm25	article	dengue__medlineplus.txt#q239	26
+bm25	article	hiv__medlineplus.txt#q240	1
+bm25	article	hiv__medlineplus.txt#q241	1000
+bm25	article	hiv__medlineplus.txt#q242	26
+bm25	article	sepsis__medlineplus.txt#q243	41
+bm25	article	sepsis__medlineplus.txt#q244	6
+bm25	article	sepsis__medlineplus.txt#q245	20
+bm25	article	food_poisoning__medlineplus.txt#q246	1
+bm25	article	food_poisoning__medlineplus.txt#q247	8
+bm25	article	food_poisoning__medlineplus.txt#q248	2
+bm25	article	anaphylaxis__medlineplus.txt#q249	1
+bm25	article	anaphylaxis__medlineplus.txt#q250	1
+bm25	article	anaphylaxis__medlineplus.txt#q251	1000
+bm25	article	glaucoma__medlineplus.txt#q252	1
+bm25	article	glaucoma__medlineplus.txt#q253	4
+bm25	article	glaucoma__medlineplus.txt#q254	8
+bm25	article	cataract__medlineplus.txt#q255	1
+bm25	article	cataract__medlineplus.txt#q256	1
+bm25	article	cataract__medlineplus.txt#q257	9
+bm25	article	macular_degeneration__medlineplus.txt#q258	1
+bm25	article	macular_degeneration__medlineplus.txt#q259	42
+bm25	article	macular_degeneration__medlineplus.txt#q260	3
+bm25	article	endometriosis__medlineplus.txt#q261	1
+bm25	article	endometriosis__medlineplus.txt#q262	1
+bm25	article	endometriosis__medlineplus.txt#q263	25
+bm25	article	pcos__medlineplus.txt#q264	5
+bm25	article	pcos__medlineplus.txt#q265	1
+bm25	article	pcos__medlineplus.txt#q266	2
+bm25	article	lung_cancer__medlineplus.txt#q267	1
+bm25	article	lung_cancer__medlineplus.txt#q268	2
+bm25	article	lung_cancer__medlineplus.txt#q269	1
+bm25	article	breast_cancer__medlineplus.txt#q270	1
+bm25	article	breast_cancer__medlineplus.txt#q271	1
+bm25	article	breast_cancer__medlineplus.txt#q272	2
+bm25	article	colorectal_cancer__medlineplus.txt#q273	1000
+bm25	article	colorectal_cancer__medlineplus.txt#q274	1000
+bm25	article	colorectal_cancer__medlineplus.txt#q275	18
+bm25	article	leukemia__medlineplus.txt#q276	4
+bm25	article	leukemia__medlineplus.txt#q277	15
+bm25	article	leukemia__medlineplus.txt#q278	3
+bm25	article	melanoma__medlineplus.txt#q279	1
+bm25	article	melanoma__medlineplus.txt#q280	28
+bm25	article	melanoma__medlineplus.txt#q281	2
+bm25	article	prostate_cancer__medlineplus.txt#q282	9
+bm25	article	prostate_cancer__medlineplus.txt#q283	15
+bm25	article	prostate_cancer__medlineplus.txt#q284	16
+bm25	article	heat_stroke__medlineplus.txt#q285	1
+bm25	article	heat_stroke__medlineplus.txt#q286	5
+bm25	article	heat_stroke__medlineplus.txt#q287	2
+bm25	article	dehydration__medlineplus.txt#q288	1
+bm25	article	dehydration__medlineplus.txt#q289	1
+bm25	article	dehydration__medlineplus.txt#q290	3
+bm25	article	scabies__medlineplus.txt#q291	3
+bm25	article	scabies__medlineplus.txt#q292	34
+bm25	article	scabies__medlineplus.txt#q293	1000
+bm25	article	whooping_cough__medlineplus.txt#q294	2
+bm25	article	whooping_cough__medlineplus.txt#q295	4
+bm25	article	whooping_cough__medlineplus.txt#q296	2
+bm25+ppmi(k=3,a=0.3)	article	asthma__medlineplus.txt#q0	17
+bm25+ppmi(k=3,a=0.3)	article	asthma__medlineplus.txt#q1	2
+bm25+ppmi(k=3,a=0.3)	article	asthma__medlineplus.txt#q2	13
+bm25+ppmi(k=3,a=0.3)	article	pneumonia__medlineplus.txt#q3	1
+bm25+ppmi(k=3,a=0.3)	article	pneumonia__medlineplus.txt#q4	57
+bm25+ppmi(k=3,a=0.3)	article	pneumonia__medlineplus.txt#q5	13
+bm25+ppmi(k=3,a=0.3)	article	influenza__medlineplus.txt#q6	1
+bm25+ppmi(k=3,a=0.3)	article	influenza__medlineplus.txt#q7	12
+bm25+ppmi(k=3,a=0.3)	article	influenza__medlineplus.txt#q8	29
+bm25+ppmi(k=3,a=0.3)	article	common_cold__medlineplus.txt#q9	4
+bm25+ppmi(k=3,a=0.3)	article	common_cold__medlineplus.txt#q10	6
+bm25+ppmi(k=3,a=0.3)	article	common_cold__medlineplus.txt#q11	1
+bm25+ppmi(k=3,a=0.3)	article	tuberculosis__medlineplus.txt#q12	1000
+bm25+ppmi(k=3,a=0.3)	article	tuberculosis__medlineplus.txt#q13	1000
+bm25+ppmi(k=3,a=0.3)	article	tuberculosis__medlineplus.txt#q14	1000
+bm25+ppmi(k=3,a=0.3)	article	bronchitis__medlineplus.txt#q15	5
+bm25+ppmi(k=3,a=0.3)	article	bronchitis__medlineplus.txt#q16	12
+bm25+ppmi(k=3,a=0.3)	article	bronchitis__medlineplus.txt#q17	39
+bm25+ppmi(k=3,a=0.3)	article	copd__medlineplus.txt#q18	10
+bm25+ppmi(k=3,a=0.3)	article	copd__medlineplus.txt#q19	8
+bm25+ppmi(k=3,a=0.3)	article	copd__medlineplus.txt#q20	32
+bm25+ppmi(k=3,a=0.3)	article	covid19__medlineplus.txt#q21	1000
+bm25+ppmi(k=3,a=0.3)	article	covid19__medlineplus.txt#q22	1000
+bm25+ppmi(k=3,a=0.3)	article	covid19__medlineplus.txt#q23	1000
+bm25+ppmi(k=3,a=0.3)	article	sinusitis__medlineplus.txt#q24	14
+bm25+ppmi(k=3,a=0.3)	article	sinusitis__medlineplus.txt#q25	41
+bm25+ppmi(k=3,a=0.3)	article	sinusitis__medlineplus.txt#q26	23
+bm25+ppmi(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q27	7
+bm25+ppmi(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q28	4
+bm25+ppmi(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q29	1
+bm25+ppmi(k=3,a=0.3)	article	tonsillitis__medlineplus.txt#q30	2
+bm25+ppmi(k=3,a=0.3)	article	tonsillitis__medlineplus.txt#q31	1
+bm25+ppmi(k=3,a=0.3)	article	tonsillitis__medlineplus.txt#q32	12
+bm25+ppmi(k=3,a=0.3)	article	ear_infection__medlineplus.txt#q33	3
+bm25+ppmi(k=3,a=0.3)	article	ear_infection__medlineplus.txt#q34	2
+bm25+ppmi(k=3,a=0.3)	article	ear_infection__medlineplus.txt#q35	1000
+bm25+ppmi(k=3,a=0.3)	article	conjunctivitis__medlineplus.txt#q36	11
+bm25+ppmi(k=3,a=0.3)	article	conjunctivitis__medlineplus.txt#q37	26
+bm25+ppmi(k=3,a=0.3)	article	conjunctivitis__medlineplus.txt#q38	1000
+bm25+ppmi(k=3,a=0.3)	article	allergic_rhinitis__medlineplus.txt#q39	4
+bm25+ppmi(k=3,a=0.3)	article	allergic_rhinitis__medlineplus.txt#q40	1
+bm25+ppmi(k=3,a=0.3)	article	allergic_rhinitis__medlineplus.txt#q41	2
+bm25+ppmi(k=3,a=0.3)	article	appendicitis__medlineplus.txt#q42	1
+bm25+ppmi(k=3,a=0.3)	article	appendicitis__medlineplus.txt#q43	4
+bm25+ppmi(k=3,a=0.3)	article	appendicitis__medlineplus.txt#q44	25
+bm25+ppmi(k=3,a=0.3)	article	gallstones__medlineplus.txt#q45	15
+bm25+ppmi(k=3,a=0.3)	article	gallstones__medlineplus.txt#q46	1000
+bm25+ppmi(k=3,a=0.3)	article	gallstones__medlineplus.txt#q47	8
+bm25+ppmi(k=3,a=0.3)	article	pancreatitis__medlineplus.txt#q48	3
+bm25+ppmi(k=3,a=0.3)	article	pancreatitis__medlineplus.txt#q49	10
+bm25+ppmi(k=3,a=0.3)	article	pancreatitis__medlineplus.txt#q50	13
+bm25+ppmi(k=3,a=0.3)	article	gastroenteritis__medlineplus.txt#q51	1000
+bm25+ppmi(k=3,a=0.3)	article	gastroenteritis__medlineplus.txt#q52	1000
+bm25+ppmi(k=3,a=0.3)	article	gastroenteritis__medlineplus.txt#q53	1000
+bm25+ppmi(k=3,a=0.3)	article	peptic_ulcer__medlineplus.txt#q54	2
+bm25+ppmi(k=3,a=0.3)	article	peptic_ulcer__medlineplus.txt#q55	8
+bm25+ppmi(k=3,a=0.3)	article	peptic_ulcer__medlineplus.txt#q56	8
+bm25+ppmi(k=3,a=0.3)	article	gerd__medlineplus.txt#q57	1
+bm25+ppmi(k=3,a=0.3)	article	gerd__medlineplus.txt#q58	11
+bm25+ppmi(k=3,a=0.3)	article	gerd__medlineplus.txt#q59	6
+bm25+ppmi(k=3,a=0.3)	article	ibs__medlineplus.txt#q60	8
+bm25+ppmi(k=3,a=0.3)	article	ibs__medlineplus.txt#q61	1000
+bm25+ppmi(k=3,a=0.3)	article	ibs__medlineplus.txt#q62	1000
+bm25+ppmi(k=3,a=0.3)	article	crohns__medlineplus.txt#q63	9
+bm25+ppmi(k=3,a=0.3)	article	crohns__medlineplus.txt#q64	31
+bm25+ppmi(k=3,a=0.3)	article	crohns__medlineplus.txt#q65	17
+bm25+ppmi(k=3,a=0.3)	article	ulcerative_colitis__medlineplus.txt#q66	1000
+bm25+ppmi(k=3,a=0.3)	article	ulcerative_colitis__medlineplus.txt#q67	1000
+bm25+ppmi(k=3,a=0.3)	article	ulcerative_colitis__medlineplus.txt#q68	17
+bm25+ppmi(k=3,a=0.3)	article	celiac__medlineplus.txt#q69	16
+bm25+ppmi(k=3,a=0.3)	article	celiac__medlineplus.txt#q70	1
+bm25+ppmi(k=3,a=0.3)	article	celiac__medlineplus.txt#q71	2
+bm25+ppmi(k=3,a=0.3)	article	hepatitis__medlineplus.txt#q72	9
+bm25+ppmi(k=3,a=0.3)	article	hepatitis__medlineplus.txt#q73	9
+bm25+ppmi(k=3,a=0.3)	article	hepatitis__medlineplus.txt#q74	8
+bm25+ppmi(k=3,a=0.3)	article	cirrhosis__medlineplus.txt#q75	1000
+bm25+ppmi(k=3,a=0.3)	article	cirrhosis__medlineplus.txt#q76	1000
+bm25+ppmi(k=3,a=0.3)	article	cirrhosis__medlineplus.txt#q77	31
+bm25+ppmi(k=3,a=0.3)	article	hemorrhoids__medlineplus.txt#q78	1
+bm25+ppmi(k=3,a=0.3)	article	hemorrhoids__medlineplus.txt#q79	22
+bm25+ppmi(k=3,a=0.3)	article	hemorrhoids__medlineplus.txt#q80	2
+bm25+ppmi(k=3,a=0.3)	article	kidney_stones__medlineplus.txt#q81	4
+bm25+ppmi(k=3,a=0.3)	article	kidney_stones__medlineplus.txt#q82	1000
+bm25+ppmi(k=3,a=0.3)	article	kidney_stones__medlineplus.txt#q83	1000
+bm25+ppmi(k=3,a=0.3)	article	uti__medlineplus.txt#q84	1
+bm25+ppmi(k=3,a=0.3)	article	uti__medlineplus.txt#q85	1
+bm25+ppmi(k=3,a=0.3)	article	uti__medlineplus.txt#q86	1000
+bm25+ppmi(k=3,a=0.3)	article	chronic_kidney_disease__medlineplus.txt#q87	4
+bm25+ppmi(k=3,a=0.3)	article	chronic_kidney_disease__medlineplus.txt#q88	41
+bm25+ppmi(k=3,a=0.3)	article	chronic_kidney_disease__medlineplus.txt#q89	35
+bm25+ppmi(k=3,a=0.3)	article	bph__medlineplus.txt#q90	5
+bm25+ppmi(k=3,a=0.3)	article	bph__medlineplus.txt#q91	21
+bm25+ppmi(k=3,a=0.3)	article	bph__medlineplus.txt#q92	4
+bm25+ppmi(k=3,a=0.3)	article	type2_diabetes__medlineplus.txt#q93	5
+bm25+ppmi(k=3,a=0.3)	article	type2_diabetes__medlineplus.txt#q94	15
+bm25+ppmi(k=3,a=0.3)	article	type2_diabetes__medlineplus.txt#q95	6
+bm25+ppmi(k=3,a=0.3)	article	type1_diabetes__medlineplus.txt#q96	15
+bm25+ppmi(k=3,a=0.3)	article	type1_diabetes__medlineplus.txt#q97	1
+bm25+ppmi(k=3,a=0.3)	article	type1_diabetes__medlineplus.txt#q98	1000
+bm25+ppmi(k=3,a=0.3)	article	hypothyroidism__medlineplus.txt#q99	1
+bm25+ppmi(k=3,a=0.3)	article	hypothyroidism__medlineplus.txt#q100	3
+bm25+ppmi(k=3,a=0.3)	article	hypothyroidism__medlineplus.txt#q101	2
+bm25+ppmi(k=3,a=0.3)	article	hyperthyroidism__medlineplus.txt#q102	1000
+bm25+ppmi(k=3,a=0.3)	article	hyperthyroidism__medlineplus.txt#q103	2
+bm25+ppmi(k=3,a=0.3)	article	hyperthyroidism__medlineplus.txt#q104	4
+bm25+ppmi(k=3,a=0.3)	article	anemia__medlineplus.txt#q105	4
+bm25+ppmi(k=3,a=0.3)	article	anemia__medlineplus.txt#q106	1000
+bm25+ppmi(k=3,a=0.3)	article	anemia__medlineplus.txt#q107	1000
+bm25+ppmi(k=3,a=0.3)	article	hypertension__medlineplus.txt#q108	26
+bm25+ppmi(k=3,a=0.3)	article	hypertension__medlineplus.txt#q109	16
+bm25+ppmi(k=3,a=0.3)	article	hypertension__medlineplus.txt#q110	1000
+bm25+ppmi(k=3,a=0.3)	article	heart_attack__medlineplus.txt#q111	6
+bm25+ppmi(k=3,a=0.3)	article	heart_attack__medlineplus.txt#q112	2
+bm25+ppmi(k=3,a=0.3)	article	heart_attack__medlineplus.txt#q113	15
+bm25+ppmi(k=3,a=0.3)	article	heart_failure__medlineplus.txt#q114	9
+bm25+ppmi(k=3,a=0.3)	article	heart_failure__medlineplus.txt#q115	17
+bm25+ppmi(k=3,a=0.3)	article	heart_failure__medlineplus.txt#q116	1000
+bm25+ppmi(k=3,a=0.3)	article	atrial_fibrillation__medlineplus.txt#q117	8
+bm25+ppmi(k=3,a=0.3)	article	atrial_fibrillation__medlineplus.txt#q118	14
+bm25+ppmi(k=3,a=0.3)	article	atrial_fibrillation__medlineplus.txt#q119	6
+bm25+ppmi(k=3,a=0.3)	article	angina__medlineplus.txt#q120	17
+bm25+ppmi(k=3,a=0.3)	article	angina__medlineplus.txt#q121	1000
+bm25+ppmi(k=3,a=0.3)	article	angina__medlineplus.txt#q122	1000
+bm25+ppmi(k=3,a=0.3)	article	stroke__medlineplus.txt#q123	7
+bm25+ppmi(k=3,a=0.3)	article	stroke__medlineplus.txt#q124	29
+bm25+ppmi(k=3,a=0.3)	article	stroke__medlineplus.txt#q125	3
+bm25+ppmi(k=3,a=0.3)	article	dvt__medlineplus.txt#q126	55
+bm25+ppmi(k=3,a=0.3)	article	dvt__medlineplus.txt#q127	1000
+bm25+ppmi(k=3,a=0.3)	article	dvt__medlineplus.txt#q128	2
+bm25+ppmi(k=3,a=0.3)	article	pulmonary_embolism__medlineplus.txt#q129	6
+bm25+ppmi(k=3,a=0.3)	article	pulmonary_embolism__medlineplus.txt#q130	34
+bm25+ppmi(k=3,a=0.3)	article	pulmonary_embolism__medlineplus.txt#q131	35
+bm25+ppmi(k=3,a=0.3)	article	varicose_veins__medlineplus.txt#q132	2
+bm25+ppmi(k=3,a=0.3)	article	varicose_veins__medlineplus.txt#q133	31
+bm25+ppmi(k=3,a=0.3)	article	varicose_veins__medlineplus.txt#q134	4
+bm25+ppmi(k=3,a=0.3)	article	migraine__medlineplus.txt#q135	1
+bm25+ppmi(k=3,a=0.3)	article	migraine__medlineplus.txt#q136	17
+bm25+ppmi(k=3,a=0.3)	article	migraine__medlineplus.txt#q137	6
+bm25+ppmi(k=3,a=0.3)	article	epilepsy__medlineplus.txt#q138	1000
+bm25+ppmi(k=3,a=0.3)	article	epilepsy__medlineplus.txt#q139	1000
+bm25+ppmi(k=3,a=0.3)	article	epilepsy__medlineplus.txt#q140	18
+bm25+ppmi(k=3,a=0.3)	article	parkinsons__medlineplus.txt#q141	1000
+bm25+ppmi(k=3,a=0.3)	article	parkinsons__medlineplus.txt#q142	1000
+bm25+ppmi(k=3,a=0.3)	article	parkinsons__medlineplus.txt#q143	1000
+bm25+ppmi(k=3,a=0.3)	article	alzheimers__medlineplus.txt#q144	8
+bm25+ppmi(k=3,a=0.3)	article	alzheimers__medlineplus.txt#q145	57
+bm25+ppmi(k=3,a=0.3)	article	alzheimers__medlineplus.txt#q146	1000
+bm25+ppmi(k=3,a=0.3)	article	multiple_sclerosis__medlineplus.txt#q147	4
+bm25+ppmi(k=3,a=0.3)	article	multiple_sclerosis__medlineplus.txt#q148	8
+bm25+ppmi(k=3,a=0.3)	article	multiple_sclerosis__medlineplus.txt#q149	16
+bm25+ppmi(k=3,a=0.3)	article	meningitis__medlineplus.txt#q150	3
+bm25+ppmi(k=3,a=0.3)	article	meningitis__medlineplus.txt#q151	41
+bm25+ppmi(k=3,a=0.3)	article	meningitis__medlineplus.txt#q152	4
+bm25+ppmi(k=3,a=0.3)	article	concussion__medlineplus.txt#q153	38
+bm25+ppmi(k=3,a=0.3)	article	concussion__medlineplus.txt#q154	16
+bm25+ppmi(k=3,a=0.3)	article	concussion__medlineplus.txt#q155	5
+bm25+ppmi(k=3,a=0.3)	article	bell_palsy__medlineplus.txt#q156	4
+bm25+ppmi(k=3,a=0.3)	article	bell_palsy__medlineplus.txt#q157	1
+bm25+ppmi(k=3,a=0.3)	article	bell_palsy__medlineplus.txt#q158	2
+bm25+ppmi(k=3,a=0.3)	article	vertigo__medlineplus.txt#q159	1000
+bm25+ppmi(k=3,a=0.3)	article	vertigo__medlineplus.txt#q160	12
+bm25+ppmi(k=3,a=0.3)	article	vertigo__medlineplus.txt#q161	12
+bm25+ppmi(k=3,a=0.3)	article	tinnitus__medlineplus.txt#q162	1
+bm25+ppmi(k=3,a=0.3)	article	tinnitus__medlineplus.txt#q163	2
+bm25+ppmi(k=3,a=0.3)	article	tinnitus__medlineplus.txt#q164	4
+bm25+ppmi(k=3,a=0.3)	article	depression__medlineplus.txt#q165	6
+bm25+ppmi(k=3,a=0.3)	article	depression__medlineplus.txt#q166	1000
+bm25+ppmi(k=3,a=0.3)	article	depression__medlineplus.txt#q167	1000
+bm25+ppmi(k=3,a=0.3)	article	anxiety__medlineplus.txt#q168	2
+bm25+ppmi(k=3,a=0.3)	article	anxiety__medlineplus.txt#q169	1000
+bm25+ppmi(k=3,a=0.3)	article	anxiety__medlineplus.txt#q170	2
+bm25+ppmi(k=3,a=0.3)	article	bipolar__medlineplus.txt#q171	7
+bm25+ppmi(k=3,a=0.3)	article	bipolar__medlineplus.txt#q172	1000
+bm25+ppmi(k=3,a=0.3)	article	bipolar__medlineplus.txt#q173	4
+bm25+ppmi(k=3,a=0.3)	article	schizophrenia__medlineplus.txt#q174	11
+bm25+ppmi(k=3,a=0.3)	article	schizophrenia__medlineplus.txt#q175	1000
+bm25+ppmi(k=3,a=0.3)	article	schizophrenia__medlineplus.txt#q176	12
+bm25+ppmi(k=3,a=0.3)	article	adhd__medlineplus.txt#q177	2
+bm25+ppmi(k=3,a=0.3)	article	adhd__medlineplus.txt#q178	16
+bm25+ppmi(k=3,a=0.3)	article	adhd__medlineplus.txt#q179	2
+bm25+ppmi(k=3,a=0.3)	article	insomnia__medlineplus.txt#q180	9
+bm25+ppmi(k=3,a=0.3)	article	insomnia__medlineplus.txt#q181	5
+bm25+ppmi(k=3,a=0.3)	article	insomnia__medlineplus.txt#q182	1000
+bm25+ppmi(k=3,a=0.3)	article	sleep_apnea__medlineplus.txt#q183	1
+bm25+ppmi(k=3,a=0.3)	article	sleep_apnea__medlineplus.txt#q184	28
+bm25+ppmi(k=3,a=0.3)	article	sleep_apnea__medlineplus.txt#q185	5
+bm25+ppmi(k=3,a=0.3)	article	rheumatoid_arthritis__medlineplus.txt#q186	7
+bm25+ppmi(k=3,a=0.3)	article	rheumatoid_arthritis__medlineplus.txt#q187	37
+bm25+ppmi(k=3,a=0.3)	article	rheumatoid_arthritis__medlineplus.txt#q188	3
+bm25+ppmi(k=3,a=0.3)	article	osteoarthritis__medlineplus.txt#q189	1
+bm25+ppmi(k=3,a=0.3)	article	osteoarthritis__medlineplus.txt#q190	35
+bm25+ppmi(k=3,a=0.3)	article	osteoarthritis__medlineplus.txt#q191	4
+bm25+ppmi(k=3,a=0.3)	article	gout__medlineplus.txt#q192	2
+bm25+ppmi(k=3,a=0.3)	article	gout__medlineplus.txt#q193	1000
+bm25+ppmi(k=3,a=0.3)	article	gout__medlineplus.txt#q194	7
+bm25+ppmi(k=3,a=0.3)	article	osteoporosis__medlineplus.txt#q195	7
+bm25+ppmi(k=3,a=0.3)	article	osteoporosis__medlineplus.txt#q196	2
+bm25+ppmi(k=3,a=0.3)	article	osteoporosis__medlineplus.txt#q197	11
+bm25+ppmi(k=3,a=0.3)	article	lupus__medlineplus.txt#q198	1
+bm25+ppmi(k=3,a=0.3)	article	lupus__medlineplus.txt#q199	1
+bm25+ppmi(k=3,a=0.3)	article	lupus__medlineplus.txt#q200	6
+bm25+ppmi(k=3,a=0.3)	article	fibromyalgia__medlineplus.txt#q201	8
+bm25+ppmi(k=3,a=0.3)	article	fibromyalgia__medlineplus.txt#q202	6
+bm25+ppmi(k=3,a=0.3)	article	fibromyalgia__medlineplus.txt#q203	4
+bm25+ppmi(k=3,a=0.3)	article	carpal_tunnel__medlineplus.txt#q204	3
+bm25+ppmi(k=3,a=0.3)	article	carpal_tunnel__medlineplus.txt#q205	2
+bm25+ppmi(k=3,a=0.3)	article	carpal_tunnel__medlineplus.txt#q206	3
+bm25+ppmi(k=3,a=0.3)	article	sciatica__medlineplus.txt#q207	1
+bm25+ppmi(k=3,a=0.3)	article	sciatica__medlineplus.txt#q208	1
+bm25+ppmi(k=3,a=0.3)	article	sciatica__medlineplus.txt#q209	1
+bm25+ppmi(k=3,a=0.3)	article	psoriasis__medlineplus.txt#q210	1
+bm25+ppmi(k=3,a=0.3)	article	psoriasis__medlineplus.txt#q211	1
+bm25+ppmi(k=3,a=0.3)	article	psoriasis__medlineplus.txt#q212	6
+bm25+ppmi(k=3,a=0.3)	article	eczema__medlineplus.txt#q213	1
+bm25+ppmi(k=3,a=0.3)	article	eczema__medlineplus.txt#q214	25
+bm25+ppmi(k=3,a=0.3)	article	eczema__medlineplus.txt#q215	1000
+bm25+ppmi(k=3,a=0.3)	article	shingles__medlineplus.txt#q216	1
+bm25+ppmi(k=3,a=0.3)	article	shingles__medlineplus.txt#q217	51
+bm25+ppmi(k=3,a=0.3)	article	shingles__medlineplus.txt#q218	3
+bm25+ppmi(k=3,a=0.3)	article	chickenpox__medlineplus.txt#q219	1
+bm25+ppmi(k=3,a=0.3)	article	chickenpox__medlineplus.txt#q220	1
+bm25+ppmi(k=3,a=0.3)	article	chickenpox__medlineplus.txt#q221	53
+bm25+ppmi(k=3,a=0.3)	article	measles__medlineplus.txt#q222	1
+bm25+ppmi(k=3,a=0.3)	article	measles__medlineplus.txt#q223	1
+bm25+ppmi(k=3,a=0.3)	article	measles__medlineplus.txt#q224	2
+bm25+ppmi(k=3,a=0.3)	article	mumps__medlineplus.txt#q225	6
+bm25+ppmi(k=3,a=0.3)	article	mumps__medlineplus.txt#q226	53
+bm25+ppmi(k=3,a=0.3)	article	mumps__medlineplus.txt#q227	3
+bm25+ppmi(k=3,a=0.3)	article	mononucleosis__medlineplus.txt#q228	4
+bm25+ppmi(k=3,a=0.3)	article	mononucleosis__medlineplus.txt#q229	3
+bm25+ppmi(k=3,a=0.3)	article	mononucleosis__medlineplus.txt#q230	15
+bm25+ppmi(k=3,a=0.3)	article	lyme_disease__medlineplus.txt#q231	11
+bm25+ppmi(k=3,a=0.3)	article	lyme_disease__medlineplus.txt#q232	49
+bm25+ppmi(k=3,a=0.3)	article	lyme_disease__medlineplus.txt#q233	12
+bm25+ppmi(k=3,a=0.3)	article	malaria__medlineplus.txt#q234	59
+bm25+ppmi(k=3,a=0.3)	article	malaria__medlineplus.txt#q235	1000
+bm25+ppmi(k=3,a=0.3)	article	malaria__medlineplus.txt#q236	1000
+bm25+ppmi(k=3,a=0.3)	article	dengue__medlineplus.txt#q237	1
+bm25+ppmi(k=3,a=0.3)	article	dengue__medlineplus.txt#q238	1
+bm25+ppmi(k=3,a=0.3)	article	dengue__medlineplus.txt#q239	19
+bm25+ppmi(k=3,a=0.3)	article	hiv__medlineplus.txt#q240	1
+bm25+ppmi(k=3,a=0.3)	article	hiv__medlineplus.txt#q241	1000
+bm25+ppmi(k=3,a=0.3)	article	hiv__medlineplus.txt#q242	29
+bm25+ppmi(k=3,a=0.3)	article	sepsis__medlineplus.txt#q243	43
+bm25+ppmi(k=3,a=0.3)	article	sepsis__medlineplus.txt#q244	6
+bm25+ppmi(k=3,a=0.3)	article	sepsis__medlineplus.txt#q245	24
+bm25+ppmi(k=3,a=0.3)	article	food_poisoning__medlineplus.txt#q246	1
+bm25+ppmi(k=3,a=0.3)	article	food_poisoning__medlineplus.txt#q247	7
+bm25+ppmi(k=3,a=0.3)	article	food_poisoning__medlineplus.txt#q248	2
+bm25+ppmi(k=3,a=0.3)	article	anaphylaxis__medlineplus.txt#q249	1
+bm25+ppmi(k=3,a=0.3)	article	anaphylaxis__medlineplus.txt#q250	1
+bm25+ppmi(k=3,a=0.3)	article	anaphylaxis__medlineplus.txt#q251	1000
+bm25+ppmi(k=3,a=0.3)	article	glaucoma__medlineplus.txt#q252	1
+bm25+ppmi(k=3,a=0.3)	article	glaucoma__medlineplus.txt#q253	4
+bm25+ppmi(k=3,a=0.3)	article	glaucoma__medlineplus.txt#q254	10
+bm25+ppmi(k=3,a=0.3)	article	cataract__medlineplus.txt#q255	1
+bm25+ppmi(k=3,a=0.3)	article	cataract__medlineplus.txt#q256	1
+bm25+ppmi(k=3,a=0.3)	article	cataract__medlineplus.txt#q257	5
+bm25+ppmi(k=3,a=0.3)	article	macular_degeneration__medlineplus.txt#q258	1
+bm25+ppmi(k=3,a=0.3)	article	macular_degeneration__medlineplus.txt#q259	39
+bm25+ppmi(k=3,a=0.3)	article	macular_degeneration__medlineplus.txt#q260	3
+bm25+ppmi(k=3,a=0.3)	article	endometriosis__medlineplus.txt#q261	1
+bm25+ppmi(k=3,a=0.3)	article	endometriosis__medlineplus.txt#q262	1
+bm25+ppmi(k=3,a=0.3)	article	endometriosis__medlineplus.txt#q263	27
+bm25+ppmi(k=3,a=0.3)	article	pcos__medlineplus.txt#q264	4
+bm25+ppmi(k=3,a=0.3)	article	pcos__medlineplus.txt#q265	1
+bm25+ppmi(k=3,a=0.3)	article	pcos__medlineplus.txt#q266	2
+bm25+ppmi(k=3,a=0.3)	article	lung_cancer__medlineplus.txt#q267	1
+bm25+ppmi(k=3,a=0.3)	article	lung_cancer__medlineplus.txt#q268	2
+bm25+ppmi(k=3,a=0.3)	article	lung_cancer__medlineplus.txt#q269	1
+bm25+ppmi(k=3,a=0.3)	article	breast_cancer__medlineplus.txt#q270	1
+bm25+ppmi(k=3,a=0.3)	article	breast_cancer__medlineplus.txt#q271	1
+bm25+ppmi(k=3,a=0.3)	article	breast_cancer__medlineplus.txt#q272	2
+bm25+ppmi(k=3,a=0.3)	article	colorectal_cancer__medlineplus.txt#q273	1000
+bm25+ppmi(k=3,a=0.3)	article	colorectal_cancer__medlineplus.txt#q274	1000
+bm25+ppmi(k=3,a=0.3)	article	colorectal_cancer__medlineplus.txt#q275	19
+bm25+ppmi(k=3,a=0.3)	article	leukemia__medlineplus.txt#q276	3
+bm25+ppmi(k=3,a=0.3)	article	leukemia__medlineplus.txt#q277	13
+bm25+ppmi(k=3,a=0.3)	article	leukemia__medlineplus.txt#q278	3
+bm25+ppmi(k=3,a=0.3)	article	melanoma__medlineplus.txt#q279	1
+bm25+ppmi(k=3,a=0.3)	article	melanoma__medlineplus.txt#q280	30
+bm25+ppmi(k=3,a=0.3)	article	melanoma__medlineplus.txt#q281	2
+bm25+ppmi(k=3,a=0.3)	article	prostate_cancer__medlineplus.txt#q282	10
+bm25+ppmi(k=3,a=0.3)	article	prostate_cancer__medlineplus.txt#q283	16
+bm25+ppmi(k=3,a=0.3)	article	prostate_cancer__medlineplus.txt#q284	16
+bm25+ppmi(k=3,a=0.3)	article	heat_stroke__medlineplus.txt#q285	1
+bm25+ppmi(k=3,a=0.3)	article	heat_stroke__medlineplus.txt#q286	5
+bm25+ppmi(k=3,a=0.3)	article	heat_stroke__medlineplus.txt#q287	2
+bm25+ppmi(k=3,a=0.3)	article	dehydration__medlineplus.txt#q288	1
+bm25+ppmi(k=3,a=0.3)	article	dehydration__medlineplus.txt#q289	1
+bm25+ppmi(k=3,a=0.3)	article	dehydration__medlineplus.txt#q290	3
+bm25+ppmi(k=3,a=0.3)	article	scabies__medlineplus.txt#q291	3
+bm25+ppmi(k=3,a=0.3)	article	scabies__medlineplus.txt#q292	40
+bm25+ppmi(k=3,a=0.3)	article	scabies__medlineplus.txt#q293	45
+bm25+ppmi(k=3,a=0.3)	article	whooping_cough__medlineplus.txt#q294	2
+bm25+ppmi(k=3,a=0.3)	article	whooping_cough__medlineplus.txt#q295	4
+bm25+ppmi(k=3,a=0.3)	article	whooping_cough__medlineplus.txt#q296	2
+bm25+cluster all(k=3,a=0.3)	article	asthma__medlineplus.txt#q0	11
+bm25+cluster all(k=3,a=0.3)	article	asthma__medlineplus.txt#q1	2
+bm25+cluster all(k=3,a=0.3)	article	asthma__medlineplus.txt#q2	12
+bm25+cluster all(k=3,a=0.3)	article	pneumonia__medlineplus.txt#q3	1
+bm25+cluster all(k=3,a=0.3)	article	pneumonia__medlineplus.txt#q4	57
+bm25+cluster all(k=3,a=0.3)	article	pneumonia__medlineplus.txt#q5	6
+bm25+cluster all(k=3,a=0.3)	article	influenza__medlineplus.txt#q6	4
+bm25+cluster all(k=3,a=0.3)	article	influenza__medlineplus.txt#q7	11
+bm25+cluster all(k=3,a=0.3)	article	influenza__medlineplus.txt#q8	16
+bm25+cluster all(k=3,a=0.3)	article	common_cold__medlineplus.txt#q9	4
+bm25+cluster all(k=3,a=0.3)	article	common_cold__medlineplus.txt#q10	5
+bm25+cluster all(k=3,a=0.3)	article	common_cold__medlineplus.txt#q11	1
+bm25+cluster all(k=3,a=0.3)	article	tuberculosis__medlineplus.txt#q12	1000
+bm25+cluster all(k=3,a=0.3)	article	tuberculosis__medlineplus.txt#q13	1000
+bm25+cluster all(k=3,a=0.3)	article	tuberculosis__medlineplus.txt#q14	1000
+bm25+cluster all(k=3,a=0.3)	article	bronchitis__medlineplus.txt#q15	5
+bm25+cluster all(k=3,a=0.3)	article	bronchitis__medlineplus.txt#q16	11
+bm25+cluster all(k=3,a=0.3)	article	bronchitis__medlineplus.txt#q17	1000
+bm25+cluster all(k=3,a=0.3)	article	copd__medlineplus.txt#q18	7
+bm25+cluster all(k=3,a=0.3)	article	copd__medlineplus.txt#q19	9
+bm25+cluster all(k=3,a=0.3)	article	copd__medlineplus.txt#q20	41
+bm25+cluster all(k=3,a=0.3)	article	covid19__medlineplus.txt#q21	1000
+bm25+cluster all(k=3,a=0.3)	article	covid19__medlineplus.txt#q22	1000
+bm25+cluster all(k=3,a=0.3)	article	covid19__medlineplus.txt#q23	1000
+bm25+cluster all(k=3,a=0.3)	article	sinusitis__medlineplus.txt#q24	12
+bm25+cluster all(k=3,a=0.3)	article	sinusitis__medlineplus.txt#q25	43
+bm25+cluster all(k=3,a=0.3)	article	sinusitis__medlineplus.txt#q26	23
+bm25+cluster all(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q27	9
+bm25+cluster all(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q28	4
+bm25+cluster all(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q29	1
+bm25+cluster all(k=3,a=0.3)	article	tonsillitis__medlineplus.txt#q30	2
+bm25+cluster all(k=3,a=0.3)	article	tonsillitis__medlineplus.txt#q31	1
+bm25+cluster all(k=3,a=0.3)	article	tonsillitis__medlineplus.txt#q32	12
+bm25+cluster all(k=3,a=0.3)	article	ear_infection__medlineplus.txt#q33	1
+bm25+cluster all(k=3,a=0.3)	article	ear_infection__medlineplus.txt#q34	2
+bm25+cluster all(k=3,a=0.3)	article	ear_infection__medlineplus.txt#q35	1000
+bm25+cluster all(k=3,a=0.3)	article	conjunctivitis__medlineplus.txt#q36	15
+bm25+cluster all(k=3,a=0.3)	article	conjunctivitis__medlineplus.txt#q37	28
+bm25+cluster all(k=3,a=0.3)	article	conjunctivitis__medlineplus.txt#q38	1000
+bm25+cluster all(k=3,a=0.3)	article	allergic_rhinitis__medlineplus.txt#q39	6
+bm25+cluster all(k=3,a=0.3)	article	allergic_rhinitis__medlineplus.txt#q40	1
+bm25+cluster all(k=3,a=0.3)	article	allergic_rhinitis__medlineplus.txt#q41	2
+bm25+cluster all(k=3,a=0.3)	article	appendicitis__medlineplus.txt#q42	2
+bm25+cluster all(k=3,a=0.3)	article	appendicitis__medlineplus.txt#q43	4
+bm25+cluster all(k=3,a=0.3)	article	appendicitis__medlineplus.txt#q44	18
+bm25+cluster all(k=3,a=0.3)	article	gallstones__medlineplus.txt#q45	14
+bm25+cluster all(k=3,a=0.3)	article	gallstones__medlineplus.txt#q46	1000
+bm25+cluster all(k=3,a=0.3)	article	gallstones__medlineplus.txt#q47	7
+bm25+cluster all(k=3,a=0.3)	article	pancreatitis__medlineplus.txt#q48	5
+bm25+cluster all(k=3,a=0.3)	article	pancreatitis__medlineplus.txt#q49	15
+bm25+cluster all(k=3,a=0.3)	article	pancreatitis__medlineplus.txt#q50	17
+bm25+cluster all(k=3,a=0.3)	article	gastroenteritis__medlineplus.txt#q51	1000
+bm25+cluster all(k=3,a=0.3)	article	gastroenteritis__medlineplus.txt#q52	1000
+bm25+cluster all(k=3,a=0.3)	article	gastroenteritis__medlineplus.txt#q53	1000
+bm25+cluster all(k=3,a=0.3)	article	peptic_ulcer__medlineplus.txt#q54	2
+bm25+cluster all(k=3,a=0.3)	article	peptic_ulcer__medlineplus.txt#q55	2
+bm25+cluster all(k=3,a=0.3)	article	peptic_ulcer__medlineplus.txt#q56	3
+bm25+cluster all(k=3,a=0.3)	article	gerd__medlineplus.txt#q57	1
+bm25+cluster all(k=3,a=0.3)	article	gerd__medlineplus.txt#q58	8
+bm25+cluster all(k=3,a=0.3)	article	gerd__medlineplus.txt#q59	7
+bm25+cluster all(k=3,a=0.3)	article	ibs__medlineplus.txt#q60	10
+bm25+cluster all(k=3,a=0.3)	article	ibs__medlineplus.txt#q61	64
+bm25+cluster all(k=3,a=0.3)	article	ibs__medlineplus.txt#q62	1000
+bm25+cluster all(k=3,a=0.3)	article	crohns__medlineplus.txt#q63	7
+bm25+cluster all(k=3,a=0.3)	article	crohns__medlineplus.txt#q64	33
+bm25+cluster all(k=3,a=0.3)	article	crohns__medlineplus.txt#q65	7
+bm25+cluster all(k=3,a=0.3)	article	ulcerative_colitis__medlineplus.txt#q66	1000
+bm25+cluster all(k=3,a=0.3)	article	ulcerative_colitis__medlineplus.txt#q67	1000
+bm25+cluster all(k=3,a=0.3)	article	ulcerative_colitis__medlineplus.txt#q68	14
+bm25+cluster all(k=3,a=0.3)	article	celiac__medlineplus.txt#q69	6
+bm25+cluster all(k=3,a=0.3)	article	celiac__medlineplus.txt#q70	1
+bm25+cluster all(k=3,a=0.3)	article	celiac__medlineplus.txt#q71	2
+bm25+cluster all(k=3,a=0.3)	article	hepatitis__medlineplus.txt#q72	6
+bm25+cluster all(k=3,a=0.3)	article	hepatitis__medlineplus.txt#q73	6
+bm25+cluster all(k=3,a=0.3)	article	hepatitis__medlineplus.txt#q74	6
+bm25+cluster all(k=3,a=0.3)	article	cirrhosis__medlineplus.txt#q75	1000
+bm25+cluster all(k=3,a=0.3)	article	cirrhosis__medlineplus.txt#q76	1000
+bm25+cluster all(k=3,a=0.3)	article	cirrhosis__medlineplus.txt#q77	16
+bm25+cluster all(k=3,a=0.3)	article	hemorrhoids__medlineplus.txt#q78	1
+bm25+cluster all(k=3,a=0.3)	article	hemorrhoids__medlineplus.txt#q79	15
+bm25+cluster all(k=3,a=0.3)	article	hemorrhoids__medlineplus.txt#q80	2
+bm25+cluster all(k=3,a=0.3)	article	kidney_stones__medlineplus.txt#q81	4
+bm25+cluster all(k=3,a=0.3)	article	kidney_stones__medlineplus.txt#q82	1000
+bm25+cluster all(k=3,a=0.3)	article	kidney_stones__medlineplus.txt#q83	1000
+bm25+cluster all(k=3,a=0.3)	article	uti__medlineplus.txt#q84	1
+bm25+cluster all(k=3,a=0.3)	article	uti__medlineplus.txt#q85	1
+bm25+cluster all(k=3,a=0.3)	article	uti__medlineplus.txt#q86	16
+bm25+cluster all(k=3,a=0.3)	article	chronic_kidney_disease__medlineplus.txt#q87	4
+bm25+cluster all(k=3,a=0.3)	article	chronic_kidney_disease__medlineplus.txt#q88	37
+bm25+cluster all(k=3,a=0.3)	article	chronic_kidney_disease__medlineplus.txt#q89	20
+bm25+cluster all(k=3,a=0.3)	article	bph__medlineplus.txt#q90	5
+bm25+cluster all(k=3,a=0.3)	article	bph__medlineplus.txt#q91	29
+bm25+cluster all(k=3,a=0.3)	article	bph__medlineplus.txt#q92	6
+bm25+cluster all(k=3,a=0.3)	article	type2_diabetes__medlineplus.txt#q93	4
+bm25+cluster all(k=3,a=0.3)	article	type2_diabetes__medlineplus.txt#q94	5
+bm25+cluster all(k=3,a=0.3)	article	type2_diabetes__medlineplus.txt#q95	6
+bm25+cluster all(k=3,a=0.3)	article	type1_diabetes__medlineplus.txt#q96	6
+bm25+cluster all(k=3,a=0.3)	article	type1_diabetes__medlineplus.txt#q97	1
+bm25+cluster all(k=3,a=0.3)	article	type1_diabetes__medlineplus.txt#q98	1000
+bm25+cluster all(k=3,a=0.3)	article	hypothyroidism__medlineplus.txt#q99	1
+bm25+cluster all(k=3,a=0.3)	article	hypothyroidism__medlineplus.txt#q100	2
+bm25+cluster all(k=3,a=0.3)	article	hypothyroidism__medlineplus.txt#q101	2
+bm25+cluster all(k=3,a=0.3)	article	hyperthyroidism__medlineplus.txt#q102	1000
+bm25+cluster all(k=3,a=0.3)	article	hyperthyroidism__medlineplus.txt#q103	4
+bm25+cluster all(k=3,a=0.3)	article	hyperthyroidism__medlineplus.txt#q104	2
+bm25+cluster all(k=3,a=0.3)	article	anemia__medlineplus.txt#q105	6
+bm25+cluster all(k=3,a=0.3)	article	anemia__medlineplus.txt#q106	1000
+bm25+cluster all(k=3,a=0.3)	article	anemia__medlineplus.txt#q107	1000
+bm25+cluster all(k=3,a=0.3)	article	hypertension__medlineplus.txt#q108	22
+bm25+cluster all(k=3,a=0.3)	article	hypertension__medlineplus.txt#q109	11
+bm25+cluster all(k=3,a=0.3)	article	hypertension__medlineplus.txt#q110	1000
+bm25+cluster all(k=3,a=0.3)	article	heart_attack__medlineplus.txt#q111	10
+bm25+cluster all(k=3,a=0.3)	article	heart_attack__medlineplus.txt#q112	2
+bm25+cluster all(k=3,a=0.3)	article	heart_attack__medlineplus.txt#q113	20
+bm25+cluster all(k=3,a=0.3)	article	heart_failure__medlineplus.txt#q114	7
+bm25+cluster all(k=3,a=0.3)	article	heart_failure__medlineplus.txt#q115	20
+bm25+cluster all(k=3,a=0.3)	article	heart_failure__medlineplus.txt#q116	1000
+bm25+cluster all(k=3,a=0.3)	article	atrial_fibrillation__medlineplus.txt#q117	2
+bm25+cluster all(k=3,a=0.3)	article	atrial_fibrillation__medlineplus.txt#q118	3
+bm25+cluster all(k=3,a=0.3)	article	atrial_fibrillation__medlineplus.txt#q119	4
+bm25+cluster all(k=3,a=0.3)	article	angina__medlineplus.txt#q120	19
+bm25+cluster all(k=3,a=0.3)	article	angina__medlineplus.txt#q121	1000
+bm25+cluster all(k=3,a=0.3)	article	angina__medlineplus.txt#q122	1000
+bm25+cluster all(k=3,a=0.3)	article	stroke__medlineplus.txt#q123	4
+bm25+cluster all(k=3,a=0.3)	article	stroke__medlineplus.txt#q124	8
+bm25+cluster all(k=3,a=0.3)	article	stroke__medlineplus.txt#q125	2
+bm25+cluster all(k=3,a=0.3)	article	dvt__medlineplus.txt#q126	36
+bm25+cluster all(k=3,a=0.3)	article	dvt__medlineplus.txt#q127	1000
+bm25+cluster all(k=3,a=0.3)	article	dvt__medlineplus.txt#q128	2
+bm25+cluster all(k=3,a=0.3)	article	pulmonary_embolism__medlineplus.txt#q129	4
+bm25+cluster all(k=3,a=0.3)	article	pulmonary_embolism__medlineplus.txt#q130	38
+bm25+cluster all(k=3,a=0.3)	article	pulmonary_embolism__medlineplus.txt#q131	39
+bm25+cluster all(k=3,a=0.3)	article	varicose_veins__medlineplus.txt#q132	2
+bm25+cluster all(k=3,a=0.3)	article	varicose_veins__medlineplus.txt#q133	32
+bm25+cluster all(k=3,a=0.3)	article	varicose_veins__medlineplus.txt#q134	2
+bm25+cluster all(k=3,a=0.3)	article	migraine__medlineplus.txt#q135	1
+bm25+cluster all(k=3,a=0.3)	article	migraine__medlineplus.txt#q136	12
+bm25+cluster all(k=3,a=0.3)	article	migraine__medlineplus.txt#q137	9
+bm25+cluster all(k=3,a=0.3)	article	epilepsy__medlineplus.txt#q138	1000
+bm25+cluster all(k=3,a=0.3)	article	epilepsy__medlineplus.txt#q139	1000
+bm25+cluster all(k=3,a=0.3)	article	epilepsy__medlineplus.txt#q140	21
+bm25+cluster all(k=3,a=0.3)	article	parkinsons__medlineplus.txt#q141	1000
+bm25+cluster all(k=3,a=0.3)	article	parkinsons__medlineplus.txt#q142	1000
+bm25+cluster all(k=3,a=0.3)	article	parkinsons__medlineplus.txt#q143	1000
+bm25+cluster all(k=3,a=0.3)	article	alzheimers__medlineplus.txt#q144	8
+bm25+cluster all(k=3,a=0.3)	article	alzheimers__medlineplus.txt#q145	31
+bm25+cluster all(k=3,a=0.3)	article	alzheimers__medlineplus.txt#q146	1000
+bm25+cluster all(k=3,a=0.3)	article	multiple_sclerosis__medlineplus.txt#q147	3
+bm25+cluster all(k=3,a=0.3)	article	multiple_sclerosis__medlineplus.txt#q148	9
+bm25+cluster all(k=3,a=0.3)	article	multiple_sclerosis__medlineplus.txt#q149	23
+bm25+cluster all(k=3,a=0.3)	article	meningitis__medlineplus.txt#q150	5
+bm25+cluster all(k=3,a=0.3)	article	meningitis__medlineplus.txt#q151	20
+bm25+cluster all(k=3,a=0.3)	article	meningitis__medlineplus.txt#q152	3
+bm25+cluster all(k=3,a=0.3)	article	concussion__medlineplus.txt#q153	39
+bm25+cluster all(k=3,a=0.3)	article	concussion__medlineplus.txt#q154	30
+bm25+cluster all(k=3,a=0.3)	article	concussion__medlineplus.txt#q155	5
+bm25+cluster all(k=3,a=0.3)	article	bell_palsy__medlineplus.txt#q156	5
+bm25+cluster all(k=3,a=0.3)	article	bell_palsy__medlineplus.txt#q157	1
+bm25+cluster all(k=3,a=0.3)	article	bell_palsy__medlineplus.txt#q158	2
+bm25+cluster all(k=3,a=0.3)	article	vertigo__medlineplus.txt#q159	1000
+bm25+cluster all(k=3,a=0.3)	article	vertigo__medlineplus.txt#q160	10
+bm25+cluster all(k=3,a=0.3)	article	vertigo__medlineplus.txt#q161	3
+bm25+cluster all(k=3,a=0.3)	article	tinnitus__medlineplus.txt#q162	1
+bm25+cluster all(k=3,a=0.3)	article	tinnitus__medlineplus.txt#q163	2
+bm25+cluster all(k=3,a=0.3)	article	tinnitus__medlineplus.txt#q164	4
+bm25+cluster all(k=3,a=0.3)	article	depression__medlineplus.txt#q165	7
+bm25+cluster all(k=3,a=0.3)	article	depression__medlineplus.txt#q166	1000
+bm25+cluster all(k=3,a=0.3)	article	depression__medlineplus.txt#q167	1000
+bm25+cluster all(k=3,a=0.3)	article	anxiety__medlineplus.txt#q168	2
+bm25+cluster all(k=3,a=0.3)	article	anxiety__medlineplus.txt#q169	1000
+bm25+cluster all(k=3,a=0.3)	article	anxiety__medlineplus.txt#q170	2
+bm25+cluster all(k=3,a=0.3)	article	bipolar__medlineplus.txt#q171	12
+bm25+cluster all(k=3,a=0.3)	article	bipolar__medlineplus.txt#q172	1000
+bm25+cluster all(k=3,a=0.3)	article	bipolar__medlineplus.txt#q173	4
+bm25+cluster all(k=3,a=0.3)	article	schizophrenia__medlineplus.txt#q174	13
+bm25+cluster all(k=3,a=0.3)	article	schizophrenia__medlineplus.txt#q175	1000
+bm25+cluster all(k=3,a=0.3)	article	schizophrenia__medlineplus.txt#q176	7
+bm25+cluster all(k=3,a=0.3)	article	adhd__medlineplus.txt#q177	2
+bm25+cluster all(k=3,a=0.3)	article	adhd__medlineplus.txt#q178	10
+bm25+cluster all(k=3,a=0.3)	article	adhd__medlineplus.txt#q179	2
+bm25+cluster all(k=3,a=0.3)	article	insomnia__medlineplus.txt#q180	11
+bm25+cluster all(k=3,a=0.3)	article	insomnia__medlineplus.txt#q181	10
+bm25+cluster all(k=3,a=0.3)	article	insomnia__medlineplus.txt#q182	1000
+bm25+cluster all(k=3,a=0.3)	article	sleep_apnea__medlineplus.txt#q183	1
+bm25+cluster all(k=3,a=0.3)	article	sleep_apnea__medlineplus.txt#q184	7
+bm25+cluster all(k=3,a=0.3)	article	sleep_apnea__medlineplus.txt#q185	6
+bm25+cluster all(k=3,a=0.3)	article	rheumatoid_arthritis__medlineplus.txt#q186	10
+bm25+cluster all(k=3,a=0.3)	article	rheumatoid_arthritis__medlineplus.txt#q187	40
+bm25+cluster all(k=3,a=0.3)	article	rheumatoid_arthritis__medlineplus.txt#q188	3
+bm25+cluster all(k=3,a=0.3)	article	osteoarthritis__medlineplus.txt#q189	1
+bm25+cluster all(k=3,a=0.3)	article	osteoarthritis__medlineplus.txt#q190	32
+bm25+cluster all(k=3,a=0.3)	article	osteoarthritis__medlineplus.txt#q191	5
+bm25+cluster all(k=3,a=0.3)	article	gout__medlineplus.txt#q192	3
+bm25+cluster all(k=3,a=0.3)	article	gout__medlineplus.txt#q193	1000
+bm25+cluster all(k=3,a=0.3)	article	gout__medlineplus.txt#q194	19
+bm25+cluster all(k=3,a=0.3)	article	osteoporosis__medlineplus.txt#q195	8
+bm25+cluster all(k=3,a=0.3)	article	osteoporosis__medlineplus.txt#q196	2
+bm25+cluster all(k=3,a=0.3)	article	osteoporosis__medlineplus.txt#q197	17
+bm25+cluster all(k=3,a=0.3)	article	lupus__medlineplus.txt#q198	1
+bm25+cluster all(k=3,a=0.3)	article	lupus__medlineplus.txt#q199	1
+bm25+cluster all(k=3,a=0.3)	article	lupus__medlineplus.txt#q200	6
+bm25+cluster all(k=3,a=0.3)	article	fibromyalgia__medlineplus.txt#q201	9
+bm25+cluster all(k=3,a=0.3)	article	fibromyalgia__medlineplus.txt#q202	4
+bm25+cluster all(k=3,a=0.3)	article	fibromyalgia__medlineplus.txt#q203	8
+bm25+cluster all(k=3,a=0.3)	article	carpal_tunnel__medlineplus.txt#q204	4
+bm25+cluster all(k=3,a=0.3)	article	carpal_tunnel__medlineplus.txt#q205	4
+bm25+cluster all(k=3,a=0.3)	article	carpal_tunnel__medlineplus.txt#q206	3
+bm25+cluster all(k=3,a=0.3)	article	sciatica__medlineplus.txt#q207	1
+bm25+cluster all(k=3,a=0.3)	article	sciatica__medlineplus.txt#q208	1
+bm25+cluster all(k=3,a=0.3)	article	sciatica__medlineplus.txt#q209	1
+bm25+cluster all(k=3,a=0.3)	article	psoriasis__medlineplus.txt#q210	1
+bm25+cluster all(k=3,a=0.3)	article	psoriasis__medlineplus.txt#q211	1
+bm25+cluster all(k=3,a=0.3)	article	psoriasis__medlineplus.txt#q212	2
+bm25+cluster all(k=3,a=0.3)	article	eczema__medlineplus.txt#q213	1
+bm25+cluster all(k=3,a=0.3)	article	eczema__medlineplus.txt#q214	22
+bm25+cluster all(k=3,a=0.3)	article	eczema__medlineplus.txt#q215	1000
+bm25+cluster all(k=3,a=0.3)	article	shingles__medlineplus.txt#q216	3
+bm25+cluster all(k=3,a=0.3)	article	shingles__medlineplus.txt#q217	66
+bm25+cluster all(k=3,a=0.3)	article	shingles__medlineplus.txt#q218	9
+bm25+cluster all(k=3,a=0.3)	article	chickenpox__medlineplus.txt#q219	1
+bm25+cluster all(k=3,a=0.3)	article	chickenpox__medlineplus.txt#q220	1
+bm25+cluster all(k=3,a=0.3)	article	chickenpox__medlineplus.txt#q221	52
+bm25+cluster all(k=3,a=0.3)	article	measles__medlineplus.txt#q222	1
+bm25+cluster all(k=3,a=0.3)	article	measles__medlineplus.txt#q223	2
+bm25+cluster all(k=3,a=0.3)	article	measles__medlineplus.txt#q224	2
+bm25+cluster all(k=3,a=0.3)	article	mumps__medlineplus.txt#q225	10
+bm25+cluster all(k=3,a=0.3)	article	mumps__medlineplus.txt#q226	1000
+bm25+cluster all(k=3,a=0.3)	article	mumps__medlineplus.txt#q227	3
+bm25+cluster all(k=3,a=0.3)	article	mononucleosis__medlineplus.txt#q228	4
+bm25+cluster all(k=3,a=0.3)	article	mononucleosis__medlineplus.txt#q229	3
+bm25+cluster all(k=3,a=0.3)	article	mononucleosis__medlineplus.txt#q230	9
+bm25+cluster all(k=3,a=0.3)	article	lyme_disease__medlineplus.txt#q231	13
+bm25+cluster all(k=3,a=0.3)	article	lyme_disease__medlineplus.txt#q232	41
+bm25+cluster all(k=3,a=0.3)	article	lyme_disease__medlineplus.txt#q233	8
+bm25+cluster all(k=3,a=0.3)	article	malaria__medlineplus.txt#q234	1000
+bm25+cluster all(k=3,a=0.3)	article	malaria__medlineplus.txt#q235	55
+bm25+cluster all(k=3,a=0.3)	article	malaria__medlineplus.txt#q236	1000
+bm25+cluster all(k=3,a=0.3)	article	dengue__medlineplus.txt#q237	1
+bm25+cluster all(k=3,a=0.3)	article	dengue__medlineplus.txt#q238	1
+bm25+cluster all(k=3,a=0.3)	article	dengue__medlineplus.txt#q239	40
+bm25+cluster all(k=3,a=0.3)	article	hiv__medlineplus.txt#q240	1
+bm25+cluster all(k=3,a=0.3)	article	hiv__medlineplus.txt#q241	1000
+bm25+cluster all(k=3,a=0.3)	article	hiv__medlineplus.txt#q242	18
+bm25+cluster all(k=3,a=0.3)	article	sepsis__medlineplus.txt#q243	43
+bm25+cluster all(k=3,a=0.3)	article	sepsis__medlineplus.txt#q244	2
+bm25+cluster all(k=3,a=0.3)	article	sepsis__medlineplus.txt#q245	27
+bm25+cluster all(k=3,a=0.3)	article	food_poisoning__medlineplus.txt#q246	1
+bm25+cluster all(k=3,a=0.3)	article	food_poisoning__medlineplus.txt#q247	5
+bm25+cluster all(k=3,a=0.3)	article	food_poisoning__medlineplus.txt#q248	2
+bm25+cluster all(k=3,a=0.3)	article	anaphylaxis__medlineplus.txt#q249	1
+bm25+cluster all(k=3,a=0.3)	article	anaphylaxis__medlineplus.txt#q250	1
+bm25+cluster all(k=3,a=0.3)	article	anaphylaxis__medlineplus.txt#q251	1000
+bm25+cluster all(k=3,a=0.3)	article	glaucoma__medlineplus.txt#q252	1
+bm25+cluster all(k=3,a=0.3)	article	glaucoma__medlineplus.txt#q253	4
+bm25+cluster all(k=3,a=0.3)	article	glaucoma__medlineplus.txt#q254	8
+bm25+cluster all(k=3,a=0.3)	article	cataract__medlineplus.txt#q255	1
+bm25+cluster all(k=3,a=0.3)	article	cataract__medlineplus.txt#q256	1
+bm25+cluster all(k=3,a=0.3)	article	cataract__medlineplus.txt#q257	2
+bm25+cluster all(k=3,a=0.3)	article	macular_degeneration__medlineplus.txt#q258	1
+bm25+cluster all(k=3,a=0.3)	article	macular_degeneration__medlineplus.txt#q259	55
+bm25+cluster all(k=3,a=0.3)	article	macular_degeneration__medlineplus.txt#q260	3
+bm25+cluster all(k=3,a=0.3)	article	endometriosis__medlineplus.txt#q261	1
+bm25+cluster all(k=3,a=0.3)	article	endometriosis__medlineplus.txt#q262	1
+bm25+cluster all(k=3,a=0.3)	article	endometriosis__medlineplus.txt#q263	24
+bm25+cluster all(k=3,a=0.3)	article	pcos__medlineplus.txt#q264	4
+bm25+cluster all(k=3,a=0.3)	article	pcos__medlineplus.txt#q265	1
+bm25+cluster all(k=3,a=0.3)	article	pcos__medlineplus.txt#q266	2
+bm25+cluster all(k=3,a=0.3)	article	lung_cancer__medlineplus.txt#q267	1
+bm25+cluster all(k=3,a=0.3)	article	lung_cancer__medlineplus.txt#q268	2
+bm25+cluster all(k=3,a=0.3)	article	lung_cancer__medlineplus.txt#q269	1
+bm25+cluster all(k=3,a=0.3)	article	breast_cancer__medlineplus.txt#q270	1
+bm25+cluster all(k=3,a=0.3)	article	breast_cancer__medlineplus.txt#q271	1
+bm25+cluster all(k=3,a=0.3)	article	breast_cancer__medlineplus.txt#q272	2
+bm25+cluster all(k=3,a=0.3)	article	colorectal_cancer__medlineplus.txt#q273	1000
+bm25+cluster all(k=3,a=0.3)	article	colorectal_cancer__medlineplus.txt#q274	1000
+bm25+cluster all(k=3,a=0.3)	article	colorectal_cancer__medlineplus.txt#q275	12
+bm25+cluster all(k=3,a=0.3)	article	leukemia__medlineplus.txt#q276	4
+bm25+cluster all(k=3,a=0.3)	article	leukemia__medlineplus.txt#q277	9
+bm25+cluster all(k=3,a=0.3)	article	leukemia__medlineplus.txt#q278	3
+bm25+cluster all(k=3,a=0.3)	article	melanoma__medlineplus.txt#q279	1
+bm25+cluster all(k=3,a=0.3)	article	melanoma__medlineplus.txt#q280	35
+bm25+cluster all(k=3,a=0.3)	article	melanoma__medlineplus.txt#q281	2
+bm25+cluster all(k=3,a=0.3)	article	prostate_cancer__medlineplus.txt#q282	16
+bm25+cluster all(k=3,a=0.3)	article	prostate_cancer__medlineplus.txt#q283	14
+bm25+cluster all(k=3,a=0.3)	article	prostate_cancer__medlineplus.txt#q284	18
+bm25+cluster all(k=3,a=0.3)	article	heat_stroke__medlineplus.txt#q285	3
+bm25+cluster all(k=3,a=0.3)	article	heat_stroke__medlineplus.txt#q286	4
+bm25+cluster all(k=3,a=0.3)	article	heat_stroke__medlineplus.txt#q287	3
+bm25+cluster all(k=3,a=0.3)	article	dehydration__medlineplus.txt#q288	1
+bm25+cluster all(k=3,a=0.3)	article	dehydration__medlineplus.txt#q289	1
+bm25+cluster all(k=3,a=0.3)	article	dehydration__medlineplus.txt#q290	3
+bm25+cluster all(k=3,a=0.3)	article	scabies__medlineplus.txt#q291	2
+bm25+cluster all(k=3,a=0.3)	article	scabies__medlineplus.txt#q292	34
+bm25+cluster all(k=3,a=0.3)	article	scabies__medlineplus.txt#q293	1000
+bm25+cluster all(k=3,a=0.3)	article	whooping_cough__medlineplus.txt#q294	2
+bm25+cluster all(k=3,a=0.3)	article	whooping_cough__medlineplus.txt#q295	2
+bm25+cluster all(k=3,a=0.3)	article	whooping_cough__medlineplus.txt#q296	2
+bm25+cluster L2(k=3,a=0.3)	article	asthma__medlineplus.txt#q0	12
+bm25+cluster L2(k=3,a=0.3)	article	asthma__medlineplus.txt#q1	2
+bm25+cluster L2(k=3,a=0.3)	article	asthma__medlineplus.txt#q2	9
+bm25+cluster L2(k=3,a=0.3)	article	pneumonia__medlineplus.txt#q3	1
+bm25+cluster L2(k=3,a=0.3)	article	pneumonia__medlineplus.txt#q4	61
+bm25+cluster L2(k=3,a=0.3)	article	pneumonia__medlineplus.txt#q5	9
+bm25+cluster L2(k=3,a=0.3)	article	influenza__medlineplus.txt#q6	4
+bm25+cluster L2(k=3,a=0.3)	article	influenza__medlineplus.txt#q7	8
+bm25+cluster L2(k=3,a=0.3)	article	influenza__medlineplus.txt#q8	17
+bm25+cluster L2(k=3,a=0.3)	article	common_cold__medlineplus.txt#q9	4
+bm25+cluster L2(k=3,a=0.3)	article	common_cold__medlineplus.txt#q10	5
+bm25+cluster L2(k=3,a=0.3)	article	common_cold__medlineplus.txt#q11	1
+bm25+cluster L2(k=3,a=0.3)	article	tuberculosis__medlineplus.txt#q12	1000
+bm25+cluster L2(k=3,a=0.3)	article	tuberculosis__medlineplus.txt#q13	1000
+bm25+cluster L2(k=3,a=0.3)	article	tuberculosis__medlineplus.txt#q14	1000
+bm25+cluster L2(k=3,a=0.3)	article	bronchitis__medlineplus.txt#q15	5
+bm25+cluster L2(k=3,a=0.3)	article	bronchitis__medlineplus.txt#q16	8
+bm25+cluster L2(k=3,a=0.3)	article	bronchitis__medlineplus.txt#q17	1000
+bm25+cluster L2(k=3,a=0.3)	article	copd__medlineplus.txt#q18	9
+bm25+cluster L2(k=3,a=0.3)	article	copd__medlineplus.txt#q19	9
+bm25+cluster L2(k=3,a=0.3)	article	copd__medlineplus.txt#q20	39
+bm25+cluster L2(k=3,a=0.3)	article	covid19__medlineplus.txt#q21	1000
+bm25+cluster L2(k=3,a=0.3)	article	covid19__medlineplus.txt#q22	1000
+bm25+cluster L2(k=3,a=0.3)	article	covid19__medlineplus.txt#q23	1000
+bm25+cluster L2(k=3,a=0.3)	article	sinusitis__medlineplus.txt#q24	11
+bm25+cluster L2(k=3,a=0.3)	article	sinusitis__medlineplus.txt#q25	44
+bm25+cluster L2(k=3,a=0.3)	article	sinusitis__medlineplus.txt#q26	23
+bm25+cluster L2(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q27	7
+bm25+cluster L2(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q28	4
+bm25+cluster L2(k=3,a=0.3)	article	strep_throat__wikipedia.txt#q29	1
+bm25+cluster L2(k=3,a=0.3)	article	tonsillitis__medlineplus.txt#q30	2
+bm25+cluster L2(k=3,a=0.3)	article	tonsillitis__medlineplus.txt#q31	1
+bm25+cluster L2(k=3,a=0.3)	article	tonsillitis__medlineplus.txt#q32	13
+bm25+cluster L2(k=3,a=0.3)	article	ear_infection__medlineplus.txt#q33	2
+bm25+cluster L2(k=3,a=0.3)	article	ear_infection__medlineplus.txt#q34	2
+bm25+cluster L2(k=3,a=0.3)	article	ear_infection__medlineplus.txt#q35	1000
+bm25+cluster L2(k=3,a=0.3)	article	conjunctivitis__medlineplus.txt#q36	14
+bm25+cluster L2(k=3,a=0.3)	article	conjunctivitis__medlineplus.txt#q37	28
+bm25+cluster L2(k=3,a=0.3)	article	conjunctivitis__medlineplus.txt#q38	1000
+bm25+cluster L2(k=3,a=0.3)	article	allergic_rhinitis__medlineplus.txt#q39	4
+bm25+cluster L2(k=3,a=0.3)	article	allergic_rhinitis__medlineplus.txt#q40	1
+bm25+cluster L2(k=3,a=0.3)	article	allergic_rhinitis__medlineplus.txt#q41	2
+bm25+cluster L2(k=3,a=0.3)	article	appendicitis__medlineplus.txt#q42	3
+bm25+cluster L2(k=3,a=0.3)	article	appendicitis__medlineplus.txt#q43	10
+bm25+cluster L2(k=3,a=0.3)	article	appendicitis__medlineplus.txt#q44	27
+bm25+cluster L2(k=3,a=0.3)	article	gallstones__medlineplus.txt#q45	12
+bm25+cluster L2(k=3,a=0.3)	article	gallstones__medlineplus.txt#q46	1000
+bm25+cluster L2(k=3,a=0.3)	article	gallstones__medlineplus.txt#q47	9
+bm25+cluster L2(k=3,a=0.3)	article	pancreatitis__medlineplus.txt#q48	6
+bm25+cluster L2(k=3,a=0.3)	article	pancreatitis__medlineplus.txt#q49	14
+bm25+cluster L2(k=3,a=0.3)	article	pancreatitis__medlineplus.txt#q50	16
+bm25+cluster L2(k=3,a=0.3)	article	gastroenteritis__medlineplus.txt#q51	1000
+bm25+cluster L2(k=3,a=0.3)	article	gastroenteritis__medlineplus.txt#q52	1000
+bm25+cluster L2(k=3,a=0.3)	article	gastroenteritis__medlineplus.txt#q53	1000
+bm25+cluster L2(k=3,a=0.3)	article	peptic_ulcer__medlineplus.txt#q54	2
+bm25+cluster L2(k=3,a=0.3)	article	peptic_ulcer__medlineplus.txt#q55	3
+bm25+cluster L2(k=3,a=0.3)	article	peptic_ulcer__medlineplus.txt#q56	4
+bm25+cluster L2(k=3,a=0.3)	article	gerd__medlineplus.txt#q57	1
+bm25+cluster L2(k=3,a=0.3)	article	gerd__medlineplus.txt#q58	7
+bm25+cluster L2(k=3,a=0.3)	article	gerd__medlineplus.txt#q59	8
+bm25+cluster L2(k=3,a=0.3)	article	ibs__medlineplus.txt#q60	10
+bm25+cluster L2(k=3,a=0.3)	article	ibs__medlineplus.txt#q61	1000
+bm25+cluster L2(k=3,a=0.3)	article	ibs__medlineplus.txt#q62	1000
+bm25+cluster L2(k=3,a=0.3)	article	crohns__medlineplus.txt#q63	7
+bm25+cluster L2(k=3,a=0.3)	article	crohns__medlineplus.txt#q64	32
+bm25+cluster L2(k=3,a=0.3)	article	crohns__medlineplus.txt#q65	8
+bm25+cluster L2(k=3,a=0.3)	article	ulcerative_colitis__medlineplus.txt#q66	1000
+bm25+cluster L2(k=3,a=0.3)	article	ulcerative_colitis__medlineplus.txt#q67	1000
+bm25+cluster L2(k=3,a=0.3)	article	ulcerative_colitis__medlineplus.txt#q68	16
+bm25+cluster L2(k=3,a=0.3)	article	celiac__medlineplus.txt#q69	6
+bm25+cluster L2(k=3,a=0.3)	article	celiac__medlineplus.txt#q70	1
+bm25+cluster L2(k=3,a=0.3)	article	celiac__medlineplus.txt#q71	2
+bm25+cluster L2(k=3,a=0.3)	article	hepatitis__medlineplus.txt#q72	5
+bm25+cluster L2(k=3,a=0.3)	article	hepatitis__medlineplus.txt#q73	5
+bm25+cluster L2(k=3,a=0.3)	article	hepatitis__medlineplus.txt#q74	7
+bm25+cluster L2(k=3,a=0.3)	article	cirrhosis__medlineplus.txt#q75	1000
+bm25+cluster L2(k=3,a=0.3)	article	cirrhosis__medlineplus.txt#q76	1000
+bm25+cluster L2(k=3,a=0.3)	article	cirrhosis__medlineplus.txt#q77	15
+bm25+cluster L2(k=3,a=0.3)	article	hemorrhoids__medlineplus.txt#q78	1
+bm25+cluster L2(k=3,a=0.3)	article	hemorrhoids__medlineplus.txt#q79	22
+bm25+cluster L2(k=3,a=0.3)	article	hemorrhoids__medlineplus.txt#q80	2
+bm25+cluster L2(k=3,a=0.3)	article	kidney_stones__medlineplus.txt#q81	4
+bm25+cluster L2(k=3,a=0.3)	article	kidney_stones__medlineplus.txt#q82	54
+bm25+cluster L2(k=3,a=0.3)	article	kidney_stones__medlineplus.txt#q83	1000
+bm25+cluster L2(k=3,a=0.3)	article	uti__medlineplus.txt#q84	2
+bm25+cluster L2(k=3,a=0.3)	article	uti__medlineplus.txt#q85	1
+bm25+cluster L2(k=3,a=0.3)	article	uti__medlineplus.txt#q86	15
+bm25+cluster L2(k=3,a=0.3)	article	chronic_kidney_disease__medlineplus.txt#q87	5
+bm25+cluster L2(k=3,a=0.3)	article	chronic_kidney_disease__medlineplus.txt#q88	40
+bm25+cluster L2(k=3,a=0.3)	article	chronic_kidney_disease__medlineplus.txt#q89	32
+bm25+cluster L2(k=3,a=0.3)	article	bph__medlineplus.txt#q90	5
+bm25+cluster L2(k=3,a=0.3)	article	bph__medlineplus.txt#q91	30
+bm25+cluster L2(k=3,a=0.3)	article	bph__medlineplus.txt#q92	5
+bm25+cluster L2(k=3,a=0.3)	article	type2_diabetes__medlineplus.txt#q93	4
+bm25+cluster L2(k=3,a=0.3)	article	type2_diabetes__medlineplus.txt#q94	7
+bm25+cluster L2(k=3,a=0.3)	article	type2_diabetes__medlineplus.txt#q95	6
+bm25+cluster L2(k=3,a=0.3)	article	type1_diabetes__medlineplus.txt#q96	5
+bm25+cluster L2(k=3,a=0.3)	article	type1_diabetes__medlineplus.txt#q97	1
+bm25+cluster L2(k=3,a=0.3)	article	type1_diabetes__medlineplus.txt#q98	1000
+bm25+cluster L2(k=3,a=0.3)	article	hypothyroidism__medlineplus.txt#q99	1
+bm25+cluster L2(k=3,a=0.3)	article	hypothyroidism__medlineplus.txt#q100	2
+bm25+cluster L2(k=3,a=0.3)	article	hypothyroidism__medlineplus.txt#q101	2
+bm25+cluster L2(k=3,a=0.3)	article	hyperthyroidism__medlineplus.txt#q102	1000
+bm25+cluster L2(k=3,a=0.3)	article	hyperthyroidism__medlineplus.txt#q103	4
+bm25+cluster L2(k=3,a=0.3)	article	hyperthyroidism__medlineplus.txt#q104	2
+bm25+cluster L2(k=3,a=0.3)	article	anemia__medlineplus.txt#q105	6
+bm25+cluster L2(k=3,a=0.3)	article	anemia__medlineplus.txt#q106	1000
+bm25+cluster L2(k=3,a=0.3)	article	anemia__medlineplus.txt#q107	1000
+bm25+cluster L2(k=3,a=0.3)	article	hypertension__medlineplus.txt#q108	30
+bm25+cluster L2(k=3,a=0.3)	article	hypertension__medlineplus.txt#q109	11
+bm25+cluster L2(k=3,a=0.3)	article	hypertension__medlineplus.txt#q110	1000
+bm25+cluster L2(k=3,a=0.3)	article	heart_attack__medlineplus.txt#q111	9
+bm25+cluster L2(k=3,a=0.3)	article	heart_attack__medlineplus.txt#q112	2
+bm25+cluster L2(k=3,a=0.3)	article	heart_attack__medlineplus.txt#q113	19
+bm25+cluster L2(k=3,a=0.3)	article	heart_failure__medlineplus.txt#q114	8
+bm25+cluster L2(k=3,a=0.3)	article	heart_failure__medlineplus.txt#q115	23
+bm25+cluster L2(k=3,a=0.3)	article	heart_failure__medlineplus.txt#q116	1000
+bm25+cluster L2(k=3,a=0.3)	article	atrial_fibrillation__medlineplus.txt#q117	3
+bm25+cluster L2(k=3,a=0.3)	article	atrial_fibrillation__medlineplus.txt#q118	5
+bm25+cluster L2(k=3,a=0.3)	article	atrial_fibrillation__medlineplus.txt#q119	19
+bm25+cluster L2(k=3,a=0.3)	article	angina__medlineplus.txt#q120	18
+bm25+cluster L2(k=3,a=0.3)	article	angina__medlineplus.txt#q121	1000
+bm25+cluster L2(k=3,a=0.3)	article	angina__medlineplus.txt#q122	1000
+bm25+cluster L2(k=3,a=0.3)	article	stroke__medlineplus.txt#q123	3
+bm25+cluster L2(k=3,a=0.3)	article	stroke__medlineplus.txt#q124	9
+bm25+cluster L2(k=3,a=0.3)	article	stroke__medlineplus.txt#q125	2
+bm25+cluster L2(k=3,a=0.3)	article	dvt__medlineplus.txt#q126	41
+bm25+cluster L2(k=3,a=0.3)	article	dvt__medlineplus.txt#q127	1000
+bm25+cluster L2(k=3,a=0.3)	article	dvt__medlineplus.txt#q128	2
+bm25+cluster L2(k=3,a=0.3)	article	pulmonary_embolism__medlineplus.txt#q129	5
+bm25+cluster L2(k=3,a=0.3)	article	pulmonary_embolism__medlineplus.txt#q130	37
+bm25+cluster L2(k=3,a=0.3)	article	pulmonary_embolism__medlineplus.txt#q131	38
+bm25+cluster L2(k=3,a=0.3)	article	varicose_veins__medlineplus.txt#q132	2
+bm25+cluster L2(k=3,a=0.3)	article	varicose_veins__medlineplus.txt#q133	35
+bm25+cluster L2(k=3,a=0.3)	article	varicose_veins__medlineplus.txt#q134	4
+bm25+cluster L2(k=3,a=0.3)	article	migraine__medlineplus.txt#q135	1
+bm25+cluster L2(k=3,a=0.3)	article	migraine__medlineplus.txt#q136	13
+bm25+cluster L2(k=3,a=0.3)	article	migraine__medlineplus.txt#q137	8
+bm25+cluster L2(k=3,a=0.3)	article	epilepsy__medlineplus.txt#q138	1000
+bm25+cluster L2(k=3,a=0.3)	article	epilepsy__medlineplus.txt#q139	1000
+bm25+cluster L2(k=3,a=0.3)	article	epilepsy__medlineplus.txt#q140	22
+bm25+cluster L2(k=3,a=0.3)	article	parkinsons__medlineplus.txt#q141	1000
+bm25+cluster L2(k=3,a=0.3)	article	parkinsons__medlineplus.txt#q142	1000
+bm25+cluster L2(k=3,a=0.3)	article	parkinsons__medlineplus.txt#q143	1000
+bm25+cluster L2(k=3,a=0.3)	article	alzheimers__medlineplus.txt#q144	8
+bm25+cluster L2(k=3,a=0.3)	article	alzheimers__medlineplus.txt#q145	38
+bm25+cluster L2(k=3,a=0.3)	article	alzheimers__medlineplus.txt#q146	1000
+bm25+cluster L2(k=3,a=0.3)	article	multiple_sclerosis__medlineplus.txt#q147	3
+bm25+cluster L2(k=3,a=0.3)	article	multiple_sclerosis__medlineplus.txt#q148	11
+bm25+cluster L2(k=3,a=0.3)	article	multiple_sclerosis__medlineplus.txt#q149	23
+bm25+cluster L2(k=3,a=0.3)	article	meningitis__medlineplus.txt#q150	4
+bm25+cluster L2(k=3,a=0.3)	article	meningitis__medlineplus.txt#q151	33
+bm25+cluster L2(k=3,a=0.3)	article	meningitis__medlineplus.txt#q152	4
+bm25+cluster L2(k=3,a=0.3)	article	concussion__medlineplus.txt#q153	35
+bm25+cluster L2(k=3,a=0.3)	article	concussion__medlineplus.txt#q154	24
+bm25+cluster L2(k=3,a=0.3)	article	concussion__medlineplus.txt#q155	5
+bm25+cluster L2(k=3,a=0.3)	article	bell_palsy__medlineplus.txt#q156	5
+bm25+cluster L2(k=3,a=0.3)	article	bell_palsy__medlineplus.txt#q157	1
+bm25+cluster L2(k=3,a=0.3)	article	bell_palsy__medlineplus.txt#q158	2
+bm25+cluster L2(k=3,a=0.3)	article	vertigo__medlineplus.txt#q159	1000
+bm25+cluster L2(k=3,a=0.3)	article	vertigo__medlineplus.txt#q160	11
+bm25+cluster L2(k=3,a=0.3)	article	vertigo__medlineplus.txt#q161	3
+bm25+cluster L2(k=3,a=0.3)	article	tinnitus__medlineplus.txt#q162	1
+bm25+cluster L2(k=3,a=0.3)	article	tinnitus__medlineplus.txt#q163	2
+bm25+cluster L2(k=3,a=0.3)	article	tinnitus__medlineplus.txt#q164	3
+bm25+cluster L2(k=3,a=0.3)	article	depression__medlineplus.txt#q165	4
+bm25+cluster L2(k=3,a=0.3)	article	depression__medlineplus.txt#q166	1000
+bm25+cluster L2(k=3,a=0.3)	article	depression__medlineplus.txt#q167	1000
+bm25+cluster L2(k=3,a=0.3)	article	anxiety__medlineplus.txt#q168	2
+bm25+cluster L2(k=3,a=0.3)	article	anxiety__medlineplus.txt#q169	1000
+bm25+cluster L2(k=3,a=0.3)	article	anxiety__medlineplus.txt#q170	2
+bm25+cluster L2(k=3,a=0.3)	article	bipolar__medlineplus.txt#q171	10
+bm25+cluster L2(k=3,a=0.3)	article	bipolar__medlineplus.txt#q172	1000
+bm25+cluster L2(k=3,a=0.3)	article	bipolar__medlineplus.txt#q173	6
+bm25+cluster L2(k=3,a=0.3)	article	schizophrenia__medlineplus.txt#q174	13
+bm25+cluster L2(k=3,a=0.3)	article	schizophrenia__medlineplus.txt#q175	1000
+bm25+cluster L2(k=3,a=0.3)	article	schizophrenia__medlineplus.txt#q176	7
+bm25+cluster L2(k=3,a=0.3)	article	adhd__medlineplus.txt#q177	2
+bm25+cluster L2(k=3,a=0.3)	article	adhd__medlineplus.txt#q178	6
+bm25+cluster L2(k=3,a=0.3)	article	adhd__medlineplus.txt#q179	2
+bm25+cluster L2(k=3,a=0.3)	article	insomnia__medlineplus.txt#q180	9
+bm25+cluster L2(k=3,a=0.3)	article	insomnia__medlineplus.txt#q181	7
+bm25+cluster L2(k=3,a=0.3)	article	insomnia__medlineplus.txt#q182	1000
+bm25+cluster L2(k=3,a=0.3)	article	sleep_apnea__medlineplus.txt#q183	1
+bm25+cluster L2(k=3,a=0.3)	article	sleep_apnea__medlineplus.txt#q184	6
+bm25+cluster L2(k=3,a=0.3)	article	sleep_apnea__medlineplus.txt#q185	7
+bm25+cluster L2(k=3,a=0.3)	article	rheumatoid_arthritis__medlineplus.txt#q186	11
+bm25+cluster L2(k=3,a=0.3)	article	rheumatoid_arthritis__medlineplus.txt#q187	40
+bm25+cluster L2(k=3,a=0.3)	article	rheumatoid_arthritis__medlineplus.txt#q188	3
+bm25+cluster L2(k=3,a=0.3)	article	osteoarthritis__medlineplus.txt#q189	1
+bm25+cluster L2(k=3,a=0.3)	article	osteoarthritis__medlineplus.txt#q190	36
+bm25+cluster L2(k=3,a=0.3)	article	osteoarthritis__medlineplus.txt#q191	5
+bm25+cluster L2(k=3,a=0.3)	article	gout__medlineplus.txt#q192	3
+bm25+cluster L2(k=3,a=0.3)	article	gout__medlineplus.txt#q193	1000
+bm25+cluster L2(k=3,a=0.3)	article	gout__medlineplus.txt#q194	18
+bm25+cluster L2(k=3,a=0.3)	article	osteoporosis__medlineplus.txt#q195	7
+bm25+cluster L2(k=3,a=0.3)	article	osteoporosis__medlineplus.txt#q196	1
+bm25+cluster L2(k=3,a=0.3)	article	osteoporosis__medlineplus.txt#q197	15
+bm25+cluster L2(k=3,a=0.3)	article	lupus__medlineplus.txt#q198	1
+bm25+cluster L2(k=3,a=0.3)	article	lupus__medlineplus.txt#q199	1
+bm25+cluster L2(k=3,a=0.3)	article	lupus__medlineplus.txt#q200	7
+bm25+cluster L2(k=3,a=0.3)	article	fibromyalgia__medlineplus.txt#q201	10
+bm25+cluster L2(k=3,a=0.3)	article	fibromyalgia__medlineplus.txt#q202	5
+bm25+cluster L2(k=3,a=0.3)	article	fibromyalgia__medlineplus.txt#q203	7
+bm25+cluster L2(k=3,a=0.3)	article	carpal_tunnel__medlineplus.txt#q204	4
+bm25+cluster L2(k=3,a=0.3)	article	carpal_tunnel__medlineplus.txt#q205	3
+bm25+cluster L2(k=3,a=0.3)	article	carpal_tunnel__medlineplus.txt#q206	3
+bm25+cluster L2(k=3,a=0.3)	article	sciatica__medlineplus.txt#q207	1
+bm25+cluster L2(k=3,a=0.3)	article	sciatica__medlineplus.txt#q208	1
+bm25+cluster L2(k=3,a=0.3)	article	sciatica__medlineplus.txt#q209	1
+bm25+cluster L2(k=3,a=0.3)	article	psoriasis__medlineplus.txt#q210	1
+bm25+cluster L2(k=3,a=0.3)	article	psoriasis__medlineplus.txt#q211	1
+bm25+cluster L2(k=3,a=0.3)	article	psoriasis__medlineplus.txt#q212	2
+bm25+cluster L2(k=3,a=0.3)	article	eczema__medlineplus.txt#q213	1
+bm25+cluster L2(k=3,a=0.3)	article	eczema__medlineplus.txt#q214	19
+bm25+cluster L2(k=3,a=0.3)	article	eczema__medlineplus.txt#q215	1000
+bm25+cluster L2(k=3,a=0.3)	article	shingles__medlineplus.txt#q216	1
+bm25+cluster L2(k=3,a=0.3)	article	shingles__medlineplus.txt#q217	59
+bm25+cluster L2(k=3,a=0.3)	article	shingles__medlineplus.txt#q218	7
+bm25+cluster L2(k=3,a=0.3)	article	chickenpox__medlineplus.txt#q219	1
+bm25+cluster L2(k=3,a=0.3)	article	chickenpox__medlineplus.txt#q220	1
+bm25+cluster L2(k=3,a=0.3)	article	chickenpox__medlineplus.txt#q221	1000
+bm25+cluster L2(k=3,a=0.3)	article	measles__medlineplus.txt#q222	1
+bm25+cluster L2(k=3,a=0.3)	article	measles__medlineplus.txt#q223	2
+bm25+cluster L2(k=3,a=0.3)	article	measles__medlineplus.txt#q224	2
+bm25+cluster L2(k=3,a=0.3)	article	mumps__medlineplus.txt#q225	9
+bm25+cluster L2(k=3,a=0.3)	article	mumps__medlineplus.txt#q226	59
+bm25+cluster L2(k=3,a=0.3)	article	mumps__medlineplus.txt#q227	3
+bm25+cluster L2(k=3,a=0.3)	article	mononucleosis__medlineplus.txt#q228	4
+bm25+cluster L2(k=3,a=0.3)	article	mononucleosis__medlineplus.txt#q229	3
+bm25+cluster L2(k=3,a=0.3)	article	mononucleosis__medlineplus.txt#q230	9
+bm25+cluster L2(k=3,a=0.3)	article	lyme_disease__medlineplus.txt#q231	13
+bm25+cluster L2(k=3,a=0.3)	article	lyme_disease__medlineplus.txt#q232	40
+bm25+cluster L2(k=3,a=0.3)	article	lyme_disease__medlineplus.txt#q233	7
+bm25+cluster L2(k=3,a=0.3)	article	malaria__medlineplus.txt#q234	1000
+bm25+cluster L2(k=3,a=0.3)	article	malaria__medlineplus.txt#q235	59
+bm25+cluster L2(k=3,a=0.3)	article	malaria__medlineplus.txt#q236	1000
+bm25+cluster L2(k=3,a=0.3)	article	dengue__medlineplus.txt#q237	1
+bm25+cluster L2(k=3,a=0.3)	article	dengue__medlineplus.txt#q238	1
+bm25+cluster L2(k=3,a=0.3)	article	dengue__medlineplus.txt#q239	35
+bm25+cluster L2(k=3,a=0.3)	article	hiv__medlineplus.txt#q240	1
+bm25+cluster L2(k=3,a=0.3)	article	hiv__medlineplus.txt#q241	1000
+bm25+cluster L2(k=3,a=0.3)	article	hiv__medlineplus.txt#q242	17
+bm25+cluster L2(k=3,a=0.3)	article	sepsis__medlineplus.txt#q243	45
+bm25+cluster L2(k=3,a=0.3)	article	sepsis__medlineplus.txt#q244	3
+bm25+cluster L2(k=3,a=0.3)	article	sepsis__medlineplus.txt#q245	27
+bm25+cluster L2(k=3,a=0.3)	article	food_poisoning__medlineplus.txt#q246	1
+bm25+cluster L2(k=3,a=0.3)	article	food_poisoning__medlineplus.txt#q247	7
+bm25+cluster L2(k=3,a=0.3)	article	food_poisoning__medlineplus.txt#q248	2
+bm25+cluster L2(k=3,a=0.3)	article	anaphylaxis__medlineplus.txt#q249	1
+bm25+cluster L2(k=3,a=0.3)	article	anaphylaxis__medlineplus.txt#q250	1
+bm25+cluster L2(k=3,a=0.3)	article	anaphylaxis__medlineplus.txt#q251	1000
+bm25+cluster L2(k=3,a=0.3)	article	glaucoma__medlineplus.txt#q252	1
+bm25+cluster L2(k=3,a=0.3)	article	glaucoma__medlineplus.txt#q253	4
+bm25+cluster L2(k=3,a=0.3)	article	glaucoma__medlineplus.txt#q254	11
+bm25+cluster L2(k=3,a=0.3)	article	cataract__medlineplus.txt#q255	1
+bm25+cluster L2(k=3,a=0.3)	article	cataract__medlineplus.txt#q256	1
+bm25+cluster L2(k=3,a=0.3)	article	cataract__medlineplus.txt#q257	3
+bm25+cluster L2(k=3,a=0.3)	article	macular_degeneration__medlineplus.txt#q258	1
+bm25+cluster L2(k=3,a=0.3)	article	macular_degeneration__medlineplus.txt#q259	49
+bm25+cluster L2(k=3,a=0.3)	article	macular_degeneration__medlineplus.txt#q260	3
+bm25+cluster L2(k=3,a=0.3)	article	endometriosis__medlineplus.txt#q261	1
+bm25+cluster L2(k=3,a=0.3)	article	endometriosis__medlineplus.txt#q262	2
+bm25+cluster L2(k=3,a=0.3)	article	endometriosis__medlineplus.txt#q263	22
+bm25+cluster L2(k=3,a=0.3)	article	pcos__medlineplus.txt#q264	3
+bm25+cluster L2(k=3,a=0.3)	article	pcos__medlineplus.txt#q265	1
+bm25+cluster L2(k=3,a=0.3)	article	pcos__medlineplus.txt#q266	2
+bm25+cluster L2(k=3,a=0.3)	article	lung_cancer__medlineplus.txt#q267	1
+bm25+cluster L2(k=3,a=0.3)	article	lung_cancer__medlineplus.txt#q268	2
+bm25+cluster L2(k=3,a=0.3)	article	lung_cancer__medlineplus.txt#q269	1
+bm25+cluster L2(k=3,a=0.3)	article	breast_cancer__medlineplus.txt#q270	1
+bm25+cluster L2(k=3,a=0.3)	article	breast_cancer__medlineplus.txt#q271	1
+bm25+cluster L2(k=3,a=0.3)	article	breast_cancer__medlineplus.txt#q272	2
+bm25+cluster L2(k=3,a=0.3)	article	colorectal_cancer__medlineplus.txt#q273	1000
+bm25+cluster L2(k=3,a=0.3)	article	colorectal_cancer__medlineplus.txt#q274	1000
+bm25+cluster L2(k=3,a=0.3)	article	colorectal_cancer__medlineplus.txt#q275	24
+bm25+cluster L2(k=3,a=0.3)	article	leukemia__medlineplus.txt#q276	5
+bm25+cluster L2(k=3,a=0.3)	article	leukemia__medlineplus.txt#q277	10
+bm25+cluster L2(k=3,a=0.3)	article	leukemia__medlineplus.txt#q278	3
+bm25+cluster L2(k=3,a=0.3)	article	melanoma__medlineplus.txt#q279	1
+bm25+cluster L2(k=3,a=0.3)	article	melanoma__medlineplus.txt#q280	35
+bm25+cluster L2(k=3,a=0.3)	article	melanoma__medlineplus.txt#q281	2
+bm25+cluster L2(k=3,a=0.3)	article	prostate_cancer__medlineplus.txt#q282	15
+bm25+cluster L2(k=3,a=0.3)	article	prostate_cancer__medlineplus.txt#q283	15
+bm25+cluster L2(k=3,a=0.3)	article	prostate_cancer__medlineplus.txt#q284	18
+bm25+cluster L2(k=3,a=0.3)	article	heat_stroke__medlineplus.txt#q285	3
+bm25+cluster L2(k=3,a=0.3)	article	heat_stroke__medlineplus.txt#q286	5
+bm25+cluster L2(k=3,a=0.3)	article	heat_stroke__medlineplus.txt#q287	3
+bm25+cluster L2(k=3,a=0.3)	article	dehydration__medlineplus.txt#q288	1
+bm25+cluster L2(k=3,a=0.3)	article	dehydration__medlineplus.txt#q289	1
+bm25+cluster L2(k=3,a=0.3)	article	dehydration__medlineplus.txt#q290	3
+bm25+cluster L2(k=3,a=0.3)	article	scabies__medlineplus.txt#q291	2
+bm25+cluster L2(k=3,a=0.3)	article	scabies__medlineplus.txt#q292	37
+bm25+cluster L2(k=3,a=0.3)	article	scabies__medlineplus.txt#q293	1000
+bm25+cluster L2(k=3,a=0.3)	article	whooping_cough__medlineplus.txt#q294	2
+bm25+cluster L2(k=3,a=0.3)	article	whooping_cough__medlineplus.txt#q295	2
+bm25+cluster L2(k=3,a=0.3)	article	whooping_cough__medlineplus.txt#q296	2
+bm25+vec cluster L2(l=0.3)	article	asthma__medlineplus.txt#q0	13
+bm25+vec cluster L2(l=0.3)	article	asthma__medlineplus.txt#q1	2
+bm25+vec cluster L2(l=0.3)	article	asthma__medlineplus.txt#q2	8
+bm25+vec cluster L2(l=0.3)	article	pneumonia__medlineplus.txt#q3	1
+bm25+vec cluster L2(l=0.3)	article	pneumonia__medlineplus.txt#q4	56
+bm25+vec cluster L2(l=0.3)	article	pneumonia__medlineplus.txt#q5	11
+bm25+vec cluster L2(l=0.3)	article	influenza__medlineplus.txt#q6	6
+bm25+vec cluster L2(l=0.3)	article	influenza__medlineplus.txt#q7	22
+bm25+vec cluster L2(l=0.3)	article	influenza__medlineplus.txt#q8	1000
+bm25+vec cluster L2(l=0.3)	article	common_cold__medlineplus.txt#q9	4
+bm25+vec cluster L2(l=0.3)	article	common_cold__medlineplus.txt#q10	4
+bm25+vec cluster L2(l=0.3)	article	common_cold__medlineplus.txt#q11	1
+bm25+vec cluster L2(l=0.3)	article	tuberculosis__medlineplus.txt#q12	1000
+bm25+vec cluster L2(l=0.3)	article	tuberculosis__medlineplus.txt#q13	1000
+bm25+vec cluster L2(l=0.3)	article	tuberculosis__medlineplus.txt#q14	1000
+bm25+vec cluster L2(l=0.3)	article	bronchitis__medlineplus.txt#q15	5
+bm25+vec cluster L2(l=0.3)	article	bronchitis__medlineplus.txt#q16	9
+bm25+vec cluster L2(l=0.3)	article	bronchitis__medlineplus.txt#q17	39
+bm25+vec cluster L2(l=0.3)	article	copd__medlineplus.txt#q18	9
+bm25+vec cluster L2(l=0.3)	article	copd__medlineplus.txt#q19	7
+bm25+vec cluster L2(l=0.3)	article	copd__medlineplus.txt#q20	34
+bm25+vec cluster L2(l=0.3)	article	covid19__medlineplus.txt#q21	1000
+bm25+vec cluster L2(l=0.3)	article	covid19__medlineplus.txt#q22	1000
+bm25+vec cluster L2(l=0.3)	article	covid19__medlineplus.txt#q23	1000
+bm25+vec cluster L2(l=0.3)	article	sinusitis__medlineplus.txt#q24	8
+bm25+vec cluster L2(l=0.3)	article	sinusitis__medlineplus.txt#q25	33
+bm25+vec cluster L2(l=0.3)	article	sinusitis__medlineplus.txt#q26	20
+bm25+vec cluster L2(l=0.3)	article	strep_throat__wikipedia.txt#q27	7
+bm25+vec cluster L2(l=0.3)	article	strep_throat__wikipedia.txt#q28	4
+bm25+vec cluster L2(l=0.3)	article	strep_throat__wikipedia.txt#q29	2
+bm25+vec cluster L2(l=0.3)	article	tonsillitis__medlineplus.txt#q30	1
+bm25+vec cluster L2(l=0.3)	article	tonsillitis__medlineplus.txt#q31	1
+bm25+vec cluster L2(l=0.3)	article	tonsillitis__medlineplus.txt#q32	10
+bm25+vec cluster L2(l=0.3)	article	ear_infection__medlineplus.txt#q33	1
+bm25+vec cluster L2(l=0.3)	article	ear_infection__medlineplus.txt#q34	2
+bm25+vec cluster L2(l=0.3)	article	ear_infection__medlineplus.txt#q35	1000
+bm25+vec cluster L2(l=0.3)	article	conjunctivitis__medlineplus.txt#q36	10
+bm25+vec cluster L2(l=0.3)	article	conjunctivitis__medlineplus.txt#q37	24
+bm25+vec cluster L2(l=0.3)	article	conjunctivitis__medlineplus.txt#q38	1000
+bm25+vec cluster L2(l=0.3)	article	allergic_rhinitis__medlineplus.txt#q39	7
+bm25+vec cluster L2(l=0.3)	article	allergic_rhinitis__medlineplus.txt#q40	1
+bm25+vec cluster L2(l=0.3)	article	allergic_rhinitis__medlineplus.txt#q41	2
+bm25+vec cluster L2(l=0.3)	article	appendicitis__medlineplus.txt#q42	2
+bm25+vec cluster L2(l=0.3)	article	appendicitis__medlineplus.txt#q43	7
+bm25+vec cluster L2(l=0.3)	article	appendicitis__medlineplus.txt#q44	22
+bm25+vec cluster L2(l=0.3)	article	gallstones__medlineplus.txt#q45	16
+bm25+vec cluster L2(l=0.3)	article	gallstones__medlineplus.txt#q46	1000
+bm25+vec cluster L2(l=0.3)	article	gallstones__medlineplus.txt#q47	7
+bm25+vec cluster L2(l=0.3)	article	pancreatitis__medlineplus.txt#q48	4
+bm25+vec cluster L2(l=0.3)	article	pancreatitis__medlineplus.txt#q49	10
+bm25+vec cluster L2(l=0.3)	article	pancreatitis__medlineplus.txt#q50	13
+bm25+vec cluster L2(l=0.3)	article	gastroenteritis__medlineplus.txt#q51	1000
+bm25+vec cluster L2(l=0.3)	article	gastroenteritis__medlineplus.txt#q52	1000
+bm25+vec cluster L2(l=0.3)	article	gastroenteritis__medlineplus.txt#q53	1000
+bm25+vec cluster L2(l=0.3)	article	peptic_ulcer__medlineplus.txt#q54	2
+bm25+vec cluster L2(l=0.3)	article	peptic_ulcer__medlineplus.txt#q55	9
+bm25+vec cluster L2(l=0.3)	article	peptic_ulcer__medlineplus.txt#q56	7
+bm25+vec cluster L2(l=0.3)	article	gerd__medlineplus.txt#q57	1
+bm25+vec cluster L2(l=0.3)	article	gerd__medlineplus.txt#q58	9
+bm25+vec cluster L2(l=0.3)	article	gerd__medlineplus.txt#q59	6
+bm25+vec cluster L2(l=0.3)	article	ibs__medlineplus.txt#q60	8
+bm25+vec cluster L2(l=0.3)	article	ibs__medlineplus.txt#q61	1000
+bm25+vec cluster L2(l=0.3)	article	ibs__medlineplus.txt#q62	47
+bm25+vec cluster L2(l=0.3)	article	crohns__medlineplus.txt#q63	6
+bm25+vec cluster L2(l=0.3)	article	crohns__medlineplus.txt#q64	29
+bm25+vec cluster L2(l=0.3)	article	crohns__medlineplus.txt#q65	17
+bm25+vec cluster L2(l=0.3)	article	ulcerative_colitis__medlineplus.txt#q66	1000
+bm25+vec cluster L2(l=0.3)	article	ulcerative_colitis__medlineplus.txt#q67	1000
+bm25+vec cluster L2(l=0.3)	article	ulcerative_colitis__medlineplus.txt#q68	13
+bm25+vec cluster L2(l=0.3)	article	celiac__medlineplus.txt#q69	15
+bm25+vec cluster L2(l=0.3)	article	celiac__medlineplus.txt#q70	1
+bm25+vec cluster L2(l=0.3)	article	celiac__medlineplus.txt#q71	2
+bm25+vec cluster L2(l=0.3)	article	hepatitis__medlineplus.txt#q72	9
+bm25+vec cluster L2(l=0.3)	article	hepatitis__medlineplus.txt#q73	9
+bm25+vec cluster L2(l=0.3)	article	hepatitis__medlineplus.txt#q74	8
+bm25+vec cluster L2(l=0.3)	article	cirrhosis__medlineplus.txt#q75	1000
+bm25+vec cluster L2(l=0.3)	article	cirrhosis__medlineplus.txt#q76	1000
+bm25+vec cluster L2(l=0.3)	article	cirrhosis__medlineplus.txt#q77	32
+bm25+vec cluster L2(l=0.3)	article	hemorrhoids__medlineplus.txt#q78	1
+bm25+vec cluster L2(l=0.3)	article	hemorrhoids__medlineplus.txt#q79	18
+bm25+vec cluster L2(l=0.3)	article	hemorrhoids__medlineplus.txt#q80	2
+bm25+vec cluster L2(l=0.3)	article	kidney_stones__medlineplus.txt#q81	4
+bm25+vec cluster L2(l=0.3)	article	kidney_stones__medlineplus.txt#q82	1000
+bm25+vec cluster L2(l=0.3)	article	kidney_stones__medlineplus.txt#q83	1000
+bm25+vec cluster L2(l=0.3)	article	uti__medlineplus.txt#q84	2
+bm25+vec cluster L2(l=0.3)	article	uti__medlineplus.txt#q85	1
+bm25+vec cluster L2(l=0.3)	article	uti__medlineplus.txt#q86	1000
+bm25+vec cluster L2(l=0.3)	article	chronic_kidney_disease__medlineplus.txt#q87	4
+bm25+vec cluster L2(l=0.3)	article	chronic_kidney_disease__medlineplus.txt#q88	33
+bm25+vec cluster L2(l=0.3)	article	chronic_kidney_disease__medlineplus.txt#q89	35
+bm25+vec cluster L2(l=0.3)	article	bph__medlineplus.txt#q90	5
+bm25+vec cluster L2(l=0.3)	article	bph__medlineplus.txt#q91	24
+bm25+vec cluster L2(l=0.3)	article	bph__medlineplus.txt#q92	4
+bm25+vec cluster L2(l=0.3)	article	type2_diabetes__medlineplus.txt#q93	5
+bm25+vec cluster L2(l=0.3)	article	type2_diabetes__medlineplus.txt#q94	10
+bm25+vec cluster L2(l=0.3)	article	type2_diabetes__medlineplus.txt#q95	5
+bm25+vec cluster L2(l=0.3)	article	type1_diabetes__medlineplus.txt#q96	13
+bm25+vec cluster L2(l=0.3)	article	type1_diabetes__medlineplus.txt#q97	1
+bm25+vec cluster L2(l=0.3)	article	type1_diabetes__medlineplus.txt#q98	1000
+bm25+vec cluster L2(l=0.3)	article	hypothyroidism__medlineplus.txt#q99	1
+bm25+vec cluster L2(l=0.3)	article	hypothyroidism__medlineplus.txt#q100	2
+bm25+vec cluster L2(l=0.3)	article	hypothyroidism__medlineplus.txt#q101	2
+bm25+vec cluster L2(l=0.3)	article	hyperthyroidism__medlineplus.txt#q102	1000
+bm25+vec cluster L2(l=0.3)	article	hyperthyroidism__medlineplus.txt#q103	2
+bm25+vec cluster L2(l=0.3)	article	hyperthyroidism__medlineplus.txt#q104	3
+bm25+vec cluster L2(l=0.3)	article	anemia__medlineplus.txt#q105	4
+bm25+vec cluster L2(l=0.3)	article	anemia__medlineplus.txt#q106	1000
+bm25+vec cluster L2(l=0.3)	article	anemia__medlineplus.txt#q107	1000
+bm25+vec cluster L2(l=0.3)	article	hypertension__medlineplus.txt#q108	26
+bm25+vec cluster L2(l=0.3)	article	hypertension__medlineplus.txt#q109	18
+bm25+vec cluster L2(l=0.3)	article	hypertension__medlineplus.txt#q110	1000
+bm25+vec cluster L2(l=0.3)	article	heart_attack__medlineplus.txt#q111	7
+bm25+vec cluster L2(l=0.3)	article	heart_attack__medlineplus.txt#q112	2
+bm25+vec cluster L2(l=0.3)	article	heart_attack__medlineplus.txt#q113	14
+bm25+vec cluster L2(l=0.3)	article	heart_failure__medlineplus.txt#q114	9
+bm25+vec cluster L2(l=0.3)	article	heart_failure__medlineplus.txt#q115	15
+bm25+vec cluster L2(l=0.3)	article	heart_failure__medlineplus.txt#q116	1000
+bm25+vec cluster L2(l=0.3)	article	atrial_fibrillation__medlineplus.txt#q117	9
+bm25+vec cluster L2(l=0.3)	article	atrial_fibrillation__medlineplus.txt#q118	16
+bm25+vec cluster L2(l=0.3)	article	atrial_fibrillation__medlineplus.txt#q119	17
+bm25+vec cluster L2(l=0.3)	article	angina__medlineplus.txt#q120	17
+bm25+vec cluster L2(l=0.3)	article	angina__medlineplus.txt#q121	1000
+bm25+vec cluster L2(l=0.3)	article	angina__medlineplus.txt#q122	1000
+bm25+vec cluster L2(l=0.3)	article	stroke__medlineplus.txt#q123	6
+bm25+vec cluster L2(l=0.3)	article	stroke__medlineplus.txt#q124	28
+bm25+vec cluster L2(l=0.3)	article	stroke__medlineplus.txt#q125	2
+bm25+vec cluster L2(l=0.3)	article	dvt__medlineplus.txt#q126	49
+bm25+vec cluster L2(l=0.3)	article	dvt__medlineplus.txt#q127	1000
+bm25+vec cluster L2(l=0.3)	article	dvt__medlineplus.txt#q128	2
+bm25+vec cluster L2(l=0.3)	article	pulmonary_embolism__medlineplus.txt#q129	6
+bm25+vec cluster L2(l=0.3)	article	pulmonary_embolism__medlineplus.txt#q130	33
+bm25+vec cluster L2(l=0.3)	article	pulmonary_embolism__medlineplus.txt#q131	35
+bm25+vec cluster L2(l=0.3)	article	varicose_veins__medlineplus.txt#q132	2
+bm25+vec cluster L2(l=0.3)	article	varicose_veins__medlineplus.txt#q133	31
+bm25+vec cluster L2(l=0.3)	article	varicose_veins__medlineplus.txt#q134	2
+bm25+vec cluster L2(l=0.3)	article	migraine__medlineplus.txt#q135	1
+bm25+vec cluster L2(l=0.3)	article	migraine__medlineplus.txt#q136	12
+bm25+vec cluster L2(l=0.3)	article	migraine__medlineplus.txt#q137	7
+bm25+vec cluster L2(l=0.3)	article	epilepsy__medlineplus.txt#q138	1000
+bm25+vec cluster L2(l=0.3)	article	epilepsy__medlineplus.txt#q139	1000
+bm25+vec cluster L2(l=0.3)	article	epilepsy__medlineplus.txt#q140	15
+bm25+vec cluster L2(l=0.3)	article	parkinsons__medlineplus.txt#q141	1000
+bm25+vec cluster L2(l=0.3)	article	parkinsons__medlineplus.txt#q142	1000
+bm25+vec cluster L2(l=0.3)	article	parkinsons__medlineplus.txt#q143	1000
+bm25+vec cluster L2(l=0.3)	article	alzheimers__medlineplus.txt#q144	8
+bm25+vec cluster L2(l=0.3)	article	alzheimers__medlineplus.txt#q145	56
+bm25+vec cluster L2(l=0.3)	article	alzheimers__medlineplus.txt#q146	1000
+bm25+vec cluster L2(l=0.3)	article	multiple_sclerosis__medlineplus.txt#q147	3
+bm25+vec cluster L2(l=0.3)	article	multiple_sclerosis__medlineplus.txt#q148	11
+bm25+vec cluster L2(l=0.3)	article	multiple_sclerosis__medlineplus.txt#q149	16
+bm25+vec cluster L2(l=0.3)	article	meningitis__medlineplus.txt#q150	3
+bm25+vec cluster L2(l=0.3)	article	meningitis__medlineplus.txt#q151	38
+bm25+vec cluster L2(l=0.3)	article	meningitis__medlineplus.txt#q152	4
+bm25+vec cluster L2(l=0.3)	article	concussion__medlineplus.txt#q153	36
+bm25+vec cluster L2(l=0.3)	article	concussion__medlineplus.txt#q154	14
+bm25+vec cluster L2(l=0.3)	article	concussion__medlineplus.txt#q155	5
+bm25+vec cluster L2(l=0.3)	article	bell_palsy__medlineplus.txt#q156	6
+bm25+vec cluster L2(l=0.3)	article	bell_palsy__medlineplus.txt#q157	1
+bm25+vec cluster L2(l=0.3)	article	bell_palsy__medlineplus.txt#q158	2
+bm25+vec cluster L2(l=0.3)	article	vertigo__medlineplus.txt#q159	1000
+bm25+vec cluster L2(l=0.3)	article	vertigo__medlineplus.txt#q160	11
+bm25+vec cluster L2(l=0.3)	article	vertigo__medlineplus.txt#q161	7
+bm25+vec cluster L2(l=0.3)	article	tinnitus__medlineplus.txt#q162	1
+bm25+vec cluster L2(l=0.3)	article	tinnitus__medlineplus.txt#q163	2
+bm25+vec cluster L2(l=0.3)	article	tinnitus__medlineplus.txt#q164	4
+bm25+vec cluster L2(l=0.3)	article	depression__medlineplus.txt#q165	5
+bm25+vec cluster L2(l=0.3)	article	depression__medlineplus.txt#q166	1000
+bm25+vec cluster L2(l=0.3)	article	depression__medlineplus.txt#q167	1000
+bm25+vec cluster L2(l=0.3)	article	anxiety__medlineplus.txt#q168	3
+bm25+vec cluster L2(l=0.3)	article	anxiety__medlineplus.txt#q169	1000
+bm25+vec cluster L2(l=0.3)	article	anxiety__medlineplus.txt#q170	2
+bm25+vec cluster L2(l=0.3)	article	bipolar__medlineplus.txt#q171	7
+bm25+vec cluster L2(l=0.3)	article	bipolar__medlineplus.txt#q172	1000
+bm25+vec cluster L2(l=0.3)	article	bipolar__medlineplus.txt#q173	4
+bm25+vec cluster L2(l=0.3)	article	schizophrenia__medlineplus.txt#q174	12
+bm25+vec cluster L2(l=0.3)	article	schizophrenia__medlineplus.txt#q175	56
+bm25+vec cluster L2(l=0.3)	article	schizophrenia__medlineplus.txt#q176	7
+bm25+vec cluster L2(l=0.3)	article	adhd__medlineplus.txt#q177	2
+bm25+vec cluster L2(l=0.3)	article	adhd__medlineplus.txt#q178	15
+bm25+vec cluster L2(l=0.3)	article	adhd__medlineplus.txt#q179	2
+bm25+vec cluster L2(l=0.3)	article	insomnia__medlineplus.txt#q180	9
+bm25+vec cluster L2(l=0.3)	article	insomnia__medlineplus.txt#q181	3
+bm25+vec cluster L2(l=0.3)	article	insomnia__medlineplus.txt#q182	1000
+bm25+vec cluster L2(l=0.3)	article	sleep_apnea__medlineplus.txt#q183	1
+bm25+vec cluster L2(l=0.3)	article	sleep_apnea__medlineplus.txt#q184	23
+bm25+vec cluster L2(l=0.3)	article	sleep_apnea__medlineplus.txt#q185	4
+bm25+vec cluster L2(l=0.3)	article	rheumatoid_arthritis__medlineplus.txt#q186	6
+bm25+vec cluster L2(l=0.3)	article	rheumatoid_arthritis__medlineplus.txt#q187	25
+bm25+vec cluster L2(l=0.3)	article	rheumatoid_arthritis__medlineplus.txt#q188	3
+bm25+vec cluster L2(l=0.3)	article	osteoarthritis__medlineplus.txt#q189	1
+bm25+vec cluster L2(l=0.3)	article	osteoarthritis__medlineplus.txt#q190	35
+bm25+vec cluster L2(l=0.3)	article	osteoarthritis__medlineplus.txt#q191	4
+bm25+vec cluster L2(l=0.3)	article	gout__medlineplus.txt#q192	2
+bm25+vec cluster L2(l=0.3)	article	gout__medlineplus.txt#q193	1000
+bm25+vec cluster L2(l=0.3)	article	gout__medlineplus.txt#q194	9
+bm25+vec cluster L2(l=0.3)	article	osteoporosis__medlineplus.txt#q195	7
+bm25+vec cluster L2(l=0.3)	article	osteoporosis__medlineplus.txt#q196	2
+bm25+vec cluster L2(l=0.3)	article	osteoporosis__medlineplus.txt#q197	12
+bm25+vec cluster L2(l=0.3)	article	lupus__medlineplus.txt#q198	1
+bm25+vec cluster L2(l=0.3)	article	lupus__medlineplus.txt#q199	1
+bm25+vec cluster L2(l=0.3)	article	lupus__medlineplus.txt#q200	5
+bm25+vec cluster L2(l=0.3)	article	fibromyalgia__medlineplus.txt#q201	8
+bm25+vec cluster L2(l=0.3)	article	fibromyalgia__medlineplus.txt#q202	6
+bm25+vec cluster L2(l=0.3)	article	fibromyalgia__medlineplus.txt#q203	3
+bm25+vec cluster L2(l=0.3)	article	carpal_tunnel__medlineplus.txt#q204	3
+bm25+vec cluster L2(l=0.3)	article	carpal_tunnel__medlineplus.txt#q205	2
+bm25+vec cluster L2(l=0.3)	article	carpal_tunnel__medlineplus.txt#q206	3
+bm25+vec cluster L2(l=0.3)	article	sciatica__medlineplus.txt#q207	1
+bm25+vec cluster L2(l=0.3)	article	sciatica__medlineplus.txt#q208	1
+bm25+vec cluster L2(l=0.3)	article	sciatica__medlineplus.txt#q209	1
+bm25+vec cluster L2(l=0.3)	article	psoriasis__medlineplus.txt#q210	1
+bm25+vec cluster L2(l=0.3)	article	psoriasis__medlineplus.txt#q211	1
+bm25+vec cluster L2(l=0.3)	article	psoriasis__medlineplus.txt#q212	3
+bm25+vec cluster L2(l=0.3)	article	eczema__medlineplus.txt#q213	1
+bm25+vec cluster L2(l=0.3)	article	eczema__medlineplus.txt#q214	24
+bm25+vec cluster L2(l=0.3)	article	eczema__medlineplus.txt#q215	1000
+bm25+vec cluster L2(l=0.3)	article	shingles__medlineplus.txt#q216	1
+bm25+vec cluster L2(l=0.3)	article	shingles__medlineplus.txt#q217	44
+bm25+vec cluster L2(l=0.3)	article	shingles__medlineplus.txt#q218	6
+bm25+vec cluster L2(l=0.3)	article	chickenpox__medlineplus.txt#q219	1
+bm25+vec cluster L2(l=0.3)	article	chickenpox__medlineplus.txt#q220	1
+bm25+vec cluster L2(l=0.3)	article	chickenpox__medlineplus.txt#q221	44
+bm25+vec cluster L2(l=0.3)	article	measles__medlineplus.txt#q222	1
+bm25+vec cluster L2(l=0.3)	article	measles__medlineplus.txt#q223	2
+bm25+vec cluster L2(l=0.3)	article	measles__medlineplus.txt#q224	2
+bm25+vec cluster L2(l=0.3)	article	mumps__medlineplus.txt#q225	6
+bm25+vec cluster L2(l=0.3)	article	mumps__medlineplus.txt#q226	43
+bm25+vec cluster L2(l=0.3)	article	mumps__medlineplus.txt#q227	3
+bm25+vec cluster L2(l=0.3)	article	mononucleosis__medlineplus.txt#q228	4
+bm25+vec cluster L2(l=0.3)	article	mononucleosis__medlineplus.txt#q229	3
+bm25+vec cluster L2(l=0.3)	article	mononucleosis__medlineplus.txt#q230	12
+bm25+vec cluster L2(l=0.3)	article	lyme_disease__medlineplus.txt#q231	12
+bm25+vec cluster L2(l=0.3)	article	lyme_disease__medlineplus.txt#q232	45
+bm25+vec cluster L2(l=0.3)	article	lyme_disease__medlineplus.txt#q233	11
+bm25+vec cluster L2(l=0.3)	article	malaria__medlineplus.txt#q234	55
+bm25+vec cluster L2(l=0.3)	article	malaria__medlineplus.txt#q235	1000
+bm25+vec cluster L2(l=0.3)	article	malaria__medlineplus.txt#q236	1000
+bm25+vec cluster L2(l=0.3)	article	dengue__medlineplus.txt#q237	1
+bm25+vec cluster L2(l=0.3)	article	dengue__medlineplus.txt#q238	1
+bm25+vec cluster L2(l=0.3)	article	dengue__medlineplus.txt#q239	24
+bm25+vec cluster L2(l=0.3)	article	hiv__medlineplus.txt#q240	1
+bm25+vec cluster L2(l=0.3)	article	hiv__medlineplus.txt#q241	1000
+bm25+vec cluster L2(l=0.3)	article	hiv__medlineplus.txt#q242	19
+bm25+vec cluster L2(l=0.3)	article	sepsis__medlineplus.txt#q243	40
+bm25+vec cluster L2(l=0.3)	article	sepsis__medlineplus.txt#q244	6
+bm25+vec cluster L2(l=0.3)	article	sepsis__medlineplus.txt#q245	22
+bm25+vec cluster L2(l=0.3)	article	food_poisoning__medlineplus.txt#q246	1
+bm25+vec cluster L2(l=0.3)	article	food_poisoning__medlineplus.txt#q247	7
+bm25+vec cluster L2(l=0.3)	article	food_poisoning__medlineplus.txt#q248	2
+bm25+vec cluster L2(l=0.3)	article	anaphylaxis__medlineplus.txt#q249	1
+bm25+vec cluster L2(l=0.3)	article	anaphylaxis__medlineplus.txt#q250	1
+bm25+vec cluster L2(l=0.3)	article	anaphylaxis__medlineplus.txt#q251	1000
+bm25+vec cluster L2(l=0.3)	article	glaucoma__medlineplus.txt#q252	1
+bm25+vec cluster L2(l=0.3)	article	glaucoma__medlineplus.txt#q253	4
+bm25+vec cluster L2(l=0.3)	article	glaucoma__medlineplus.txt#q254	7
+bm25+vec cluster L2(l=0.3)	article	cataract__medlineplus.txt#q255	1
+bm25+vec cluster L2(l=0.3)	article	cataract__medlineplus.txt#q256	1
+bm25+vec cluster L2(l=0.3)	article	cataract__medlineplus.txt#q257	7
+bm25+vec cluster L2(l=0.3)	article	macular_degeneration__medlineplus.txt#q258	1
+bm25+vec cluster L2(l=0.3)	article	macular_degeneration__medlineplus.txt#q259	40
+bm25+vec cluster L2(l=0.3)	article	macular_degeneration__medlineplus.txt#q260	3
+bm25+vec cluster L2(l=0.3)	article	endometriosis__medlineplus.txt#q261	1
+bm25+vec cluster L2(l=0.3)	article	endometriosis__medlineplus.txt#q262	1
+bm25+vec cluster L2(l=0.3)	article	endometriosis__medlineplus.txt#q263	22
+bm25+vec cluster L2(l=0.3)	article	pcos__medlineplus.txt#q264	5
+bm25+vec cluster L2(l=0.3)	article	pcos__medlineplus.txt#q265	1
+bm25+vec cluster L2(l=0.3)	article	pcos__medlineplus.txt#q266	2
+bm25+vec cluster L2(l=0.3)	article	lung_cancer__medlineplus.txt#q267	1
+bm25+vec cluster L2(l=0.3)	article	lung_cancer__medlineplus.txt#q268	2
+bm25+vec cluster L2(l=0.3)	article	lung_cancer__medlineplus.txt#q269	1
+bm25+vec cluster L2(l=0.3)	article	breast_cancer__medlineplus.txt#q270	1
+bm25+vec cluster L2(l=0.3)	article	breast_cancer__medlineplus.txt#q271	1
+bm25+vec cluster L2(l=0.3)	article	breast_cancer__medlineplus.txt#q272	2
+bm25+vec cluster L2(l=0.3)	article	colorectal_cancer__medlineplus.txt#q273	1000
+bm25+vec cluster L2(l=0.3)	article	colorectal_cancer__medlineplus.txt#q274	1000
+bm25+vec cluster L2(l=0.3)	article	colorectal_cancer__medlineplus.txt#q275	18
+bm25+vec cluster L2(l=0.3)	article	leukemia__medlineplus.txt#q276	4
+bm25+vec cluster L2(l=0.3)	article	leukemia__medlineplus.txt#q277	15
+bm25+vec cluster L2(l=0.3)	article	leukemia__medlineplus.txt#q278	3
+bm25+vec cluster L2(l=0.3)	article	melanoma__medlineplus.txt#q279	1
+bm25+vec cluster L2(l=0.3)	article	melanoma__medlineplus.txt#q280	25
+bm25+vec cluster L2(l=0.3)	article	melanoma__medlineplus.txt#q281	2
+bm25+vec cluster L2(l=0.3)	article	prostate_cancer__medlineplus.txt#q282	7
+bm25+vec cluster L2(l=0.3)	article	prostate_cancer__medlineplus.txt#q283	12
+bm25+vec cluster L2(l=0.3)	article	prostate_cancer__medlineplus.txt#q284	14
+bm25+vec cluster L2(l=0.3)	article	heat_stroke__medlineplus.txt#q285	2
+bm25+vec cluster L2(l=0.3)	article	heat_stroke__medlineplus.txt#q286	5
+bm25+vec cluster L2(l=0.3)	article	heat_stroke__medlineplus.txt#q287	2
+bm25+vec cluster L2(l=0.3)	article	dehydration__medlineplus.txt#q288	1
+bm25+vec cluster L2(l=0.3)	article	dehydration__medlineplus.txt#q289	1
+bm25+vec cluster L2(l=0.3)	article	dehydration__medlineplus.txt#q290	3
+bm25+vec cluster L2(l=0.3)	article	scabies__medlineplus.txt#q291	3
+bm25+vec cluster L2(l=0.3)	article	scabies__medlineplus.txt#q292	40
+bm25+vec cluster L2(l=0.3)	article	scabies__medlineplus.txt#q293	53
+bm25+vec cluster L2(l=0.3)	article	whooping_cough__medlineplus.txt#q294	2
+bm25+vec cluster L2(l=0.3)	article	whooping_cough__medlineplus.txt#q295	3
+bm25+vec cluster L2(l=0.3)	article	whooping_cough__medlineplus.txt#q296	2
+route cluster(R=3)	article	asthma__medlineplus.txt#q0	1000
+route cluster(R=3)	article	asthma__medlineplus.txt#q1	1000
+route cluster(R=3)	article	asthma__medlineplus.txt#q2	1000
+route cluster(R=3)	article	pneumonia__medlineplus.txt#q3	1000
+route cluster(R=3)	article	pneumonia__medlineplus.txt#q4	1000
+route cluster(R=3)	article	pneumonia__medlineplus.txt#q5	1000
+route cluster(R=3)	article	influenza__medlineplus.txt#q6	1000
+route cluster(R=3)	article	influenza__medlineplus.txt#q7	1000
+route cluster(R=3)	article	influenza__medlineplus.txt#q8	1000
+route cluster(R=3)	article	common_cold__medlineplus.txt#q9	1000
+route cluster(R=3)	article	common_cold__medlineplus.txt#q10	1000
+route cluster(R=3)	article	common_cold__medlineplus.txt#q11	1000
+route cluster(R=3)	article	tuberculosis__medlineplus.txt#q12	1000
+route cluster(R=3)	article	tuberculosis__medlineplus.txt#q13	1000
+route cluster(R=3)	article	tuberculosis__medlineplus.txt#q14	1000
+route cluster(R=3)	article	bronchitis__medlineplus.txt#q15	1000
+route cluster(R=3)	article	bronchitis__medlineplus.txt#q16	1000
+route cluster(R=3)	article	bronchitis__medlineplus.txt#q17	1000
+route cluster(R=3)	article	copd__medlineplus.txt#q18	1000
+route cluster(R=3)	article	copd__medlineplus.txt#q19	1000
+route cluster(R=3)	article	copd__medlineplus.txt#q20	1000
+route cluster(R=3)	article	covid19__medlineplus.txt#q21	1000
+route cluster(R=3)	article	covid19__medlineplus.txt#q22	1000
+route cluster(R=3)	article	covid19__medlineplus.txt#q23	1000
+route cluster(R=3)	article	sinusitis__medlineplus.txt#q24	1000
+route cluster(R=3)	article	sinusitis__medlineplus.txt#q25	1000
+route cluster(R=3)	article	sinusitis__medlineplus.txt#q26	1000
+route cluster(R=3)	article	strep_throat__wikipedia.txt#q27	1000
+route cluster(R=3)	article	strep_throat__wikipedia.txt#q28	1000
+route cluster(R=3)	article	strep_throat__wikipedia.txt#q29	2
+route cluster(R=3)	article	tonsillitis__medlineplus.txt#q30	1000
+route cluster(R=3)	article	tonsillitis__medlineplus.txt#q31	1000
+route cluster(R=3)	article	tonsillitis__medlineplus.txt#q32	1000
+route cluster(R=3)	article	ear_infection__medlineplus.txt#q33	1000
+route cluster(R=3)	article	ear_infection__medlineplus.txt#q34	1000
+route cluster(R=3)	article	ear_infection__medlineplus.txt#q35	1000
+route cluster(R=3)	article	conjunctivitis__medlineplus.txt#q36	1000
+route cluster(R=3)	article	conjunctivitis__medlineplus.txt#q37	1000
+route cluster(R=3)	article	conjunctivitis__medlineplus.txt#q38	1000
+route cluster(R=3)	article	allergic_rhinitis__medlineplus.txt#q39	1000
+route cluster(R=3)	article	allergic_rhinitis__medlineplus.txt#q40	1000
+route cluster(R=3)	article	allergic_rhinitis__medlineplus.txt#q41	1000
+route cluster(R=3)	article	appendicitis__medlineplus.txt#q42	1000
+route cluster(R=3)	article	appendicitis__medlineplus.txt#q43	1000
+route cluster(R=3)	article	appendicitis__medlineplus.txt#q44	1000
+route cluster(R=3)	article	gallstones__medlineplus.txt#q45	1000
+route cluster(R=3)	article	gallstones__medlineplus.txt#q46	1000
+route cluster(R=3)	article	gallstones__medlineplus.txt#q47	1000
+route cluster(R=3)	article	pancreatitis__medlineplus.txt#q48	1000
+route cluster(R=3)	article	pancreatitis__medlineplus.txt#q49	1000
+route cluster(R=3)	article	pancreatitis__medlineplus.txt#q50	1000
+route cluster(R=3)	article	gastroenteritis__medlineplus.txt#q51	1000
+route cluster(R=3)	article	gastroenteritis__medlineplus.txt#q52	1000
+route cluster(R=3)	article	gastroenteritis__medlineplus.txt#q53	1000
+route cluster(R=3)	article	peptic_ulcer__medlineplus.txt#q54	1000
+route cluster(R=3)	article	peptic_ulcer__medlineplus.txt#q55	1000
+route cluster(R=3)	article	peptic_ulcer__medlineplus.txt#q56	1000
+route cluster(R=3)	article	gerd__medlineplus.txt#q57	1000
+route cluster(R=3)	article	gerd__medlineplus.txt#q58	1000
+route cluster(R=3)	article	gerd__medlineplus.txt#q59	1000
+route cluster(R=3)	article	ibs__medlineplus.txt#q60	1000
+route cluster(R=3)	article	ibs__medlineplus.txt#q61	1000
+route cluster(R=3)	article	ibs__medlineplus.txt#q62	1000
+route cluster(R=3)	article	crohns__medlineplus.txt#q63	1000
+route cluster(R=3)	article	crohns__medlineplus.txt#q64	1000
+route cluster(R=3)	article	crohns__medlineplus.txt#q65	1000
+route cluster(R=3)	article	ulcerative_colitis__medlineplus.txt#q66	1000
+route cluster(R=3)	article	ulcerative_colitis__medlineplus.txt#q67	1000
+route cluster(R=3)	article	ulcerative_colitis__medlineplus.txt#q68	1000
+route cluster(R=3)	article	celiac__medlineplus.txt#q69	1000
+route cluster(R=3)	article	celiac__medlineplus.txt#q70	1000
+route cluster(R=3)	article	celiac__medlineplus.txt#q71	1000
+route cluster(R=3)	article	hepatitis__medlineplus.txt#q72	1000
+route cluster(R=3)	article	hepatitis__medlineplus.txt#q73	1000
+route cluster(R=3)	article	hepatitis__medlineplus.txt#q74	1000
+route cluster(R=3)	article	cirrhosis__medlineplus.txt#q75	1000
+route cluster(R=3)	article	cirrhosis__medlineplus.txt#q76	1000
+route cluster(R=3)	article	cirrhosis__medlineplus.txt#q77	1000
+route cluster(R=3)	article	hemorrhoids__medlineplus.txt#q78	1
+route cluster(R=3)	article	hemorrhoids__medlineplus.txt#q79	1000
+route cluster(R=3)	article	hemorrhoids__medlineplus.txt#q80	1000
+route cluster(R=3)	article	kidney_stones__medlineplus.txt#q81	1000
+route cluster(R=3)	article	kidney_stones__medlineplus.txt#q82	1000
+route cluster(R=3)	article	kidney_stones__medlineplus.txt#q83	1000
+route cluster(R=3)	article	uti__medlineplus.txt#q84	1000
+route cluster(R=3)	article	uti__medlineplus.txt#q85	1000
+route cluster(R=3)	article	uti__medlineplus.txt#q86	1000
+route cluster(R=3)	article	chronic_kidney_disease__medlineplus.txt#q87	1000
+route cluster(R=3)	article	chronic_kidney_disease__medlineplus.txt#q88	1000
+route cluster(R=3)	article	chronic_kidney_disease__medlineplus.txt#q89	1000
+route cluster(R=3)	article	bph__medlineplus.txt#q90	1000
+route cluster(R=3)	article	bph__medlineplus.txt#q91	1000
+route cluster(R=3)	article	bph__medlineplus.txt#q92	1000
+route cluster(R=3)	article	type2_diabetes__medlineplus.txt#q93	1000
+route cluster(R=3)	article	type2_diabetes__medlineplus.txt#q94	1000
+route cluster(R=3)	article	type2_diabetes__medlineplus.txt#q95	1000
+route cluster(R=3)	article	type1_diabetes__medlineplus.txt#q96	1000
+route cluster(R=3)	article	type1_diabetes__medlineplus.txt#q97	1000
+route cluster(R=3)	article	type1_diabetes__medlineplus.txt#q98	1000
+route cluster(R=3)	article	hypothyroidism__medlineplus.txt#q99	1000
+route cluster(R=3)	article	hypothyroidism__medlineplus.txt#q100	1000
+route cluster(R=3)	article	hypothyroidism__medlineplus.txt#q101	1000
+route cluster(R=3)	article	hyperthyroidism__medlineplus.txt#q102	1000
+route cluster(R=3)	article	hyperthyroidism__medlineplus.txt#q103	1000
+route cluster(R=3)	article	hyperthyroidism__medlineplus.txt#q104	1000
+route cluster(R=3)	article	anemia__medlineplus.txt#q105	1000
+route cluster(R=3)	article	anemia__medlineplus.txt#q106	1000
+route cluster(R=3)	article	anemia__medlineplus.txt#q107	1000
+route cluster(R=3)	article	hypertension__medlineplus.txt#q108	1000
+route cluster(R=3)	article	hypertension__medlineplus.txt#q109	1000
+route cluster(R=3)	article	hypertension__medlineplus.txt#q110	1000
+route cluster(R=3)	article	heart_attack__medlineplus.txt#q111	1000
+route cluster(R=3)	article	heart_attack__medlineplus.txt#q112	1000
+route cluster(R=3)	article	heart_attack__medlineplus.txt#q113	1000
+route cluster(R=3)	article	heart_failure__medlineplus.txt#q114	1000
+route cluster(R=3)	article	heart_failure__medlineplus.txt#q115	1000
+route cluster(R=3)	article	heart_failure__medlineplus.txt#q116	1000
+route cluster(R=3)	article	atrial_fibrillation__medlineplus.txt#q117	1000
+route cluster(R=3)	article	atrial_fibrillation__medlineplus.txt#q118	1000
+route cluster(R=3)	article	atrial_fibrillation__medlineplus.txt#q119	1000
+route cluster(R=3)	article	angina__medlineplus.txt#q120	1000
+route cluster(R=3)	article	angina__medlineplus.txt#q121	1000
+route cluster(R=3)	article	angina__medlineplus.txt#q122	1000
+route cluster(R=3)	article	stroke__medlineplus.txt#q123	1000
+route cluster(R=3)	article	stroke__medlineplus.txt#q124	1000
+route cluster(R=3)	article	stroke__medlineplus.txt#q125	1000
+route cluster(R=3)	article	dvt__medlineplus.txt#q126	1000
+route cluster(R=3)	article	dvt__medlineplus.txt#q127	1000
+route cluster(R=3)	article	dvt__medlineplus.txt#q128	1000
+route cluster(R=3)	article	pulmonary_embolism__medlineplus.txt#q129	1000
+route cluster(R=3)	article	pulmonary_embolism__medlineplus.txt#q130	1000
+route cluster(R=3)	article	pulmonary_embolism__medlineplus.txt#q131	1000
+route cluster(R=3)	article	varicose_veins__medlineplus.txt#q132	1000
+route cluster(R=3)	article	varicose_veins__medlineplus.txt#q133	1000
+route cluster(R=3)	article	varicose_veins__medlineplus.txt#q134	1000
+route cluster(R=3)	article	migraine__medlineplus.txt#q135	1000
+route cluster(R=3)	article	migraine__medlineplus.txt#q136	1000
+route cluster(R=3)	article	migraine__medlineplus.txt#q137	1000
+route cluster(R=3)	article	epilepsy__medlineplus.txt#q138	1000
+route cluster(R=3)	article	epilepsy__medlineplus.txt#q139	1000
+route cluster(R=3)	article	epilepsy__medlineplus.txt#q140	1000
+route cluster(R=3)	article	parkinsons__medlineplus.txt#q141	1000
+route cluster(R=3)	article	parkinsons__medlineplus.txt#q142	1000
+route cluster(R=3)	article	parkinsons__medlineplus.txt#q143	1000
+route cluster(R=3)	article	alzheimers__medlineplus.txt#q144	1000
+route cluster(R=3)	article	alzheimers__medlineplus.txt#q145	1000
+route cluster(R=3)	article	alzheimers__medlineplus.txt#q146	1000
+route cluster(R=3)	article	multiple_sclerosis__medlineplus.txt#q147	1000
+route cluster(R=3)	article	multiple_sclerosis__medlineplus.txt#q148	1000
+route cluster(R=3)	article	multiple_sclerosis__medlineplus.txt#q149	1000
+route cluster(R=3)	article	meningitis__medlineplus.txt#q150	1000
+route cluster(R=3)	article	meningitis__medlineplus.txt#q151	1000
+route cluster(R=3)	article	meningitis__medlineplus.txt#q152	1000
+route cluster(R=3)	article	concussion__medlineplus.txt#q153	1000
+route cluster(R=3)	article	concussion__medlineplus.txt#q154	1000
+route cluster(R=3)	article	concussion__medlineplus.txt#q155	1000
+route cluster(R=3)	article	bell_palsy__medlineplus.txt#q156	1000
+route cluster(R=3)	article	bell_palsy__medlineplus.txt#q157	1000
+route cluster(R=3)	article	bell_palsy__medlineplus.txt#q158	1000
+route cluster(R=3)	article	vertigo__medlineplus.txt#q159	1000
+route cluster(R=3)	article	vertigo__medlineplus.txt#q160	1000
+route cluster(R=3)	article	vertigo__medlineplus.txt#q161	1000
+route cluster(R=3)	article	tinnitus__medlineplus.txt#q162	1000
+route cluster(R=3)	article	tinnitus__medlineplus.txt#q163	1000
+route cluster(R=3)	article	tinnitus__medlineplus.txt#q164	1000
+route cluster(R=3)	article	depression__medlineplus.txt#q165	1000
+route cluster(R=3)	article	depression__medlineplus.txt#q166	1000
+route cluster(R=3)	article	depression__medlineplus.txt#q167	1000
+route cluster(R=3)	article	anxiety__medlineplus.txt#q168	1000
+route cluster(R=3)	article	anxiety__medlineplus.txt#q169	1000
+route cluster(R=3)	article	anxiety__medlineplus.txt#q170	1000
+route cluster(R=3)	article	bipolar__medlineplus.txt#q171	1000
+route cluster(R=3)	article	bipolar__medlineplus.txt#q172	1000
+route cluster(R=3)	article	bipolar__medlineplus.txt#q173	1000
+route cluster(R=3)	article	schizophrenia__medlineplus.txt#q174	1000
+route cluster(R=3)	article	schizophrenia__medlineplus.txt#q175	1000
+route cluster(R=3)	article	schizophrenia__medlineplus.txt#q176	1000
+route cluster(R=3)	article	adhd__medlineplus.txt#q177	1000
+route cluster(R=3)	article	adhd__medlineplus.txt#q178	1000
+route cluster(R=3)	article	adhd__medlineplus.txt#q179	1000
+route cluster(R=3)	article	insomnia__medlineplus.txt#q180	1000
+route cluster(R=3)	article	insomnia__medlineplus.txt#q181	1000
+route cluster(R=3)	article	insomnia__medlineplus.txt#q182	1000
+route cluster(R=3)	article	sleep_apnea__medlineplus.txt#q183	1000
+route cluster(R=3)	article	sleep_apnea__medlineplus.txt#q184	1000
+route cluster(R=3)	article	sleep_apnea__medlineplus.txt#q185	1000
+route cluster(R=3)	article	rheumatoid_arthritis__medlineplus.txt#q186	1000
+route cluster(R=3)	article	rheumatoid_arthritis__medlineplus.txt#q187	1000
+route cluster(R=3)	article	rheumatoid_arthritis__medlineplus.txt#q188	1000
+route cluster(R=3)	article	osteoarthritis__medlineplus.txt#q189	1000
+route cluster(R=3)	article	osteoarthritis__medlineplus.txt#q190	1000
+route cluster(R=3)	article	osteoarthritis__medlineplus.txt#q191	1000
+route cluster(R=3)	article	gout__medlineplus.txt#q192	1000
+route cluster(R=3)	article	gout__medlineplus.txt#q193	1000
+route cluster(R=3)	article	gout__medlineplus.txt#q194	1000
+route cluster(R=3)	article	osteoporosis__medlineplus.txt#q195	1000
+route cluster(R=3)	article	osteoporosis__medlineplus.txt#q196	1000
+route cluster(R=3)	article	osteoporosis__medlineplus.txt#q197	1000
+route cluster(R=3)	article	lupus__medlineplus.txt#q198	1000
+route cluster(R=3)	article	lupus__medlineplus.txt#q199	1000
+route cluster(R=3)	article	lupus__medlineplus.txt#q200	1000
+route cluster(R=3)	article	fibromyalgia__medlineplus.txt#q201	1000
+route cluster(R=3)	article	fibromyalgia__medlineplus.txt#q202	1000
+route cluster(R=3)	article	fibromyalgia__medlineplus.txt#q203	1000
+route cluster(R=3)	article	carpal_tunnel__medlineplus.txt#q204	1000
+route cluster(R=3)	article	carpal_tunnel__medlineplus.txt#q205	1000
+route cluster(R=3)	article	carpal_tunnel__medlineplus.txt#q206	1000
+route cluster(R=3)	article	sciatica__medlineplus.txt#q207	1000
+route cluster(R=3)	article	sciatica__medlineplus.txt#q208	1000
+route cluster(R=3)	article	sciatica__medlineplus.txt#q209	1000
+route cluster(R=3)	article	psoriasis__medlineplus.txt#q210	1000
+route cluster(R=3)	article	psoriasis__medlineplus.txt#q211	1000
+route cluster(R=3)	article	psoriasis__medlineplus.txt#q212	1000
+route cluster(R=3)	article	eczema__medlineplus.txt#q213	1000
+route cluster(R=3)	article	eczema__medlineplus.txt#q214	1000
+route cluster(R=3)	article	eczema__medlineplus.txt#q215	1000
+route cluster(R=3)	article	shingles__medlineplus.txt#q216	1000
+route cluster(R=3)	article	shingles__medlineplus.txt#q217	1000
+route cluster(R=3)	article	shingles__medlineplus.txt#q218	1000
+route cluster(R=3)	article	chickenpox__medlineplus.txt#q219	1000
+route cluster(R=3)	article	chickenpox__medlineplus.txt#q220	1000
+route cluster(R=3)	article	chickenpox__medlineplus.txt#q221	1000
+route cluster(R=3)	article	measles__medlineplus.txt#q222	1000
+route cluster(R=3)	article	measles__medlineplus.txt#q223	1000
+route cluster(R=3)	article	measles__medlineplus.txt#q224	1000
+route cluster(R=3)	article	mumps__medlineplus.txt#q225	1000
+route cluster(R=3)	article	mumps__medlineplus.txt#q226	1000
+route cluster(R=3)	article	mumps__medlineplus.txt#q227	1000
+route cluster(R=3)	article	mononucleosis__medlineplus.txt#q228	1000
+route cluster(R=3)	article	mononucleosis__medlineplus.txt#q229	1000
+route cluster(R=3)	article	mononucleosis__medlineplus.txt#q230	1000
+route cluster(R=3)	article	lyme_disease__medlineplus.txt#q231	1000
+route cluster(R=3)	article	lyme_disease__medlineplus.txt#q232	1000
+route cluster(R=3)	article	lyme_disease__medlineplus.txt#q233	1000
+route cluster(R=3)	article	malaria__medlineplus.txt#q234	1000
+route cluster(R=3)	article	malaria__medlineplus.txt#q235	1000
+route cluster(R=3)	article	malaria__medlineplus.txt#q236	1000
+route cluster(R=3)	article	dengue__medlineplus.txt#q237	1000
+route cluster(R=3)	article	dengue__medlineplus.txt#q238	1000
+route cluster(R=3)	article	dengue__medlineplus.txt#q239	1000
+route cluster(R=3)	article	hiv__medlineplus.txt#q240	1000
+route cluster(R=3)	article	hiv__medlineplus.txt#q241	1000
+route cluster(R=3)	article	hiv__medlineplus.txt#q242	1000
+route cluster(R=3)	article	sepsis__medlineplus.txt#q243	1000
+route cluster(R=3)	article	sepsis__medlineplus.txt#q244	1000
+route cluster(R=3)	article	sepsis__medlineplus.txt#q245	1000
+route cluster(R=3)	article	food_poisoning__medlineplus.txt#q246	1000
+route cluster(R=3)	article	food_poisoning__medlineplus.txt#q247	1000
+route cluster(R=3)	article	food_poisoning__medlineplus.txt#q248	1000
+route cluster(R=3)	article	anaphylaxis__medlineplus.txt#q249	1000
+route cluster(R=3)	article	anaphylaxis__medlineplus.txt#q250	1000
+route cluster(R=3)	article	anaphylaxis__medlineplus.txt#q251	1000
+route cluster(R=3)	article	glaucoma__medlineplus.txt#q252	1000
+route cluster(R=3)	article	glaucoma__medlineplus.txt#q253	1000
+route cluster(R=3)	article	glaucoma__medlineplus.txt#q254	1000
+route cluster(R=3)	article	cataract__medlineplus.txt#q255	1000
+route cluster(R=3)	article	cataract__medlineplus.txt#q256	1000
+route cluster(R=3)	article	cataract__medlineplus.txt#q257	1000
+route cluster(R=3)	article	macular_degeneration__medlineplus.txt#q258	1000
+route cluster(R=3)	article	macular_degeneration__medlineplus.txt#q259	1000
+route cluster(R=3)	article	macular_degeneration__medlineplus.txt#q260	1000
+route cluster(R=3)	article	endometriosis__medlineplus.txt#q261	1000
+route cluster(R=3)	article	endometriosis__medlineplus.txt#q262	1000
+route cluster(R=3)	article	endometriosis__medlineplus.txt#q263	1000
+route cluster(R=3)	article	pcos__medlineplus.txt#q264	1000
+route cluster(R=3)	article	pcos__medlineplus.txt#q265	1000
+route cluster(R=3)	article	pcos__medlineplus.txt#q266	1000
+route cluster(R=3)	article	lung_cancer__medlineplus.txt#q267	1000
+route cluster(R=3)	article	lung_cancer__medlineplus.txt#q268	1000
+route cluster(R=3)	article	lung_cancer__medlineplus.txt#q269	1000
+route cluster(R=3)	article	breast_cancer__medlineplus.txt#q270	1
+route cluster(R=3)	article	breast_cancer__medlineplus.txt#q271	1000
+route cluster(R=3)	article	breast_cancer__medlineplus.txt#q272	1000
+route cluster(R=3)	article	colorectal_cancer__medlineplus.txt#q273	1000
+route cluster(R=3)	article	colorectal_cancer__medlineplus.txt#q274	1000
+route cluster(R=3)	article	colorectal_cancer__medlineplus.txt#q275	1000
+route cluster(R=3)	article	leukemia__medlineplus.txt#q276	1000
+route cluster(R=3)	article	leukemia__medlineplus.txt#q277	1000
+route cluster(R=3)	article	leukemia__medlineplus.txt#q278	1000
+route cluster(R=3)	article	melanoma__medlineplus.txt#q279	1000
+route cluster(R=3)	article	melanoma__medlineplus.txt#q280	1000
+route cluster(R=3)	article	melanoma__medlineplus.txt#q281	1000
+route cluster(R=3)	article	prostate_cancer__medlineplus.txt#q282	1000
+route cluster(R=3)	article	prostate_cancer__medlineplus.txt#q283	1000
+route cluster(R=3)	article	prostate_cancer__medlineplus.txt#q284	1000
+route cluster(R=3)	article	heat_stroke__medlineplus.txt#q285	1000
+route cluster(R=3)	article	heat_stroke__medlineplus.txt#q286	1000
+route cluster(R=3)	article	heat_stroke__medlineplus.txt#q287	1000
+route cluster(R=3)	article	dehydration__medlineplus.txt#q288	1000
+route cluster(R=3)	article	dehydration__medlineplus.txt#q289	1000
+route cluster(R=3)	article	dehydration__medlineplus.txt#q290	1000
+route cluster(R=3)	article	scabies__medlineplus.txt#q291	1000
+route cluster(R=3)	article	scabies__medlineplus.txt#q292	1000
+route cluster(R=3)	article	scabies__medlineplus.txt#q293	1000
+route cluster(R=3)	article	whooping_cough__medlineplus.txt#q294	1000
+route cluster(R=3)	article	whooping_cough__medlineplus.txt#q295	1000
+route cluster(R=3)	article	whooping_cough__medlineplus.txt#q296	1000
+route words(R=3)	article	asthma__medlineplus.txt#q0	1000
+route words(R=3)	article	asthma__medlineplus.txt#q1	1000
+route words(R=3)	article	asthma__medlineplus.txt#q2	1000
+route words(R=3)	article	pneumonia__medlineplus.txt#q3	1000
+route words(R=3)	article	pneumonia__medlineplus.txt#q4	1000
+route words(R=3)	article	pneumonia__medlineplus.txt#q5	1000
+route words(R=3)	article	influenza__medlineplus.txt#q6	1000
+route words(R=3)	article	influenza__medlineplus.txt#q7	1000
+route words(R=3)	article	influenza__medlineplus.txt#q8	1000
+route words(R=3)	article	common_cold__medlineplus.txt#q9	1000
+route words(R=3)	article	common_cold__medlineplus.txt#q10	1
+route words(R=3)	article	common_cold__medlineplus.txt#q11	1000
+route words(R=3)	article	tuberculosis__medlineplus.txt#q12	1000
+route words(R=3)	article	tuberculosis__medlineplus.txt#q13	1000
+route words(R=3)	article	tuberculosis__medlineplus.txt#q14	1000
+route words(R=3)	article	bronchitis__medlineplus.txt#q15	1000
+route words(R=3)	article	bronchitis__medlineplus.txt#q16	1000
+route words(R=3)	article	bronchitis__medlineplus.txt#q17	1000
+route words(R=3)	article	copd__medlineplus.txt#q18	1000
+route words(R=3)	article	copd__medlineplus.txt#q19	1000
+route words(R=3)	article	copd__medlineplus.txt#q20	1000
+route words(R=3)	article	covid19__medlineplus.txt#q21	1000
+route words(R=3)	article	covid19__medlineplus.txt#q22	1000
+route words(R=3)	article	covid19__medlineplus.txt#q23	1000
+route words(R=3)	article	sinusitis__medlineplus.txt#q24	1000
+route words(R=3)	article	sinusitis__medlineplus.txt#q25	1000
+route words(R=3)	article	sinusitis__medlineplus.txt#q26	1000
+route words(R=3)	article	strep_throat__wikipedia.txt#q27	1000
+route words(R=3)	article	strep_throat__wikipedia.txt#q28	1000
+route words(R=3)	article	strep_throat__wikipedia.txt#q29	1
+route words(R=3)	article	tonsillitis__medlineplus.txt#q30	1
+route words(R=3)	article	tonsillitis__medlineplus.txt#q31	1
+route words(R=3)	article	tonsillitis__medlineplus.txt#q32	1000
+route words(R=3)	article	ear_infection__medlineplus.txt#q33	1000
+route words(R=3)	article	ear_infection__medlineplus.txt#q34	1
+route words(R=3)	article	ear_infection__medlineplus.txt#q35	1000
+route words(R=3)	article	conjunctivitis__medlineplus.txt#q36	1000
+route words(R=3)	article	conjunctivitis__medlineplus.txt#q37	1000
+route words(R=3)	article	conjunctivitis__medlineplus.txt#q38	1000
+route words(R=3)	article	allergic_rhinitis__medlineplus.txt#q39	1000
+route words(R=3)	article	allergic_rhinitis__medlineplus.txt#q40	1000
+route words(R=3)	article	allergic_rhinitis__medlineplus.txt#q41	1000
+route words(R=3)	article	appendicitis__medlineplus.txt#q42	1000
+route words(R=3)	article	appendicitis__medlineplus.txt#q43	1000
+route words(R=3)	article	appendicitis__medlineplus.txt#q44	1000
+route words(R=3)	article	gallstones__medlineplus.txt#q45	1000
+route words(R=3)	article	gallstones__medlineplus.txt#q46	1000
+route words(R=3)	article	gallstones__medlineplus.txt#q47	1000
+route words(R=3)	article	pancreatitis__medlineplus.txt#q48	1000
+route words(R=3)	article	pancreatitis__medlineplus.txt#q49	1000
+route words(R=3)	article	pancreatitis__medlineplus.txt#q50	1000
+route words(R=3)	article	gastroenteritis__medlineplus.txt#q51	1000
+route words(R=3)	article	gastroenteritis__medlineplus.txt#q52	1000
+route words(R=3)	article	gastroenteritis__medlineplus.txt#q53	1000
+route words(R=3)	article	peptic_ulcer__medlineplus.txt#q54	1000
+route words(R=3)	article	peptic_ulcer__medlineplus.txt#q55	1000
+route words(R=3)	article	peptic_ulcer__medlineplus.txt#q56	1000
+route words(R=3)	article	gerd__medlineplus.txt#q57	1000
+route words(R=3)	article	gerd__medlineplus.txt#q58	1000
+route words(R=3)	article	gerd__medlineplus.txt#q59	1000
+route words(R=3)	article	ibs__medlineplus.txt#q60	1000
+route words(R=3)	article	ibs__medlineplus.txt#q61	1000
+route words(R=3)	article	ibs__medlineplus.txt#q62	1000
+route words(R=3)	article	crohns__medlineplus.txt#q63	1000
+route words(R=3)	article	crohns__medlineplus.txt#q64	1000
+route words(R=3)	article	crohns__medlineplus.txt#q65	1000
+route words(R=3)	article	ulcerative_colitis__medlineplus.txt#q66	1000
+route words(R=3)	article	ulcerative_colitis__medlineplus.txt#q67	1000
+route words(R=3)	article	ulcerative_colitis__medlineplus.txt#q68	1000
+route words(R=3)	article	celiac__medlineplus.txt#q69	1000
+route words(R=3)	article	celiac__medlineplus.txt#q70	1000
+route words(R=3)	article	celiac__medlineplus.txt#q71	2
+route words(R=3)	article	hepatitis__medlineplus.txt#q72	1000
+route words(R=3)	article	hepatitis__medlineplus.txt#q73	1000
+route words(R=3)	article	hepatitis__medlineplus.txt#q74	1000
+route words(R=3)	article	cirrhosis__medlineplus.txt#q75	1000
+route words(R=3)	article	cirrhosis__medlineplus.txt#q76	1000
+route words(R=3)	article	cirrhosis__medlineplus.txt#q77	1000
+route words(R=3)	article	hemorrhoids__medlineplus.txt#q78	1000
+route words(R=3)	article	hemorrhoids__medlineplus.txt#q79	1000
+route words(R=3)	article	hemorrhoids__medlineplus.txt#q80	2
+route words(R=3)	article	kidney_stones__medlineplus.txt#q81	1000
+route words(R=3)	article	kidney_stones__medlineplus.txt#q82	1000
+route words(R=3)	article	kidney_stones__medlineplus.txt#q83	1000
+route words(R=3)	article	uti__medlineplus.txt#q84	1000
+route words(R=3)	article	uti__medlineplus.txt#q85	1000
+route words(R=3)	article	uti__medlineplus.txt#q86	1000
+route words(R=3)	article	chronic_kidney_disease__medlineplus.txt#q87	1000
+route words(R=3)	article	chronic_kidney_disease__medlineplus.txt#q88	1000
+route words(R=3)	article	chronic_kidney_disease__medlineplus.txt#q89	1000
+route words(R=3)	article	bph__medlineplus.txt#q90	1000
+route words(R=3)	article	bph__medlineplus.txt#q91	1000
+route words(R=3)	article	bph__medlineplus.txt#q92	1000
+route words(R=3)	article	type2_diabetes__medlineplus.txt#q93	1000
+route words(R=3)	article	type2_diabetes__medlineplus.txt#q94	1000
+route words(R=3)	article	type2_diabetes__medlineplus.txt#q95	3
+route words(R=3)	article	type1_diabetes__medlineplus.txt#q96	1000
+route words(R=3)	article	type1_diabetes__medlineplus.txt#q97	1
+route words(R=3)	article	type1_diabetes__medlineplus.txt#q98	1000
+route words(R=3)	article	hypothyroidism__medlineplus.txt#q99	1000
+route words(R=3)	article	hypothyroidism__medlineplus.txt#q100	1000
+route words(R=3)	article	hypothyroidism__medlineplus.txt#q101	1000
+route words(R=3)	article	hyperthyroidism__medlineplus.txt#q102	1000
+route words(R=3)	article	hyperthyroidism__medlineplus.txt#q103	1000
+route words(R=3)	article	hyperthyroidism__medlineplus.txt#q104	1000
+route words(R=3)	article	anemia__medlineplus.txt#q105	1000
+route words(R=3)	article	anemia__medlineplus.txt#q106	1000
+route words(R=3)	article	anemia__medlineplus.txt#q107	1000
+route words(R=3)	article	hypertension__medlineplus.txt#q108	1000
+route words(R=3)	article	hypertension__medlineplus.txt#q109	1000
+route words(R=3)	article	hypertension__medlineplus.txt#q110	1000
+route words(R=3)	article	heart_attack__medlineplus.txt#q111	1000
+route words(R=3)	article	heart_attack__medlineplus.txt#q112	1000
+route words(R=3)	article	heart_attack__medlineplus.txt#q113	1000
+route words(R=3)	article	heart_failure__medlineplus.txt#q114	1000
+route words(R=3)	article	heart_failure__medlineplus.txt#q115	1000
+route words(R=3)	article	heart_failure__medlineplus.txt#q116	1000
+route words(R=3)	article	atrial_fibrillation__medlineplus.txt#q117	1000
+route words(R=3)	article	atrial_fibrillation__medlineplus.txt#q118	1000
+route words(R=3)	article	atrial_fibrillation__medlineplus.txt#q119	1000
+route words(R=3)	article	angina__medlineplus.txt#q120	1000
+route words(R=3)	article	angina__medlineplus.txt#q121	1000
+route words(R=3)	article	angina__medlineplus.txt#q122	1000
+route words(R=3)	article	stroke__medlineplus.txt#q123	1000
+route words(R=3)	article	stroke__medlineplus.txt#q124	1000
+route words(R=3)	article	stroke__medlineplus.txt#q125	1000
+route words(R=3)	article	dvt__medlineplus.txt#q126	1000
+route words(R=3)	article	dvt__medlineplus.txt#q127	1000
+route words(R=3)	article	dvt__medlineplus.txt#q128	1000
+route words(R=3)	article	pulmonary_embolism__medlineplus.txt#q129	1000
+route words(R=3)	article	pulmonary_embolism__medlineplus.txt#q130	1000
+route words(R=3)	article	pulmonary_embolism__medlineplus.txt#q131	1000
+route words(R=3)	article	varicose_veins__medlineplus.txt#q132	1000
+route words(R=3)	article	varicose_veins__medlineplus.txt#q133	1000
+route words(R=3)	article	varicose_veins__medlineplus.txt#q134	1000
+route words(R=3)	article	migraine__medlineplus.txt#q135	1000
+route words(R=3)	article	migraine__medlineplus.txt#q136	1000
+route words(R=3)	article	migraine__medlineplus.txt#q137	1000
+route words(R=3)	article	epilepsy__medlineplus.txt#q138	1000
+route words(R=3)	article	epilepsy__medlineplus.txt#q139	1000
+route words(R=3)	article	epilepsy__medlineplus.txt#q140	1000
+route words(R=3)	article	parkinsons__medlineplus.txt#q141	1000
+route words(R=3)	article	parkinsons__medlineplus.txt#q142	1000
+route words(R=3)	article	parkinsons__medlineplus.txt#q143	1000
+route words(R=3)	article	alzheimers__medlineplus.txt#q144	1000
+route words(R=3)	article	alzheimers__medlineplus.txt#q145	1000
+route words(R=3)	article	alzheimers__medlineplus.txt#q146	1000
+route words(R=3)	article	multiple_sclerosis__medlineplus.txt#q147	1000
+route words(R=3)	article	multiple_sclerosis__medlineplus.txt#q148	1000
+route words(R=3)	article	multiple_sclerosis__medlineplus.txt#q149	1000
+route words(R=3)	article	meningitis__medlineplus.txt#q150	1000
+route words(R=3)	article	meningitis__medlineplus.txt#q151	1000
+route words(R=3)	article	meningitis__medlineplus.txt#q152	1000
+route words(R=3)	article	concussion__medlineplus.txt#q153	1000
+route words(R=3)	article	concussion__medlineplus.txt#q154	2
+route words(R=3)	article	concussion__medlineplus.txt#q155	1000
+route words(R=3)	article	bell_palsy__medlineplus.txt#q156	1000
+route words(R=3)	article	bell_palsy__medlineplus.txt#q157	1000
+route words(R=3)	article	bell_palsy__medlineplus.txt#q158	1000
+route words(R=3)	article	vertigo__medlineplus.txt#q159	1000
+route words(R=3)	article	vertigo__medlineplus.txt#q160	1000
+route words(R=3)	article	vertigo__medlineplus.txt#q161	1000
+route words(R=3)	article	tinnitus__medlineplus.txt#q162	1000
+route words(R=3)	article	tinnitus__medlineplus.txt#q163	1000
+route words(R=3)	article	tinnitus__medlineplus.txt#q164	1000
+route words(R=3)	article	depression__medlineplus.txt#q165	1000
+route words(R=3)	article	depression__medlineplus.txt#q166	1000
+route words(R=3)	article	depression__medlineplus.txt#q167	1000
+route words(R=3)	article	anxiety__medlineplus.txt#q168	1000
+route words(R=3)	article	anxiety__medlineplus.txt#q169	1000
+route words(R=3)	article	anxiety__medlineplus.txt#q170	1000
+route words(R=3)	article	bipolar__medlineplus.txt#q171	1000
+route words(R=3)	article	bipolar__medlineplus.txt#q172	1000
+route words(R=3)	article	bipolar__medlineplus.txt#q173	1000
+route words(R=3)	article	schizophrenia__medlineplus.txt#q174	1000
+route words(R=3)	article	schizophrenia__medlineplus.txt#q175	1000
+route words(R=3)	article	schizophrenia__medlineplus.txt#q176	1000
+route words(R=3)	article	adhd__medlineplus.txt#q177	2
+route words(R=3)	article	adhd__medlineplus.txt#q178	1000
+route words(R=3)	article	adhd__medlineplus.txt#q179	2
+route words(R=3)	article	insomnia__medlineplus.txt#q180	1000
+route words(R=3)	article	insomnia__medlineplus.txt#q181	1000
+route words(R=3)	article	insomnia__medlineplus.txt#q182	1000
+route words(R=3)	article	sleep_apnea__medlineplus.txt#q183	1
+route words(R=3)	article	sleep_apnea__medlineplus.txt#q184	2
+route words(R=3)	article	sleep_apnea__medlineplus.txt#q185	1000
+route words(R=3)	article	rheumatoid_arthritis__medlineplus.txt#q186	1000
+route words(R=3)	article	rheumatoid_arthritis__medlineplus.txt#q187	1000
+route words(R=3)	article	rheumatoid_arthritis__medlineplus.txt#q188	1000
+route words(R=3)	article	osteoarthritis__medlineplus.txt#q189	1000
+route words(R=3)	article	osteoarthritis__medlineplus.txt#q190	1000
+route words(R=3)	article	osteoarthritis__medlineplus.txt#q191	1000
+route words(R=3)	article	gout__medlineplus.txt#q192	1000
+route words(R=3)	article	gout__medlineplus.txt#q193	1000
+route words(R=3)	article	gout__medlineplus.txt#q194	1000
+route words(R=3)	article	osteoporosis__medlineplus.txt#q195	3
+route words(R=3)	article	osteoporosis__medlineplus.txt#q196	1000
+route words(R=3)	article	osteoporosis__medlineplus.txt#q197	1000
+route words(R=3)	article	lupus__medlineplus.txt#q198	1000
+route words(R=3)	article	lupus__medlineplus.txt#q199	1000
+route words(R=3)	article	lupus__medlineplus.txt#q200	1000
+route words(R=3)	article	fibromyalgia__medlineplus.txt#q201	1000
+route words(R=3)	article	fibromyalgia__medlineplus.txt#q202	1000
+route words(R=3)	article	fibromyalgia__medlineplus.txt#q203	1000
+route words(R=3)	article	carpal_tunnel__medlineplus.txt#q204	1000
+route words(R=3)	article	carpal_tunnel__medlineplus.txt#q205	1000
+route words(R=3)	article	carpal_tunnel__medlineplus.txt#q206	1000
+route words(R=3)	article	sciatica__medlineplus.txt#q207	1000
+route words(R=3)	article	sciatica__medlineplus.txt#q208	1000
+route words(R=3)	article	sciatica__medlineplus.txt#q209	1000
+route words(R=3)	article	psoriasis__medlineplus.txt#q210	1000
+route words(R=3)	article	psoriasis__medlineplus.txt#q211	1
+route words(R=3)	article	psoriasis__medlineplus.txt#q212	2
+route words(R=3)	article	eczema__medlineplus.txt#q213	1000
+route words(R=3)	article	eczema__medlineplus.txt#q214	1000
+route words(R=3)	article	eczema__medlineplus.txt#q215	1000
+route words(R=3)	article	shingles__medlineplus.txt#q216	1000
+route words(R=3)	article	shingles__medlineplus.txt#q217	1000
+route words(R=3)	article	shingles__medlineplus.txt#q218	1000
+route words(R=3)	article	chickenpox__medlineplus.txt#q219	1000
+route words(R=3)	article	chickenpox__medlineplus.txt#q220	1000
+route words(R=3)	article	chickenpox__medlineplus.txt#q221	1000
+route words(R=3)	article	measles__medlineplus.txt#q222	1
+route words(R=3)	article	measles__medlineplus.txt#q223	1000
+route words(R=3)	article	measles__medlineplus.txt#q224	1000
+route words(R=3)	article	mumps__medlineplus.txt#q225	1000
+route words(R=3)	article	mumps__medlineplus.txt#q226	1000
+route words(R=3)	article	mumps__medlineplus.txt#q227	1000
+route words(R=3)	article	mononucleosis__medlineplus.txt#q228	1000
+route words(R=3)	article	mononucleosis__medlineplus.txt#q229	1000
+route words(R=3)	article	mononucleosis__medlineplus.txt#q230	1000
+route words(R=3)	article	lyme_disease__medlineplus.txt#q231	1000
+route words(R=3)	article	lyme_disease__medlineplus.txt#q232	1000
+route words(R=3)	article	lyme_disease__medlineplus.txt#q233	1000
+route words(R=3)	article	malaria__medlineplus.txt#q234	1000
+route words(R=3)	article	malaria__medlineplus.txt#q235	1000
+route words(R=3)	article	malaria__medlineplus.txt#q236	1000
+route words(R=3)	article	dengue__medlineplus.txt#q237	1000
+route words(R=3)	article	dengue__medlineplus.txt#q238	1000
+route words(R=3)	article	dengue__medlineplus.txt#q239	1000
+route words(R=3)	article	hiv__medlineplus.txt#q240	1
+route words(R=3)	article	hiv__medlineplus.txt#q241	1000
+route words(R=3)	article	hiv__medlineplus.txt#q242	1000
+route words(R=3)	article	sepsis__medlineplus.txt#q243	1000
+route words(R=3)	article	sepsis__medlineplus.txt#q244	1
+route words(R=3)	article	sepsis__medlineplus.txt#q245	1000
+route words(R=3)	article	food_poisoning__medlineplus.txt#q246	1000
+route words(R=3)	article	food_poisoning__medlineplus.txt#q247	1000
+route words(R=3)	article	food_poisoning__medlineplus.txt#q248	1000
+route words(R=3)	article	anaphylaxis__medlineplus.txt#q249	1000
+route words(R=3)	article	anaphylaxis__medlineplus.txt#q250	1000
+route words(R=3)	article	anaphylaxis__medlineplus.txt#q251	1000
+route words(R=3)	article	glaucoma__medlineplus.txt#q252	1000
+route words(R=3)	article	glaucoma__medlineplus.txt#q253	1000
+route words(R=3)	article	glaucoma__medlineplus.txt#q254	1000
+route words(R=3)	article	cataract__medlineplus.txt#q255	1
+route words(R=3)	article	cataract__medlineplus.txt#q256	1
+route words(R=3)	article	cataract__medlineplus.txt#q257	1000
+route words(R=3)	article	macular_degeneration__medlineplus.txt#q258	1
+route words(R=3)	article	macular_degeneration__medlineplus.txt#q259	1000
+route words(R=3)	article	macular_degeneration__medlineplus.txt#q260	1000
+route words(R=3)	article	endometriosis__medlineplus.txt#q261	1000
+route words(R=3)	article	endometriosis__medlineplus.txt#q262	1
+route words(R=3)	article	endometriosis__medlineplus.txt#q263	1000
+route words(R=3)	article	pcos__medlineplus.txt#q264	1000
+route words(R=3)	article	pcos__medlineplus.txt#q265	1
+route words(R=3)	article	pcos__medlineplus.txt#q266	1000
+route words(R=3)	article	lung_cancer__medlineplus.txt#q267	1000
+route words(R=3)	article	lung_cancer__medlineplus.txt#q268	1000
+route words(R=3)	article	lung_cancer__medlineplus.txt#q269	1000
+route words(R=3)	article	breast_cancer__medlineplus.txt#q270	1
+route words(R=3)	article	breast_cancer__medlineplus.txt#q271	1
+route words(R=3)	article	breast_cancer__medlineplus.txt#q272	2
+route words(R=3)	article	colorectal_cancer__medlineplus.txt#q273	1000
+route words(R=3)	article	colorectal_cancer__medlineplus.txt#q274	1000
+route words(R=3)	article	colorectal_cancer__medlineplus.txt#q275	1000
+route words(R=3)	article	leukemia__medlineplus.txt#q276	1000
+route words(R=3)	article	leukemia__medlineplus.txt#q277	1000
+route words(R=3)	article	leukemia__medlineplus.txt#q278	1000
+route words(R=3)	article	melanoma__medlineplus.txt#q279	1
+route words(R=3)	article	melanoma__medlineplus.txt#q280	1000
+route words(R=3)	article	melanoma__medlineplus.txt#q281	2
+route words(R=3)	article	prostate_cancer__medlineplus.txt#q282	1000
+route words(R=3)	article	prostate_cancer__medlineplus.txt#q283	1000
+route words(R=3)	article	prostate_cancer__medlineplus.txt#q284	1000
+route words(R=3)	article	heat_stroke__medlineplus.txt#q285	1000
+route words(R=3)	article	heat_stroke__medlineplus.txt#q286	1000
+route words(R=3)	article	heat_stroke__medlineplus.txt#q287	1000
+route words(R=3)	article	dehydration__medlineplus.txt#q288	1000
+route words(R=3)	article	dehydration__medlineplus.txt#q289	1
+route words(R=3)	article	dehydration__medlineplus.txt#q290	1000
+route words(R=3)	article	scabies__medlineplus.txt#q291	1000
+route words(R=3)	article	scabies__medlineplus.txt#q292	1000
+route words(R=3)	article	scabies__medlineplus.txt#q293	1000
+route words(R=3)	article	whooping_cough__medlineplus.txt#q294	2
+route words(R=3)	article	whooping_cough__medlineplus.txt#q295	1
+route words(R=3)	article	whooping_cough__medlineplus.txt#q296	1000
+route cluster(R=10)	article	asthma__medlineplus.txt#q0	1000
+route cluster(R=10)	article	asthma__medlineplus.txt#q1	1000
+route cluster(R=10)	article	asthma__medlineplus.txt#q2	1000
+route cluster(R=10)	article	pneumonia__medlineplus.txt#q3	1000
+route cluster(R=10)	article	pneumonia__medlineplus.txt#q4	1000
+route cluster(R=10)	article	pneumonia__medlineplus.txt#q5	1000
+route cluster(R=10)	article	influenza__medlineplus.txt#q6	1000
+route cluster(R=10)	article	influenza__medlineplus.txt#q7	1000
+route cluster(R=10)	article	influenza__medlineplus.txt#q8	1000
+route cluster(R=10)	article	common_cold__medlineplus.txt#q9	1000
+route cluster(R=10)	article	common_cold__medlineplus.txt#q10	1000
+route cluster(R=10)	article	common_cold__medlineplus.txt#q11	1000
+route cluster(R=10)	article	tuberculosis__medlineplus.txt#q12	1000
+route cluster(R=10)	article	tuberculosis__medlineplus.txt#q13	1000
+route cluster(R=10)	article	tuberculosis__medlineplus.txt#q14	1000
+route cluster(R=10)	article	bronchitis__medlineplus.txt#q15	1000
+route cluster(R=10)	article	bronchitis__medlineplus.txt#q16	1000
+route cluster(R=10)	article	bronchitis__medlineplus.txt#q17	1000
+route cluster(R=10)	article	copd__medlineplus.txt#q18	1000
+route cluster(R=10)	article	copd__medlineplus.txt#q19	1000
+route cluster(R=10)	article	copd__medlineplus.txt#q20	1000
+route cluster(R=10)	article	covid19__medlineplus.txt#q21	1000
+route cluster(R=10)	article	covid19__medlineplus.txt#q22	1000
+route cluster(R=10)	article	covid19__medlineplus.txt#q23	1000
+route cluster(R=10)	article	sinusitis__medlineplus.txt#q24	1000
+route cluster(R=10)	article	sinusitis__medlineplus.txt#q25	1000
+route cluster(R=10)	article	sinusitis__medlineplus.txt#q26	1000
+route cluster(R=10)	article	strep_throat__wikipedia.txt#q27	3
+route cluster(R=10)	article	strep_throat__wikipedia.txt#q28	1000
+route cluster(R=10)	article	strep_throat__wikipedia.txt#q29	2
+route cluster(R=10)	article	tonsillitis__medlineplus.txt#q30	1000
+route cluster(R=10)	article	tonsillitis__medlineplus.txt#q31	1
+route cluster(R=10)	article	tonsillitis__medlineplus.txt#q32	1000
+route cluster(R=10)	article	ear_infection__medlineplus.txt#q33	1000
+route cluster(R=10)	article	ear_infection__medlineplus.txt#q34	1000
+route cluster(R=10)	article	ear_infection__medlineplus.txt#q35	1000
+route cluster(R=10)	article	conjunctivitis__medlineplus.txt#q36	1000
+route cluster(R=10)	article	conjunctivitis__medlineplus.txt#q37	1000
+route cluster(R=10)	article	conjunctivitis__medlineplus.txt#q38	1000
+route cluster(R=10)	article	allergic_rhinitis__medlineplus.txt#q39	1000
+route cluster(R=10)	article	allergic_rhinitis__medlineplus.txt#q40	1000
+route cluster(R=10)	article	allergic_rhinitis__medlineplus.txt#q41	1000
+route cluster(R=10)	article	appendicitis__medlineplus.txt#q42	1000
+route cluster(R=10)	article	appendicitis__medlineplus.txt#q43	1000
+route cluster(R=10)	article	appendicitis__medlineplus.txt#q44	1000
+route cluster(R=10)	article	gallstones__medlineplus.txt#q45	1000
+route cluster(R=10)	article	gallstones__medlineplus.txt#q46	1000
+route cluster(R=10)	article	gallstones__medlineplus.txt#q47	1000
+route cluster(R=10)	article	pancreatitis__medlineplus.txt#q48	1000
+route cluster(R=10)	article	pancreatitis__medlineplus.txt#q49	1000
+route cluster(R=10)	article	pancreatitis__medlineplus.txt#q50	1000
+route cluster(R=10)	article	gastroenteritis__medlineplus.txt#q51	1000
+route cluster(R=10)	article	gastroenteritis__medlineplus.txt#q52	1000
+route cluster(R=10)	article	gastroenteritis__medlineplus.txt#q53	1000
+route cluster(R=10)	article	peptic_ulcer__medlineplus.txt#q54	1000
+route cluster(R=10)	article	peptic_ulcer__medlineplus.txt#q55	1000
+route cluster(R=10)	article	peptic_ulcer__medlineplus.txt#q56	1000
+route cluster(R=10)	article	gerd__medlineplus.txt#q57	1000
+route cluster(R=10)	article	gerd__medlineplus.txt#q58	1000
+route cluster(R=10)	article	gerd__medlineplus.txt#q59	1000
+route cluster(R=10)	article	ibs__medlineplus.txt#q60	1000
+route cluster(R=10)	article	ibs__medlineplus.txt#q61	1000
+route cluster(R=10)	article	ibs__medlineplus.txt#q62	1000
+route cluster(R=10)	article	crohns__medlineplus.txt#q63	1000
+route cluster(R=10)	article	crohns__medlineplus.txt#q64	1000
+route cluster(R=10)	article	crohns__medlineplus.txt#q65	1000
+route cluster(R=10)	article	ulcerative_colitis__medlineplus.txt#q66	1000
+route cluster(R=10)	article	ulcerative_colitis__medlineplus.txt#q67	1000
+route cluster(R=10)	article	ulcerative_colitis__medlineplus.txt#q68	1000
+route cluster(R=10)	article	celiac__medlineplus.txt#q69	1000
+route cluster(R=10)	article	celiac__medlineplus.txt#q70	1000
+route cluster(R=10)	article	celiac__medlineplus.txt#q71	2
+route cluster(R=10)	article	hepatitis__medlineplus.txt#q72	1000
+route cluster(R=10)	article	hepatitis__medlineplus.txt#q73	1000
+route cluster(R=10)	article	hepatitis__medlineplus.txt#q74	1000
+route cluster(R=10)	article	cirrhosis__medlineplus.txt#q75	1000
+route cluster(R=10)	article	cirrhosis__medlineplus.txt#q76	1000
+route cluster(R=10)	article	cirrhosis__medlineplus.txt#q77	1000
+route cluster(R=10)	article	hemorrhoids__medlineplus.txt#q78	1
+route cluster(R=10)	article	hemorrhoids__medlineplus.txt#q79	1000
+route cluster(R=10)	article	hemorrhoids__medlineplus.txt#q80	2
+route cluster(R=10)	article	kidney_stones__medlineplus.txt#q81	1000
+route cluster(R=10)	article	kidney_stones__medlineplus.txt#q82	1000
+route cluster(R=10)	article	kidney_stones__medlineplus.txt#q83	1000
+route cluster(R=10)	article	uti__medlineplus.txt#q84	1000
+route cluster(R=10)	article	uti__medlineplus.txt#q85	1000
+route cluster(R=10)	article	uti__medlineplus.txt#q86	1000
+route cluster(R=10)	article	chronic_kidney_disease__medlineplus.txt#q87	1000
+route cluster(R=10)	article	chronic_kidney_disease__medlineplus.txt#q88	1000
+route cluster(R=10)	article	chronic_kidney_disease__medlineplus.txt#q89	1000
+route cluster(R=10)	article	bph__medlineplus.txt#q90	1000
+route cluster(R=10)	article	bph__medlineplus.txt#q91	1000
+route cluster(R=10)	article	bph__medlineplus.txt#q92	1000
+route cluster(R=10)	article	type2_diabetes__medlineplus.txt#q93	1000
+route cluster(R=10)	article	type2_diabetes__medlineplus.txt#q94	1000
+route cluster(R=10)	article	type2_diabetes__medlineplus.txt#q95	3
+route cluster(R=10)	article	type1_diabetes__medlineplus.txt#q96	1000
+route cluster(R=10)	article	type1_diabetes__medlineplus.txt#q97	1000
+route cluster(R=10)	article	type1_diabetes__medlineplus.txt#q98	1000
+route cluster(R=10)	article	hypothyroidism__medlineplus.txt#q99	1000
+route cluster(R=10)	article	hypothyroidism__medlineplus.txt#q100	1000
+route cluster(R=10)	article	hypothyroidism__medlineplus.txt#q101	1000
+route cluster(R=10)	article	hyperthyroidism__medlineplus.txt#q102	1000
+route cluster(R=10)	article	hyperthyroidism__medlineplus.txt#q103	1000
+route cluster(R=10)	article	hyperthyroidism__medlineplus.txt#q104	1000
+route cluster(R=10)	article	anemia__medlineplus.txt#q105	1000
+route cluster(R=10)	article	anemia__medlineplus.txt#q106	1000
+route cluster(R=10)	article	anemia__medlineplus.txt#q107	1000
+route cluster(R=10)	article	hypertension__medlineplus.txt#q108	1000
+route cluster(R=10)	article	hypertension__medlineplus.txt#q109	1000
+route cluster(R=10)	article	hypertension__medlineplus.txt#q110	1000
+route cluster(R=10)	article	heart_attack__medlineplus.txt#q111	1000
+route cluster(R=10)	article	heart_attack__medlineplus.txt#q112	1000
+route cluster(R=10)	article	heart_attack__medlineplus.txt#q113	1000
+route cluster(R=10)	article	heart_failure__medlineplus.txt#q114	1000
+route cluster(R=10)	article	heart_failure__medlineplus.txt#q115	1000
+route cluster(R=10)	article	heart_failure__medlineplus.txt#q116	1000
+route cluster(R=10)	article	atrial_fibrillation__medlineplus.txt#q117	4
+route cluster(R=10)	article	atrial_fibrillation__medlineplus.txt#q118	6
+route cluster(R=10)	article	atrial_fibrillation__medlineplus.txt#q119	1000
+route cluster(R=10)	article	angina__medlineplus.txt#q120	1000
+route cluster(R=10)	article	angina__medlineplus.txt#q121	1000
+route cluster(R=10)	article	angina__medlineplus.txt#q122	1000
+route cluster(R=10)	article	stroke__medlineplus.txt#q123	1000
+route cluster(R=10)	article	stroke__medlineplus.txt#q124	1000
+route cluster(R=10)	article	stroke__medlineplus.txt#q125	1000
+route cluster(R=10)	article	dvt__medlineplus.txt#q126	1000
+route cluster(R=10)	article	dvt__medlineplus.txt#q127	1000
+route cluster(R=10)	article	dvt__medlineplus.txt#q128	1000
+route cluster(R=10)	article	pulmonary_embolism__medlineplus.txt#q129	1000
+route cluster(R=10)	article	pulmonary_embolism__medlineplus.txt#q130	1000
+route cluster(R=10)	article	pulmonary_embolism__medlineplus.txt#q131	1000
+route cluster(R=10)	article	varicose_veins__medlineplus.txt#q132	1000
+route cluster(R=10)	article	varicose_veins__medlineplus.txt#q133	1000
+route cluster(R=10)	article	varicose_veins__medlineplus.txt#q134	1000
+route cluster(R=10)	article	migraine__medlineplus.txt#q135	1000
+route cluster(R=10)	article	migraine__medlineplus.txt#q136	1000
+route cluster(R=10)	article	migraine__medlineplus.txt#q137	1000
+route cluster(R=10)	article	epilepsy__medlineplus.txt#q138	1000
+route cluster(R=10)	article	epilepsy__medlineplus.txt#q139	1000
+route cluster(R=10)	article	epilepsy__medlineplus.txt#q140	1000
+route cluster(R=10)	article	parkinsons__medlineplus.txt#q141	1000
+route cluster(R=10)	article	parkinsons__medlineplus.txt#q142	1000
+route cluster(R=10)	article	parkinsons__medlineplus.txt#q143	1000
+route cluster(R=10)	article	alzheimers__medlineplus.txt#q144	1000
+route cluster(R=10)	article	alzheimers__medlineplus.txt#q145	1000
+route cluster(R=10)	article	alzheimers__medlineplus.txt#q146	1000
+route cluster(R=10)	article	multiple_sclerosis__medlineplus.txt#q147	1000
+route cluster(R=10)	article	multiple_sclerosis__medlineplus.txt#q148	1000
+route cluster(R=10)	article	multiple_sclerosis__medlineplus.txt#q149	1000
+route cluster(R=10)	article	meningitis__medlineplus.txt#q150	1000
+route cluster(R=10)	article	meningitis__medlineplus.txt#q151	1000
+route cluster(R=10)	article	meningitis__medlineplus.txt#q152	1000
+route cluster(R=10)	article	concussion__medlineplus.txt#q153	1000
+route cluster(R=10)	article	concussion__medlineplus.txt#q154	1000
+route cluster(R=10)	article	concussion__medlineplus.txt#q155	1000
+route cluster(R=10)	article	bell_palsy__medlineplus.txt#q156	1000
+route cluster(R=10)	article	bell_palsy__medlineplus.txt#q157	1000
+route cluster(R=10)	article	bell_palsy__medlineplus.txt#q158	1000
+route cluster(R=10)	article	vertigo__medlineplus.txt#q159	1000
+route cluster(R=10)	article	vertigo__medlineplus.txt#q160	1000
+route cluster(R=10)	article	vertigo__medlineplus.txt#q161	1000
+route cluster(R=10)	article	tinnitus__medlineplus.txt#q162	1
+route cluster(R=10)	article	tinnitus__medlineplus.txt#q163	1000
+route cluster(R=10)	article	tinnitus__medlineplus.txt#q164	1000
+route cluster(R=10)	article	depression__medlineplus.txt#q165	1000
+route cluster(R=10)	article	depression__medlineplus.txt#q166	1000
+route cluster(R=10)	article	depression__medlineplus.txt#q167	1000
+route cluster(R=10)	article	anxiety__medlineplus.txt#q168	1000
+route cluster(R=10)	article	anxiety__medlineplus.txt#q169	1000
+route cluster(R=10)	article	anxiety__medlineplus.txt#q170	1000
+route cluster(R=10)	article	bipolar__medlineplus.txt#q171	1000
+route cluster(R=10)	article	bipolar__medlineplus.txt#q172	1000
+route cluster(R=10)	article	bipolar__medlineplus.txt#q173	1000
+route cluster(R=10)	article	schizophrenia__medlineplus.txt#q174	1000
+route cluster(R=10)	article	schizophrenia__medlineplus.txt#q175	1000
+route cluster(R=10)	article	schizophrenia__medlineplus.txt#q176	1000
+route cluster(R=10)	article	adhd__medlineplus.txt#q177	1000
+route cluster(R=10)	article	adhd__medlineplus.txt#q178	1000
+route cluster(R=10)	article	adhd__medlineplus.txt#q179	1000
+route cluster(R=10)	article	insomnia__medlineplus.txt#q180	1000
+route cluster(R=10)	article	insomnia__medlineplus.txt#q181	1000
+route cluster(R=10)	article	insomnia__medlineplus.txt#q182	1000
+route cluster(R=10)	article	sleep_apnea__medlineplus.txt#q183	1000
+route cluster(R=10)	article	sleep_apnea__medlineplus.txt#q184	1000
+route cluster(R=10)	article	sleep_apnea__medlineplus.txt#q185	1000
+route cluster(R=10)	article	rheumatoid_arthritis__medlineplus.txt#q186	1000
+route cluster(R=10)	article	rheumatoid_arthritis__medlineplus.txt#q187	1000
+route cluster(R=10)	article	rheumatoid_arthritis__medlineplus.txt#q188	1000
+route cluster(R=10)	article	osteoarthritis__medlineplus.txt#q189	1000
+route cluster(R=10)	article	osteoarthritis__medlineplus.txt#q190	1000
+route cluster(R=10)	article	osteoarthritis__medlineplus.txt#q191	1000
+route cluster(R=10)	article	gout__medlineplus.txt#q192	1000
+route cluster(R=10)	article	gout__medlineplus.txt#q193	1000
+route cluster(R=10)	article	gout__medlineplus.txt#q194	1000
+route cluster(R=10)	article	osteoporosis__medlineplus.txt#q195	1000
+route cluster(R=10)	article	osteoporosis__medlineplus.txt#q196	1000
+route cluster(R=10)	article	osteoporosis__medlineplus.txt#q197	1000
+route cluster(R=10)	article	lupus__medlineplus.txt#q198	1000
+route cluster(R=10)	article	lupus__medlineplus.txt#q199	1000
+route cluster(R=10)	article	lupus__medlineplus.txt#q200	1000
+route cluster(R=10)	article	fibromyalgia__medlineplus.txt#q201	1000
+route cluster(R=10)	article	fibromyalgia__medlineplus.txt#q202	1000
+route cluster(R=10)	article	fibromyalgia__medlineplus.txt#q203	1000
+route cluster(R=10)	article	carpal_tunnel__medlineplus.txt#q204	1000
+route cluster(R=10)	article	carpal_tunnel__medlineplus.txt#q205	1000
+route cluster(R=10)	article	carpal_tunnel__medlineplus.txt#q206	1000
+route cluster(R=10)	article	sciatica__medlineplus.txt#q207	1000
+route cluster(R=10)	article	sciatica__medlineplus.txt#q208	1000
+route cluster(R=10)	article	sciatica__medlineplus.txt#q209	1000
+route cluster(R=10)	article	psoriasis__medlineplus.txt#q210	1000
+route cluster(R=10)	article	psoriasis__medlineplus.txt#q211	1000
+route cluster(R=10)	article	psoriasis__medlineplus.txt#q212	1000
+route cluster(R=10)	article	eczema__medlineplus.txt#q213	1000
+route cluster(R=10)	article	eczema__medlineplus.txt#q214	1000
+route cluster(R=10)	article	eczema__medlineplus.txt#q215	1000
+route cluster(R=10)	article	shingles__medlineplus.txt#q216	1000
+route cluster(R=10)	article	shingles__medlineplus.txt#q217	1000
+route cluster(R=10)	article	shingles__medlineplus.txt#q218	1000
+route cluster(R=10)	article	chickenpox__medlineplus.txt#q219	1000
+route cluster(R=10)	article	chickenpox__medlineplus.txt#q220	1000
+route cluster(R=10)	article	chickenpox__medlineplus.txt#q221	1000
+route cluster(R=10)	article	measles__medlineplus.txt#q222	1000
+route cluster(R=10)	article	measles__medlineplus.txt#q223	1000
+route cluster(R=10)	article	measles__medlineplus.txt#q224	1000
+route cluster(R=10)	article	mumps__medlineplus.txt#q225	1000
+route cluster(R=10)	article	mumps__medlineplus.txt#q226	1000
+route cluster(R=10)	article	mumps__medlineplus.txt#q227	1000
+route cluster(R=10)	article	mononucleosis__medlineplus.txt#q228	1000
+route cluster(R=10)	article	mononucleosis__medlineplus.txt#q229	1000
+route cluster(R=10)	article	mononucleosis__medlineplus.txt#q230	1000
+route cluster(R=10)	article	lyme_disease__medlineplus.txt#q231	1000
+route cluster(R=10)	article	lyme_disease__medlineplus.txt#q232	1000
+route cluster(R=10)	article	lyme_disease__medlineplus.txt#q233	1000
+route cluster(R=10)	article	malaria__medlineplus.txt#q234	1000
+route cluster(R=10)	article	malaria__medlineplus.txt#q235	1000
+route cluster(R=10)	article	malaria__medlineplus.txt#q236	1000
+route cluster(R=10)	article	dengue__medlineplus.txt#q237	1000
+route cluster(R=10)	article	dengue__medlineplus.txt#q238	1000
+route cluster(R=10)	article	dengue__medlineplus.txt#q239	1000
+route cluster(R=10)	article	hiv__medlineplus.txt#q240	1000
+route cluster(R=10)	article	hiv__medlineplus.txt#q241	1000
+route cluster(R=10)	article	hiv__medlineplus.txt#q242	1000
+route cluster(R=10)	article	sepsis__medlineplus.txt#q243	1000
+route cluster(R=10)	article	sepsis__medlineplus.txt#q244	1000
+route cluster(R=10)	article	sepsis__medlineplus.txt#q245	1000
+route cluster(R=10)	article	food_poisoning__medlineplus.txt#q246	1000
+route cluster(R=10)	article	food_poisoning__medlineplus.txt#q247	1000
+route cluster(R=10)	article	food_poisoning__medlineplus.txt#q248	1000
+route cluster(R=10)	article	anaphylaxis__medlineplus.txt#q249	1000
+route cluster(R=10)	article	anaphylaxis__medlineplus.txt#q250	1000
+route cluster(R=10)	article	anaphylaxis__medlineplus.txt#q251	1000
+route cluster(R=10)	article	glaucoma__medlineplus.txt#q252	1000
+route cluster(R=10)	article	glaucoma__medlineplus.txt#q253	1000
+route cluster(R=10)	article	glaucoma__medlineplus.txt#q254	1000
+route cluster(R=10)	article	cataract__medlineplus.txt#q255	1
+route cluster(R=10)	article	cataract__medlineplus.txt#q256	1000
+route cluster(R=10)	article	cataract__medlineplus.txt#q257	1000
+route cluster(R=10)	article	macular_degeneration__medlineplus.txt#q258	1000
+route cluster(R=10)	article	macular_degeneration__medlineplus.txt#q259	1000
+route cluster(R=10)	article	macular_degeneration__medlineplus.txt#q260	1000
+route cluster(R=10)	article	endometriosis__medlineplus.txt#q261	1000
+route cluster(R=10)	article	endometriosis__medlineplus.txt#q262	1000
+route cluster(R=10)	article	endometriosis__medlineplus.txt#q263	1000
+route cluster(R=10)	article	pcos__medlineplus.txt#q264	1000
+route cluster(R=10)	article	pcos__medlineplus.txt#q265	1
+route cluster(R=10)	article	pcos__medlineplus.txt#q266	1000
+route cluster(R=10)	article	lung_cancer__medlineplus.txt#q267	1000
+route cluster(R=10)	article	lung_cancer__medlineplus.txt#q268	1000
+route cluster(R=10)	article	lung_cancer__medlineplus.txt#q269	1000
+route cluster(R=10)	article	breast_cancer__medlineplus.txt#q270	1
+route cluster(R=10)	article	breast_cancer__medlineplus.txt#q271	1000
+route cluster(R=10)	article	breast_cancer__medlineplus.txt#q272	2
+route cluster(R=10)	article	colorectal_cancer__medlineplus.txt#q273	1000
+route cluster(R=10)	article	colorectal_cancer__medlineplus.txt#q274	1000
+route cluster(R=10)	article	colorectal_cancer__medlineplus.txt#q275	1000
+route cluster(R=10)	article	leukemia__medlineplus.txt#q276	1000
+route cluster(R=10)	article	leukemia__medlineplus.txt#q277	1000
+route cluster(R=10)	article	leukemia__medlineplus.txt#q278	1000
+route cluster(R=10)	article	melanoma__medlineplus.txt#q279	1000
+route cluster(R=10)	article	melanoma__medlineplus.txt#q280	1000
+route cluster(R=10)	article	melanoma__medlineplus.txt#q281	1000
+route cluster(R=10)	article	prostate_cancer__medlineplus.txt#q282	1000
+route cluster(R=10)	article	prostate_cancer__medlineplus.txt#q283	1000
+route cluster(R=10)	article	prostate_cancer__medlineplus.txt#q284	1000
+route cluster(R=10)	article	heat_stroke__medlineplus.txt#q285	1000
+route cluster(R=10)	article	heat_stroke__medlineplus.txt#q286	1000
+route cluster(R=10)	article	heat_stroke__medlineplus.txt#q287	1000
+route cluster(R=10)	article	dehydration__medlineplus.txt#q288	1000
+route cluster(R=10)	article	dehydration__medlineplus.txt#q289	1000
+route cluster(R=10)	article	dehydration__medlineplus.txt#q290	1000
+route cluster(R=10)	article	scabies__medlineplus.txt#q291	1000
+route cluster(R=10)	article	scabies__medlineplus.txt#q292	1000
+route cluster(R=10)	article	scabies__medlineplus.txt#q293	1000
+route cluster(R=10)	article	whooping_cough__medlineplus.txt#q294	2
+route cluster(R=10)	article	whooping_cough__medlineplus.txt#q295	1000
+route cluster(R=10)	article	whooping_cough__medlineplus.txt#q296	1000
+route words(R=10)	article	asthma__medlineplus.txt#q0	1000
+route words(R=10)	article	asthma__medlineplus.txt#q1	1000
+route words(R=10)	article	asthma__medlineplus.txt#q2	1000
+route words(R=10)	article	pneumonia__medlineplus.txt#q3	1
+route words(R=10)	article	pneumonia__medlineplus.txt#q4	1000
+route words(R=10)	article	pneumonia__medlineplus.txt#q5	4
+route words(R=10)	article	influenza__medlineplus.txt#q6	1000
+route words(R=10)	article	influenza__medlineplus.txt#q7	1000
+route words(R=10)	article	influenza__medlineplus.txt#q8	1000
+route words(R=10)	article	common_cold__medlineplus.txt#q9	1000
+route words(R=10)	article	common_cold__medlineplus.txt#q10	2
+route words(R=10)	article	common_cold__medlineplus.txt#q11	1000
+route words(R=10)	article	tuberculosis__medlineplus.txt#q12	1000
+route words(R=10)	article	tuberculosis__medlineplus.txt#q13	1000
+route words(R=10)	article	tuberculosis__medlineplus.txt#q14	1000
+route words(R=10)	article	bronchitis__medlineplus.txt#q15	1000
+route words(R=10)	article	bronchitis__medlineplus.txt#q16	1000
+route words(R=10)	article	bronchitis__medlineplus.txt#q17	1000
+route words(R=10)	article	copd__medlineplus.txt#q18	1000
+route words(R=10)	article	copd__medlineplus.txt#q19	1000
+route words(R=10)	article	copd__medlineplus.txt#q20	1000
+route words(R=10)	article	covid19__medlineplus.txt#q21	1000
+route words(R=10)	article	covid19__medlineplus.txt#q22	1000
+route words(R=10)	article	covid19__medlineplus.txt#q23	1000
+route words(R=10)	article	sinusitis__medlineplus.txt#q24	1000
+route words(R=10)	article	sinusitis__medlineplus.txt#q25	1000
+route words(R=10)	article	sinusitis__medlineplus.txt#q26	1000
+route words(R=10)	article	strep_throat__wikipedia.txt#q27	1000
+route words(R=10)	article	strep_throat__wikipedia.txt#q28	1000
+route words(R=10)	article	strep_throat__wikipedia.txt#q29	1
+route words(R=10)	article	tonsillitis__medlineplus.txt#q30	1
+route words(R=10)	article	tonsillitis__medlineplus.txt#q31	1
+route words(R=10)	article	tonsillitis__medlineplus.txt#q32	3
+route words(R=10)	article	ear_infection__medlineplus.txt#q33	1
+route words(R=10)	article	ear_infection__medlineplus.txt#q34	2
+route words(R=10)	article	ear_infection__medlineplus.txt#q35	1000
+route words(R=10)	article	conjunctivitis__medlineplus.txt#q36	1000
+route words(R=10)	article	conjunctivitis__medlineplus.txt#q37	1000
+route words(R=10)	article	conjunctivitis__medlineplus.txt#q38	1000
+route words(R=10)	article	allergic_rhinitis__medlineplus.txt#q39	1000
+route words(R=10)	article	allergic_rhinitis__medlineplus.txt#q40	1
+route words(R=10)	article	allergic_rhinitis__medlineplus.txt#q41	1000
+route words(R=10)	article	appendicitis__medlineplus.txt#q42	1000
+route words(R=10)	article	appendicitis__medlineplus.txt#q43	1000
+route words(R=10)	article	appendicitis__medlineplus.txt#q44	1000
+route words(R=10)	article	gallstones__medlineplus.txt#q45	1000
+route words(R=10)	article	gallstones__medlineplus.txt#q46	1000
+route words(R=10)	article	gallstones__medlineplus.txt#q47	1000
+route words(R=10)	article	pancreatitis__medlineplus.txt#q48	1000
+route words(R=10)	article	pancreatitis__medlineplus.txt#q49	1000
+route words(R=10)	article	pancreatitis__medlineplus.txt#q50	1000
+route words(R=10)	article	gastroenteritis__medlineplus.txt#q51	1000
+route words(R=10)	article	gastroenteritis__medlineplus.txt#q52	1000
+route words(R=10)	article	gastroenteritis__medlineplus.txt#q53	1000
+route words(R=10)	article	peptic_ulcer__medlineplus.txt#q54	1000
+route words(R=10)	article	peptic_ulcer__medlineplus.txt#q55	1000
+route words(R=10)	article	peptic_ulcer__medlineplus.txt#q56	1000
+route words(R=10)	article	gerd__medlineplus.txt#q57	1000
+route words(R=10)	article	gerd__medlineplus.txt#q58	1000
+route words(R=10)	article	gerd__medlineplus.txt#q59	1000
+route words(R=10)	article	ibs__medlineplus.txt#q60	1000
+route words(R=10)	article	ibs__medlineplus.txt#q61	1000
+route words(R=10)	article	ibs__medlineplus.txt#q62	1000
+route words(R=10)	article	crohns__medlineplus.txt#q63	2
+route words(R=10)	article	crohns__medlineplus.txt#q64	1000
+route words(R=10)	article	crohns__medlineplus.txt#q65	1000
+route words(R=10)	article	ulcerative_colitis__medlineplus.txt#q66	1000
+route words(R=10)	article	ulcerative_colitis__medlineplus.txt#q67	1000
+route words(R=10)	article	ulcerative_colitis__medlineplus.txt#q68	1000
+route words(R=10)	article	celiac__medlineplus.txt#q69	6
+route words(R=10)	article	celiac__medlineplus.txt#q70	1
+route words(R=10)	article	celiac__medlineplus.txt#q71	2
+route words(R=10)	article	hepatitis__medlineplus.txt#q72	1000
+route words(R=10)	article	hepatitis__medlineplus.txt#q73	1000
+route words(R=10)	article	hepatitis__medlineplus.txt#q74	1000
+route words(R=10)	article	cirrhosis__medlineplus.txt#q75	1000
+route words(R=10)	article	cirrhosis__medlineplus.txt#q76	1000
+route words(R=10)	article	cirrhosis__medlineplus.txt#q77	1000
+route words(R=10)	article	hemorrhoids__medlineplus.txt#q78	1
+route words(R=10)	article	hemorrhoids__medlineplus.txt#q79	1000
+route words(R=10)	article	hemorrhoids__medlineplus.txt#q80	2
+route words(R=10)	article	kidney_stones__medlineplus.txt#q81	1000
+route words(R=10)	article	kidney_stones__medlineplus.txt#q82	1000
+route words(R=10)	article	kidney_stones__medlineplus.txt#q83	1000
+route words(R=10)	article	uti__medlineplus.txt#q84	1000
+route words(R=10)	article	uti__medlineplus.txt#q85	1000
+route words(R=10)	article	uti__medlineplus.txt#q86	1000
+route words(R=10)	article	chronic_kidney_disease__medlineplus.txt#q87	1000
+route words(R=10)	article	chronic_kidney_disease__medlineplus.txt#q88	1000
+route words(R=10)	article	chronic_kidney_disease__medlineplus.txt#q89	1000
+route words(R=10)	article	bph__medlineplus.txt#q90	1000
+route words(R=10)	article	bph__medlineplus.txt#q91	1000
+route words(R=10)	article	bph__medlineplus.txt#q92	1000
+route words(R=10)	article	type2_diabetes__medlineplus.txt#q93	1000
+route words(R=10)	article	type2_diabetes__medlineplus.txt#q94	5
+route words(R=10)	article	type2_diabetes__medlineplus.txt#q95	4
+route words(R=10)	article	type1_diabetes__medlineplus.txt#q96	1000
+route words(R=10)	article	type1_diabetes__medlineplus.txt#q97	1
+route words(R=10)	article	type1_diabetes__medlineplus.txt#q98	1000
+route words(R=10)	article	hypothyroidism__medlineplus.txt#q99	1000
+route words(R=10)	article	hypothyroidism__medlineplus.txt#q100	1000
+route words(R=10)	article	hypothyroidism__medlineplus.txt#q101	1000
+route words(R=10)	article	hyperthyroidism__medlineplus.txt#q102	1000
+route words(R=10)	article	hyperthyroidism__medlineplus.txt#q103	1000
+route words(R=10)	article	hyperthyroidism__medlineplus.txt#q104	1000
+route words(R=10)	article	anemia__medlineplus.txt#q105	1000
+route words(R=10)	article	anemia__medlineplus.txt#q106	1000
+route words(R=10)	article	anemia__medlineplus.txt#q107	1000
+route words(R=10)	article	hypertension__medlineplus.txt#q108	1000
+route words(R=10)	article	hypertension__medlineplus.txt#q109	1000
+route words(R=10)	article	hypertension__medlineplus.txt#q110	1000
+route words(R=10)	article	heart_attack__medlineplus.txt#q111	1000
+route words(R=10)	article	heart_attack__medlineplus.txt#q112	1000
+route words(R=10)	article	heart_attack__medlineplus.txt#q113	1000
+route words(R=10)	article	heart_failure__medlineplus.txt#q114	1000
+route words(R=10)	article	heart_failure__medlineplus.txt#q115	1000
+route words(R=10)	article	heart_failure__medlineplus.txt#q116	1000
+route words(R=10)	article	atrial_fibrillation__medlineplus.txt#q117	5
+route words(R=10)	article	atrial_fibrillation__medlineplus.txt#q118	1000
+route words(R=10)	article	atrial_fibrillation__medlineplus.txt#q119	1000
+route words(R=10)	article	angina__medlineplus.txt#q120	1000
+route words(R=10)	article	angina__medlineplus.txt#q121	1000
+route words(R=10)	article	angina__medlineplus.txt#q122	1000
+route words(R=10)	article	stroke__medlineplus.txt#q123	5
+route words(R=10)	article	stroke__medlineplus.txt#q124	3
+route words(R=10)	article	stroke__medlineplus.txt#q125	2
+route words(R=10)	article	dvt__medlineplus.txt#q126	8
+route words(R=10)	article	dvt__medlineplus.txt#q127	1000
+route words(R=10)	article	dvt__medlineplus.txt#q128	2
+route words(R=10)	article	pulmonary_embolism__medlineplus.txt#q129	1000
+route words(R=10)	article	pulmonary_embolism__medlineplus.txt#q130	1000
+route words(R=10)	article	pulmonary_embolism__medlineplus.txt#q131	1000
+route words(R=10)	article	varicose_veins__medlineplus.txt#q132	1000
+route words(R=10)	article	varicose_veins__medlineplus.txt#q133	1000
+route words(R=10)	article	varicose_veins__medlineplus.txt#q134	1000
+route words(R=10)	article	migraine__medlineplus.txt#q135	1
+route words(R=10)	article	migraine__medlineplus.txt#q136	6
+route words(R=10)	article	migraine__medlineplus.txt#q137	1000
+route words(R=10)	article	epilepsy__medlineplus.txt#q138	1000
+route words(R=10)	article	epilepsy__medlineplus.txt#q139	1000
+route words(R=10)	article	epilepsy__medlineplus.txt#q140	1000
+route words(R=10)	article	parkinsons__medlineplus.txt#q141	1000
+route words(R=10)	article	parkinsons__medlineplus.txt#q142	1000
+route words(R=10)	article	parkinsons__medlineplus.txt#q143	1000
+route words(R=10)	article	alzheimers__medlineplus.txt#q144	1000
+route words(R=10)	article	alzheimers__medlineplus.txt#q145	1000
+route words(R=10)	article	alzheimers__medlineplus.txt#q146	1000
+route words(R=10)	article	multiple_sclerosis__medlineplus.txt#q147	1000
+route words(R=10)	article	multiple_sclerosis__medlineplus.txt#q148	1000
+route words(R=10)	article	multiple_sclerosis__medlineplus.txt#q149	1000
+route words(R=10)	article	meningitis__medlineplus.txt#q150	1000
+route words(R=10)	article	meningitis__medlineplus.txt#q151	1000
+route words(R=10)	article	meningitis__medlineplus.txt#q152	1000
+route words(R=10)	article	concussion__medlineplus.txt#q153	1000
+route words(R=10)	article	concussion__medlineplus.txt#q154	4
+route words(R=10)	article	concussion__medlineplus.txt#q155	1000
+route words(R=10)	article	bell_palsy__medlineplus.txt#q156	6
+route words(R=10)	article	bell_palsy__medlineplus.txt#q157	1
+route words(R=10)	article	bell_palsy__medlineplus.txt#q158	2
+route words(R=10)	article	vertigo__medlineplus.txt#q159	1000
+route words(R=10)	article	vertigo__medlineplus.txt#q160	1000
+route words(R=10)	article	vertigo__medlineplus.txt#q161	1000
+route words(R=10)	article	tinnitus__medlineplus.txt#q162	1000
+route words(R=10)	article	tinnitus__medlineplus.txt#q163	3
+route words(R=10)	article	tinnitus__medlineplus.txt#q164	1000
+route words(R=10)	article	depression__medlineplus.txt#q165	4
+route words(R=10)	article	depression__medlineplus.txt#q166	10
+route words(R=10)	article	depression__medlineplus.txt#q167	1000
+route words(R=10)	article	anxiety__medlineplus.txt#q168	2
+route words(R=10)	article	anxiety__medlineplus.txt#q169	1000
+route words(R=10)	article	anxiety__medlineplus.txt#q170	2
+route words(R=10)	article	bipolar__medlineplus.txt#q171	1000
+route words(R=10)	article	bipolar__medlineplus.txt#q172	1000
+route words(R=10)	article	bipolar__medlineplus.txt#q173	1000
+route words(R=10)	article	schizophrenia__medlineplus.txt#q174	1000
+route words(R=10)	article	schizophrenia__medlineplus.txt#q175	1000
+route words(R=10)	article	schizophrenia__medlineplus.txt#q176	1000
+route words(R=10)	article	adhd__medlineplus.txt#q177	2
+route words(R=10)	article	adhd__medlineplus.txt#q178	6
+route words(R=10)	article	adhd__medlineplus.txt#q179	2
+route words(R=10)	article	insomnia__medlineplus.txt#q180	1000
+route words(R=10)	article	insomnia__medlineplus.txt#q181	1000
+route words(R=10)	article	insomnia__medlineplus.txt#q182	1000
+route words(R=10)	article	sleep_apnea__medlineplus.txt#q183	1
+route words(R=10)	article	sleep_apnea__medlineplus.txt#q184	6
+route words(R=10)	article	sleep_apnea__medlineplus.txt#q185	1000
+route words(R=10)	article	rheumatoid_arthritis__medlineplus.txt#q186	1000
+route words(R=10)	article	rheumatoid_arthritis__medlineplus.txt#q187	1000
+route words(R=10)	article	rheumatoid_arthritis__medlineplus.txt#q188	1000
+route words(R=10)	article	osteoarthritis__medlineplus.txt#q189	1000
+route words(R=10)	article	osteoarthritis__medlineplus.txt#q190	1000
+route words(R=10)	article	osteoarthritis__medlineplus.txt#q191	1000
+route words(R=10)	article	gout__medlineplus.txt#q192	1000
+route words(R=10)	article	gout__medlineplus.txt#q193	1000
+route words(R=10)	article	gout__medlineplus.txt#q194	1000
+route words(R=10)	article	osteoporosis__medlineplus.txt#q195	6
+route words(R=10)	article	osteoporosis__medlineplus.txt#q196	1000
+route words(R=10)	article	osteoporosis__medlineplus.txt#q197	5
+route words(R=10)	article	lupus__medlineplus.txt#q198	1000
+route words(R=10)	article	lupus__medlineplus.txt#q199	1000
+route words(R=10)	article	lupus__medlineplus.txt#q200	1000
+route words(R=10)	article	fibromyalgia__medlineplus.txt#q201	1000
+route words(R=10)	article	fibromyalgia__medlineplus.txt#q202	1000
+route words(R=10)	article	fibromyalgia__medlineplus.txt#q203	1000
+route words(R=10)	article	carpal_tunnel__medlineplus.txt#q204	1000
+route words(R=10)	article	carpal_tunnel__medlineplus.txt#q205	1000
+route words(R=10)	article	carpal_tunnel__medlineplus.txt#q206	1000
+route words(R=10)	article	sciatica__medlineplus.txt#q207	1000
+route words(R=10)	article	sciatica__medlineplus.txt#q208	1000
+route words(R=10)	article	sciatica__medlineplus.txt#q209	1000
+route words(R=10)	article	psoriasis__medlineplus.txt#q210	1
+route words(R=10)	article	psoriasis__medlineplus.txt#q211	1
+route words(R=10)	article	psoriasis__medlineplus.txt#q212	2
+route words(R=10)	article	eczema__medlineplus.txt#q213	1000
+route words(R=10)	article	eczema__medlineplus.txt#q214	1000
+route words(R=10)	article	eczema__medlineplus.txt#q215	1000
+route words(R=10)	article	shingles__medlineplus.txt#q216	1000
+route words(R=10)	article	shingles__medlineplus.txt#q217	1000
+route words(R=10)	article	shingles__medlineplus.txt#q218	1000
+route words(R=10)	article	chickenpox__medlineplus.txt#q219	1000
+route words(R=10)	article	chickenpox__medlineplus.txt#q220	1000
+route words(R=10)	article	chickenpox__medlineplus.txt#q221	1000
+route words(R=10)	article	measles__medlineplus.txt#q222	1
+route words(R=10)	article	measles__medlineplus.txt#q223	1000
+route words(R=10)	article	measles__medlineplus.txt#q224	1000
+route words(R=10)	article	mumps__medlineplus.txt#q225	1000
+route words(R=10)	article	mumps__medlineplus.txt#q226	1000
+route words(R=10)	article	mumps__medlineplus.txt#q227	1000
+route words(R=10)	article	mononucleosis__medlineplus.txt#q228	1000
+route words(R=10)	article	mononucleosis__medlineplus.txt#q229	1000
+route words(R=10)	article	mononucleosis__medlineplus.txt#q230	1000
+route words(R=10)	article	lyme_disease__medlineplus.txt#q231	1000
+route words(R=10)	article	lyme_disease__medlineplus.txt#q232	1000
+route words(R=10)	article	lyme_disease__medlineplus.txt#q233	3
+route words(R=10)	article	malaria__medlineplus.txt#q234	1000
+route words(R=10)	article	malaria__medlineplus.txt#q235	1000
+route words(R=10)	article	malaria__medlineplus.txt#q236	1000
+route words(R=10)	article	dengue__medlineplus.txt#q237	1000
+route words(R=10)	article	dengue__medlineplus.txt#q238	1000
+route words(R=10)	article	dengue__medlineplus.txt#q239	1000
+route words(R=10)	article	hiv__medlineplus.txt#q240	1
+route words(R=10)	article	hiv__medlineplus.txt#q241	1000
+route words(R=10)	article	hiv__medlineplus.txt#q242	7
+route words(R=10)	article	sepsis__medlineplus.txt#q243	1000
+route words(R=10)	article	sepsis__medlineplus.txt#q244	1
+route words(R=10)	article	sepsis__medlineplus.txt#q245	1000
+route words(R=10)	article	food_poisoning__medlineplus.txt#q246	1000
+route words(R=10)	article	food_poisoning__medlineplus.txt#q247	1000
+route words(R=10)	article	food_poisoning__medlineplus.txt#q248	1000
+route words(R=10)	article	anaphylaxis__medlineplus.txt#q249	1
+route words(R=10)	article	anaphylaxis__medlineplus.txt#q250	1000
+route words(R=10)	article	anaphylaxis__medlineplus.txt#q251	1000
+route words(R=10)	article	glaucoma__medlineplus.txt#q252	1000
+route words(R=10)	article	glaucoma__medlineplus.txt#q253	1000
+route words(R=10)	article	glaucoma__medlineplus.txt#q254	1000
+route words(R=10)	article	cataract__medlineplus.txt#q255	1
+route words(R=10)	article	cataract__medlineplus.txt#q256	1
+route words(R=10)	article	cataract__medlineplus.txt#q257	5
+route words(R=10)	article	macular_degeneration__medlineplus.txt#q258	1
+route words(R=10)	article	macular_degeneration__medlineplus.txt#q259	1000
+route words(R=10)	article	macular_degeneration__medlineplus.txt#q260	1000
+route words(R=10)	article	endometriosis__medlineplus.txt#q261	1000
+route words(R=10)	article	endometriosis__medlineplus.txt#q262	1
+route words(R=10)	article	endometriosis__medlineplus.txt#q263	8
+route words(R=10)	article	pcos__medlineplus.txt#q264	1000
+route words(R=10)	article	pcos__medlineplus.txt#q265	1
+route words(R=10)	article	pcos__medlineplus.txt#q266	2
+route words(R=10)	article	lung_cancer__medlineplus.txt#q267	1000
+route words(R=10)	article	lung_cancer__medlineplus.txt#q268	1000
+route words(R=10)	article	lung_cancer__medlineplus.txt#q269	1000
+route words(R=10)	article	breast_cancer__medlineplus.txt#q270	1
+route words(R=10)	article	breast_cancer__medlineplus.txt#q271	1
+route words(R=10)	article	breast_cancer__medlineplus.txt#q272	2
+route words(R=10)	article	colorectal_cancer__medlineplus.txt#q273	1000
+route words(R=10)	article	colorectal_cancer__medlineplus.txt#q274	1000
+route words(R=10)	article	colorectal_cancer__medlineplus.txt#q275	1000
+route words(R=10)	article	leukemia__medlineplus.txt#q276	1000
+route words(R=10)	article	leukemia__medlineplus.txt#q277	1000
+route words(R=10)	article	leukemia__medlineplus.txt#q278	3
+route words(R=10)	article	melanoma__medlineplus.txt#q279	1
+route words(R=10)	article	melanoma__medlineplus.txt#q280	1000
+route words(R=10)	article	melanoma__medlineplus.txt#q281	2
+route words(R=10)	article	prostate_cancer__medlineplus.txt#q282	1000
+route words(R=10)	article	prostate_cancer__medlineplus.txt#q283	1000
+route words(R=10)	article	prostate_cancer__medlineplus.txt#q284	1000
+route words(R=10)	article	heat_stroke__medlineplus.txt#q285	1000
+route words(R=10)	article	heat_stroke__medlineplus.txt#q286	1000
+route words(R=10)	article	heat_stroke__medlineplus.txt#q287	1000
+route words(R=10)	article	dehydration__medlineplus.txt#q288	1000
+route words(R=10)	article	dehydration__medlineplus.txt#q289	1
+route words(R=10)	article	dehydration__medlineplus.txt#q290	3
+route words(R=10)	article	scabies__medlineplus.txt#q291	1000
+route words(R=10)	article	scabies__medlineplus.txt#q292	1000
+route words(R=10)	article	scabies__medlineplus.txt#q293	1000
+route words(R=10)	article	whooping_cough__medlineplus.txt#q294	2
+route words(R=10)	article	whooping_cough__medlineplus.txt#q295	2
+route words(R=10)	article	whooping_cough__medlineplus.txt#q296	1000
