@@ -1,0 +1,281 @@
+method	type	query	rank
+bm25	article	Apple_Inc..txt#q0	4
+bm25	article	Apple_Inc..txt#q1	1000
+bm25	article	Apple_Inc..txt#q2	3
+bm25	article	Apple_Inc..txt#q3	9
+bm25	article	Apple_Inc..txt#q4	5
+bm25	article	Apple_Inc..txt#q5	2
+bm25	article	Apple_Inc..txt#q6	10
+bm25	article	Apple_Inc..txt#q7	3
+bm25	article	Apple_Inc..txt#q8	4
+bm25	article	Apple_Inc..txt#q9	3
+bm25	article	Apple_Inc..txt#q10	6
+bm25	article	Apple_Inc..txt#q11	3
+bm25	article	Apple_Inc..txt#q12	14
+bm25	article	Apple_Inc..txt#q13	7
+bm25	article	Apple_Inc..txt#q14	16
+bm25	article	Apple_Inc..txt#q15	1000
+bm25	article	Apple_Inc..txt#q16	3
+bm25	article	Apple_Inc..txt#q17	32
+bm25	article	Apple_Inc..txt#q18	11
+bm25	article	Apple_Inc..txt#q19	7
+bm25	article	Apple.txt#q20	7
+bm25	article	Apple.txt#q21	29
+bm25	article	Apple.txt#q22	2
+bm25	article	Apple.txt#q23	22
+bm25	article	Apple.txt#q24	8
+bm25	article	Apple.txt#q25	11
+bm25	article	Apple.txt#q26	4
+bm25	article	Apple.txt#q27	1
+bm25	article	Apple.txt#q28	14
+bm25	article	Apple.txt#q29	5
+bm25	article	Apple.txt#q30	9
+bm25	article	Apple.txt#q31	3
+bm25	article	Apple.txt#q32	23
+bm25	article	Apple.txt#q33	2
+bm25	article	Apple.txt#q34	2
+bm25	article	Apple.txt#q35	23
+bm25	article	Apple.txt#q36	5
+bm25	article	Apple.txt#q37	9
+bm25	article	Apple.txt#q38	5
+bm25	article	Apple.txt#q39	10
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q0	4
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q1	1000
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q2	3
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q3	6
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q4	5
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q5	2
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q6	10
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q7	3
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q8	4
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q9	3
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q10	7
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q11	3
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q12	15
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q13	7
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q14	16
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q15	1000
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q16	3
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q17	35
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q18	11
+bm25+ppmi(k=3,a=0.3)	article	Apple_Inc..txt#q19	9
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q20	6
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q21	31
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q22	2
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q23	22
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q24	8
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q25	11
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q26	4
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q27	1
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q28	14
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q29	5
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q30	9
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q31	3
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q32	23
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q33	2
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q34	1
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q35	24
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q36	5
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q37	9
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q38	6
+bm25+ppmi(k=3,a=0.3)	article	Apple.txt#q39	10
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q0	5
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q1	1000
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q2	4
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q3	10
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q4	8
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q5	3
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q6	5
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q7	3
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q8	5
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q9	4
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q10	7
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q11	3
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q12	21
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q13	10
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q14	19
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q15	1000
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q16	4
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q17	1000
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q18	16
+bm25+cluster all(k=3,a=0.3)	article	Apple_Inc..txt#q19	1
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q20	6
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q21	19
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q22	2
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q23	22
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q24	9
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q25	5
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q26	4
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q27	1
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q28	14
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q29	7
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q30	8
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q31	4
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q32	30
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q33	2
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q34	3
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q35	9
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q36	5
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q37	10
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q38	7
+bm25+cluster all(k=3,a=0.3)	article	Apple.txt#q39	15
+route cluster(R=3)	article	Apple_Inc..txt#q0	1000
+route cluster(R=3)	article	Apple_Inc..txt#q1	1000
+route cluster(R=3)	article	Apple_Inc..txt#q2	1000
+route cluster(R=3)	article	Apple_Inc..txt#q3	1000
+route cluster(R=3)	article	Apple_Inc..txt#q4	1000
+route cluster(R=3)	article	Apple_Inc..txt#q5	2
+route cluster(R=3)	article	Apple_Inc..txt#q6	1000
+route cluster(R=3)	article	Apple_Inc..txt#q7	1000
+route cluster(R=3)	article	Apple_Inc..txt#q8	2
+route cluster(R=3)	article	Apple_Inc..txt#q9	1000
+route cluster(R=3)	article	Apple_Inc..txt#q10	1000
+route cluster(R=3)	article	Apple_Inc..txt#q11	1000
+route cluster(R=3)	article	Apple_Inc..txt#q12	1000
+route cluster(R=3)	article	Apple_Inc..txt#q13	1000
+route cluster(R=3)	article	Apple_Inc..txt#q14	1000
+route cluster(R=3)	article	Apple_Inc..txt#q15	1000
+route cluster(R=3)	article	Apple_Inc..txt#q16	1000
+route cluster(R=3)	article	Apple_Inc..txt#q17	1000
+route cluster(R=3)	article	Apple_Inc..txt#q18	1000
+route cluster(R=3)	article	Apple_Inc..txt#q19	1000
+route cluster(R=3)	article	Apple.txt#q20	1000
+route cluster(R=3)	article	Apple.txt#q21	1000
+route cluster(R=3)	article	Apple.txt#q22	1000
+route cluster(R=3)	article	Apple.txt#q23	1000
+route cluster(R=3)	article	Apple.txt#q24	1000
+route cluster(R=3)	article	Apple.txt#q25	1000
+route cluster(R=3)	article	Apple.txt#q26	1000
+route cluster(R=3)	article	Apple.txt#q27	1000
+route cluster(R=3)	article	Apple.txt#q28	1000
+route cluster(R=3)	article	Apple.txt#q29	1000
+route cluster(R=3)	article	Apple.txt#q30	1000
+route cluster(R=3)	article	Apple.txt#q31	1000
+route cluster(R=3)	article	Apple.txt#q32	1000
+route cluster(R=3)	article	Apple.txt#q33	1000
+route cluster(R=3)	article	Apple.txt#q34	1000
+route cluster(R=3)	article	Apple.txt#q35	1000
+route cluster(R=3)	article	Apple.txt#q36	1000
+route cluster(R=3)	article	Apple.txt#q37	1000
+route cluster(R=3)	article	Apple.txt#q38	1000
+route cluster(R=3)	article	Apple.txt#q39	1000
+route words(R=3)	article	Apple_Inc..txt#q0	3
+route words(R=3)	article	Apple_Inc..txt#q1	1000
+route words(R=3)	article	Apple_Inc..txt#q2	1000
+route words(R=3)	article	Apple_Inc..txt#q3	1000
+route words(R=3)	article	Apple_Inc..txt#q4	3
+route words(R=3)	article	Apple_Inc..txt#q5	2
+route words(R=3)	article	Apple_Inc..txt#q6	3
+route words(R=3)	article	Apple_Inc..txt#q7	1000
+route words(R=3)	article	Apple_Inc..txt#q8	2
+route words(R=3)	article	Apple_Inc..txt#q9	1000
+route words(R=3)	article	Apple_Inc..txt#q10	1000
+route words(R=3)	article	Apple_Inc..txt#q11	3
+route words(R=3)	article	Apple_Inc..txt#q12	1000
+route words(R=3)	article	Apple_Inc..txt#q13	1000
+route words(R=3)	article	Apple_Inc..txt#q14	1000
+route words(R=3)	article	Apple_Inc..txt#q15	1000
+route words(R=3)	article	Apple_Inc..txt#q16	2
+route words(R=3)	article	Apple_Inc..txt#q17	1000
+route words(R=3)	article	Apple_Inc..txt#q18	1000
+route words(R=3)	article	Apple_Inc..txt#q19	1000
+route words(R=3)	article	Apple.txt#q20	1000
+route words(R=3)	article	Apple.txt#q21	1000
+route words(R=3)	article	Apple.txt#q22	1000
+route words(R=3)	article	Apple.txt#q23	1000
+route words(R=3)	article	Apple.txt#q24	1000
+route words(R=3)	article	Apple.txt#q25	1000
+route words(R=3)	article	Apple.txt#q26	1000
+route words(R=3)	article	Apple.txt#q27	1000
+route words(R=3)	article	Apple.txt#q28	1000
+route words(R=3)	article	Apple.txt#q29	1000
+route words(R=3)	article	Apple.txt#q30	1000
+route words(R=3)	article	Apple.txt#q31	1000
+route words(R=3)	article	Apple.txt#q32	1000
+route words(R=3)	article	Apple.txt#q33	1000
+route words(R=3)	article	Apple.txt#q34	1000
+route words(R=3)	article	Apple.txt#q35	1000
+route words(R=3)	article	Apple.txt#q36	1000
+route words(R=3)	article	Apple.txt#q37	1000
+route words(R=3)	article	Apple.txt#q38	1000
+route words(R=3)	article	Apple.txt#q39	1000
+route cluster(R=10)	article	Apple_Inc..txt#q0	1000
+route cluster(R=10)	article	Apple_Inc..txt#q1	1000
+route cluster(R=10)	article	Apple_Inc..txt#q2	1000
+route cluster(R=10)	article	Apple_Inc..txt#q3	1000
+route cluster(R=10)	article	Apple_Inc..txt#q4	1000
+route cluster(R=10)	article	Apple_Inc..txt#q5	2
+route cluster(R=10)	article	Apple_Inc..txt#q6	5
+route cluster(R=10)	article	Apple_Inc..txt#q7	2
+route cluster(R=10)	article	Apple_Inc..txt#q8	4
+route cluster(R=10)	article	Apple_Inc..txt#q9	1000
+route cluster(R=10)	article	Apple_Inc..txt#q10	1000
+route cluster(R=10)	article	Apple_Inc..txt#q11	2
+route cluster(R=10)	article	Apple_Inc..txt#q12	1000
+route cluster(R=10)	article	Apple_Inc..txt#q13	1000
+route cluster(R=10)	article	Apple_Inc..txt#q14	1000
+route cluster(R=10)	article	Apple_Inc..txt#q15	1000
+route cluster(R=10)	article	Apple_Inc..txt#q16	3
+route cluster(R=10)	article	Apple_Inc..txt#q17	1000
+route cluster(R=10)	article	Apple_Inc..txt#q18	1000
+route cluster(R=10)	article	Apple_Inc..txt#q19	1
+route cluster(R=10)	article	Apple.txt#q20	1000
+route cluster(R=10)	article	Apple.txt#q21	1000
+route cluster(R=10)	article	Apple.txt#q22	1000
+route cluster(R=10)	article	Apple.txt#q23	1000
+route cluster(R=10)	article	Apple.txt#q24	3
+route cluster(R=10)	article	Apple.txt#q25	1000
+route cluster(R=10)	article	Apple.txt#q26	1000
+route cluster(R=10)	article	Apple.txt#q27	1
+route cluster(R=10)	article	Apple.txt#q28	1000
+route cluster(R=10)	article	Apple.txt#q29	1000
+route cluster(R=10)	article	Apple.txt#q30	1000
+route cluster(R=10)	article	Apple.txt#q31	1000
+route cluster(R=10)	article	Apple.txt#q32	1000
+route cluster(R=10)	article	Apple.txt#q33	1000
+route cluster(R=10)	article	Apple.txt#q34	1000
+route cluster(R=10)	article	Apple.txt#q35	1000
+route cluster(R=10)	article	Apple.txt#q36	4
+route cluster(R=10)	article	Apple.txt#q37	1000
+route cluster(R=10)	article	Apple.txt#q38	1000
+route cluster(R=10)	article	Apple.txt#q39	4
+route words(R=10)	article	Apple_Inc..txt#q0	3
+route words(R=10)	article	Apple_Inc..txt#q1	1000
+route words(R=10)	article	Apple_Inc..txt#q2	3
+route words(R=10)	article	Apple_Inc..txt#q3	5
+route words(R=10)	article	Apple_Inc..txt#q4	4
+route words(R=10)	article	Apple_Inc..txt#q5	2
+route words(R=10)	article	Apple_Inc..txt#q6	4
+route words(R=10)	article	Apple_Inc..txt#q7	3
+route words(R=10)	article	Apple_Inc..txt#q8	3
+route words(R=10)	article	Apple_Inc..txt#q9	2
+route words(R=10)	article	Apple_Inc..txt#q10	4
+route words(R=10)	article	Apple_Inc..txt#q11	3
+route words(R=10)	article	Apple_Inc..txt#q12	1000
+route words(R=10)	article	Apple_Inc..txt#q13	1000
+route words(R=10)	article	Apple_Inc..txt#q14	1000
+route words(R=10)	article	Apple_Inc..txt#q15	1000
+route words(R=10)	article	Apple_Inc..txt#q16	3
+route words(R=10)	article	Apple_Inc..txt#q17	1000
+route words(R=10)	article	Apple_Inc..txt#q18	1000
+route words(R=10)	article	Apple_Inc..txt#q19	1000
+route words(R=10)	article	Apple.txt#q20	1000
+route words(R=10)	article	Apple.txt#q21	8
+route words(R=10)	article	Apple.txt#q22	2
+route words(R=10)	article	Apple.txt#q23	1000
+route words(R=10)	article	Apple.txt#q24	5
+route words(R=10)	article	Apple.txt#q25	1000
+route words(R=10)	article	Apple.txt#q26	4
+route words(R=10)	article	Apple.txt#q27	1
+route words(R=10)	article	Apple.txt#q28	1000
+route words(R=10)	article	Apple.txt#q29	3
+route words(R=10)	article	Apple.txt#q30	6
+route words(R=10)	article	Apple.txt#q31	3
+route words(R=10)	article	Apple.txt#q32	9
+route words(R=10)	article	Apple.txt#q33	2
+route words(R=10)	article	Apple.txt#q34	2
+route words(R=10)	article	Apple.txt#q35	7
+route words(R=10)	article	Apple.txt#q36	4
+route words(R=10)	article	Apple.txt#q37	1000
+route words(R=10)	article	Apple.txt#q38	3
+route words(R=10)	article	Apple.txt#q39	5

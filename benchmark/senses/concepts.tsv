@@ -1,0 +1,13 @@
+# synthetic concept corpus (tools_gen_concept_corpus.py): the polysemous words and their two topics
+current	electricity	electricity_0,electricity_1,electricity_2
+current	ocean	ocean_0,ocean_1,ocean_2
+bank	finance	finance_0,finance_1,finance_2
+bank	ocean	ocean_0,ocean_1,ocean_2
+virus	medicine	medicine_0,medicine_1,medicine_2
+virus	computer	computer_0,computer_1,computer_2
+pitch	music	music_0,music_1,music_2
+pitch	finance	finance_0,finance_1,finance_2
+star	space	space_0,space_1,space_2
+star	music	music_0,music_1,music_2
+cell	medicine	medicine_0,medicine_1,medicine_2
+cell	electricity	electricity_0,electricity_1,electricity_2

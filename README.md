@@ -30,6 +30,7 @@ not have?** All numbers can be reproduced with the tools in this repository.
 | Clusters are more efficient at equal quality | **not confirmed** | raw word routing is better (A@1 0.881) and 6x faster than cluster routing | [5.8](#58-efficiency) |
 | Concepts make results easier to understand | **not confirmed** | judges' accuracy: words 0.642, PPMI 0.675, clusters 0.633 | [5.9](#59-explanations) |
 | The original algorithm (commit 941db8a) was better than the repaired one | **not confirmed** | re-tested with all tests: same verdicts; one weak hint in the hierarchy test (2-4 clusters) | [5.10](#510-the-original-algorithm-re-tested) |
+| Clusters separate the senses of ambiguous words better than PPMI | **not confirmed** | 28 Wikipedia words: cluster vectors 0.79-0.84, PPMI 0.82, paragraph control 0.89; "which Apple?" works with every method (89-91%) | [5.11](#511-ambiguous-words-which-apple) |
 | Two-stage dreaming, epochs, transfer from a general brain | **stable, no gain** | the early two-stage advantage was a side effect of an index bug | [5.4](#54-concept-quality-on-synthetic-data) |
 
 The short version: dreaming can be repaired to produce real concepts. They carry the same knowledge as co-occurrence
@@ -85,8 +86,13 @@ In the human brain, memories are consolidated in sleep: what was experienced dur
 what is already known, and moved into long-term memory, while most details are forgotten. Dreaming in WhAI follows this
 picture (`Brain::dream`, `BrainLevel::dream`). After every paragraph:
 
-1. **Stopwords** are found by a frequency elbow: the words that occur in far more clusters than the rest (`the`, `.`,
-   `a`, ...). Clusters with a stopword in their signature do not take part.
+1. **Stopwords** are found anew for every dreaming pass, by a frequency elbow over the clusters that are in memory
+   right now: the words that occur in far more of them than the rest. Clusters with a stopword in their signature do
+   not take part. This is intended: stopwords depend on the context. In a paragraph about apples, *apple* adds nothing
+   that distinguishes one part of the paragraph from another, so there it is a stopword, together with `the`, `.` and
+   `a`. In the first fruit paragraph of the example below the stopwords are `. apple a the autumn The harvests crisp
+   for market tree`, in a technology paragraph *apple* is one again. The word still stays in the content of every
+   cluster, so it keeps its vector.
 2. **Candidates:** for every word, the clusters that contain it most strongly are compared in pairs. The similarity is
    the share of shared content words, weighted by how similar their shares are and by the size ratio of the two
    clusters (`Cluster::compare`).
@@ -202,6 +208,7 @@ Wikipedia articles it needs about 23 MB instead of 7 GB as a dense matrix, and i
 | dreaming options (all off by default, the original behavior is kept) | `include/brainlevel.hpp`, `whai train-corpus` |
 | check that the default is the original algorithm of commit 941db8a | `tools_original_check.sh`, `tools_original_dump.cpp` |
 | the apple example of section 1 | `tools_gen_apple_corpus.py`, `src/demo_brainlevels.cpp`, `tools_plot_brainlevels.py` |
+| ambiguous words, unseen apple texts | `src/eval_senses.cpp`, `tools_analyze_apple_texts.py` |
 | evaluation tools | `src/eval_*.cpp`, `tools_*.py` |
 
 ## 4 How it was tested
@@ -251,20 +258,24 @@ context words, so they are merged first. The hierarchy rebuilds paragraphs inste
 
 Details: [docs/dreaming-retrieval.md](docs/dreaming-retrieval.md).
 
-### 5.3 Six causes in the merge procedure
+### 5.3 Six mechanisms that keep concepts within one document
 
-| cause | effect | fix (option) |
+Measured against the goal of concepts *across* documents, these mechanisms of the merge procedure stand in the way.
+Most of them are deliberate design decisions for the paragraph-wise consolidation of section 1, not bugs. The options
+switch them off; the default keeps them. The only real bug is the candidate index (last row).
+
+| mechanism | effect on cross-document concepts | option |
 |---|---|---|
 | level 0 is cleared after every paragraph (the short-term memory of the original design) | a pair cluster never saw a second document | `--dream-at-end` |
-| clusters with a stopword in the signature are never merged | 98% of the pairs seen in several articles excluded | `--min-pair-sources 2` keeps only recurring pairs |
+| context stopwords: clusters with a stopword of the current paragraph in the signature are not merged | the pairs that recur across articles mostly contain such words: 98% excluded | `--min-pair-sources 2` keeps only recurring pairs |
 | excluded clusters occupied the "best X per word" places | ~1300 compared pairs per epoch for 32600 clusters | `--prefilter-candidates` |
 | literal overlap similarity, every word counts the same | cross-document pairs score 0.17 (minimum 0.15) | `--cosine` (idf weighted) |
 | "natural cut-off" stopped each epoch after a few merges | e.g. 13 of 107 candidates | `--no-elbow` |
-| **candidate index with one weight-1 entry per pair occurrence** | 336 entries for 23 clusters; arbitrary candidates | `--clean-candidate-index` |
+| **bug: candidate index with one weight-1 entry per pair occurrence** | 336 entries for 23 clusters; arbitrary candidates | `--clean-candidate-index` |
 
 Three decisions matter most for concept quality: a source rule (`--avoid-single-source`; the first rule "a merge must
 add sources" forced cross-topic merges), a size limit (`--max-signature 20`; without it the vector similarities collapse
-into 8 giant clusters), and recurring pairs only. Stricter stopwords changed nothing. Along the way: dreaming was not
+into 8 giant clusters), and recurring pairs only. Corpus-wide stopwords instead of the context stopwords (`--stopword-df`) changed nothing. Along the way: dreaming was not
 deterministic (fixed), the memory was reduced 2-4x with identical results (two-pass collection, no successor tables,
 a vector capacity bug), and `Brain::load` shifted all word indices by one (fixed).
 
@@ -353,8 +364,8 @@ above chance.
 
 ![hierarchy](docs/figures/hierarchy.png)
 
-Higher levels are **broader concepts of the same topic, not more abstract ones**. A pitfall on the way: with the usual
-stopword threshold, the super-topic words were removed as stopwords, which would have biased the test against
+Higher levels are **broader concepts of the same topic, not more abstract ones**. A pitfall on the way: with the corpus-wide
+stopword threshold of the repaired variant (`--stopword-df 0.2`), the super-topic words were removed as stopwords, which would have biased the test against
 abstraction. Details: [docs/hierarchy.md](docs/hierarchy.md).
 
 ### 5.8 Efficiency
@@ -428,6 +439,33 @@ Two variants: **O** = original + determinism fix; **Oi** = O + the fix of the ca
 
 Details: [docs/original-algorithm.md](docs/original-algorithm.md).
 
+### 5.11 Ambiguous words: which Apple?
+
+A word can sit in several clusters, PPMI has only one vector per word. So the clusters should separate the senses of
+an ambiguous word better. Three tests (details: [docs/senses.md](docs/senses.md)):
+
+- **Reading order.** In the apple example of section 1.5, the sense that the original reads first wins the vector of
+  *apple* in 5 of 6 runs (3 seeds x 2 orders). The repaired variant does not depend on the order.
+- **Word sense induction on Wikipedia** (`eval_senses`, 28 words with 2-3 senses such as *field*, *ring*, *network*,
+  *king*, *capital*; truth = topic of the article). Grouping the occurrences by their context, mapped accuracy: PPMI
+  0.823, cluster vectors 0.789 (O), 0.838 (Oi), 0.827 (A4m2), and a paragraph-space control 0.894. Per word, Oi equals
+  PPMI (9 better, 10 worse). An early lead with 9 words was noise.
+- **Which Apple? 80 unseen texts** (written by an independent session, half of them hard: they start with "Apple" and
+  avoid all obvious words). Every method tells the two Apples apart in 89-91% of the texts, plain word search
+  included. The other Apple comes first in only 1-6%.
+
+| unseen apple texts (80) | right article first (A@1) |
+|---|---|
+| BM25 | 0.750 |
+| routing by raw words | 0.762 |
+| **routing through the original clusters (O)** | **0.825** |
+| routing through the repaired clusters (A4m2) | 0.650 |
+
+The one lead for the original algorithm: routing through its clusters finds the right article most often (7 vs. 1
+texts against BM25, p = 0.07; 7 vs. 2 against raw words, p = 0.18). It was also the best cluster variant on the
+article queries (5.6). The effect is small and not significant; a larger test with many articles and several hundred
+unseen texts can settle it.
+
 ---
 
 ## 6 Correlation and causation
@@ -482,7 +520,7 @@ are not more helpful. The things that improved WhAI in this study are exact stat
   - an index bug,
   - a source rule that forced cross-topic merges,
   - unused reserved memory,
-  - stopwords that removed the super-topic signal.
+  - a corpus-wide stopword threshold (repaired variant) that removed the super-topic signal.
 
 ## 8 Conclusion and next steps
 
@@ -521,7 +559,7 @@ python3 tools_gen_apple_corpus.py /tmp/apple && ./demo_brainlevels /tmp/apple or
 
 Detailed documents: [vector-generation](docs/vector-generation.md) · [dreaming-retrieval](docs/dreaming-retrieval.md) ·
 [dreaming-experiment](docs/dreaming-experiment.md) · [hierarchy](docs/hierarchy.md) · [efficiency](docs/efficiency.md) ·
-[explanations](docs/explanations.md) · [original-algorithm](docs/original-algorithm.md)
+[explanations](docs/explanations.md) · [original-algorithm](docs/original-algorithm.md) · [senses](docs/senses.md)
 
 ## Contributing
 

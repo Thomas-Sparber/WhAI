@@ -4,7 +4,9 @@
 Writes <outdir>/fruit_<n>.txt and <outdir>/tech_<n>.txt, one paragraph per line. Both senses use the word "apple"
 and the same function words; everything else comes from the vocabulary of the sense. Deterministic (seed 1).
 
-usage: tools_gen_apple_corpus.py <outdir> [documents per sense=3] [paragraphs per document=8]"""
+usage: tools_gen_apple_corpus.py <outdir> [documents per sense=3] [paragraphs per document=8] [seed=1] [tech-first]
+
+tech-first: name the files a_tech_<n> and b_fruit_<n>, so the technology documents are read first."""
 import os
 import random
 import sys
@@ -50,11 +52,14 @@ def main():
     out = sys.argv[1]
     docs = int(sys.argv[2]) if len(sys.argv) > 2 else 3
     paragraphs = int(sys.argv[3]) if len(sys.argv) > 3 else 8
-    rnd = random.Random(1)
+    seed = int(sys.argv[4]) if len(sys.argv) > 4 else 1
+    tech_first = len(sys.argv) > 5 and sys.argv[5] == "tech-first"
+    rnd = random.Random(seed)
     os.makedirs(out, exist_ok=True)
     for name, vocab in (("fruit", FRUIT), ("tech", TECH)):
         for d in range(docs):
-            with open(os.path.join(out, f"{name}_{d}.txt"), "w") as f:
+            prefix = ("b_" if name == "fruit" else "a_") if tech_first else ""
+            with open(os.path.join(out, f"{prefix}{name}_{d}.txt"), "w") as f:
                 for _ in range(paragraphs):
                     f.write(paragraph(vocab, rnd) + "\n")
     print(f"written {2 * docs} documents with {paragraphs} paragraphs to {out}")
