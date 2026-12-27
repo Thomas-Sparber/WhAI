@@ -28,8 +28,8 @@ There were two causes:
   - `</p>`, `</li>`, `</td>` and similar end tags are implied,
   - an end tag closes the nearest open element with that name, and a stray end tag is ignored.
 
-  It runs in linear time. These rules now live in TinyHTML++ itself (submodule commit `1876223`, branch
-  `robust-parser`, with its own tests: `cd libs/tinyhtmlpp && make test`); `include/htmltree.hpp` only calls it.
+  It runs in linear time. These rules now live in TinyHTML++ itself (commit `1876223` on its `main` branch,
+  with its own tests: `cd libs/tinyhtmlpp && make test`); `include/htmltree.hpp` only calls it.
 - **`include/siteprofile.hpp`**: a *site profile* says where the article is and how it becomes paragraphs:
 
 | key | meaning | Wikipedia | MedlinePlus |
