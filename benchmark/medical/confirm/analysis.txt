@@ -1,0 +1,21 @@
+== A4m2, all queries (300)
+method                             @1     @5    @10    MRR   @1 vs bm25 (only this / only bm25, p)   vs route words(R=3)
+bm25                            0.380  0.690  0.797  0.514                                      
+bm25+ppmi(k=3,a=0.3)            0.383  0.693  0.800  0.517     3/  2 p=1.000                   
+bm25+cluster all(k=3,a=0.3)     0.370  0.703  0.807  0.513    13/ 16 p=0.711                   
+bm25+cluster L2(k=3,a=0.3)      0.370  0.707  0.797  0.512    13/ 16 p=0.711                   
+
+== Oi, all queries (300)
+method                             @1     @5    @10    MRR   @1 vs bm25 (only this / only bm25, p)   vs route words(R=3)
+bm25                            0.380  0.690  0.797  0.514                                      
+bm25+ppmi(k=3,a=0.3)            0.383  0.693  0.800  0.517     3/  2 p=1.000                   
+bm25+cluster all(k=3,a=0.3)     0.393  0.710  0.810  0.528    13/  9 p=0.523                   
+bm25+cluster L2(k=3,a=0.3)      0.373  0.710  0.813  0.518    10/ 12 p=0.832                   
+
+== O, all queries (300)
+method                             @1     @5    @10    MRR   @1 vs bm25 (only this / only bm25, p)   vs route words(R=3)
+bm25                            0.380  0.690  0.797  0.514                                      
+bm25+ppmi(k=3,a=0.3)            0.383  0.693  0.800  0.517     3/  2 p=1.000                   
+bm25+cluster all(k=3,a=0.3)     0.397  0.710  0.813  0.527    12/  7 p=0.359                   
+bm25+cluster L2(k=3,a=0.3)      0.363  0.697  0.793  0.502     8/ 13 p=0.383                   
+

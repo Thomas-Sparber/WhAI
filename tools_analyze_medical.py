@@ -62,6 +62,8 @@ def analyze(out, brains):
         disease_rank = {m: [min(a, b) for a, b in zip(per_source[0][m], per_source[1][m])] for m in methods}
         for subset in ("all", "patient", "clinical"):
             idx = [i for i, (_, style) in enumerate(meta) if subset == "all" or style.startswith(subset)]
+            if not idx or (subset != "all" and len(idx) == len(meta)):
+                continue
             print(f"== {brain}, {subset} queries ({len(idx)})")
             print(f"{'method':30s} {'@1':>6s} {'@5':>6s} {'@10':>6s} {'MRR':>6s}   @1 vs bm25 (only this / only bm25, p)   vs route words(R=3)")
             for m in methods:

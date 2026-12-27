@@ -31,6 +31,7 @@ not have?** All numbers can be reproduced with the tools in this repository.
 | Concepts make results easier to understand | **not confirmed** | judges' accuracy: words 0.642, PPMI 0.675, clusters 0.633 | [5.9](#59-explanations) |
 | The original algorithm (commit 941db8a) was better than the repaired one | **not confirmed** | re-tested with all tests: same verdicts; one weak hint in the hierarchy test (2-4 clusters) | [5.10](#510-the-original-algorithm-re-tested) |
 | Clusters separate the senses of ambiguous words better than PPMI | **not confirmed** | 28 Wikipedia words: cluster vectors 0.79-0.84, PPMI 0.82, paragraph control 0.89; "which Apple?" works with every method (89-91%) | [5.11](#511-ambiguous-words-which-apple) |
+| Concepts help in a dense domain (symptoms in everyday language -> disease, 100 diseases) | **not confirmed** | exploratory @10 gain of cluster expansion (0.896 vs. 0.865) failed the pre-registered test on 300 new queries (0.797-0.813 vs. 0.797, p ≥ 0.27) | [5.12](#512-the-dense-domain-test-symptoms---disease) |
 | Two-stage dreaming, epochs, transfer from a general brain | **stable, no gain** | the early two-stage advantage was a side effect of an index bug | [5.4](#54-concept-quality-on-synthetic-data) |
 
 The short version: dreaming can be repaired to produce real concepts. They carry the same knowledge as co-occurrence
@@ -209,6 +210,9 @@ Wikipedia articles it needs about 23 MB instead of 7 GB as a dense matrix, and i
 | check that the default is the original algorithm of commit 941db8a | `tools_original_check.sh`, `tools_original_dump.cpp` |
 | the apple example of section 1 | `tools_gen_apple_corpus.py`, `src/demo_brainlevels.cpp`, `tools_plot_brainlevels.py` |
 | ambiguous words, unseen apple texts | `src/eval_senses.cpp`, `tools_analyze_apple_texts.py` |
+| crawler: site profiles (content root, excluded parts, stop headings, link rules), a robust HTML parser, bot check detection | `include/siteprofile.hpp`, `include/htmltree.hpp`, `whai crawl-list`, `whai extract` |
+| search with provenance (sources and original passages with URL) | `src/whai_search.cpp` |
+| medical test (100 diseases, 2 sources each) | `medical_conditions.txt`, `tools_build_medical_list.py`, `tools_analyze_medical.py`, `tools_confirm_medical.py` |
 | evaluation tools | `src/eval_*.cpp`, `tools_*.py` |
 
 ## 4 How it was tested
@@ -466,6 +470,56 @@ texts against BM25, p = 0.07; 7 vs. 2 against raw words, p = 0.18). It was also 
 article queries (5.6). The effect is small and not significant; a larger test with many articles and several hundred
 unseen texts can settle it.
 
+### 5.12 The dense domain test: symptoms -> disease
+
+Section 6 names one condition under which concepts should help: dense evidence on the same matter in changing words.
+Medicine is that case. A patient writes "my chest whistles and I can't catch my breath", the textbook says "wheezing"
+and "dyspnea".
+
+**Corpus.** 100 common diseases, each with its Wikipedia article and its MedlinePlus health topic (written by the NLM
+for patients). That is 199 pages, 9,830 paragraphs and 645k words, crawled with the extended crawler (section 3). It was
+trained as O (2:09 h), Oi (2:16 h) and A4m2 (4.5 min).
+
+**Queries.** An independent session wrote 297 descriptions without naming the disease: 2 by patients in everyday
+language and 1 clinical per disease. A disease counts as found at rank r if one of its two pages is at rank r.
+
+| method (297 queries) | disease@1 | @10 | patients @1 | clinical @1 |
+|---|---|---|---|---|
+| BM25 | 0.505 | 0.865 | 0.364 | 0.788 |
+| PPMI expansion | 0.515 | 0.865 | 0.374 | 0.798 |
+| cluster expansion L2: O / Oi / A4m2 | 0.481 / 0.498 / 0.485 | 0.882 / **0.896** / **0.896** | 0.33-0.35 | 0.78-0.79 |
+| routing through the original clusters (R=3) | 0.498 | (cut) | 0.323 | **0.848** |
+
+At rank 1, nothing beats BM25 or PPMI, and patients' everyday language is the hard part. At @10, the cluster expansion
+looked better than BM25 and every PPMI variant (A4m2 on patient queries: 10 better, 0 worse than PPMI, p = 0.002).
+This was one of about 24 comparisons.
+
+**Confirmatory test.** Before new queries existed, the plan was committed (`benchmark/medical/confirmatory_plan.md`):
+- 4 hypotheses on @10, Bonferroni p < 0.0125,
+- no change to brains, corpus or parameters,
+- 300 new everyday descriptions from a new independent session.
+
+| hypothesis | @10 | better / worse | p |
+|---|---|---|---|
+| A4m2 cluster expansion > BM25 | 0.797 vs. 0.797 | 8 / 8 | 1.00 |
+| A4m2 cluster expansion > PPMI | 0.797 vs. 0.800 | 8 / 9 | 1.00 |
+| Oi cluster expansion > BM25 | 0.813 vs. 0.797 | 9 / 4 | 0.27 |
+| Oi cluster expansion > PPMI | 0.813 vs. 0.800 | 8 / 4 | 0.39 |
+
+None is confirmed. The first effect was chance. The dense domain gives the same picture as Wikipedia: the clusters
+equal BM25 and PPMI. What does work is the search with provenance:
+
+```
+$ ./whai_search med_brain "I woke at 3am with my big toe swollen, bright red, hot and so painful ..." --method bm25 --group
+Best matches (grouped):  1. gout  2. crohns  3. bipolar ...
+[1] gout__wikipedia.txt, paragraph 1  https://en.wikipedia.org/wiki/Gout
+    Gout is a form of joint inflammation characterized by recurrent attacks of a painful, red, tender, hot, and
+    swollen joint. ... In about half of cases, the joint at the base of the big toe is affected (podagra). ...
+```
+
+The right disease is among the first 10 of 100 for 80-87% of everyday descriptions, with the exact passage and URL.
+Plain BM25 does this. Details: [docs/medical.md](docs/medical.md).
+
 ---
 
 ## 6 Correlation and causation
@@ -527,11 +581,16 @@ are not more helpful. The things that improved WhAI in this study are exact stat
 The thesis is **not confirmed** in its strong form. The clusters are a working compression of the "every word is a
 dimension" idea. Stored sparsely, that idea needs no compression at this scale, and it is at least as good.
 
+The decisive test of section 6 is done (5.12): in a dense medical domain with queries in everyday language, the
+clusters still equal BM25 and PPMI, and the one exploratory advantage did not survive a pre-registered confirmation.
+As a knowledge base, dreaming has no USP in these tests. What WhAI does well is search with exact provenance, and
+plain statistics carry it.
+
 Next steps that follow from the data:
-1. **A dense domain corpus**, the decisive test of section 6. For example, many documents on the same legal or medical
-   topics in changing words, with queries in everyday language. There concepts should help. If clusters then still
-   equal PPMI, the dreaming has no USP as a knowledge base.
-2. **An MCP knowledge server** on the components that work (BM25, PPMI, article routing, exact provenance).
+1. **Sources in the language of the users** (patient forums, FAQs): the remaining gap in the medical test is
+   vocabulary (rank 1: 36-38% for everyday descriptions), a question of data rather than of the method.
+2. **An MCP knowledge server** on the components that work (BM25, PPMI, article routing, exact provenance,
+   `whai_search`, the crawler with site profiles).
 3. **A merge rule that rewards shared rare context**, if abstraction across topics is the goal (see [docs/hierarchy.md](docs/hierarchy.md)).
 
 ---
@@ -540,7 +599,7 @@ Next steps that follow from the data:
 
 Prerequisites: a C++17 compiler (GCC, Clang or MSVC), [libcurl](https://curl.se/libcurl/), [OpenMP](https://www.openmp.org/).
 Build with `make`. Tests: `make tests` (the crawler tests need network access).
-Evaluation tools: `make eval_nextword eval_generation eval_retrieval eval_clusters eval_concept_retrieval eval_efficiency eval_explain`.
+Evaluation tools: `make eval_nextword eval_generation eval_retrieval eval_clusters eval_concept_retrieval eval_efficiency eval_explain eval_senses demo_brainlevels whai_search`.
 
 ```sh
 ./tools_fetch_corpus.sh                                   # fixed Wikipedia corpus -> corpus/
@@ -553,13 +612,16 @@ Evaluation tools: `make eval_nextword eval_generation eval_retrieval eval_cluste
 ./whai generate "Isaac Newton" --seed 3 --length 40 --explain
 ./whai brain-stats brainfile
 ./whai crawl 15                                           # crawler (English Wikipedia)
+./whai extract https://en.wikipedia.org/wiki/Gout         # check what a site profile extracts
+./whai crawl-list urls.tsv corpus_dir                     # one corpus file per URL (label<TAB>url), sources.tsv
+./whai_search brainfile "symptoms ..." --group --sources corpus_dir/sources.tsv   # sources + passages with URL
 python3 tools_plot_figures.py                             # figures in docs/figures/
 python3 tools_gen_apple_corpus.py /tmp/apple && ./demo_brainlevels /tmp/apple original   # the apple example
 ```
 
 Detailed documents: [vector-generation](docs/vector-generation.md) · [dreaming-retrieval](docs/dreaming-retrieval.md) ·
 [dreaming-experiment](docs/dreaming-experiment.md) · [hierarchy](docs/hierarchy.md) · [efficiency](docs/efficiency.md) ·
-[explanations](docs/explanations.md) · [original-algorithm](docs/original-algorithm.md) · [senses](docs/senses.md)
+[explanations](docs/explanations.md) · [original-algorithm](docs/original-algorithm.md) · [senses](docs/senses.md) · [crawler](docs/crawler.md) · [medical](docs/medical.md)
 
 ## Contributing
 

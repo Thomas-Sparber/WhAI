@@ -1,0 +1,4 @@
+H1: A4m2 cluster L2 vs bm25: @10 0.797 vs 0.797, 8 better / 8 worse, p = 1.0000 -> not confirmed (alpha 0.0125)
+H2: A4m2 cluster L2 vs bm25+ppmi(k=3,a=0.3): @10 0.797 vs 0.800, 8 better / 9 worse, p = 1.0000 -> not confirmed (alpha 0.0125)
+H3: Oi cluster L2 vs bm25: @10 0.813 vs 0.797, 9 better / 4 worse, p = 0.2668 -> not confirmed (alpha 0.0125)
+H4: Oi cluster L2 vs bm25+ppmi(k=3,a=0.3): @10 0.813 vs 0.800, 8 better / 4 worse, p = 0.3877 -> not confirmed (alpha 0.0125)
