@@ -285,7 +285,9 @@ public:
 			avoidSingleSourceMerge(false),
 			cleanCandidateIndex(false),
 			maxEpochs(0),
-			releaseIntermediateClusters(false)
+			releaseIntermediateClusters(false),
+			syntacticTokens(),
+			syntacticWeight(1.0f)
 		{}
 
 		bool crossSourceOnly;          // never merge clusters that share a source
@@ -312,6 +314,11 @@ public:
 		// Saves memory, but is not identical to the original: if a later epoch creates the same signature again,
 		// the original adds to the full old cluster, with this option to an emptied one. Off = original behavior.
 		bool releaseIntermediateClusters;
+		// syntactic tokens (punctuation and closed-class function words, see Brain::syntacticTokenSet): their idf in the
+		// content similarity is multiplied by syntacticWeight (0 = they do not count). Separate from the stopwords,
+		// which also contain frequent topic words (e.g. "apple" in a corpus about apples).
+		std::shared_ptr<const std::unordered_set<WordIndex>> syntacticTokens;
+		float syntacticWeight;
 	};
 
 	typedef std::vector<std::pair<std::uint32_t, float>> SparseVector;
@@ -440,6 +447,10 @@ public:
 
 		std::vector<float> idf;
 		if(options.cosineSimilarity || options.wordVectors)idf = contentIdf(currentClusters, cc);
+		if(options.syntacticTokens)
+		{
+			for(WordIndex w : *options.syntacticTokens)if(w.id < idf.size())idf[w.id] *= options.syntacticWeight;
+		}
 		if(options.stripContentStopwords)
 		{
 			for(WordIndex w : stopWordsSet)if(w.id < idf.size())idf[w.id] = 0.0f;

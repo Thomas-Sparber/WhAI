@@ -42,7 +42,8 @@ public:
 			stopwordDocumentFrequency(0.0),
 			twoStage(false),
 			twoPassCollection(true),
-			storeClusterSuccessors(true)
+			storeClusterSuccessors(true),
+			syntacticWeight(-1.0)
 		{}
 
 		bool deferred;              // train() only collects level 0 clusters; dreaming happens once in dreamDeferred()
@@ -56,6 +57,7 @@ public:
 		                            // first counts the sources of every word pair and creates level 0 clusters only for the
 		                            // pairs that pass the filter (same result, much less memory)
 		bool storeClusterSuccessors; // false: clusters keep no successor table (only Brain::generate() of the old model needs it)
+		double syntacticWeight;     // >= 0: weight of the syntactic tokens in the content similarity of dreamDeferred() (see pass)
 	};
 
 	bool collectsLazily() const
@@ -100,6 +102,31 @@ public:
 			i = j;
 		}
 		Logger::WRITE_TO_LOG(Logger::Info, "Two-pass collection: ",result.size()," word pairs occur in at least ",minSources," sources");
+		return result;
+	}
+
+	// Syntactic tokens: tokens made of punctuation only, and English closed-class words (articles, prepositions,
+	// pronouns, conjunctions, auxiliaries) in any capitalization. Unlike the stopwords by document frequency, this set
+	// does not depend on the corpus, so frequent topic words stay content words.
+	std::shared_ptr<const std::unordered_set<WordIndex>> syntacticTokenSet() const
+	{
+		static const std::unordered_set<std::string> closedClass = {"a", "an", "the", "and", "or", "but", "nor", "of", "in", "on",
+			"at", "to", "for", "from", "by", "with", "without", "into", "onto", "over", "under", "about", "as", "than", "then",
+			"that", "this", "these", "those", "it", "its", "is", "are", "was", "were", "be", "been", "being", "am", "do", "does",
+			"did", "has", "have", "had", "not", "no", "so", "if", "while", "because", "which", "who", "whom", "whose", "what",
+			"when", "where", "why", "how", "i", "you", "he", "she", "we", "they", "me", "him", "her", "us", "them", "my", "your",
+			"his", "our", "their", "there", "here", "also", "very", "can", "could", "will", "would", "shall", "should", "may",
+			"might", "must", "s", "'s", "up", "out", "off", "such", "all", "any", "each", "both", "some", "other"};
+		auto result = std::make_shared<std::unordered_set<WordIndex>>();
+		for(std::size_t w = 1; w < wc.getWords().size(); ++w)
+		{
+			const std::string &word = wc[WordIndex(w)];
+			if(word.empty())continue;
+			const bool punctuation = std::all_of(word.begin(), word.end(), [](unsigned char c){ return std::ispunct(c) != 0; });
+			std::string lower = word;
+			std::transform(lower.begin(), lower.end(), lower.begin(), [](unsigned char c){ return std::tolower(c); });
+			if(punctuation || closedClass.count(lower))result->insert(WordIndex(w));
+		}
 		return result;
 	}
 
@@ -187,6 +214,12 @@ public:
 			}
 		}
 
+		if(dreamOptions.syntacticWeight >= 0)
+		{
+			dreamOptions.pass.syntacticTokens = syntacticTokenSet();
+			dreamOptions.pass.syntacticWeight = static_cast<float>(dreamOptions.syntacticWeight);
+			Logger::WRITE_TO_LOG(Logger::Info, "Syntactic tokens weighted with ",dreamOptions.syntacticWeight,": ",dreamOptions.pass.syntacticTokens->size()," words");
+		}
 		if(dreamOptions.stopwordDocumentFrequency > 0)
 		{
 			dreamOptions.pass.stopwords = stopwordsByDocumentFrequency(dreamOptions.stopwordDocumentFrequency);

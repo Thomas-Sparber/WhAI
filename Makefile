@@ -48,7 +48,8 @@ TEST_TARGETS=\
 	test_retrieval \
 	test_dream_determinism \
 	test_dream_options \
-	test_site_profile
+	test_site_profile \
+	test_syntactic_tokens
 
 all: $(MAIN_TARGET)
 
@@ -69,6 +70,14 @@ eval_senses: $(OBJECTS) bin/eval_senses.cpp.o
 	@$(CXX) $^ -o $@ $(LDFLAGS)
 
 whai_search: $(OBJECTS) bin/whai_search.cpp.o
+	@echo "Linking $@"
+	@$(CXX) $^ -o $@ $(LDFLAGS)
+
+diag_routing: $(OBJECTS) bin/diag_routing.cpp.o
+	@echo "Linking $@"
+	@$(CXX) $^ -o $@ $(LDFLAGS)
+
+diag_wordvec: $(OBJECTS) bin/diag_wordvec.cpp.o
 	@echo "Linking $@"
 	@$(CXX) $^ -o $@ $(LDFLAGS)
 
@@ -117,7 +126,7 @@ clean:
 	@rm -f \
 		bin/*.o \
 		bin/*.d \
-		$(MAIN_TARGET) eval_nextword eval_generation eval_retrieval eval_clusters eval_concept_retrieval eval_efficiency eval_explain demo_brainlevels eval_senses whai_search \
+		$(MAIN_TARGET) eval_nextword eval_generation eval_retrieval eval_clusters eval_concept_retrieval eval_efficiency eval_explain demo_brainlevels eval_senses whai_search diag_routing diag_wordvec \
 		$(MAIN_TARGET:%=%.exe) \
 		$(TEST_TARGETS) \
 		$(TEST_TARGETS:%=%.exe)

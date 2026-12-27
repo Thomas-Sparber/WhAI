@@ -1,0 +1,21 @@
+brain: 10 clusters; function tokens: 1-character tokens + 30 most frequent words
+'apple': 8 clusters contain it; share of its squared vector mass in clusters whose content is >50% function tokens: 0.872
+
+== apple ~ pie: cluster cosine 0.013, PPMI cosine 0.007, co-occurrence weight (+-5) 2.750, |apple| = 29.932, |pie| = 41.170, clusters containing pie: 2
+   +0.010  L1 [needs butter , flour ] 3 sources, apple 0.286, pie 41.143, function share 0.638
+   +0.003  L1 [Cider are pressed harvest ] 2 sources, apple 2.667, pie 1.500, function share 0.511
+== apple ~ laptop: cluster cosine 0.581, PPMI cosine 0.133, co-occurrence weight (+-5) 28.000, |apple| = 29.932, |laptop| = 3.477, clusters containing laptop: 3
+   +0.464  L1 [shows better camera ] 3 sources, apple 25.474, laptop 1.895, function share 0.708
+   +0.094  L1 [Microsoft Google also build computers ] 3 sources, apple 9.404, laptop 1.045, function share 0.599
+   +0.023  L1 [Developers write phone ] 3 sources, apple 0.889, laptop 2.722, function share 0.760
+== apple ~ juice: cluster cosine 0.165, PPMI cosine 0.139, co-occurrence weight (+-5) 5.000, |apple| = 29.932, |juice| = 13.844, clusters containing juice: 3
+   +0.087  L1 [Cider are pressed harvest ] 2 sources, apple 2.667, juice 13.500, function share 0.511
+   +0.077  L1 [Bees visit blossom every ] 3 sources, apple 10.704, juice 3.000, function share 0.485
+   +0.000  L1 [needs butter , flour ] 3 sources, apple 0.286, juice 0.643, function share 0.638
+== apple ~ iphone: cluster cosine 0.330, PPMI cosine 0.265, co-occurrence weight (+-5) 12.000, |apple| = 29.932, |iphone| = 1.354, clusters containing iphone: 2
+   +0.198  L1 [every Engineers test release ] 2 sources, apple 6.000, iphone 1.338, function share 0.687
+   +0.132  L1 [shows better camera ] 3 sources, apple 25.474, iphone 0.211, function share 0.708
+
+hubness (clusters, N_5 over 113 words): skewness 0.584, 'apple' N_k = 0 (rank 113); top hubs: needs(14) green(13) butter(13) slices(13) also(11) Google(11) Microsoft(11) visit(11)
+
+hubness (ppmi, N_5 over 113 words): skewness 0.077, 'apple' N_k = 3 (rank 91); top hubs: in(12) an(11) every(10) baker(10) fruit(10) sweet(10) red(9) releases(8)
