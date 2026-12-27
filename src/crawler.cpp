@@ -6,10 +6,11 @@
 #include <cctype>
 #include <codecvt>
 #include <filesystem>
-#include <htmlparser.h>
+#include <htmltree.hpp>
 #include <htmlelement.h>
 #include <locale>
 #include <queue>
+#include <thread>
 
 using std::ifstream;
 using std::ofstream;
@@ -156,10 +157,92 @@ string urlToFilename(string url)
     return url;
 }
 
-CrawlerResult Crawler::processNext()
+std::string Crawler::fetch(const std::string &url, const site::SiteProfile &profile, long &status)
+{
+	const string filename = cacheDirectory + "/" + urlToFilename(url);
+	if(std::filesystem::exists(filename))
+	{
+		ifstream in(filename, std::ios::binary);
+		status = 200;
+		return string(std::istreambuf_iterator<char>{in}, std::istreambuf_iterator<char>{});
+	}
+
+	// politeness: at most one download per delay_ms and site
+	auto last = lastDownload.find(profile.name);
+	if(last != lastDownload.end())
+	{
+		const auto wait = std::chrono::milliseconds(profile.delayMs) - (std::chrono::steady_clock::now() - last->second);
+		if(wait.count() > 0)std::this_thread::sleep_for(wait);
+	}
+
+	HTTPResponse response;
+	try
+	{
+		response = httpGet(url, userAgent);
+	}
+	catch(const std::exception &e)
+	{
+		Logger::WRITE_TO_LOG(Logger::Warning, "Download failed: ",url,": ",e.what());
+		status = 0;
+		lastDownload[profile.name] = std::chrono::steady_clock::now();
+		return "";
+	}
+	lastDownload[profile.name] = std::chrono::steady_clock::now();
+	status = response.responseCode;
+
+	// error pages, bot checks with an error status and redirects to login pages must not end up in the cache
+	if(status == 200)
+	{
+		std::filesystem::create_directories(cacheDirectory);
+		ofstream out(filename, std::ios::binary);
+		out<<response.responseString;
+	}
+	else Logger::WRITE_TO_LOG(Logger::Warning, "HTTP ",status," for ",url," (not cached)");
+	return response.responseString;
+}
+
+CrawlerResult Crawler::processUrl(const std::string &url)
 {
 	CrawlerResult result;
+	result.url = url;
+	const site::SiteProfile profile = site::profileFor(url, profiles);
+	result.profile = profile.name;
 
+	const string html = fetch(url, profile, result.status);
+	if(result.status != 200)return result;
+
+	const HTMLelement document = site::parseHtml(html);
+	const site::ExtractedPage page = site::extract(document, profile);
+	result.title = page.title;
+	result.texts = page.paragraphs;
+	result.contentFound = page.contentFound;
+	if(page.blocked)
+	{
+		// a bot check must not stay in the cache, otherwise it would be "the page" forever
+		std::error_code ec;
+		std::filesystem::remove(cacheDirectory + "/" + urlToFilename(url), ec);
+		result.status = 403;
+		Logger::WRITE_TO_LOG(Logger::Warning, "Bot check / access wall on ",url," (title \"",page.title,"\"): skipped and removed from the cache");
+	}
+	else if(!page.contentFound)Logger::WRITE_TO_LOG(Logger::Warning, "No content root (profile ",profile.name,") on ",url,": title \"",page.title,"\"");
+	return result;
+}
+
+// all links of a page that the profile allows, as absolute URLs without fragment
+static void collectLinks(const HTMLelement &e, const std::string &url, const site::SiteProfile &profile, std::vector<std::string> &links)
+{
+	if(e.type == HTMLelement::tag && e.name == "a")
+	{
+		string link = getLink(e, url);
+		const std::size_t hash = link.find('#');
+		if(hash != string::npos)link = link.substr(0, hash);
+		if(!link.empty() && profile.followLink(link))links.push_back(link);
+	}
+	for(const HTMLelement &c : e.children)collectLinks(c, url, profile, links);
+}
+
+CrawlerResult Crawler::processNext()
+{
 	if(linksQueue.empty())
 	{
 		for(const string &link : whitelist)
@@ -171,80 +254,35 @@ CrawlerResult Crawler::processNext()
 	if(linksQueue.empty())
 	{
 		Logger::WRITE_TO_LOG(Logger::Error, "Crawler queue empty");
-		return result;
+		return CrawlerResult();
 	}
 
 	string url = linksQueue.front();
 	linksQueue.pop_front();
 
-	string responseString;
-	string filename = "cache/" + urlToFilename(url);
-	if(std::filesystem::exists(filename))
-	{
-		ifstream in(filename);
-		responseString = string(std::istreambuf_iterator<char>{in}, std::istreambuf_iterator<char>{});
-	}
-	else
-	{
-		HTTPResponse response = httpGet(url);
-		responseString = response.responseString;
-
-		ofstream out(filename);
-		out<<responseString;
-	}
-
-	HTMLparser parser;
-	HTMLelement site;
-	parser.parse(responseString, site);
-
-	//Get the html page as pure text
-	string content;
-	if(parsedLinks.count(url) == 0)
-	{
-		if(url.find("https://en.wikipedia.org") == 0)
-		{
-			// Wikipedia: extract all wanted HTML elements
-			content = site.getFormattedString([this] (const std::list<const HTMLelement*> &/*parents*/, const HTMLelement &e)
-			{
-				return isWantedHtmlElement(e.name);
-			});
-		}
-		else
-		{
-			content = site.getFormattedString([this] (const std::list<const HTMLelement*> &/*parents*/, const HTMLelement &e)
-			{
-				return isWantedHtmlElement(e.name);
-			});
-		}
-	}
-
-	Logger::WRITE_TO_LOG(Logger::Debug, "Content size: ",content.size());
-
+	const bool alreadyParsed = parsedLinks.count(url) > 0;
+	CrawlerResult result = processUrl(url);
 	parsedLinks.insert(url);
+	if(alreadyParsed)result.texts.clear();
 
-	//Find all links using BFS
-	queue<const HTMLelement*> q;
-	q.push(&site);
-	while(!q.empty())
+	Logger::WRITE_TO_LOG(Logger::Debug, "Paragraphs: ",result.texts.size()," (profile ",result.profile,")");
+
+	// follow the links of the page (only within the whitelist and the link rules of the profile)
+	if(result.status == 200)
 	{
-		const HTMLelement *e = q.front();
-		q.pop();
-		string tag = e->name;
-		std::transform(tag.begin(), tag.end(), tag.begin(), [](unsigned char c){ return std::tolower(c); });
-		if(tag == "a")
+		const site::SiteProfile profile = site::profileFor(url, profiles);
+		const HTMLelement document = site::parseHtml(fetch(url, profile, result.status));
+		std::vector<std::string> links;
+		collectLinks(document, url, profile, links);
+		for(const string &link : links)
 		{
-			string link = getLink(*e, url);
-			if(link != "" && isInWhitelist(link) && queuedLinks.count(link) == 0)
+			if(isInWhitelist(link) && queuedLinks.count(link) == 0)
 			{
 				queuedLinks.insert(link);
 				linksQueue.push_back(link);
 			}
 		}
-
-		for(auto it = e->children.begin(); it != e->children.end(); ++it)q.push(&(*it));
 	}
 
-	result.url = url;
-	result.texts = splitContent(content, 1);  // Split at single empty lines for better paragraph separation
 	return result;
 }

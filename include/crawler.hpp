@@ -3,9 +3,12 @@
 #include <crawlerresult.hpp>
 #include <httpclient.hpp>
 #include <logger.hpp>
+#include <siteprofile.hpp>
 #include <textfunctions.hpp>
 
+#include <chrono>
 #include <list>
+#include <map>
 #include <string>
 #include <unordered_set>
 #include <vector>
@@ -19,11 +22,40 @@ public:
 		wantedHtmlElements(),
 		linksQueue(),
 		queuedLinks(),
-		parsedLinks()
+		parsedLinks(),
+		profiles(site::builtinProfiles()),
+		userAgent("WhAI-crawler/0.2 (research crawler; https://github.com/; polite: one request per site and second)"),
+		cacheDirectory("cache"),
+		lastDownload()
 	{
 		setWhitelist(defaultWhitelist);
 		setWantedHtmlElements(defaultWantedHtmlElements);
 	}
+
+	// Site profiles decide which part of a page is text and which links are followed (see siteprofile.hpp).
+	// A profile added here is checked before the built-in ones.
+	void addProfile(const site::SiteProfile &profile)
+	{
+		profiles.insert(profiles.begin(), profile);
+	}
+
+	const std::vector<site::SiteProfile>& getProfiles() const
+	{
+		return profiles;
+	}
+
+	void setUserAgent(const std::string &agent)
+	{
+		userAgent = agent;
+	}
+
+	void setCacheDirectory(const std::string &directory)
+	{
+		cacheDirectory = directory;
+	}
+
+	// Downloads (or reads from the cache) and extracts one page, without following its links
+	CrawlerResult processUrl(const std::string &url);
 
 	void setWhitelist(const std::vector<std::string> &v_whitelist)
 	{
@@ -161,6 +193,13 @@ private:
 	std::list<std::string> linksQueue;
 	std::unordered_set<std::string> queuedLinks;
 	std::unordered_set<std::string> parsedLinks;
+	std::vector<site::SiteProfile> profiles;
+	std::string userAgent;
+	std::string cacheDirectory;
+	std::map<std::string, std::chrono::steady_clock::time_point> lastDownload; // per profile, for the delay
+
+	// page source and HTTP status; only status 200 is cached
+	std::string fetch(const std::string &url, const site::SiteProfile &profile, long &status);
 
 	const std::vector<std::string> defaultWhitelist = {
 		"https://en.wikipedia.org"

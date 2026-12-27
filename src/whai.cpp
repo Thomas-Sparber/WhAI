@@ -1,6 +1,8 @@
 #include <brain.hpp>
 #include <crawler.hpp>
 #include <generator.hpp>
+#include <htmltree.hpp>
+#include <siteprofile.hpp>
 #include <vectorspace.hpp>
 #include <textfunctions.hpp>
 #include <workqueue.hpp>
@@ -8,6 +10,7 @@
 #include <algorithm>
 #include <ctime>
 #include <dirent.h>
+#include <filesystem>
 #include <fstream>
 #include <iostream>
 #include <thread>
@@ -23,9 +26,118 @@ using std::string;
 using std::thread;
 using std::vector;
 
+// "--profile <name|file>": a built-in profile name or a profile file
+static bool loadProfile(const string &nameOrFile, site::SiteProfile &profile)
+{
+	for(const auto &builtin : site::builtinProfileTexts())
+	{
+		if(builtin.first == nameOrFile){ profile = site::SiteProfile::fromString(builtin.second); return true; }
+	}
+	ifstream in(nameOrFile);
+	if(!in){ cout<<"No built-in profile and no file named "<<nameOrFile<<endl; return false; }
+	string error;
+	if(!site::SiteProfile::parse(in, profile, error)){ cout<<nameOrFile<<": "<<error<<endl; return false; }
+	return true;
+}
+
+static string fileLabel(string label)
+{
+	for(char &c : label)if(!std::isalnum(static_cast<unsigned char>(c)) && c != '-' && c != '_' && c != '.')c = '_';
+	return label.empty() ? string("page") : label;
+}
+
+// whai crawl-list <list> <outdir> [--profile name|file]... [--cache dir]
+// whai extract <html file|url> [--profile name|file]
+static int crawlTools(int argc, char *args[])
+{
+	Logger::setLogLevel(Logger::Info);
+	const string command(args[1]);
+	Crawler crawler;
+	string forcedProfile;
+	int firstOption = command == "crawl-list" ? 4 : 3;
+	for(int i = firstOption; i < argc; ++i)
+	{
+		const string a(args[i]);
+		if(a == "--profile" && i + 1 < argc)
+		{
+			site::SiteProfile p;
+			if(!loadProfile(args[++i], p))return 1;
+			crawler.addProfile(p);
+			forcedProfile = p.name;
+		}
+		else if(a == "--cache" && i + 1 < argc)crawler.setCacheDirectory(args[++i]);
+		else { cout<<"Unknown option "<<a<<endl; return 1; }
+	}
+
+	if(command == "extract")
+	{
+		const string target(args[2]);
+		site::ExtractedPage page;
+		string profileName;
+		if(target.rfind("http://", 0) == 0 || target.rfind("https://", 0) == 0)
+		{
+			CrawlerResult r = crawler.processUrl(target);
+			cout<<"HTTP "<<r.status<<", profile "<<r.profile<<endl;
+			page.title = r.title; page.paragraphs = r.texts; page.contentFound = r.contentFound;
+			profileName = r.profile;
+		}
+		else
+		{
+			ifstream in(target, std::ios::binary);
+			if(!in){ cout<<"Cannot read "<<target<<endl; return 1; }
+			const string html((std::istreambuf_iterator<char>(in)), std::istreambuf_iterator<char>());
+			site::SiteProfile profile = forcedProfile.empty() ? site::builtinProfile("generic") : crawler.getProfiles().front();
+			page = site::extract(site::parseHtml(html), profile);
+			profileName = profile.name;
+		}
+		cout<<"profile: "<<profileName<<endl<<"title: "<<page.title<<endl<<"content root found: "<<(page.contentFound ? "yes" : "NO")<<endl
+			<<"paragraphs: "<<page.paragraphs.size()<<endl<<endl;
+		for(std::size_t i = 0; i < page.paragraphs.size(); ++i)cout<<"["<<i + 1<<"] "<<page.paragraphs[i]<<endl<<endl;
+		return page.contentFound ? 0 : 2;
+	}
+
+	// crawl-list: every line "label<TAB>url" or "url"; '#' starts a comment
+	ifstream list(args[2]);
+	if(!list){ cout<<"Cannot read "<<args[2]<<endl; return 1; }
+	const string outDir(args[3]);
+	std::filesystem::create_directories(outDir);
+	const string sourcesPath = outDir + "/sources.tsv";
+	const bool newSources = !std::filesystem::exists(sourcesPath);
+	ofstream sources(sourcesPath, std::ios::app);
+	if(newSources)sources<<"file\turl\tprofile\tstatus\tcontent_found\tparagraphs\ttitle\n";
+	string line;
+	std::size_t ok = 0, failed = 0;
+	while(std::getline(list, line))
+	{
+		if(!line.empty() && line.back() == '\r')line.pop_back();
+		if(line.empty() || line[0] == '#')continue;
+		string label, url = line;
+		const std::size_t tab = line.find('\t');
+		if(tab != string::npos){ label = line.substr(0, tab); url = line.substr(tab + 1); }
+		CrawlerResult r = crawler.processUrl(url);
+		const string file = fileLabel(label.empty() ? r.title : label) + ".txt";
+		const bool good = r.status == 200 && r.contentFound && !r.texts.empty();
+		sources<<file<<"\t"<<url<<"\t"<<r.profile<<"\t"<<r.status<<"\t"<<(r.contentFound ? 1 : 0)<<"\t"<<r.texts.size()<<"\t"<<r.title<<"\n";
+		sources.flush();
+		if(!good){ ++failed; Logger::WRITE_TO_LOG(Logger::Warning, "SKIPPED ",url," (HTTP ",r.status,", content root ",(r.contentFound ? "found" : "missing"),", ",r.texts.size()," paragraphs)"); continue; }
+		ofstream out(outDir + "/" + file);
+		for(string t : r.texts)
+		{
+			std::replace(t.begin(), t.end(), '\n', ' ');
+			out<<t<<"\n";
+		}
+		++ok;
+		Logger::WRITE_TO_LOG(Logger::Info, file,": ",r.texts.size()," paragraphs from ",url," (",r.profile,")");
+	}
+	Logger::WRITE_TO_LOG(Logger::Info, "crawl-list finished: ",ok," pages written, ",failed," skipped; sources in ",sourcesPath);
+	return failed == 0 ? 0 : 3;
+}
+
 int main(int argc, char *args[])
 {
 	srand(static_cast<unsigned int>(time(nullptr)));
+
+	if(argc >= 3 && (string(args[1]) == "extract" || (string(args[1]) == "crawl-list" && argc >= 4)))return crawlTools(argc, args);
 
 	if(argc < 3)
 	{
@@ -44,6 +156,10 @@ int main(int argc, char *args[])
 		cout<<"       (trains all *.txt files in sorted order, one paragraph per document)"<<endl;
 		cout<<" - brain-stats brainfile   (clusters per level, words and sources per cluster)"<<endl;
 		cout<<" - crawl [optional-max-links]"<<endl;
+		cout<<" - crawl-list <list.tsv> <outdir> [--profile name|file]... [--cache dir]"<<endl;
+		cout<<"       (downloads every URL of the list, one corpus file per page; lines: label<TAB>url; outdir/sources.tsv)"<<endl;
+		cout<<" - extract <html file|url> [--profile name|file]   (shows the paragraphs a site profile extracts)"<<endl;
+		cout<<"       built-in profiles: wikipedia, medlineplus, generic; profile files: see include/siteprofile.hpp"<<endl;
 		return 1;
 	}
 	

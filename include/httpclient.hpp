@@ -109,11 +109,12 @@ inline HTTPResponse doHTTPRequest(const HTTPRequest &r)
 	return response;
 }
 
-inline HTTPResponse httpGet(const std::string &url)
+inline HTTPResponse httpGet(const std::string &url, const std::string &userAgent = "")
 {
 	HTTPRequest request;
 	request.method = "GET";
 	request.url = url;
+	if(!userAgent.empty())request.userAgent = userAgent;
 
 	return doHTTPRequest(request);
 }
