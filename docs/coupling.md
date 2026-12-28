@@ -29,6 +29,8 @@ Tools: `tools_fetch_coupled_corpora.py` (download), `tools_measure_coupling.py` 
 `tools_make_corpus_pairs.py` (test pairs), `eval_contrast` (mechanisms), `tools_analyze_contrast_real.py` and
 `tools_bootstrap_contrast.py` (AUC with frequency control), `diag_routing` + `tools_analyze_routing_real.py`
 (routing). All outputs are in `benchmark/coupling/`.
+For the case reports the repository keeps no article text (mixed PMC licenses), only PMC ids, counts and SHA-256
+hashes of the test pairs and titles ([benchmark/coupling/real/cases/README.md](../benchmark/coupling/real/cases/README.md)).
 
 ## 1 Coupling before training
 
