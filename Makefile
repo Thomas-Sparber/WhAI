@@ -49,7 +49,8 @@ TEST_TARGETS=\
 	test_dream_determinism \
 	test_dream_options \
 	test_site_profile \
-	test_syntactic_tokens
+	test_syntactic_tokens \
+	test_search_service
 
 all: $(MAIN_TARGET)
 
@@ -104,7 +105,47 @@ eval_retrieval: $(OBJECTS) bin/eval_retrieval.cpp.o
 eval_generation: $(OBJECTS) bin/eval_generation.cpp.o
 	@echo "Linking $@"
 	@$(CXX) $^ -o $@ $(LDFLAGS)
-tests: $(TEST_TARGETS)
+tests: $(TEST_TARGETS) $(MCP_TEST_TARGETS)
+
+# MCP server (mcp/): protocol layer and JSON without WhAI code; whai_mcp and test_whai_mcp add the WhAI tools
+MCP_TEST_TARGETS=test_mcp_json test_mcp_server test_whai_mcp
+MCP_CXXFLAGS=$(CXXFLAGS) -I./mcp
+
+bin/mcp/%.cpp.o: mcp/%.cpp
+	@mkdir -p bin/mcp
+	@echo "Compiling $@"
+	@$(CXX) -c -MD $(MCP_CXXFLAGS) -o $@ $<
+
+-include $(wildcard bin/mcp/*.cpp.d)
+
+test_mcp_json: bin/mcp/test_mcp_json.cpp.o
+	@echo "Linking $@"
+	@$(CXX) $^ -o $@ $(LDFLAGS)
+	./$@
+
+test_mcp_server: bin/mcp/test_mcp_server.cpp.o
+	@echo "Linking $@"
+	@$(CXX) $^ -o $@ $(LDFLAGS)
+	./$@
+
+test_whai_mcp: $(OBJECTS) bin/mcp/test_whai_mcp.cpp.o whai_mcp
+	@echo "Linking $@"
+	@$(CXX) $(OBJECTS) bin/mcp/test_whai_mcp.cpp.o -o $@ $(LDFLAGS)
+	./$@
+
+whai_mcp: $(OBJECTS) bin/mcp/whai_mcp.cpp.o
+	@echo "Linking $@"
+	@$(CXX) $^ -o $@ $(LDFLAGS)
+
+eval_gate: $(OBJECTS) bin/eval_gate.cpp.o
+	@echo "Linking $@"
+	@$(CXX) $^ -o $@ $(LDFLAGS)
+
+# compares its results with the whai_search binary
+test_search_service: $(OBJECTS) bin/test_search_service.cpp.o whai_search
+	@echo "Linking $@"
+	@$(CXX) $(OBJECTS) bin/test_search_service.cpp.o -o $@ $(LDFLAGS)
+	./$@
 
 ALL_SOURCES = $(SOURCES) $(MAIN) $(wildcard $(TEST_DIR)/*.cpp)
 OBJECTS=$(SOURCES:src/%.cpp=bin/%.cpp.o)
@@ -130,6 +171,9 @@ clean:
 	@rm -f \
 		bin/*.o \
 		bin/*.d \
+		bin/mcp/*.o \
+		bin/mcp/*.d \
+		whai_mcp eval_gate $(MCP_TEST_TARGETS) \
 		$(MAIN_TARGET) eval_nextword eval_generation eval_retrieval eval_clusters eval_concept_retrieval eval_efficiency eval_explain demo_brainlevels eval_senses whai_search diag_routing diag_wordvec eval_contrast \
 		$(MAIN_TARGET:%=%.exe) \
 		$(TEST_TARGETS) \
