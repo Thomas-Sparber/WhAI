@@ -33,7 +33,7 @@ int main(int argc, char *args[])
 	mcp::WhaiToolConfig config;
 	config.version = "0.1.0";
 	// frozen by the tune run (docs/mcp-server.md, benchmark/gate/)
-	config.gate = AdaptiveGate{0.5, 0.9, 20};
+	config.gate = AdaptiveGate{0.5, 0.8, 20};
 	for(int i = 2; i < argc; ++i)
 	{
 		const std::string a(args[i]);
