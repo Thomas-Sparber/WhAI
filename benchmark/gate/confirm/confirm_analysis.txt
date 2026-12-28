@@ -1,0 +1,14 @@
+frozen arm: adaptive(0.5,0.8)
+
+corpus           n | A@1 bm25  fixed3 adaptive | MRR bm25  fixed3 adaptive |  share  gated
+encyclopedia   300 |    0.290   0.200    0.287 |    0.445   0.254    0.431 |  0.676  0.353
+MedQuAD        632 |    0.850   0.859    0.856 |    0.896   0.900    0.901 |  0.024  0.992
+case reports   150 |    0.967   0.960    0.967 |    0.977   0.972    0.977 |  0.194  0.833
+
+H1a  encyclopedia: adaptive non-inferior to bm25 (d = -0.003, better 7 / worse 8) p = 0.3028  NOT confirmed
+H1b  MedQuAD: adaptive non-inferior to bm25 (d = +0.006, better 6 / worse 2) p = 0.0001289  holds
+H1c  case reports: adaptive non-inferior to bm25 (d = +0.000, better 0 / worse 0) p = 0  holds
+H2   encyclopedia: adaptive > fixed3 (better 40 / worse 14)                 p = 0.0002677  holds
+
+pooled median share of candidate paragraphs: 0.028 (must be < 1)
+decision: default stays gate = none (plain BM25); negative result

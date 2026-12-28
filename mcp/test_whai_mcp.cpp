@@ -82,7 +82,9 @@ int main()
 	}
 
 	// 2
-	Json r = callTool(server, "search", R"({"query":"espresso crema pressure","passages":3})");
+	Json def = callTool(server, "search", R"({"query":"espresso crema pressure"})");
+	CHECK(!isError(def) && !def.find("structuredContent")->find("gate")->find("gated")->asBool());   // default: no gate
+	Json r = callTool(server, "search", R"({"query":"espresso crema pressure","passages":3,"gate":"adaptive"})");
 	CHECK(!isError(r));
 	const Json &s = *r.find("structuredContent");
 	CHECK(s.find("gate")->find("gated")->asBool() && s.find("gate")->find("routes")->asInteger() == 1);

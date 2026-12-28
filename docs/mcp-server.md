@@ -22,7 +22,8 @@ make whai_mcp
 | `--sources file` | titles and URLs: `sources.tsv` of `whai crawl-list`, or `file<TAB>url<TAB>title` |
 | `--coupling-report file` | output of `tools_measure_coupling.py`; `brain_info` shows it |
 | `--clusters` | also offer routing through the WhAI clusters (builds the cluster index at start) |
-| `--tau`, `--h-max`, `--r-max` | parameters of the adaptive gate (defaults: see "Gate" below) |
+| `--gate none\|adaptive` | default gate of `search` (default `none`, see "Evaluation of the gate") |
+| `--tau`, `--h-max`, `--r-max` | parameters of the adaptive gate (default 0.5, 0.8, 20, frozen by the tune run) |
 
 The client starts `whai_mcp` as a subprocess and talks JSON-RPC on stdin / stdout, one message per line (the stdio
 transport). Logs go to stderr. The server exits when stdin is closed. Example client configuration (Kiro, Claude
@@ -85,12 +86,25 @@ paragraphs of the routed sources with BM25.
 - `adaptive`: no gate if the normalized entropy of the routing votes is above h_max (the votes disagree); otherwise
   the smallest number of sources that hold a vote share of at least τ, at most r_max.
 
-The decision is part of every result (`gate.reason`). The default parameters are fixed by the pre-registered
-evaluation below.
+The decision is part of every result (`gate.reason`). The default is `none`; τ = 0.5 and h_max = 0.8 were fixed on
+tune data before the confirmation run.
 
 ## Evaluation of the gate
 
-See [benchmark/gate/plan.md](../benchmark/gate/plan.md) (pre-registered) and the results section below.
+Pre-registered ([plan](../benchmark/gate/plan.md), [frozen parameters](../benchmark/gate/frozen.md),
+[result](../benchmark/gate/result.md)). Brains of the original algorithm, word routing, confirmation sets never used
+for tuning; the 300 encyclopedia queries were new, written by five fresh agent sessions without access to files.
+
+| corpus | A@1 bm25 | fixed3 | adaptive | share of paragraphs scored (adaptive) |
+|---|---|---|---|---|
+| encyclopedia (everyday descriptions → disease) | 0.290 | 0.200 | 0.287 | 0.68 |
+| MedQuAD (questions → focus page) | 0.850 | 0.859 | 0.856 | 0.02 |
+| case reports (titles → article) | 0.967 | 0.960 | 0.967 | 0.19 |
+
+- Non-inferiority to BM25 (margin 0.01) holds on MedQuAD and the case reports, **not on the encyclopedia**
+  (7 better / 8 worse, p = 0.30). Adaptive beats the fixed gate on the encyclopedia (40 / 14, p = 0.0003).
+- Decision as pre-registered: **the default stays `gate = none`**. The adaptive gate is an option. It is as accurate
+  as BM25 on specific queries and scores 2-19% of the paragraphs there; it finds nothing that BM25 does not.
 
 ## Code layout
 

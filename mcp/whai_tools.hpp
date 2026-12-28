@@ -14,6 +14,7 @@ namespace mcp
 struct WhaiToolConfig
 {
 	AdaptiveGate gate{};                // parameters of the adaptive gate
+	std::string defaultGate = "none";   // gate of search when the client gives none (benchmark/gate/result.md)
 	std::string brainfile{};            // file name, for brain_info
 	std::string brainSha256{};
 	std::string couplingReport{};       // output of tools_measure_coupling.py, if given
@@ -50,13 +51,15 @@ inline void registerWhaiTools(Server &server, const SearchService &service, cons
 	search.title = "Search with provenance";
 	search.description = "Finds the passages (paragraphs of the source files) that best match a query. Sources are first "
 		"routed by the query words, then BM25 ranks the paragraphs of the routed sources. Every passage comes with its "
-		"source file, paragraph number, original text and SHA-256. The gate decides how many sources are searched; "
-		"'adaptive' (default) narrows the search only when the routing votes agree. " + std::string(whaiNote());
+		"source file, paragraph number, original text and SHA-256. The gate decides how many sources are searched: "
+		"'none' searches all paragraphs, 'adaptive' narrows the search only when the routing votes agree (fewer "
+		"candidates; in the pre-registered test as accurate as 'none' on Q&A and titles, not shown on everyday "
+		"descriptions), 'fixed' uses the 'routes' best sources. Default: " + config.defaultGate + ". " + std::string(whaiNote());
 	search.inputSchema = schema(std::string(R"({"type":"object","properties":{)")
 		+ R"("query":{"type":"string","minLength":1,"maxLength":2000,"description":"Search text, a question or a description"},)"
 		+ R"("passages":{"type":"integer","minimum":1,"maximum":50,"default":10,"description":"Number of passages"},)"
 		+ R"("sources":{"type":"integer","minimum":1,"maximum":50,"default":10,"description":"Number of ranked sources to list"},)"
-		+ R"("gate":{"type":"string","enum":["adaptive","none","fixed"],"default":"adaptive","description":"adaptive: narrow only when the routing votes agree; none: all paragraphs; fixed: the 'routes' best sources"},)"
+		+ R"("gate":{"type":"string","enum":["adaptive","none","fixed"],"default":")" + config.defaultGate + R"(","description":"none: all paragraphs; adaptive: narrow only when the routing votes agree; fixed: the 'routes' best sources"},)"
 		+ R"("routes":{"type":"integer","minimum":1,"maximum":50,"default":3,"description":"Number of sources for gate=fixed"},)"
 		+ R"("routing":{"type":"string","enum":[)" + (service.hasClusterRouting() ? R"("words","clusters")" : R"("words")") + R"(],"default":"words","description":"How sources are routed: by the raw query words or by WhAI clusters"})"
 		+ R"(},"required":["query"],"additionalProperties":false})");
@@ -68,7 +71,7 @@ inline void registerWhaiTools(Server &server, const SearchService &service, cons
 		const std::string query = a.string("query", true, 1, 2000);
 		o.passages = static_cast<std::size_t>(a.integer("passages", false, 1, 50, 10));
 		o.sources = static_cast<std::size_t>(a.integer("sources", false, 1, 50, 10));
-		const std::string gate = a.string("gate", false, 1, 16, "adaptive");
+		const std::string gate = a.string("gate", false, 1, 16, config.defaultGate);
 		if(gate == "adaptive"){ o.gate.mode = SearchService::GateSpec::Mode::Adaptive; o.gate.adaptive = config.gate; }
 		else if(gate == "none")o.gate.mode = SearchService::GateSpec::Mode::None;
 		else if(gate == "fixed")o.gate.mode = SearchService::GateSpec::Mode::Fixed;
@@ -174,7 +177,7 @@ inline void registerWhaiTools(Server &server, const SearchService &service, cons
 		out.set("server_version", config.version).set("brainfile", config.brainfile).set("brainfile_sha256", config.brainSha256)
 			.set("sources", i.sources).set("paragraphs", i.paragraphs).set("tokens", i.tokens)
 			.set("brain_levels", i.levels).set("clusters", i.clusters).set("cluster_routing", i.clusterRouting)
-			.set("adaptive_gate", gate);
+			.set("default_gate", config.defaultGate).set("adaptive_gate", gate);
 		if(!config.couplingReport.empty())out.set("coupling_report", config.couplingReport);
 		out.set("note", whaiNote());
 		return ToolResult::ok(out);

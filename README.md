@@ -35,6 +35,7 @@ not have?** All numbers can be reproduced with the tools in this repository.
 | Diagnosis: why routing through the repaired clusters falls behind BM25 | **the gate, through broad clusters** | the whole A@1 gap (-8 texts) comes from the R=3 gate (-16) and inside the routed sources routing gains (+8); the gate is fed by clusters merged across ~17 articles (vote entropy 0.977); not case folding; damping syntactic tokens has no effect | [diagnosis](docs/diagnosis.md) · [contrast](docs/contrast.md) |
 | Opposite statements ("has fever" / "has no fever") separate by statistics alone over epochs | **only where the data contain it** | synthetic with a claim -> consequence link: residual split 0.98, student 1.00 also for never-negated symptoms, null corpus 0.5; real medical text: frequency-matched 0.47-0.56, the same on shuffled text | [contrast](docs/contrast.md) |
 | Real corpora with strong statement → consequence links (Q&A, case reports) carry polarity | **no: the data lack it** | polarity coupling measured before training: DiD −0.012 to +0.0003; the synthetic dose-response needs ≥ +0.005 for a signal, ≥ +0.016 for unseen heads; MedQuAD is order-coupled (0.41 bits, templates) but not polarity-coupled; matched AUC equal to the shuffled null in all three corpora; routing is independent of this and ties BM25 (A@1 0.86-0.96 on specific queries) | [coupling](docs/coupling.md) |
+| An adaptive routing gate is as accurate as BM25 at lower cost (pre-registered, MCP server `whai_mcp`) | **partly** | non-inferior on Q&A and titles (A@1 0.856 vs. 0.850, 0.967 vs. 0.967) with 2-19% of the paragraphs scored; not shown on everyday descriptions (0.287 vs. 0.290, 7 / 8, p = 0.30); beats the fixed gate there (40 / 14); default stays plain BM25 | [mcp-server](docs/mcp-server.md) |
 | Two-stage dreaming, epochs, transfer from a general brain | **stable, no gain** | the early two-stage advantage was a side effect of an index bug | [5.4](#54-concept-quality-on-synthetic-data) |
 
 The short version: dreaming can be repaired to produce real concepts. They carry the same knowledge as co-occurrence
@@ -603,7 +604,7 @@ Next steps that follow from the data:
 ## Build and usage
 
 Prerequisites: a C++17 compiler (GCC, Clang or MSVC), [libcurl](https://curl.se/libcurl/), [OpenMP](https://www.openmp.org/).
-Build with `make`. Tests: `make tests` (the crawler tests need network access).
+Build with `make`. Tests: `make tests` (the crawler tests need network access). MCP server: `make whai_mcp`, no further dependencies.
 Evaluation tools: `make eval_nextword eval_generation eval_retrieval eval_clusters eval_concept_retrieval eval_efficiency eval_explain eval_senses demo_brainlevels whai_search`.
 
 ```sh
@@ -620,6 +621,7 @@ Evaluation tools: `make eval_nextword eval_generation eval_retrieval eval_cluste
 ./whai extract https://en.wikipedia.org/wiki/Gout         # check what a site profile extracts
 ./whai crawl-list urls.tsv corpus_dir                     # one corpus file per URL (label<TAB>url), sources.tsv
 ./whai_search brainfile "symptoms ..." --group --sources corpus_dir/sources.tsv   # sources + passages with URL
+make whai_mcp && ./whai_mcp brainfile --corpus corpus_dir --sources corpus_dir/sources.tsv   # MCP server (stdio), docs/mcp-server.md
 python3 tools_plot_figures.py                             # figures in docs/figures/
 python3 tools_gen_apple_corpus.py /tmp/apple && ./demo_brainlevels /tmp/apple original   # the apple example
 ```
@@ -627,7 +629,7 @@ python3 tools_gen_apple_corpus.py /tmp/apple && ./demo_brainlevels /tmp/apple or
 Detailed documents: [vector-generation](docs/vector-generation.md) · [dreaming-retrieval](docs/dreaming-retrieval.md) ·
 [dreaming-experiment](docs/dreaming-experiment.md) · [hierarchy](docs/hierarchy.md) · [efficiency](docs/efficiency.md) ·
 [explanations](docs/explanations.md) · [original-algorithm](docs/original-algorithm.md) · [senses](docs/senses.md) · [crawler](docs/crawler.md) · [medical](docs/medical.md) · [diagnosis](docs/diagnosis.md) ·
-[contrast](docs/contrast.md) · [coupling](docs/coupling.md)
+[contrast](docs/contrast.md) · [coupling](docs/coupling.md) · [mcp-server](docs/mcp-server.md)
 
 ## Contributing
 

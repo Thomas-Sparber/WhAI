@@ -1,6 +1,13 @@
 # Spec sketch: WhAI MCP server with an adaptive routing gate
 
-Status: draft for discussion, nothing implemented. Follows from the conclusion of [coupling.md](coupling.md).
+Status: implemented as `whai_mcp` ([mcp-server.md](mcp-server.md)); the gate was evaluated as planned
+([benchmark/gate/result.md](../benchmark/gate/result.md)). Follows from the conclusion of [coupling.md](coupling.md).
+
+Decisions after the draft: pure C++ (option B below, with an own JSON parser and the MCP layer in `mcp/`, separate from
+the WhAI code), stdio only (no web server needed; Crow is an option if Streamable HTTP is ever needed), the brains of
+the original algorithm, MedQuAD as the first deployment, new encyclopedia queries from agent sessions. The server
+speaks both the 2026-07-28 protocol (per-request `_meta`, `server/discover`) and the `initialize` handshake of earlier
+versions. The draft below is kept as written.
 
 ## 1 Goal
 

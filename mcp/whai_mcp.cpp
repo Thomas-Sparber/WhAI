@@ -1,13 +1,15 @@
 // whai_mcp: WhAI as a Model Context Protocol server over stdio (search with provenance).
 //
 // Usage: ./whai_mcp <brainfile> [--corpus <dir>] [--sources <sources.tsv>] [--coupling-report <file>] [--clusters]
-//                   [--tau T] [--h-max H] [--r-max R]
+//                   [--gate none|adaptive] [--tau T] [--h-max H] [--r-max R]
 //
 //   --corpus dir        directory with the original source files (default: the paths stored in the brain)
 //   --sources file      titles and URLs: sources.tsv of "whai crawl-list" or file<TAB>url<TAB>title
 //   --coupling-report   output of tools_measure_coupling.py, shown by brain_info
 //   --clusters          also offer routing through the WhAI clusters (builds the cluster index at start)
-//   --tau, --h-max, --r-max   parameters of the adaptive gate (see docs/mcp-server.md)
+//   --gate              default gate of search (none; the adaptive gate failed one pre-registered hypothesis,
+//                       benchmark/gate/result.md)
+//   --tau, --h-max, --r-max   parameters of the adaptive gate (frozen by the tune run: 0.5, 0.8, 20)
 //
 // The client starts the server as a subprocess and talks JSON-RPC on stdin / stdout, one message per line.
 // Logs go to stderr only. The server exits when stdin is closed.
@@ -24,7 +26,7 @@ int main(int argc, char *args[])
 	Logger::setLogLevel(Logger::Error);
 	if(argc < 2)
 	{
-		std::cerr<<"Usage: "<<args[0]<<" <brainfile> [--corpus dir] [--sources sources.tsv] [--coupling-report file] [--clusters] [--tau T] [--h-max H] [--r-max R]"<<std::endl;
+		std::cerr<<"Usage: "<<args[0]<<" <brainfile> [--corpus dir] [--sources sources.tsv] [--coupling-report file] [--clusters] [--gate none|adaptive] [--tau T] [--h-max H] [--r-max R]"<<std::endl;
 		return 1;
 	}
 	const std::string brainfile = args[1];
@@ -46,6 +48,11 @@ int main(int argc, char *args[])
 		else if(a == "--sources")sourcesFile = next();
 		else if(a == "--coupling-report")couplingFile = next();
 		else if(a == "--clusters")clusters = true;
+		else if(a == "--gate")
+		{
+			config.defaultGate = next();
+			if(config.defaultGate != "none" && config.defaultGate != "adaptive"){ std::cerr<<"--gate must be none or adaptive"<<std::endl; return 1; }
+		}
 		else if(a == "--tau")config.gate.tau = std::stod(next());
 		else if(a == "--h-max")config.gate.hMax = std::stod(next());
 		else if(a == "--r-max")config.gate.rMax = static_cast<std::size_t>(std::stoul(next()));
