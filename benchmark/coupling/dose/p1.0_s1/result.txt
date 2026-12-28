@@ -1,0 +1,52 @@
+corpus: 2982 documents, 71 words; split candidates tested: 633, heads split: 55
+
+emergent operators (strength = summed surprise over the heads they split, scaled):
+           for  g = 1.000  significant for 25 heads, best splitter of 3
+    recommends  g = 0.966  significant for 25 heads, best splitter of 7
+        doctor  g = 0.912  significant for 25 heads, best splitter of 9
+            is  g = 0.841  significant for 13 heads, best splitter of 5
+            of  g = 0.819  significant for 12 heads, best splitter of 4
+           the  g = 0.814  significant for 24 heads, best splitter of 6
+            no  g = 0.429  significant for 16 heads, best splitter of 3
+       without  g = 0.425  significant for 16 heads, best splitter of 4
+      diarrhea  g = 0.343  significant for 12 heads, best splitter of 0
+   temperature  g = 0.336  significant for 4 heads, best splitter of 2
+      headache  g = 0.314  significant for 12 heads, best splitter of 2
+          rash  g = 0.300  significant for 10 heads, best splitter of 1
+
+splits of the content heads (head: splitter, surprise):
+  my:temperature(0.238) father:is(0.193) has:nausea(0.161) today:swelling(0.127) .:doctor(0.172) the:next(0.417) doctor:fluids(0.065) recommends:fluids(0.064) ice:the(0.099) and:recommends(0.341) bandage:doctor(0.099) her:temperature(0.231) mother:is(0.189) headache:no(0.083) ibuprofen:the(0.107) darkness:recommends(0.107) patient:is(0.198) reassurance:recommends(0.107) home:the(0.108) rash:no(0.081) antihistamine:doctor(0.107) cream:recommends(0.107) our:of(0.239) son:of(0.194) presents:without(0.136) with:headache(0.130) wheezing:without(0.082) inhaler:doctor(0.106) oxygen:recommends(0.107) diarrhea:without(0.082) salts:the(0.107) broth:doctor(0.107) boy:of(0.195) some:rash(0.131) woman:is(0.180) fever:no(0.082) discharge:for(0.107) a:cough(0.131) paracetamol:for(0.107) fluids:recommends(0.107) girl:is(0.194) man:of(0.195) without:headache(0.002) cough:without(0.081) syrup:doctor(0.107) steam:recommends(0.107) observation:the(0.107) temperature:my(0.058) of:woman(0.006) is:low(0.061) cooling:doctor(0.104) warming:for(0.101) blankets:the(0.100) ginger:doctor(0.099) crackers:doctor(0.099)
+
+pair AUC: P(distance of contrast pair > distance of control pair), 0.5 = no separation
+representation        negation inse negation inse negation inse negation subs negation subs antonym vs sy negation inse 
+[length]              0.500         0.500         0.500         0.500         0.500         0.500         0.500         
+[token idf]           0.500         0.500         0.500         0.500         0.500         0.500         0.500         
+E0 ppmi               0.465         0.439         0.469         0.188         0.297         1.000         0.473         
+E0 clusters           0.500         0.500         0.500         0.500         0.500         0.500         0.500         
+N1 sym bootstrap      0.812         0.812         0.812         1.000         1.000         1.000         0.730         
+N2 sym bootstrap      0.812         0.812         0.812         1.000         1.000         1.000         0.704         
+E1 asym               0.514         0.493         0.562         0.812         1.000         0.578         0.507         
+E1 frame              0.500         0.500         0.500         0.500         0.500         0.500         0.500         
+E1 cont (no split)    0.800         0.800         0.719         1.000         1.000         1.000         0.758         
+E1 residual           0.990         0.990         0.641         1.000         1.000         1.000         0.911         
+E1 all                0.889         0.884         0.641         1.000         1.000         1.000         0.727         
+E2 student            0.878         0.877         1.000         1.000         1.000         1.000         0.764         
+E2 student cont       1.000         1.000         1.000         1.000         1.000         1.000         1.000         
+(columns: negation insert vs 'some' (seen heads); negation insert vs 'a' (seen heads); negation insert vs 'some' (held-out heads); negation substitution (seen heads); negation substitution (held-out heads); antonym vs synonym; negation insert vs any control insert (all heads); )
+
+retrieval of training documents (full ranking over all 2982 documents, no gate, no sentinel)
+  MRR, cover@10: relevant = same head and same polarity (seen heads only: held-out heads have no negated document)
+  polP@10 same head: share of the 10 best documents of the query's head with the query's polarity (seen heads)
+  polP@10 any head: share of the 10 best documents overall with the query's polarity, for negated queries (base rate of negated documents: 0.333)
+representation        MRR      cover@10   polP@10 same head   neg polP@10 any (seen)neg polP@10 any (held)  
+E0 ppmi               0.098    0.104      0.500               0.000                 0.000                   
+E0 clusters           0.152    0.500      0.500               0.200                 0.200                   
+N1 sym bootstrap      1.000    1.000      1.000               1.000                 0.000                   
+N2 sym bootstrap      1.000    1.000      1.000               1.000                 0.000                   
+E1 asym               0.099    0.125      0.505               0.062                 0.062                   
+E1 frame              0.223    0.469      0.537               1.000                 0.500                   
+E1 cont (no split)    0.827    0.823      0.823               1.000                 0.875                   
+E1 residual           0.850    0.865      0.990               1.000                 0.688                   
+E1 all                0.754    0.833      0.865               1.000                 0.812                   
+E2 student            0.819    0.875      0.854               1.000                 0.875                   
+E2 student cont       1.000    1.000      1.000               1.000                 0.963                   

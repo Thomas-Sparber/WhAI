@@ -1,0 +1,8 @@
+encyclopedia/shuffled: 8686 documents, 733532 tokens
+ordered coupling: MI(+3..+12) = 0.4716 bits, within-document shuffled = 0.4712 bits, order-dependent = 0.0004 bits
+negation coupling (excess JS over a source-stratified permutation null; heads with >= 10 co-occurrences):
+  not      (x  2511): heads   11, mean excess -0.0134, significant 0.00 | controls symptoms, an, people, from, risk: heads   38, mean excess -0.0164, significant 0.11
+  no       (x   772): heads    0, mean excess +nan, significant nan | controls severe, between, including, they, these: heads    0, mean excess +nan, significant nan
+  never    (x    25): heads    0, mean excess +nan, significant nan | controls ACE, CNS, Care, Compared, Depending: heads    0, mean excess +nan, significant nan
+  without  (x   430): heads    0, mean excess +nan, significant nan | controls cell, depression, result, lower, up: heads    0, mean excess +nan, significant nan
+summary: negation mean excess -0.0134 (significant 0.00) vs. controls -0.0164 (significant 0.11); negation-specific coupling = +0.0030

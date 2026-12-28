@@ -34,6 +34,7 @@ not have?** All numbers can be reproduced with the tools in this repository.
 | Concepts help in a dense domain (symptoms in everyday language -> disease, 100 diseases) | **not confirmed** | exploratory @10 gain of cluster expansion (0.896 vs. 0.865) failed the pre-registered test on 300 new queries (0.797-0.813 vs. 0.797, p ≥ 0.27) | [5.12](#512-the-dense-domain-test-symptoms---disease) |
 | Diagnosis: why routing through the repaired clusters falls behind BM25 | **the gate, through broad clusters** | the whole A@1 gap (-8 texts) comes from the R=3 gate (-16) and inside the routed sources routing gains (+8); the gate is fed by clusters merged across ~17 articles (vote entropy 0.977); not case folding; damping syntactic tokens has no effect | [diagnosis](docs/diagnosis.md) · [contrast](docs/contrast.md) |
 | Opposite statements ("has fever" / "has no fever") separate by statistics alone over epochs | **only where the data contain it** | synthetic with a claim -> consequence link: residual split 0.98, student 1.00 also for never-negated symptoms, null corpus 0.5; real medical text: frequency-matched 0.47-0.56, the same on shuffled text | [contrast](docs/contrast.md) |
+| Real corpora with strong statement → consequence links (Q&A, case reports) carry polarity | **no: the data lack it** | polarity coupling measured before training: DiD −0.012 to +0.0003; the synthetic dose-response needs ≥ +0.005 for a signal, ≥ +0.016 for unseen heads; MedQuAD is order-coupled (0.41 bits, templates) but not polarity-coupled; matched AUC equal to the shuffled null in all three corpora; routing is independent of this and ties BM25 (A@1 0.86-0.96 on specific queries) | [coupling](docs/coupling.md) |
 | Two-stage dreaming, epochs, transfer from a general brain | **stable, no gain** | the early two-stage advantage was a side effect of an index bug | [5.4](#54-concept-quality-on-synthetic-data) |
 
 The short version: dreaming can be repaired to produce real concepts. They carry the same knowledge as co-occurrence
@@ -592,7 +593,9 @@ Next steps that follow from the data:
 1. **Sources in the language of the users** (patient forums, FAQs): the remaining gap in the medical test is
    vocabulary (rank 1: 36-38% for everyday descriptions), a question of data rather than of the method.
 2. **An MCP knowledge server** on the components that work (BM25, PPMI, article routing, exact provenance,
-   `whai_search`, the crawler with site profiles).
+   `whai_search`, the crawler with site profiles), with an **adaptive routing gate** (R chosen from the vote entropy
+   instead of a fixed R). This is the recommended next step of the final reality check ([docs/coupling.md](docs/coupling.md)):
+   polarity needs coupled data, which real corpora lack, so measure the coupling (DiD) before relying on it.
 3. **A merge rule that rewards shared rare context**, if abstraction across topics is the goal (see [docs/hierarchy.md](docs/hierarchy.md)).
 
 ---
@@ -623,7 +626,8 @@ python3 tools_gen_apple_corpus.py /tmp/apple && ./demo_brainlevels /tmp/apple or
 
 Detailed documents: [vector-generation](docs/vector-generation.md) · [dreaming-retrieval](docs/dreaming-retrieval.md) ·
 [dreaming-experiment](docs/dreaming-experiment.md) · [hierarchy](docs/hierarchy.md) · [efficiency](docs/efficiency.md) ·
-[explanations](docs/explanations.md) · [original-algorithm](docs/original-algorithm.md) · [senses](docs/senses.md) · [crawler](docs/crawler.md) · [medical](docs/medical.md) · [diagnosis](docs/diagnosis.md)
+[explanations](docs/explanations.md) · [original-algorithm](docs/original-algorithm.md) · [senses](docs/senses.md) · [crawler](docs/crawler.md) · [medical](docs/medical.md) · [diagnosis](docs/diagnosis.md) ·
+[contrast](docs/contrast.md) · [coupling](docs/coupling.md)
 
 ## Contributing
 

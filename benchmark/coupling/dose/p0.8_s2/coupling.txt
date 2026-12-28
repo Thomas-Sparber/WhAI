@@ -1,0 +1,6 @@
+train: 2982 documents, 71284 tokens
+ordered coupling: MI(+3..+12) = 0.8114 bits, within-document shuffled = 0.1053 bits, order-dependent = 0.7061 bits
+negation coupling (excess JS over a source-stratified permutation null; heads with >= 10 co-occurrences):
+  no       (x   426): heads   16, mean excess +0.0507, significant 1.00 | controls a, cough, diarrhea, fever, headache: heads   52, mean excess +0.0517, significant 1.00
+  without  (x   426): heads   16, mean excess +0.0426, significant 1.00 | controls a, cough, diarrhea, fever, headache: heads   53, mean excess +0.0511, significant 1.00
+summary: negation mean excess +0.0466 (significant 1.00) vs. controls +0.0514 (significant 1.00); negation-specific coupling = -0.0048

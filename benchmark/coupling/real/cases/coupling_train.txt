@@ -1,0 +1,8 @@
+cases/train: 7731 documents, 894366 tokens
+ordered coupling: MI(+3..+12) = 0.5506 bits, within-document shuffled = 0.4640 bits, order-dependent = 0.0866 bits
+negation coupling (excess JS over a source-stratified permutation null; heads with >= 10 co-occurrences):
+  not      (x  3313): heads   74, mean excess -0.0012, significant 0.42 | controls as, patient, on, were, by: heads  316, mean excess -0.0026, significant 0.35
+  no       (x  2140): heads   56, mean excess +0.0016, significant 0.54 | controls case, clinical, A, from, that: heads  226, mean excess -0.0001, significant 0.39
+  never    (x    41): heads    0, mean excess +nan, significant nan | controls Acute, DFSP, ESR, FPLD, MM: heads    1, mean excess -0.0141, significant 0.00
+  without  (x  1052): heads   19, mean excess -0.0015, significant 0.42 | controls therapy, mg, performed, imaging, but: heads   80, mean excess -0.0028, significant 0.34
+summary: negation mean excess -0.0002 (significant 0.46) vs. controls -0.0017 (significant 0.36); negation-specific coupling = +0.0015

@@ -1,0 +1,3301 @@
+representation	kind	changed	changed_count	distance
+E0 ppmi	neg_insert	not	2901	0.00362725
+E0 ppmi	ctrl_insert	also	2846	0.00296655
+E0 ppmi	neg_insert	no	1061	0.0462073
+E0 ppmi	ctrl_insert	usually	1412	0.00253285
+E0 ppmi	neg_insert	without	360	0.00959555
+E0 ppmi	ctrl_insert	very	301	0.0178466
+E0 ppmi	neg_insert	not	2901	0.00128541
+E0 ppmi	ctrl_insert	also	2846	0.00137234
+E0 ppmi	neg_insert	not	2901	0.00193909
+E0 ppmi	ctrl_insert	also	2846	0.00103493
+E0 ppmi	neg_insert	no	1061	0.00419564
+E0 ppmi	ctrl_insert	usually	1412	0.00237972
+E0 ppmi	neg_insert	not	2901	0.00153952
+E0 ppmi	ctrl_insert	also	2846	0.0021777
+E0 ppmi	neg_insert	not	2901	0.00117811
+E0 ppmi	ctrl_insert	also	2846	0.00176903
+E0 ppmi	neg_insert	no	1061	0.00339246
+E0 ppmi	ctrl_insert	usually	1412	0.00507886
+E0 ppmi	neg_insert	no	1061	0.00666174
+E0 ppmi	ctrl_insert	usually	1412	0.00474542
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.0073162
+E0 ppmi	neg_insert	not	2901	0.00320642
+E0 ppmi	ctrl_insert	also	2846	0.00295591
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.0105183
+E0 ppmi	neg_insert	not	2901	0.00385436
+E0 ppmi	ctrl_insert	also	2846	0.00804844
+E0 ppmi	neg_insert	not	2901	0.0027355
+E0 ppmi	ctrl_insert	also	2846	0.00134432
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.010007
+E0 ppmi	neg_insert	no	1061	0.00421527
+E0 ppmi	ctrl_insert	usually	1412	0.00259025
+E0 ppmi	neg_insert	not	2901	0.00110258
+E0 ppmi	ctrl_insert	also	2846	0.00197651
+E0 ppmi	neg_insert	not	2901	0.00559638
+E0 ppmi	ctrl_insert	also	2846	0.00378372
+E0 ppmi	neg_insert	no	1061	0.0323461
+E0 ppmi	ctrl_insert	usually	1412	0.0024602
+E0 ppmi	neg_insert	no	1061	0.0192866
+E0 ppmi	ctrl_insert	usually	1412	0.0123666
+E0 ppmi	neg_insert	without	360	0.0167175
+E0 ppmi	ctrl_insert	very	301	0.0160933
+E0 ppmi	neg_insert	not	2901	0.00259356
+E0 ppmi	ctrl_insert	also	2846	0.00825742
+E0 ppmi	neg_insert	not	2901	0.00118057
+E0 ppmi	ctrl_insert	also	2846	0.0011405
+E0 ppmi	neg_insert	not	2901	0.000694986
+E0 ppmi	ctrl_insert	also	2846	0.00151743
+E0 ppmi	neg_insert	not	2901	0.00142064
+E0 ppmi	ctrl_insert	also	2846	0.000842182
+E0 ppmi	neg_insert	not	2901	0.00192577
+E0 ppmi	ctrl_insert	also	2846	0.00261752
+E0 ppmi	neg_insert	without	360	0.0366431
+E0 ppmi	ctrl_insert	very	301	0.00604713
+E0 ppmi	neg_insert	no	1061	0.00889725
+E0 ppmi	ctrl_insert	usually	1412	0.00720181
+E0 ppmi	neg_insert	not	2901	0.00290202
+E0 ppmi	ctrl_insert	also	2846	0.00209751
+E0 ppmi	neg_insert	not	2901	0.00107551
+E0 ppmi	ctrl_insert	also	2846	0.000796473
+E0 ppmi	neg_insert	not	2901	0.00163125
+E0 ppmi	ctrl_insert	also	2846	0.0017294
+E0 ppmi	neg_insert	no	1061	0.017909
+E0 ppmi	ctrl_insert	usually	1412	0.00386575
+E0 ppmi	neg_insert	no	1061	0.00208865
+E0 ppmi	ctrl_insert	usually	1412	0.00440832
+E0 ppmi	neg_insert	not	2901	0.00225142
+E0 ppmi	ctrl_insert	also	2846	0.00191664
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.01286
+E0 ppmi	neg_insert	without	360	0.016874
+E0 ppmi	ctrl_insert	very	301	0.0219617
+E0 ppmi	neg_insert	not	2901	0.0011612
+E0 ppmi	ctrl_insert	also	2846	0.00198693
+E0 ppmi	neg_insert	not	2901	0.00121685
+E0 ppmi	ctrl_insert	also	2846	0.00217483
+E0 ppmi	neg_insert	not	2901	0.00242625
+E0 ppmi	ctrl_insert	also	2846	0.00122265
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.00570515
+E0 ppmi	neg_insert	not	2901	0.00406102
+E0 ppmi	ctrl_insert	also	2846	0.00494513
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.018562
+E0 ppmi	neg_insert	never	72	0.0226459
+E0 ppmi	ctrl_insert	further	77	0.0171522
+E0 ppmi	neg_insert	not	2901	0.00205126
+E0 ppmi	ctrl_insert	also	2846	0.00153389
+E0 ppmi	neg_insert	no	1061	0.00372458
+E0 ppmi	ctrl_insert	usually	1412	0.00507886
+E0 ppmi	neg_insert	not	2901	0.0015465
+E0 ppmi	ctrl_insert	also	2846	0.00328479
+E0 ppmi	neg_insert	not	2901	0.00211524
+E0 ppmi	ctrl_insert	also	2846	0.00281615
+E0 ppmi	neg_insert	not	2901	0.00182316
+E0 ppmi	ctrl_insert	also	2846	0.00144862
+E0 ppmi	neg_insert	not	2901	0.00372538
+E0 ppmi	ctrl_insert	also	2846	0.0014621
+E0 ppmi	neg_insert	not	2901	0.00265518
+E0 ppmi	ctrl_insert	also	2846	0.00305773
+E0 ppmi	neg_insert	not	2901	0.00740713
+E0 ppmi	ctrl_insert	also	2846	0.0044848
+E0 ppmi	neg_insert	without	360	0.0113291
+E0 ppmi	ctrl_insert	very	301	0.00470603
+E0 ppmi	neg_insert	not	2901	0.00463281
+E0 ppmi	ctrl_insert	also	2846	0.00140179
+E0 ppmi	neg_insert	not	2901	0.00245729
+E0 ppmi	ctrl_insert	also	2846	0.00115535
+E0 ppmi	neg_insert	not	2901	0.00209211
+E0 ppmi	ctrl_insert	also	2846	0.00235398
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.0331232
+E0 ppmi	neg_insert	no	1061	0.00365259
+E0 ppmi	ctrl_insert	usually	1412	0.00331321
+E0 ppmi	neg_insert	no	1061	0.00712208
+E0 ppmi	ctrl_insert	usually	1412	0.00516839
+E0 ppmi	neg_insert	not	2901	0.00362725
+E0 ppmi	ctrl_insert	also	2846	0.00242191
+E0 ppmi	neg_insert	not	2901	0.00279093
+E0 ppmi	ctrl_insert	also	2846	0.00303104
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.0246407
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.00965141
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.00933261
+E0 ppmi	neg_insert	without	360	0.00953549
+E0 ppmi	ctrl_insert	very	301	0.018724
+E0 ppmi	neg_insert	not	2901	0.00109361
+E0 ppmi	ctrl_insert	also	2846	0.000714919
+E0 ppmi	neg_insert	no	1061	0.0162791
+E0 ppmi	ctrl_insert	usually	1412	0.0107328
+E0 ppmi	neg_insert	no	1061	0.00749396
+E0 ppmi	ctrl_insert	usually	1412	0.00573633
+E0 ppmi	neg_insert	no	1061	0.00759448
+E0 ppmi	ctrl_insert	usually	1412	0.00361485
+E0 ppmi	neg_insert	no	1061	0.0110837
+E0 ppmi	ctrl_insert	usually	1412	0.00815525
+E0 ppmi	neg_insert	not	2901	0.00238398
+E0 ppmi	ctrl_insert	also	2846	0.000577897
+E0 ppmi	neg_insert	not	2901	0.00323098
+E0 ppmi	ctrl_insert	also	2846	0.00245611
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.00894649
+E0 ppmi	neg_insert	no	1061	0.0139825
+E0 ppmi	ctrl_insert	usually	1412	0.00777687
+E0 ppmi	neg_insert	not	2901	0.00292329
+E0 ppmi	ctrl_insert	also	2846	0.00130617
+E0 ppmi	neg_insert	no	1061	0.00372065
+E0 ppmi	ctrl_insert	usually	1412	0.00609873
+E0 ppmi	neg_insert	not	2901	0.00164508
+E0 ppmi	ctrl_insert	also	2846	0.00142534
+E0 ppmi	neg_insert	no	1061	0.00427304
+E0 ppmi	ctrl_insert	usually	1412	0.012607
+E0 ppmi	neg_insert	without	360	0.0183739
+E0 ppmi	ctrl_insert	very	301	0.0105078
+E0 ppmi	neg_insert	not	2901	0.00211964
+E0 ppmi	ctrl_insert	also	2846	0.000902066
+E0 ppmi	neg_insert	not	2901	0.00362725
+E0 ppmi	ctrl_insert	also	2846	0.00419872
+E0 ppmi	neg_insert	not	2901	0.00246836
+E0 ppmi	ctrl_insert	also	2846	0.000328518
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.0146977
+E0 ppmi	neg_insert	not	2901	0.00348084
+E0 ppmi	ctrl_insert	also	2846	0.00259136
+E0 ppmi	neg_insert	no	1061	0.00358265
+E0 ppmi	ctrl_insert	usually	1412	0.00394602
+E0 ppmi	neg_insert	not	2901	0.00527025
+E0 ppmi	ctrl_insert	also	2846	0.00138829
+E0 ppmi	neg_insert	not	2901	0.00384671
+E0 ppmi	ctrl_insert	also	2846	0.00167855
+E0 ppmi	neg_insert	not	2901	0.0024748
+E0 ppmi	ctrl_insert	also	2846	0.0023848
+E0 ppmi	neg_insert	not	2901	0.00156744
+E0 ppmi	ctrl_insert	also	2846	0.00165334
+E0 ppmi	neg_insert	not	2901	0.00111876
+E0 ppmi	ctrl_insert	also	2846	0.00201847
+E0 ppmi	neg_insert	not	2901	0.00186867
+E0 ppmi	ctrl_insert	also	2846	0.00122482
+E0 ppmi	neg_insert	no	1061	0.017909
+E0 ppmi	ctrl_insert	usually	1412	0.003226
+E0 ppmi	neg_insert	never	72	0.039822
+E0 ppmi	ctrl_insert	further	77	0.0445552
+E0 ppmi	neg_insert	not	2901	0.001593
+E0 ppmi	ctrl_insert	also	2846	0.00184021
+E0 ppmi	neg_insert	not	2901	0.00256068
+E0 ppmi	ctrl_insert	also	2846	0.00175336
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.0136059
+E0 ppmi	neg_insert	no	1061	0.00466704
+E0 ppmi	ctrl_insert	usually	1412	0.00150966
+E0 ppmi	neg_insert	not	2901	0.0046101
+E0 ppmi	ctrl_insert	also	2846	0.00245611
+E0 ppmi	neg_insert	no	1061	0.00153367
+E0 ppmi	ctrl_insert	usually	1412	0.00153229
+E0 ppmi	neg_insert	not	2901	0.0012244
+E0 ppmi	ctrl_insert	also	2846	0.00167978
+E0 ppmi	neg_insert	no	1061	0.0051544
+E0 ppmi	ctrl_insert	usually	1412	0.0046426
+E0 ppmi	neg_insert	not	2901	0.00149845
+E0 ppmi	ctrl_insert	also	2846	0.00131481
+E0 ppmi	neg_insert	no	1061	0.00977936
+E0 ppmi	ctrl_insert	usually	1412	0.0132563
+E0 ppmi	neg_insert	not	2901	0.00833907
+E0 ppmi	ctrl_insert	also	2846	0.00296538
+E0 ppmi	neg_insert	without	360	0.00767998
+E0 ppmi	ctrl_insert	very	301	0.0225803
+E0 ppmi	neg_insert	no	1061	0.017909
+E0 ppmi	ctrl_insert	usually	1412	0.00206453
+E0 ppmi	neg_insert	without	360	0.00492467
+E0 ppmi	ctrl_insert	very	301	0.010057
+E0 ppmi	neg_insert	without	360	0.0341935
+E0 ppmi	ctrl_insert	very	301	0.0216703
+E0 ppmi	neg_insert	not	2901	0.00421015
+E0 ppmi	ctrl_insert	also	2846	0.00207176
+E0 ppmi	neg_insert	never	72	0.0545077
+E0 ppmi	ctrl_insert	further	77	0.0505809
+E0 ppmi	neg_insert	not	2901	0.00115492
+E0 ppmi	ctrl_insert	also	2846	0.00108522
+E0 ppmi	neg_insert	no	1061	0.00762845
+E0 ppmi	ctrl_insert	usually	1412	0.0023508
+E0 ppmi	neg_insert	no	1061	0.0252181
+E0 ppmi	ctrl_insert	usually	1412	0.00556691
+E0 ppmi	neg_insert	without	360	0.0139625
+E0 ppmi	ctrl_insert	very	301	0.0085294
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.010007
+E0 ppmi	neg_insert	not	2901	0.00112755
+E0 ppmi	ctrl_insert	also	2846	0.00215153
+E0 ppmi	neg_insert	not	2901	0.00203146
+E0 ppmi	ctrl_insert	also	2846	0.00185756
+E0 ppmi	neg_insert	not	2901	0.00458787
+E0 ppmi	ctrl_insert	also	2846	0.0038682
+E0 ppmi	neg_insert	without	360	0.0592435
+E0 ppmi	ctrl_insert	very	301	0.040002
+E0 ppmi	neg_insert	not	2901	0.00166934
+E0 ppmi	ctrl_insert	also	2846	0.00181667
+E0 ppmi	neg_insert	no	1061	0.00336547
+E0 ppmi	ctrl_insert	usually	1412	0.00129971
+E0 ppmi	neg_insert	no	1061	0.0296745
+E0 ppmi	ctrl_insert	usually	1412	0.00334723
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.00567007
+E0 ppmi	neg_insert	not	2901	0.000987293
+E0 ppmi	ctrl_insert	also	2846	0.00128208
+E0 ppmi	neg_insert	not	2901	0.00395992
+E0 ppmi	ctrl_insert	also	2846	0.011136
+E0 ppmi	neg_insert	not	2901	0.00394473
+E0 ppmi	ctrl_insert	also	2846	0.00218529
+E0 ppmi	neg_insert	without	360	0.0085141
+E0 ppmi	ctrl_insert	very	301	0.00635724
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.0128423
+E0 ppmi	neg_insert	not	2901	0.00390072
+E0 ppmi	ctrl_insert	also	2846	0.00197282
+E0 ppmi	neg_insert	not	2901	0.0017502
+E0 ppmi	ctrl_insert	also	2846	0.0016314
+E0 ppmi	neg_insert	not	2901	0.00362725
+E0 ppmi	ctrl_insert	also	2846	0.00303144
+E0 ppmi	neg_insert	not	2901	0.00167557
+E0 ppmi	ctrl_insert	also	2846	0.00294086
+E0 ppmi	neg_insert	no	1061	0.00794895
+E0 ppmi	ctrl_insert	usually	1412	0.0281101
+E0 ppmi	neg_insert	no	1061	0.000435939
+E0 ppmi	ctrl_insert	usually	1412	0.00256922
+E0 ppmi	neg_insert	without	360	0.0124143
+E0 ppmi	ctrl_insert	very	301	0.0375175
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.0137892
+E0 ppmi	neg_insert	not	2901	0.00304779
+E0 ppmi	ctrl_insert	also	2846	0.000790564
+E0 ppmi	neg_insert	no	1061	0.00448983
+E0 ppmi	ctrl_insert	usually	1412	0.00137195
+E0 ppmi	neg_insert	not	2901	0.00406102
+E0 ppmi	ctrl_insert	also	2846	0.00299935
+E0 ppmi	neg_insert	not	2901	0.00155279
+E0 ppmi	ctrl_insert	also	2846	0.00193834
+E0 ppmi	neg_insert	not	2901	0.00202738
+E0 ppmi	ctrl_insert	also	2846	0.000263
+E0 ppmi	neg_insert	not	2901	0.00377805
+E0 ppmi	ctrl_insert	also	2846	0.00215707
+E0 ppmi	neg_insert	not	2901	0.000403105
+E0 ppmi	ctrl_insert	also	2846	0.00122482
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.0146977
+E0 ppmi	neg_insert	not	2901	0.00412507
+E0 ppmi	ctrl_insert	also	2846	0.00251774
+E0 ppmi	neg_insert	not	2901	0.00151121
+E0 ppmi	ctrl_insert	also	2846	0.00120514
+E0 ppmi	neg_insert	not	2901	0.00187359
+E0 ppmi	ctrl_insert	also	2846	0.00106613
+E0 ppmi	neg_insert	not	2901	0.00141054
+E0 ppmi	ctrl_insert	also	2846	0.00228892
+E0 ppmi	neg_insert	not	2901	0.00263802
+E0 ppmi	ctrl_insert	also	2846	0.0013718
+E0 ppmi	neg_insert	no	1061	0.0433524
+E0 ppmi	ctrl_insert	usually	1412	0.00832668
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	without	360	1
+E0 clusters	ctrl_insert	very	301	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	without	360	1
+E0 clusters	ctrl_insert	very	301	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	without	360	1
+E0 clusters	ctrl_insert	very	301	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	without	360	1
+E0 clusters	ctrl_insert	very	301	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	never	72	1
+E0 clusters	ctrl_insert	further	77	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	without	360	1
+E0 clusters	ctrl_insert	very	301	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	without	360	1
+E0 clusters	ctrl_insert	very	301	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	without	360	1
+E0 clusters	ctrl_insert	very	301	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	never	72	1
+E0 clusters	ctrl_insert	further	77	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	without	360	1
+E0 clusters	ctrl_insert	very	301	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	without	360	1
+E0 clusters	ctrl_insert	very	301	1
+E0 clusters	neg_insert	without	360	1
+E0 clusters	ctrl_insert	very	301	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	never	72	1
+E0 clusters	ctrl_insert	further	77	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	without	360	1
+E0 clusters	ctrl_insert	very	301	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	without	360	1
+E0 clusters	ctrl_insert	very	301	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	without	360	1
+E0 clusters	ctrl_insert	very	301	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	without	360	1
+E0 clusters	ctrl_insert	very	301	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	not	2901	1
+E0 clusters	ctrl_insert	also	2846	1
+E0 clusters	neg_insert	no	1061	1
+E0 clusters	ctrl_insert	usually	1412	1
+N1 sym bootstrap	neg_insert	not	2901	0.00187876
+N1 sym bootstrap	ctrl_insert	also	2846	0.00187525
+N1 sym bootstrap	neg_insert	no	1061	0.0129108
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00188336
+N1 sym bootstrap	neg_insert	without	360	0.00421376
+N1 sym bootstrap	ctrl_insert	very	301	0.0116944
+N1 sym bootstrap	neg_insert	not	2901	0.00061808
+N1 sym bootstrap	ctrl_insert	also	2846	0.000664333
+N1 sym bootstrap	neg_insert	not	2901	0.000963922
+N1 sym bootstrap	ctrl_insert	also	2846	0.000280022
+N1 sym bootstrap	neg_insert	no	1061	0.00223367
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00109541
+N1 sym bootstrap	neg_insert	not	2901	0.000907215
+N1 sym bootstrap	ctrl_insert	also	2846	0.000843791
+N1 sym bootstrap	neg_insert	not	2901	0.000625079
+N1 sym bootstrap	ctrl_insert	also	2846	0.000586084
+N1 sym bootstrap	neg_insert	no	1061	0.00162627
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00212807
+N1 sym bootstrap	neg_insert	no	1061	0.00346216
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00345245
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00517817
+N1 sym bootstrap	neg_insert	not	2901	0.00238756
+N1 sym bootstrap	ctrl_insert	also	2846	0.00186724
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00747736
+N1 sym bootstrap	neg_insert	not	2901	0.00202715
+N1 sym bootstrap	ctrl_insert	also	2846	0.00395675
+N1 sym bootstrap	neg_insert	not	2901	0.00109629
+N1 sym bootstrap	ctrl_insert	also	2846	0.000825151
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00908523
+N1 sym bootstrap	neg_insert	no	1061	0.00191227
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00091125
+N1 sym bootstrap	neg_insert	not	2901	0.000753146
+N1 sym bootstrap	ctrl_insert	also	2846	0.000699496
+N1 sym bootstrap	neg_insert	not	2901	0.00303983
+N1 sym bootstrap	ctrl_insert	also	2846	0.00208748
+N1 sym bootstrap	neg_insert	no	1061	0.00792367
+N1 sym bootstrap	ctrl_insert	usually	1412	0.000856771
+N1 sym bootstrap	neg_insert	no	1061	0.0112257
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00729562
+N1 sym bootstrap	neg_insert	without	360	0.00681068
+N1 sym bootstrap	ctrl_insert	very	301	0.00514505
+N1 sym bootstrap	neg_insert	not	2901	0.00164699
+N1 sym bootstrap	ctrl_insert	also	2846	0.00267291
+N1 sym bootstrap	neg_insert	not	2901	0.000467022
+N1 sym bootstrap	ctrl_insert	also	2846	0.000559693
+N1 sym bootstrap	neg_insert	not	2901	0.000453254
+N1 sym bootstrap	ctrl_insert	also	2846	0.000546271
+N1 sym bootstrap	neg_insert	not	2901	0.000609169
+N1 sym bootstrap	ctrl_insert	also	2846	0.00019852
+N1 sym bootstrap	neg_insert	not	2901	0.00102389
+N1 sym bootstrap	ctrl_insert	also	2846	0.00120417
+N1 sym bootstrap	neg_insert	without	360	0.0152037
+N1 sym bootstrap	ctrl_insert	very	301	0.00303233
+N1 sym bootstrap	neg_insert	no	1061	0.00348893
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00327429
+N1 sym bootstrap	neg_insert	not	2901	0.00182509
+N1 sym bootstrap	ctrl_insert	also	2846	0.00147417
+N1 sym bootstrap	neg_insert	not	2901	0.000461102
+N1 sym bootstrap	ctrl_insert	also	2846	0.000236705
+N1 sym bootstrap	neg_insert	not	2901	0.00070354
+N1 sym bootstrap	ctrl_insert	also	2846	0.000470536
+N1 sym bootstrap	neg_insert	no	1061	0.00385013
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00137722
+N1 sym bootstrap	neg_insert	no	1061	0.00120273
+N1 sym bootstrap	ctrl_insert	usually	1412	0.0025905
+N1 sym bootstrap	neg_insert	not	2901	0.000570037
+N1 sym bootstrap	ctrl_insert	also	2846	0.000710874
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00828387
+N1 sym bootstrap	neg_insert	without	360	0.00411563
+N1 sym bootstrap	ctrl_insert	very	301	0.00987659
+N1 sym bootstrap	neg_insert	not	2901	0.000424951
+N1 sym bootstrap	ctrl_insert	also	2846	0.000771773
+N1 sym bootstrap	neg_insert	not	2901	0.000515248
+N1 sym bootstrap	ctrl_insert	also	2846	0.000940549
+N1 sym bootstrap	neg_insert	not	2901	0.00119098
+N1 sym bootstrap	ctrl_insert	also	2846	0.000532235
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00423736
+N1 sym bootstrap	neg_insert	not	2901	0.00191854
+N1 sym bootstrap	ctrl_insert	also	2846	0.00249956
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.0128625
+N1 sym bootstrap	neg_insert	never	72	0.0107447
+N1 sym bootstrap	ctrl_insert	further	77	0.00725888
+N1 sym bootstrap	neg_insert	not	2901	0.00126905
+N1 sym bootstrap	ctrl_insert	also	2846	0.00059914
+N1 sym bootstrap	neg_insert	no	1061	0.00153075
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00212807
+N1 sym bootstrap	neg_insert	not	2901	0.000846075
+N1 sym bootstrap	ctrl_insert	also	2846	0.00254231
+N1 sym bootstrap	neg_insert	not	2901	0.00135464
+N1 sym bootstrap	ctrl_insert	also	2846	0.00205293
+N1 sym bootstrap	neg_insert	not	2901	0.000976982
+N1 sym bootstrap	ctrl_insert	also	2846	0.000719502
+N1 sym bootstrap	neg_insert	not	2901	0.000999755
+N1 sym bootstrap	ctrl_insert	also	2846	0.000775332
+N1 sym bootstrap	neg_insert	not	2901	0.00161497
+N1 sym bootstrap	ctrl_insert	also	2846	0.00129185
+N1 sym bootstrap	neg_insert	not	2901	0.00474977
+N1 sym bootstrap	ctrl_insert	also	2846	0.00336571
+N1 sym bootstrap	neg_insert	without	360	0.00491435
+N1 sym bootstrap	ctrl_insert	very	301	0.00242874
+N1 sym bootstrap	neg_insert	not	2901	0.00151241
+N1 sym bootstrap	ctrl_insert	also	2846	0.000713509
+N1 sym bootstrap	neg_insert	not	2901	0.000784718
+N1 sym bootstrap	ctrl_insert	also	2846	0.000457426
+N1 sym bootstrap	neg_insert	not	2901	0.000732558
+N1 sym bootstrap	ctrl_insert	also	2846	0.00099024
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.0206315
+N1 sym bootstrap	neg_insert	no	1061	0.00250158
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00215993
+N1 sym bootstrap	neg_insert	no	1061	0.00502411
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00322263
+N1 sym bootstrap	neg_insert	not	2901	0.00187876
+N1 sym bootstrap	ctrl_insert	also	2846	0.00151559
+N1 sym bootstrap	neg_insert	not	2901	0.00156417
+N1 sym bootstrap	ctrl_insert	also	2846	0.0015292
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.01277
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00653473
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00712867
+N1 sym bootstrap	neg_insert	without	360	0.00560052
+N1 sym bootstrap	ctrl_insert	very	301	0.00617065
+N1 sym bootstrap	neg_insert	not	2901	0.000384739
+N1 sym bootstrap	ctrl_insert	also	2846	0.000318661
+N1 sym bootstrap	neg_insert	no	1061	0.0141559
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00727718
+N1 sym bootstrap	neg_insert	no	1061	0.00242033
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00272969
+N1 sym bootstrap	neg_insert	no	1061	0.00342624
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00263749
+N1 sym bootstrap	neg_insert	no	1061	0.00640741
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00488161
+N1 sym bootstrap	neg_insert	not	2901	0.000935384
+N1 sym bootstrap	ctrl_insert	also	2846	0.000219443
+N1 sym bootstrap	neg_insert	not	2901	0.00179674
+N1 sym bootstrap	ctrl_insert	also	2846	0.00105714
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00721687
+N1 sym bootstrap	neg_insert	no	1061	0.00356767
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00581704
+N1 sym bootstrap	neg_insert	not	2901	0.00146768
+N1 sym bootstrap	ctrl_insert	also	2846	0.000764164
+N1 sym bootstrap	neg_insert	no	1061	0.00248628
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00455555
+N1 sym bootstrap	neg_insert	not	2901	0.000971796
+N1 sym bootstrap	ctrl_insert	also	2846	0.000862699
+N1 sym bootstrap	neg_insert	no	1061	0.00164026
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00301202
+N1 sym bootstrap	neg_insert	without	360	0.01005
+N1 sym bootstrap	ctrl_insert	very	301	0.00585239
+N1 sym bootstrap	neg_insert	not	2901	0.000831876
+N1 sym bootstrap	ctrl_insert	also	2846	0.000383662
+N1 sym bootstrap	neg_insert	not	2901	0.00187876
+N1 sym bootstrap	ctrl_insert	also	2846	0.0028637
+N1 sym bootstrap	neg_insert	not	2901	0.00112949
+N1 sym bootstrap	ctrl_insert	also	2846	0.00015397
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00606083
+N1 sym bootstrap	neg_insert	not	2901	0.00135693
+N1 sym bootstrap	ctrl_insert	also	2846	0.00134987
+N1 sym bootstrap	neg_insert	no	1061	0.0014742
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00214342
+N1 sym bootstrap	neg_insert	not	2901	0.00310871
+N1 sym bootstrap	ctrl_insert	also	2846	0.000650985
+N1 sym bootstrap	neg_insert	not	2901	0.00243482
+N1 sym bootstrap	ctrl_insert	also	2846	0.000935596
+N1 sym bootstrap	neg_insert	not	2901	0.00113965
+N1 sym bootstrap	ctrl_insert	also	2846	0.000937991
+N1 sym bootstrap	neg_insert	not	2901	0.00124082
+N1 sym bootstrap	ctrl_insert	also	2846	0.00105176
+N1 sym bootstrap	neg_insert	not	2901	0.000454924
+N1 sym bootstrap	ctrl_insert	also	2846	0.000838246
+N1 sym bootstrap	neg_insert	not	2901	0.000952738
+N1 sym bootstrap	ctrl_insert	also	2846	0.000552149
+N1 sym bootstrap	neg_insert	no	1061	0.00385013
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00194562
+N1 sym bootstrap	neg_insert	never	72	0.0241585
+N1 sym bootstrap	ctrl_insert	further	77	0.0130154
+N1 sym bootstrap	neg_insert	not	2901	0.000946257
+N1 sym bootstrap	ctrl_insert	also	2846	0.000643837
+N1 sym bootstrap	neg_insert	not	2901	0.00141164
+N1 sym bootstrap	ctrl_insert	also	2846	0.000751083
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00580593
+N1 sym bootstrap	neg_insert	no	1061	0.00180393
+N1 sym bootstrap	ctrl_insert	usually	1412	0.000892253
+N1 sym bootstrap	neg_insert	not	2901	0.00202063
+N1 sym bootstrap	ctrl_insert	also	2846	0.00105714
+N1 sym bootstrap	neg_insert	no	1061	0.00113907
+N1 sym bootstrap	ctrl_insert	usually	1412	0.000938359
+N1 sym bootstrap	neg_insert	not	2901	0.000557961
+N1 sym bootstrap	ctrl_insert	also	2846	0.000696209
+N1 sym bootstrap	neg_insert	no	1061	0.0029419
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00183757
+N1 sym bootstrap	neg_insert	not	2901	0.000628234
+N1 sym bootstrap	ctrl_insert	also	2846	0.00074877
+N1 sym bootstrap	neg_insert	no	1061	0.00489561
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00543162
+N1 sym bootstrap	neg_insert	not	2901	0.00453808
+N1 sym bootstrap	ctrl_insert	also	2846	0.0013825
+N1 sym bootstrap	neg_insert	without	360	0.00362928
+N1 sym bootstrap	ctrl_insert	very	301	0.0102002
+N1 sym bootstrap	neg_insert	no	1061	0.00385013
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00163889
+N1 sym bootstrap	neg_insert	without	360	0.00309092
+N1 sym bootstrap	ctrl_insert	very	301	0.00560864
+N1 sym bootstrap	neg_insert	without	360	0.0247588
+N1 sym bootstrap	ctrl_insert	very	301	0.00855312
+N1 sym bootstrap	neg_insert	not	2901	0.00143739
+N1 sym bootstrap	ctrl_insert	also	2846	0.00126245
+N1 sym bootstrap	neg_insert	never	72	0.0265176
+N1 sym bootstrap	ctrl_insert	further	77	0.0224449
+N1 sym bootstrap	neg_insert	not	2901	0.000422825
+N1 sym bootstrap	ctrl_insert	also	2846	0.000467179
+N1 sym bootstrap	neg_insert	no	1061	0.00297943
+N1 sym bootstrap	ctrl_insert	usually	1412	0.000807036
+N1 sym bootstrap	neg_insert	no	1061	0.014182
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00261038
+N1 sym bootstrap	neg_insert	without	360	0.00543364
+N1 sym bootstrap	ctrl_insert	very	301	0.00396686
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00908523
+N1 sym bootstrap	neg_insert	not	2901	0.000507334
+N1 sym bootstrap	ctrl_insert	also	2846	0.000853174
+N1 sym bootstrap	neg_insert	not	2901	0.00101788
+N1 sym bootstrap	ctrl_insert	also	2846	0.000747495
+N1 sym bootstrap	neg_insert	not	2901	0.00183722
+N1 sym bootstrap	ctrl_insert	also	2846	0.00152539
+N1 sym bootstrap	neg_insert	without	360	0.0298069
+N1 sym bootstrap	ctrl_insert	very	301	0.021909
+N1 sym bootstrap	neg_insert	not	2901	0.000852896
+N1 sym bootstrap	ctrl_insert	also	2846	0.000917764
+N1 sym bootstrap	neg_insert	no	1061	0.00153324
+N1 sym bootstrap	ctrl_insert	usually	1412	0.000312732
+N1 sym bootstrap	neg_insert	no	1061	0.0110386
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00173197
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00222616
+N1 sym bootstrap	neg_insert	not	2901	0.000403765
+N1 sym bootstrap	ctrl_insert	also	2846	0.000595358
+N1 sym bootstrap	neg_insert	not	2901	0.00219764
+N1 sym bootstrap	ctrl_insert	also	2846	0.00574503
+N1 sym bootstrap	neg_insert	not	2901	0.00344821
+N1 sym bootstrap	ctrl_insert	also	2846	0.00131188
+N1 sym bootstrap	neg_insert	without	360	0.00426485
+N1 sym bootstrap	ctrl_insert	very	301	0.00437286
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00986677
+N1 sym bootstrap	neg_insert	not	2901	0.00166409
+N1 sym bootstrap	ctrl_insert	also	2846	0.00124597
+N1 sym bootstrap	neg_insert	not	2901	0.000809809
+N1 sym bootstrap	ctrl_insert	also	2846	0.000682095
+N1 sym bootstrap	neg_insert	not	2901	0.00187876
+N1 sym bootstrap	ctrl_insert	also	2846	0.00171302
+N1 sym bootstrap	neg_insert	not	2901	0.000936607
+N1 sym bootstrap	ctrl_insert	also	2846	0.00162507
+N1 sym bootstrap	neg_insert	no	1061	0.00550937
+N1 sym bootstrap	ctrl_insert	usually	1412	0.0219523
+N1 sym bootstrap	neg_insert	no	1061	0.000283466
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00116247
+N1 sym bootstrap	neg_insert	without	360	0.00431611
+N1 sym bootstrap	ctrl_insert	very	301	0.0175065
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00722412
+N1 sym bootstrap	neg_insert	not	2901	0.00108035
+N1 sym bootstrap	ctrl_insert	also	2846	0.000459235
+N1 sym bootstrap	neg_insert	no	1061	0.00246578
+N1 sym bootstrap	ctrl_insert	usually	1412	0.000677259
+N1 sym bootstrap	neg_insert	not	2901	0.00191854
+N1 sym bootstrap	ctrl_insert	also	2846	0.00164524
+N1 sym bootstrap	neg_insert	not	2901	0.00069581
+N1 sym bootstrap	ctrl_insert	also	2846	0.00122833
+N1 sym bootstrap	neg_insert	not	2901	0.000969143
+N1 sym bootstrap	ctrl_insert	also	2846	0.000106957
+N1 sym bootstrap	neg_insert	not	2901	0.00276367
+N1 sym bootstrap	ctrl_insert	also	2846	0.00162828
+N1 sym bootstrap	neg_insert	not	2901	0.000286567
+N1 sym bootstrap	ctrl_insert	also	2846	0.000552149
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.00606083
+N1 sym bootstrap	neg_insert	not	2901	0.00125207
+N1 sym bootstrap	ctrl_insert	also	2846	0.00141503
+N1 sym bootstrap	neg_insert	not	2901	0.00064804
+N1 sym bootstrap	ctrl_insert	also	2846	0.000673594
+N1 sym bootstrap	neg_insert	not	2901	0.000658052
+N1 sym bootstrap	ctrl_insert	also	2846	0.000433392
+N1 sym bootstrap	neg_insert	not	2901	0.000897202
+N1 sym bootstrap	ctrl_insert	also	2846	0.001158
+N1 sym bootstrap	neg_insert	not	2901	0.00145939
+N1 sym bootstrap	ctrl_insert	also	2846	0.000707362
+N1 sym bootstrap	neg_insert	no	1061	0.0299588
+N1 sym bootstrap	ctrl_insert	usually	1412	0.0066644
+N2 sym bootstrap	neg_insert	not	2901	0.000406466
+N2 sym bootstrap	ctrl_insert	also	2846	0.000581831
+N2 sym bootstrap	neg_insert	no	1061	0.00413379
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000442529
+N2 sym bootstrap	neg_insert	without	360	0.000309311
+N2 sym bootstrap	ctrl_insert	very	301	0.000760127
+N2 sym bootstrap	neg_insert	not	2901	8.69016e-05
+N2 sym bootstrap	ctrl_insert	also	2846	0.000120362
+N2 sym bootstrap	neg_insert	not	2901	0.000183087
+N2 sym bootstrap	ctrl_insert	also	2846	0.000114337
+N2 sym bootstrap	neg_insert	no	1061	0.000295125
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000235855
+N2 sym bootstrap	neg_insert	not	2901	0.000138095
+N2 sym bootstrap	ctrl_insert	also	2846	0.000123175
+N2 sym bootstrap	neg_insert	not	2901	0.000103002
+N2 sym bootstrap	ctrl_insert	also	2846	0.000168692
+N2 sym bootstrap	neg_insert	no	1061	0.000406471
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000279028
+N2 sym bootstrap	neg_insert	no	1061	0.000596204
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000438977
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000940411
+N2 sym bootstrap	neg_insert	not	2901	0.000512321
+N2 sym bootstrap	ctrl_insert	also	2846	0.000542547
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.0013914
+N2 sym bootstrap	neg_insert	not	2901	0.000544502
+N2 sym bootstrap	ctrl_insert	also	2846	0.000909185
+N2 sym bootstrap	neg_insert	not	2901	0.000220115
+N2 sym bootstrap	ctrl_insert	also	2846	0.000159736
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00216316
+N2 sym bootstrap	neg_insert	no	1061	0.00025781
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000112512
+N2 sym bootstrap	neg_insert	not	2901	0.000121927
+N2 sym bootstrap	ctrl_insert	also	2846	0.000202928
+N2 sym bootstrap	neg_insert	not	2901	0.000900376
+N2 sym bootstrap	ctrl_insert	also	2846	0.000707655
+N2 sym bootstrap	neg_insert	no	1061	0.00293107
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000387047
+N2 sym bootstrap	neg_insert	no	1061	0.00298311
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00133495
+N2 sym bootstrap	neg_insert	without	360	0.000123839
+N2 sym bootstrap	ctrl_insert	very	301	0.000135778
+N2 sym bootstrap	neg_insert	not	2901	0.00036468
+N2 sym bootstrap	ctrl_insert	also	2846	0.000603629
+N2 sym bootstrap	neg_insert	not	2901	8.66333e-05
+N2 sym bootstrap	ctrl_insert	also	2846	9.52291e-05
+N2 sym bootstrap	neg_insert	not	2901	7.14435e-05
+N2 sym bootstrap	ctrl_insert	also	2846	0.000108649
+N2 sym bootstrap	neg_insert	not	2901	9.75182e-05
+N2 sym bootstrap	ctrl_insert	also	2846	3.19139e-05
+N2 sym bootstrap	neg_insert	not	2901	0.000182007
+N2 sym bootstrap	ctrl_insert	also	2846	0.000285219
+N2 sym bootstrap	neg_insert	without	360	0.00122319
+N2 sym bootstrap	ctrl_insert	very	301	0.000411833
+N2 sym bootstrap	neg_insert	no	1061	0.000468835
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000626465
+N2 sym bootstrap	neg_insert	not	2901	0.00036154
+N2 sym bootstrap	ctrl_insert	also	2846	0.000295168
+N2 sym bootstrap	neg_insert	not	2901	7.8708e-05
+N2 sym bootstrap	ctrl_insert	also	2846	6.79463e-05
+N2 sym bootstrap	neg_insert	not	2901	0.000206176
+N2 sym bootstrap	ctrl_insert	also	2846	0.000161741
+N2 sym bootstrap	neg_insert	no	1061	0.00122855
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000186868
+N2 sym bootstrap	neg_insert	no	1061	0.000420153
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00027684
+N2 sym bootstrap	neg_insert	not	2901	8.84574e-05
+N2 sym bootstrap	ctrl_insert	also	2846	0.000136175
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00172684
+N2 sym bootstrap	neg_insert	without	360	0.00110997
+N2 sym bootstrap	ctrl_insert	very	301	0.000543405
+N2 sym bootstrap	neg_insert	not	2901	6.21063e-05
+N2 sym bootstrap	ctrl_insert	also	2846	0.000135097
+N2 sym bootstrap	neg_insert	not	2901	0.000106488
+N2 sym bootstrap	ctrl_insert	also	2846	0.000171385
+N2 sym bootstrap	neg_insert	not	2901	0.000172101
+N2 sym bootstrap	ctrl_insert	also	2846	0.000109052
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00155252
+N2 sym bootstrap	neg_insert	not	2901	0.000395202
+N2 sym bootstrap	ctrl_insert	also	2846	0.000727694
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00280803
+N2 sym bootstrap	neg_insert	never	72	0.000496815
+N2 sym bootstrap	ctrl_insert	further	77	0.000876547
+N2 sym bootstrap	neg_insert	not	2901	0.00016855
+N2 sym bootstrap	ctrl_insert	also	2846	0.000119786
+N2 sym bootstrap	neg_insert	no	1061	0.000328634
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000279028
+N2 sym bootstrap	neg_insert	not	2901	0.000265061
+N2 sym bootstrap	ctrl_insert	also	2846	0.000512838
+N2 sym bootstrap	neg_insert	not	2901	0.000287046
+N2 sym bootstrap	ctrl_insert	also	2846	0.000325593
+N2 sym bootstrap	neg_insert	not	2901	0.000181891
+N2 sym bootstrap	ctrl_insert	also	2846	0.000126765
+N2 sym bootstrap	neg_insert	not	2901	0.000229383
+N2 sym bootstrap	ctrl_insert	also	2846	9.62039e-05
+N2 sym bootstrap	neg_insert	not	2901	0.000377918
+N2 sym bootstrap	ctrl_insert	also	2846	0.000248327
+N2 sym bootstrap	neg_insert	not	2901	0.00103461
+N2 sym bootstrap	ctrl_insert	also	2846	0.000581543
+N2 sym bootstrap	neg_insert	without	360	0.000111731
+N2 sym bootstrap	ctrl_insert	very	301	0.000153547
+N2 sym bootstrap	neg_insert	not	2901	0.000330904
+N2 sym bootstrap	ctrl_insert	also	2846	0.000253506
+N2 sym bootstrap	neg_insert	not	2901	0.000167617
+N2 sym bootstrap	ctrl_insert	also	2846	8.40969e-05
+N2 sym bootstrap	neg_insert	not	2901	0.000109425
+N2 sym bootstrap	ctrl_insert	also	2846	0.000163231
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00351817
+N2 sym bootstrap	neg_insert	no	1061	0.000495642
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000303949
+N2 sym bootstrap	neg_insert	no	1061	0.00133769
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000609228
+N2 sym bootstrap	neg_insert	not	2901	0.000406466
+N2 sym bootstrap	ctrl_insert	also	2846	0.000420576
+N2 sym bootstrap	neg_insert	not	2901	0.000389568
+N2 sym bootstrap	ctrl_insert	also	2846	0.000280786
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00293847
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00105889
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00205427
+N2 sym bootstrap	neg_insert	without	360	0.000366198
+N2 sym bootstrap	ctrl_insert	very	301	0.000326132
+N2 sym bootstrap	neg_insert	not	2901	4.98997e-05
+N2 sym bootstrap	ctrl_insert	also	2846	5.74269e-05
+N2 sym bootstrap	neg_insert	no	1061	0.00687248
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00108729
+N2 sym bootstrap	neg_insert	no	1061	0.000741133
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000536866
+N2 sym bootstrap	neg_insert	no	1061	0.000627345
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000294298
+N2 sym bootstrap	neg_insert	no	1061	0.00115223
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000763802
+N2 sym bootstrap	neg_insert	not	2901	0.000139296
+N2 sym bootstrap	ctrl_insert	also	2846	5.04927e-05
+N2 sym bootstrap	neg_insert	not	2901	0.000319207
+N2 sym bootstrap	ctrl_insert	also	2846	0.000189464
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00134502
+N2 sym bootstrap	neg_insert	no	1061	0.000920383
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000526006
+N2 sym bootstrap	neg_insert	not	2901	0.000369262
+N2 sym bootstrap	ctrl_insert	also	2846	0.000230483
+N2 sym bootstrap	neg_insert	no	1061	0.000711127
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000692458
+N2 sym bootstrap	neg_insert	not	2901	0.00017799
+N2 sym bootstrap	ctrl_insert	also	2846	0.000164817
+N2 sym bootstrap	neg_insert	no	1061	0.000398035
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000592217
+N2 sym bootstrap	neg_insert	without	360	0.000385699
+N2 sym bootstrap	ctrl_insert	very	301	0.00178479
+N2 sym bootstrap	neg_insert	not	2901	0.000124285
+N2 sym bootstrap	ctrl_insert	also	2846	8.1581e-05
+N2 sym bootstrap	neg_insert	not	2901	0.000406466
+N2 sym bootstrap	ctrl_insert	also	2846	0.000820147
+N2 sym bootstrap	neg_insert	not	2901	0.000193661
+N2 sym bootstrap	ctrl_insert	also	2846	0.000103488
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00132248
+N2 sym bootstrap	neg_insert	not	2901	0.000270606
+N2 sym bootstrap	ctrl_insert	also	2846	0.000223591
+N2 sym bootstrap	neg_insert	no	1061	0.00039123
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000365164
+N2 sym bootstrap	neg_insert	not	2901	0.00058588
+N2 sym bootstrap	ctrl_insert	also	2846	0.000194991
+N2 sym bootstrap	neg_insert	not	2901	0.000391519
+N2 sym bootstrap	ctrl_insert	also	2846	0.000192527
+N2 sym bootstrap	neg_insert	not	2901	0.000176289
+N2 sym bootstrap	ctrl_insert	also	2846	0.00026712
+N2 sym bootstrap	neg_insert	not	2901	0.000235262
+N2 sym bootstrap	ctrl_insert	also	2846	0.000305276
+N2 sym bootstrap	neg_insert	not	2901	0.000127622
+N2 sym bootstrap	ctrl_insert	also	2846	0.000124205
+N2 sym bootstrap	neg_insert	not	2901	0.00011278
+N2 sym bootstrap	ctrl_insert	also	2846	0.000128559
+N2 sym bootstrap	neg_insert	no	1061	0.00122855
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000272746
+N2 sym bootstrap	neg_insert	never	72	0.000692995
+N2 sym bootstrap	ctrl_insert	further	77	0.000772113
+N2 sym bootstrap	neg_insert	not	2901	0.000308846
+N2 sym bootstrap	ctrl_insert	also	2846	0.00021749
+N2 sym bootstrap	neg_insert	not	2901	0.000209313
+N2 sym bootstrap	ctrl_insert	also	2846	0.000165132
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00158411
+N2 sym bootstrap	neg_insert	no	1061	0.000335251
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000147005
+N2 sym bootstrap	neg_insert	not	2901	0.000388192
+N2 sym bootstrap	ctrl_insert	also	2846	0.000189464
+N2 sym bootstrap	neg_insert	no	1061	0.000256572
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000160655
+N2 sym bootstrap	neg_insert	not	2901	7.55572e-05
+N2 sym bootstrap	ctrl_insert	also	2846	0.000128857
+N2 sym bootstrap	neg_insert	no	1061	0.000504567
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000269405
+N2 sym bootstrap	neg_insert	not	2901	0.000106399
+N2 sym bootstrap	ctrl_insert	also	2846	8.10444e-05
+N2 sym bootstrap	neg_insert	no	1061	0.000939501
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00129459
+N2 sym bootstrap	neg_insert	not	2901	0.00105557
+N2 sym bootstrap	ctrl_insert	also	2846	0.000370715
+N2 sym bootstrap	neg_insert	without	360	0.000254472
+N2 sym bootstrap	ctrl_insert	very	301	0.000403391
+N2 sym bootstrap	neg_insert	no	1061	0.00122855
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000166161
+N2 sym bootstrap	neg_insert	without	360	0.000210119
+N2 sym bootstrap	ctrl_insert	very	301	0.00065017
+N2 sym bootstrap	neg_insert	without	360	0.00133458
+N2 sym bootstrap	ctrl_insert	very	301	0.000436523
+N2 sym bootstrap	neg_insert	not	2901	0.000361125
+N2 sym bootstrap	ctrl_insert	also	2846	0.000177286
+N2 sym bootstrap	neg_insert	never	72	0.00143234
+N2 sym bootstrap	ctrl_insert	further	77	0.00115156
+N2 sym bootstrap	neg_insert	not	2901	0.000109023
+N2 sym bootstrap	ctrl_insert	also	2846	7.26939e-05
+N2 sym bootstrap	neg_insert	no	1061	0.000468605
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000131223
+N2 sym bootstrap	neg_insert	no	1061	0.00305485
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000874815
+N2 sym bootstrap	neg_insert	without	360	0.000187418
+N2 sym bootstrap	ctrl_insert	very	301	0.000537367
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00216316
+N2 sym bootstrap	neg_insert	not	2901	7.66037e-05
+N2 sym bootstrap	ctrl_insert	also	2846	0.000163948
+N2 sym bootstrap	neg_insert	not	2901	0.000188
+N2 sym bootstrap	ctrl_insert	also	2846	0.000172949
+N2 sym bootstrap	neg_insert	not	2901	0.000456861
+N2 sym bootstrap	ctrl_insert	also	2846	0.000508149
+N2 sym bootstrap	neg_insert	without	360	0.000971457
+N2 sym bootstrap	ctrl_insert	very	301	0.00144422
+N2 sym bootstrap	neg_insert	not	2901	0.00023669
+N2 sym bootstrap	ctrl_insert	also	2846	0.000166802
+N2 sym bootstrap	neg_insert	no	1061	0.000214966
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000181218
+N2 sym bootstrap	neg_insert	no	1061	0.00329935
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000407167
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000515118
+N2 sym bootstrap	neg_insert	not	2901	9.76298e-05
+N2 sym bootstrap	ctrl_insert	also	2846	0.000146309
+N2 sym bootstrap	neg_insert	not	2901	0.0006882
+N2 sym bootstrap	ctrl_insert	also	2846	0.00123729
+N2 sym bootstrap	neg_insert	not	2901	0.000664195
+N2 sym bootstrap	ctrl_insert	also	2846	0.000452385
+N2 sym bootstrap	neg_insert	without	360	0.000155934
+N2 sym bootstrap	ctrl_insert	very	301	0.000365191
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00268883
+N2 sym bootstrap	neg_insert	not	2901	0.000458296
+N2 sym bootstrap	ctrl_insert	also	2846	0.000337983
+N2 sym bootstrap	neg_insert	not	2901	0.000106976
+N2 sym bootstrap	ctrl_insert	also	2846	0.000134084
+N2 sym bootstrap	neg_insert	not	2901	0.000406466
+N2 sym bootstrap	ctrl_insert	also	2846	0.000350889
+N2 sym bootstrap	neg_insert	not	2901	0.000170038
+N2 sym bootstrap	ctrl_insert	also	2846	0.0003332
+N2 sym bootstrap	neg_insert	no	1061	0.00157104
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00333404
+N2 sym bootstrap	neg_insert	no	1061	0.000121089
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000157001
+N2 sym bootstrap	neg_insert	without	360	0.000397256
+N2 sym bootstrap	ctrl_insert	very	301	0.00046146
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00118347
+N2 sym bootstrap	neg_insert	not	2901	0.000254313
+N2 sym bootstrap	ctrl_insert	also	2846	7.30159e-05
+N2 sym bootstrap	neg_insert	no	1061	0.000508122
+N2 sym bootstrap	ctrl_insert	usually	1412	0.000158016
+N2 sym bootstrap	neg_insert	not	2901	0.000395202
+N2 sym bootstrap	ctrl_insert	also	2846	0.000329867
+N2 sym bootstrap	neg_insert	not	2901	0.000120339
+N2 sym bootstrap	ctrl_insert	also	2846	0.000203669
+N2 sym bootstrap	neg_insert	not	2901	0.000193758
+N2 sym bootstrap	ctrl_insert	also	2846	6.632e-05
+N2 sym bootstrap	neg_insert	not	2901	0.000592477
+N2 sym bootstrap	ctrl_insert	also	2846	0.000263723
+N2 sym bootstrap	neg_insert	not	2901	6.08155e-05
+N2 sym bootstrap	ctrl_insert	also	2846	0.000128559
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00132248
+N2 sym bootstrap	neg_insert	not	2901	0.000254937
+N2 sym bootstrap	ctrl_insert	also	2846	0.00023826
+N2 sym bootstrap	neg_insert	not	2901	8.8886e-05
+N2 sym bootstrap	ctrl_insert	also	2846	0.000121173
+N2 sym bootstrap	neg_insert	not	2901	0.000102341
+N2 sym bootstrap	ctrl_insert	also	2846	8.63381e-05
+N2 sym bootstrap	neg_insert	not	2901	0.000131824
+N2 sym bootstrap	ctrl_insert	also	2846	0.000144175
+N2 sym bootstrap	neg_insert	not	2901	0.000237601
+N2 sym bootstrap	ctrl_insert	also	2846	0.000113631
+N2 sym bootstrap	neg_insert	no	1061	0.00572875
+N2 sym bootstrap	ctrl_insert	usually	1412	0.00149587
+E1 asym	neg_insert	not	2901	0.00420201
+E1 asym	ctrl_insert	also	2846	0.00368487
+E1 asym	neg_insert	no	1061	0.0459078
+E1 asym	ctrl_insert	usually	1412	0.00390633
+E1 asym	neg_insert	without	360	0.0105531
+E1 asym	ctrl_insert	very	301	0.0191689
+E1 asym	neg_insert	not	2901	0.00122516
+E1 asym	ctrl_insert	also	2846	0.00141946
+E1 asym	neg_insert	not	2901	0.00196306
+E1 asym	ctrl_insert	also	2846	0.00106697
+E1 asym	neg_insert	no	1061	0.00397537
+E1 asym	ctrl_insert	usually	1412	0.00221082
+E1 asym	neg_insert	not	2901	0.0016305
+E1 asym	ctrl_insert	also	2846	0.00204422
+E1 asym	neg_insert	not	2901	0.00110797
+E1 asym	ctrl_insert	also	2846	0.00186281
+E1 asym	neg_insert	no	1061	0.0041899
+E1 asym	ctrl_insert	usually	1412	0.00524688
+E1 asym	neg_insert	no	1061	0.00661614
+E1 asym	ctrl_insert	usually	1412	0.00457318
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.0079676
+E1 asym	neg_insert	not	2901	0.00319526
+E1 asym	ctrl_insert	also	2846	0.00373773
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.0105356
+E1 asym	neg_insert	not	2901	0.00374614
+E1 asym	ctrl_insert	also	2846	0.00809887
+E1 asym	neg_insert	not	2901	0.00283413
+E1 asym	ctrl_insert	also	2846	0.0014375
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.0102424
+E1 asym	neg_insert	no	1061	0.00395034
+E1 asym	ctrl_insert	usually	1412	0.00238799
+E1 asym	neg_insert	not	2901	0.00123829
+E1 asym	ctrl_insert	also	2846	0.00197182
+E1 asym	neg_insert	not	2901	0.00559274
+E1 asym	ctrl_insert	also	2846	0.00372052
+E1 asym	neg_insert	no	1061	0.0314688
+E1 asym	ctrl_insert	usually	1412	0.00295458
+E1 asym	neg_insert	no	1061	0.019713
+E1 asym	ctrl_insert	usually	1412	0.0120169
+E1 asym	neg_insert	without	360	0.0166827
+E1 asym	ctrl_insert	very	301	0.0158213
+E1 asym	neg_insert	not	2901	0.00264285
+E1 asym	ctrl_insert	also	2846	0.00830187
+E1 asym	neg_insert	not	2901	0.00155925
+E1 asym	ctrl_insert	also	2846	0.00118949
+E1 asym	neg_insert	not	2901	0.00110434
+E1 asym	ctrl_insert	also	2846	0.00177518
+E1 asym	neg_insert	not	2901	0.00141554
+E1 asym	ctrl_insert	also	2846	0.000839389
+E1 asym	neg_insert	not	2901	0.00179561
+E1 asym	ctrl_insert	also	2846	0.00256513
+E1 asym	neg_insert	without	360	0.0352819
+E1 asym	ctrl_insert	very	301	0.00681729
+E1 asym	neg_insert	no	1061	0.00849708
+E1 asym	ctrl_insert	usually	1412	0.00772691
+E1 asym	neg_insert	not	2901	0.00295192
+E1 asym	ctrl_insert	also	2846	0.00225618
+E1 asym	neg_insert	not	2901	0.00127867
+E1 asym	ctrl_insert	also	2846	0.000684392
+E1 asym	neg_insert	not	2901	0.00190945
+E1 asym	ctrl_insert	also	2846	0.0017526
+E1 asym	neg_insert	no	1061	0.0176735
+E1 asym	ctrl_insert	usually	1412	0.00368279
+E1 asym	neg_insert	no	1061	0.00219128
+E1 asym	ctrl_insert	usually	1412	0.00417816
+E1 asym	neg_insert	not	2901	0.00206014
+E1 asym	ctrl_insert	also	2846	0.00177592
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.0126435
+E1 asym	neg_insert	without	360	0.0162096
+E1 asym	ctrl_insert	very	301	0.0202255
+E1 asym	neg_insert	not	2901	0.00108771
+E1 asym	ctrl_insert	also	2846	0.0019945
+E1 asym	neg_insert	not	2901	0.00125898
+E1 asym	ctrl_insert	also	2846	0.00212529
+E1 asym	neg_insert	not	2901	0.00235883
+E1 asym	ctrl_insert	also	2846	0.00118403
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.00615735
+E1 asym	neg_insert	not	2901	0.00436969
+E1 asym	ctrl_insert	also	2846	0.00506382
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.0184798
+E1 asym	neg_insert	never	72	0.0228682
+E1 asym	ctrl_insert	further	77	0.0177686
+E1 asym	neg_insert	not	2901	0.00201126
+E1 asym	ctrl_insert	also	2846	0.00147834
+E1 asym	neg_insert	no	1061	0.00407278
+E1 asym	ctrl_insert	usually	1412	0.00524688
+E1 asym	neg_insert	not	2901	0.00160394
+E1 asym	ctrl_insert	also	2846	0.00327033
+E1 asym	neg_insert	not	2901	0.0021267
+E1 asym	ctrl_insert	also	2846	0.00292781
+E1 asym	neg_insert	not	2901	0.00177808
+E1 asym	ctrl_insert	also	2846	0.00144531
+E1 asym	neg_insert	not	2901	0.00355496
+E1 asym	ctrl_insert	also	2846	0.00137836
+E1 asym	neg_insert	not	2901	0.00273197
+E1 asym	ctrl_insert	also	2846	0.00305661
+E1 asym	neg_insert	not	2901	0.00745094
+E1 asym	ctrl_insert	also	2846	0.00432216
+E1 asym	neg_insert	without	360	0.0106595
+E1 asym	ctrl_insert	very	301	0.00713504
+E1 asym	neg_insert	not	2901	0.00435292
+E1 asym	ctrl_insert	also	2846	0.00137524
+E1 asym	neg_insert	not	2901	0.00231192
+E1 asym	ctrl_insert	also	2846	0.0011577
+E1 asym	neg_insert	not	2901	0.00194217
+E1 asym	ctrl_insert	also	2846	0.00226769
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.0332692
+E1 asym	neg_insert	no	1061	0.0038481
+E1 asym	ctrl_insert	usually	1412	0.00315727
+E1 asym	neg_insert	no	1061	0.00783059
+E1 asym	ctrl_insert	usually	1412	0.0056258
+E1 asym	neg_insert	not	2901	0.00420201
+E1 asym	ctrl_insert	also	2846	0.00253994
+E1 asym	neg_insert	not	2901	0.00313873
+E1 asym	ctrl_insert	also	2846	0.00289343
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.0235363
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.00916017
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.0089961
+E1 asym	neg_insert	without	360	0.0112824
+E1 asym	ctrl_insert	very	301	0.0181721
+E1 asym	neg_insert	not	2901	0.00094692
+E1 asym	ctrl_insert	also	2846	0.000740425
+E1 asym	neg_insert	no	1061	0.0160956
+E1 asym	ctrl_insert	usually	1412	0.0106528
+E1 asym	neg_insert	no	1061	0.00750267
+E1 asym	ctrl_insert	usually	1412	0.00586255
+E1 asym	neg_insert	no	1061	0.00719046
+E1 asym	ctrl_insert	usually	1412	0.0036341
+E1 asym	neg_insert	no	1061	0.0107087
+E1 asym	ctrl_insert	usually	1412	0.00827549
+E1 asym	neg_insert	not	2901	0.00225493
+E1 asym	ctrl_insert	also	2846	0.000633928
+E1 asym	neg_insert	not	2901	0.00315199
+E1 asym	ctrl_insert	also	2846	0.0026739
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.00894648
+E1 asym	neg_insert	no	1061	0.0138032
+E1 asym	ctrl_insert	usually	1412	0.0118584
+E1 asym	neg_insert	not	2901	0.00289048
+E1 asym	ctrl_insert	also	2846	0.00135458
+E1 asym	neg_insert	no	1061	0.00548225
+E1 asym	ctrl_insert	usually	1412	0.00615119
+E1 asym	neg_insert	not	2901	0.00175468
+E1 asym	ctrl_insert	also	2846	0.00141428
+E1 asym	neg_insert	no	1061	0.0046845
+E1 asym	ctrl_insert	usually	1412	0.0128468
+E1 asym	neg_insert	without	360	0.01887
+E1 asym	ctrl_insert	very	301	0.0104506
+E1 asym	neg_insert	not	2901	0.00211076
+E1 asym	ctrl_insert	also	2846	0.000854291
+E1 asym	neg_insert	not	2901	0.00420201
+E1 asym	ctrl_insert	also	2846	0.00408043
+E1 asym	neg_insert	not	2901	0.0023726
+E1 asym	ctrl_insert	also	2846	0.000852089
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.014179
+E1 asym	neg_insert	not	2901	0.00354045
+E1 asym	ctrl_insert	also	2846	0.00244897
+E1 asym	neg_insert	no	1061	0.00415226
+E1 asym	ctrl_insert	usually	1412	0.00366962
+E1 asym	neg_insert	not	2901	0.00506375
+E1 asym	ctrl_insert	also	2846	0.00155354
+E1 asym	neg_insert	not	2901	0.00370073
+E1 asym	ctrl_insert	also	2846	0.00185521
+E1 asym	neg_insert	not	2901	0.00281602
+E1 asym	ctrl_insert	also	2846	0.00233349
+E1 asym	neg_insert	not	2901	0.001812
+E1 asym	ctrl_insert	also	2846	0.00165168
+E1 asym	neg_insert	not	2901	0.00129218
+E1 asym	ctrl_insert	also	2846	0.0019592
+E1 asym	neg_insert	not	2901	0.00179321
+E1 asym	ctrl_insert	also	2846	0.00122034
+E1 asym	neg_insert	no	1061	0.0176735
+E1 asym	ctrl_insert	usually	1412	0.00315991
+E1 asym	neg_insert	never	72	0.0355058
+E1 asym	ctrl_insert	further	77	0.0421537
+E1 asym	neg_insert	not	2901	0.00155754
+E1 asym	ctrl_insert	also	2846	0.00180803
+E1 asym	neg_insert	not	2901	0.00246284
+E1 asym	ctrl_insert	also	2846	0.00191394
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.0134694
+E1 asym	neg_insert	no	1061	0.00444505
+E1 asym	ctrl_insert	usually	1412	0.00173878
+E1 asym	neg_insert	not	2901	0.00453907
+E1 asym	ctrl_insert	also	2846	0.0026739
+E1 asym	neg_insert	no	1061	0.00222718
+E1 asym	ctrl_insert	usually	1412	0.00208878
+E1 asym	neg_insert	not	2901	0.00116862
+E1 asym	ctrl_insert	also	2846	0.0016519
+E1 asym	neg_insert	no	1061	0.00577605
+E1 asym	ctrl_insert	usually	1412	0.00440207
+E1 asym	neg_insert	not	2901	0.00145194
+E1 asym	ctrl_insert	also	2846	0.00121494
+E1 asym	neg_insert	no	1061	0.00963982
+E1 asym	ctrl_insert	usually	1412	0.0129716
+E1 asym	neg_insert	not	2901	0.00861725
+E1 asym	ctrl_insert	also	2846	0.00291246
+E1 asym	neg_insert	without	360	0.00875837
+E1 asym	ctrl_insert	very	301	0.0253491
+E1 asym	neg_insert	no	1061	0.0176735
+E1 asym	ctrl_insert	usually	1412	0.00209929
+E1 asym	neg_insert	without	360	0.00518839
+E1 asym	ctrl_insert	very	301	0.0147161
+E1 asym	neg_insert	without	360	0.0343273
+E1 asym	ctrl_insert	very	301	0.0208873
+E1 asym	neg_insert	not	2901	0.00408818
+E1 asym	ctrl_insert	also	2846	0.00201602
+E1 asym	neg_insert	never	72	0.0560032
+E1 asym	ctrl_insert	further	77	0.0508371
+E1 asym	neg_insert	not	2901	0.00108744
+E1 asym	ctrl_insert	also	2846	0.00098544
+E1 asym	neg_insert	no	1061	0.00716951
+E1 asym	ctrl_insert	usually	1412	0.00241478
+E1 asym	neg_insert	no	1061	0.026545
+E1 asym	ctrl_insert	usually	1412	0.00595209
+E1 asym	neg_insert	without	360	0.0129857
+E1 asym	ctrl_insert	very	301	0.00765838
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.0102424
+E1 asym	neg_insert	not	2901	0.00109135
+E1 asym	ctrl_insert	also	2846	0.00207376
+E1 asym	neg_insert	not	2901	0.00204777
+E1 asym	ctrl_insert	also	2846	0.00183199
+E1 asym	neg_insert	not	2901	0.0043687
+E1 asym	ctrl_insert	also	2846	0.00446126
+E1 asym	neg_insert	without	360	0.0572168
+E1 asym	ctrl_insert	very	301	0.0387226
+E1 asym	neg_insert	not	2901	0.00179093
+E1 asym	ctrl_insert	also	2846	0.00179935
+E1 asym	neg_insert	no	1061	0.00321969
+E1 asym	ctrl_insert	usually	1412	0.00129557
+E1 asym	neg_insert	no	1061	0.0294719
+E1 asym	ctrl_insert	usually	1412	0.00398648
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.00577838
+E1 asym	neg_insert	not	2901	0.00131017
+E1 asym	ctrl_insert	also	2846	0.00121534
+E1 asym	neg_insert	not	2901	0.00439559
+E1 asym	ctrl_insert	also	2846	0.0107303
+E1 asym	neg_insert	not	2901	0.00417165
+E1 asym	ctrl_insert	also	2846	0.00231713
+E1 asym	neg_insert	without	360	0.0107964
+E1 asym	ctrl_insert	very	301	0.00830124
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.0125943
+E1 asym	neg_insert	not	2901	0.00375919
+E1 asym	ctrl_insert	also	2846	0.00241593
+E1 asym	neg_insert	not	2901	0.0015654
+E1 asym	ctrl_insert	also	2846	0.00165356
+E1 asym	neg_insert	not	2901	0.00420201
+E1 asym	ctrl_insert	also	2846	0.0030098
+E1 asym	neg_insert	not	2901	0.00160909
+E1 asym	ctrl_insert	also	2846	0.00291232
+E1 asym	neg_insert	no	1061	0.00810211
+E1 asym	ctrl_insert	usually	1412	0.0274375
+E1 asym	neg_insert	no	1061	0.00090586
+E1 asym	ctrl_insert	usually	1412	0.00261213
+E1 asym	neg_insert	without	360	0.0143186
+E1 asym	ctrl_insert	very	301	0.0364626
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.0132037
+E1 asym	neg_insert	not	2901	0.00308807
+E1 asym	ctrl_insert	also	2846	0.000788629
+E1 asym	neg_insert	no	1061	0.00464963
+E1 asym	ctrl_insert	usually	1412	0.00188471
+E1 asym	neg_insert	not	2901	0.00436969
+E1 asym	ctrl_insert	also	2846	0.0029694
+E1 asym	neg_insert	not	2901	0.00159845
+E1 asym	ctrl_insert	also	2846	0.00183899
+E1 asym	neg_insert	not	2901	0.00198653
+E1 asym	ctrl_insert	also	2846	0.000560222
+E1 asym	neg_insert	not	2901	0.00382155
+E1 asym	ctrl_insert	also	2846	0.00229052
+E1 asym	neg_insert	not	2901	0.00053462
+E1 asym	ctrl_insert	also	2846	0.00122034
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.014179
+E1 asym	neg_insert	not	2901	0.00385096
+E1 asym	ctrl_insert	also	2846	0.00242641
+E1 asym	neg_insert	not	2901	0.00145984
+E1 asym	ctrl_insert	also	2846	0.00138932
+E1 asym	neg_insert	not	2901	0.00179634
+E1 asym	ctrl_insert	also	2846	0.00103024
+E1 asym	neg_insert	not	2901	0.00141609
+E1 asym	ctrl_insert	also	2846	0.00220696
+E1 asym	neg_insert	not	2901	0.00255117
+E1 asym	ctrl_insert	also	2846	0.00136431
+E1 asym	neg_insert	no	1061	0.0450296
+E1 asym	ctrl_insert	usually	1412	0.00834379
+E1 frame	neg_insert	not	2901	0.00498196
+E1 frame	ctrl_insert	also	2846	0.00416302
+E1 frame	neg_insert	no	1061	0.0554334
+E1 frame	ctrl_insert	usually	1412	0.00410704
+E1 frame	neg_insert	without	360	0.0121818
+E1 frame	ctrl_insert	very	301	0.0253094
+E1 frame	neg_insert	not	2901	0.00161318
+E1 frame	ctrl_insert	also	2846	0.0018495
+E1 frame	neg_insert	not	2901	0.00256437
+E1 frame	ctrl_insert	also	2846	0.00122285
+E1 frame	neg_insert	no	1061	0.00508356
+E1 frame	ctrl_insert	usually	1412	0.00258699
+E1 frame	neg_insert	not	2901	0.0018519
+E1 frame	ctrl_insert	also	2846	0.00237141
+E1 frame	neg_insert	not	2901	0.00133587
+E1 frame	ctrl_insert	also	2846	0.00252024
+E1 frame	neg_insert	no	1061	0.0051351
+E1 frame	ctrl_insert	usually	1412	0.00635483
+E1 frame	neg_insert	no	1061	0.00723243
+E1 frame	ctrl_insert	usually	1412	0.00503308
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.00884775
+E1 frame	neg_insert	not	2901	0.00343414
+E1 frame	ctrl_insert	also	2846	0.00398171
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.0110782
+E1 frame	neg_insert	not	2901	0.00424076
+E1 frame	ctrl_insert	also	2846	0.0088843
+E1 frame	neg_insert	not	2901	0.00335813
+E1 frame	ctrl_insert	also	2846	0.00169318
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.0106712
+E1 frame	neg_insert	no	1061	0.00466534
+E1 frame	ctrl_insert	usually	1412	0.0028969
+E1 frame	neg_insert	not	2901	0.00163009
+E1 frame	ctrl_insert	also	2846	0.0027238
+E1 frame	neg_insert	not	2901	0.00633545
+E1 frame	ctrl_insert	also	2846	0.00394018
+E1 frame	neg_insert	no	1061	0.0398119
+E1 frame	ctrl_insert	usually	1412	0.00446539
+E1 frame	neg_insert	no	1061	0.0215543
+E1 frame	ctrl_insert	usually	1412	0.0145218
+E1 frame	neg_insert	without	360	0.0204532
+E1 frame	ctrl_insert	very	301	0.0202239
+E1 frame	neg_insert	not	2901	0.00280556
+E1 frame	ctrl_insert	also	2846	0.0104567
+E1 frame	neg_insert	not	2901	0.00199206
+E1 frame	ctrl_insert	also	2846	0.00150304
+E1 frame	neg_insert	not	2901	0.00141351
+E1 frame	ctrl_insert	also	2846	0.00238252
+E1 frame	neg_insert	not	2901	0.00185978
+E1 frame	ctrl_insert	also	2846	0.00102313
+E1 frame	neg_insert	not	2901	0.0022476
+E1 frame	ctrl_insert	also	2846	0.00295345
+E1 frame	neg_insert	without	360	0.0446145
+E1 frame	ctrl_insert	very	301	0.00879721
+E1 frame	neg_insert	no	1061	0.0110098
+E1 frame	ctrl_insert	usually	1412	0.0100535
+E1 frame	neg_insert	not	2901	0.00358507
+E1 frame	ctrl_insert	also	2846	0.0027566
+E1 frame	neg_insert	not	2901	0.00153276
+E1 frame	ctrl_insert	also	2846	0.000816914
+E1 frame	neg_insert	not	2901	0.00245128
+E1 frame	ctrl_insert	also	2846	0.00231735
+E1 frame	neg_insert	no	1061	0.0235614
+E1 frame	ctrl_insert	usually	1412	0.00492213
+E1 frame	neg_insert	no	1061	0.00259155
+E1 frame	ctrl_insert	usually	1412	0.00520266
+E1 frame	neg_insert	not	2901	0.00269355
+E1 frame	ctrl_insert	also	2846	0.00238195
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.0140103
+E1 frame	neg_insert	without	360	0.0174609
+E1 frame	ctrl_insert	very	301	0.0258884
+E1 frame	neg_insert	not	2901	0.00137791
+E1 frame	ctrl_insert	also	2846	0.00237931
+E1 frame	neg_insert	not	2901	0.00150946
+E1 frame	ctrl_insert	also	2846	0.00272244
+E1 frame	neg_insert	not	2901	0.00280713
+E1 frame	ctrl_insert	also	2846	0.00145012
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.00653156
+E1 frame	neg_insert	not	2901	0.00558768
+E1 frame	ctrl_insert	also	2846	0.00564735
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.0217019
+E1 frame	neg_insert	never	72	0.029665
+E1 frame	ctrl_insert	further	77	0.0211587
+E1 frame	neg_insert	not	2901	0.00232246
+E1 frame	ctrl_insert	also	2846	0.00173795
+E1 frame	neg_insert	no	1061	0.00510866
+E1 frame	ctrl_insert	usually	1412	0.00635483
+E1 frame	neg_insert	not	2901	0.00216092
+E1 frame	ctrl_insert	also	2846	0.00363052
+E1 frame	neg_insert	not	2901	0.00235971
+E1 frame	ctrl_insert	also	2846	0.00343763
+E1 frame	neg_insert	not	2901	0.00220707
+E1 frame	ctrl_insert	also	2846	0.0017909
+E1 frame	neg_insert	not	2901	0.00438225
+E1 frame	ctrl_insert	also	2846	0.00171066
+E1 frame	neg_insert	not	2901	0.00303962
+E1 frame	ctrl_insert	also	2846	0.00356776
+E1 frame	neg_insert	not	2901	0.00819683
+E1 frame	ctrl_insert	also	2846	0.00450083
+E1 frame	neg_insert	without	360	0.0135041
+E1 frame	ctrl_insert	very	301	0.00997937
+E1 frame	neg_insert	not	2901	0.00577255
+E1 frame	ctrl_insert	also	2846	0.0015307
+E1 frame	neg_insert	not	2901	0.00281778
+E1 frame	ctrl_insert	also	2846	0.00147356
+E1 frame	neg_insert	not	2901	0.00265089
+E1 frame	ctrl_insert	also	2846	0.00283019
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.0373311
+E1 frame	neg_insert	no	1061	0.00438021
+E1 frame	ctrl_insert	usually	1412	0.00369973
+E1 frame	neg_insert	no	1061	0.00945718
+E1 frame	ctrl_insert	usually	1412	0.00643514
+E1 frame	neg_insert	not	2901	0.00498196
+E1 frame	ctrl_insert	also	2846	0.00275881
+E1 frame	neg_insert	not	2901	0.00356512
+E1 frame	ctrl_insert	also	2846	0.00355726
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.0276285
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.0103034
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.00952061
+E1 frame	neg_insert	without	360	0.0150701
+E1 frame	ctrl_insert	very	301	0.0223514
+E1 frame	neg_insert	not	2901	0.00134388
+E1 frame	ctrl_insert	also	2846	0.000905547
+E1 frame	neg_insert	no	1061	0.0167594
+E1 frame	ctrl_insert	usually	1412	0.0116771
+E1 frame	neg_insert	no	1061	0.00904921
+E1 frame	ctrl_insert	usually	1412	0.00643636
+E1 frame	neg_insert	no	1061	0.00831522
+E1 frame	ctrl_insert	usually	1412	0.00587312
+E1 frame	neg_insert	no	1061	0.0127245
+E1 frame	ctrl_insert	usually	1412	0.00889193
+E1 frame	neg_insert	not	2901	0.00288263
+E1 frame	ctrl_insert	also	2846	0.000794586
+E1 frame	neg_insert	not	2901	0.00362101
+E1 frame	ctrl_insert	also	2846	0.00354718
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.00931257
+E1 frame	neg_insert	no	1061	0.0175703
+E1 frame	ctrl_insert	usually	1412	0.0139421
+E1 frame	neg_insert	not	2901	0.00333568
+E1 frame	ctrl_insert	also	2846	0.00157829
+E1 frame	neg_insert	no	1061	0.00670817
+E1 frame	ctrl_insert	usually	1412	0.00686506
+E1 frame	neg_insert	not	2901	0.00225225
+E1 frame	ctrl_insert	also	2846	0.00155681
+E1 frame	neg_insert	no	1061	0.00555946
+E1 frame	ctrl_insert	usually	1412	0.0143298
+E1 frame	neg_insert	without	360	0.0212866
+E1 frame	ctrl_insert	very	301	0.0108942
+E1 frame	neg_insert	not	2901	0.00251342
+E1 frame	ctrl_insert	also	2846	0.00106557
+E1 frame	neg_insert	not	2901	0.00498196
+E1 frame	ctrl_insert	also	2846	0.00452343
+E1 frame	neg_insert	not	2901	0.00276555
+E1 frame	ctrl_insert	also	2846	0.000937885
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.0165137
+E1 frame	neg_insert	not	2901	0.0043773
+E1 frame	ctrl_insert	also	2846	0.00299107
+E1 frame	neg_insert	no	1061	0.00528773
+E1 frame	ctrl_insert	usually	1412	0.00458169
+E1 frame	neg_insert	not	2901	0.00575286
+E1 frame	ctrl_insert	also	2846	0.00188611
+E1 frame	neg_insert	not	2901	0.00420057
+E1 frame	ctrl_insert	also	2846	0.00219365
+E1 frame	neg_insert	not	2901	0.00389187
+E1 frame	ctrl_insert	also	2846	0.00265903
+E1 frame	neg_insert	not	2901	0.00218088
+E1 frame	ctrl_insert	also	2846	0.0018622
+E1 frame	neg_insert	not	2901	0.00149173
+E1 frame	ctrl_insert	also	2846	0.00252165
+E1 frame	neg_insert	not	2901	0.00229211
+E1 frame	ctrl_insert	also	2846	0.00172296
+E1 frame	neg_insert	no	1061	0.0235614
+E1 frame	ctrl_insert	usually	1412	0.00379091
+E1 frame	neg_insert	never	72	0.0439896
+E1 frame	ctrl_insert	further	77	0.0507635
+E1 frame	neg_insert	not	2901	0.00194424
+E1 frame	ctrl_insert	also	2846	0.00211027
+E1 frame	neg_insert	not	2901	0.00296972
+E1 frame	ctrl_insert	also	2846	0.00227231
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.014612
+E1 frame	neg_insert	no	1061	0.00511312
+E1 frame	ctrl_insert	usually	1412	0.00271089
+E1 frame	neg_insert	not	2901	0.00546827
+E1 frame	ctrl_insert	also	2846	0.00354718
+E1 frame	neg_insert	no	1061	0.00270299
+E1 frame	ctrl_insert	usually	1412	0.0026473
+E1 frame	neg_insert	not	2901	0.00148856
+E1 frame	ctrl_insert	also	2846	0.00202906
+E1 frame	neg_insert	no	1061	0.00677817
+E1 frame	ctrl_insert	usually	1412	0.00522548
+E1 frame	neg_insert	not	2901	0.00184879
+E1 frame	ctrl_insert	also	2846	0.00168418
+E1 frame	neg_insert	no	1061	0.0116487
+E1 frame	ctrl_insert	usually	1412	0.0148494
+E1 frame	neg_insert	not	2901	0.0107142
+E1 frame	ctrl_insert	also	2846	0.00327964
+E1 frame	neg_insert	without	360	0.0110986
+E1 frame	ctrl_insert	very	301	0.0314736
+E1 frame	neg_insert	no	1061	0.0235614
+E1 frame	ctrl_insert	usually	1412	0.00335624
+E1 frame	neg_insert	without	360	0.00731695
+E1 frame	ctrl_insert	very	301	0.0172883
+E1 frame	neg_insert	without	360	0.0372667
+E1 frame	ctrl_insert	very	301	0.0258972
+E1 frame	neg_insert	not	2901	0.00531051
+E1 frame	ctrl_insert	also	2846	0.00229893
+E1 frame	neg_insert	never	72	0.0752313
+E1 frame	ctrl_insert	further	77	0.0554076
+E1 frame	neg_insert	not	2901	0.00136046
+E1 frame	ctrl_insert	also	2846	0.0013528
+E1 frame	neg_insert	no	1061	0.00936486
+E1 frame	ctrl_insert	usually	1412	0.00304939
+E1 frame	neg_insert	no	1061	0.0302306
+E1 frame	ctrl_insert	usually	1412	0.00703799
+E1 frame	neg_insert	without	360	0.0180027
+E1 frame	ctrl_insert	very	301	0.00922404
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.0106712
+E1 frame	neg_insert	not	2901	0.00139376
+E1 frame	ctrl_insert	also	2846	0.00254884
+E1 frame	neg_insert	not	2901	0.00243717
+E1 frame	ctrl_insert	also	2846	0.00219713
+E1 frame	neg_insert	not	2901	0.00492597
+E1 frame	ctrl_insert	also	2846	0.00466954
+E1 frame	neg_insert	without	360	0.0648757
+E1 frame	ctrl_insert	very	301	0.0451849
+E1 frame	neg_insert	not	2901	0.00224753
+E1 frame	ctrl_insert	also	2846	0.00207203
+E1 frame	neg_insert	no	1061	0.00404417
+E1 frame	ctrl_insert	usually	1412	0.000986131
+E1 frame	neg_insert	no	1061	0.0376907
+E1 frame	ctrl_insert	usually	1412	0.00536213
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.00662373
+E1 frame	neg_insert	not	2901	0.00159676
+E1 frame	ctrl_insert	also	2846	0.00130062
+E1 frame	neg_insert	not	2901	0.00541371
+E1 frame	ctrl_insert	also	2846	0.0130253
+E1 frame	neg_insert	not	2901	0.00486938
+E1 frame	ctrl_insert	also	2846	0.00269004
+E1 frame	neg_insert	without	360	0.0133055
+E1 frame	ctrl_insert	very	301	0.0110496
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.013131
+E1 frame	neg_insert	not	2901	0.00454178
+E1 frame	ctrl_insert	also	2846	0.00267817
+E1 frame	neg_insert	not	2901	0.00207596
+E1 frame	ctrl_insert	also	2846	0.00197515
+E1 frame	neg_insert	not	2901	0.00498196
+E1 frame	ctrl_insert	also	2846	0.00341493
+E1 frame	neg_insert	not	2901	0.00187892
+E1 frame	ctrl_insert	also	2846	0.0032648
+E1 frame	neg_insert	no	1061	0.00859483
+E1 frame	ctrl_insert	usually	1412	0.0305536
+E1 frame	neg_insert	no	1061	0.00109896
+E1 frame	ctrl_insert	usually	1412	0.00299815
+E1 frame	neg_insert	without	360	0.0189765
+E1 frame	ctrl_insert	very	301	0.0424505
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.0150372
+E1 frame	neg_insert	not	2901	0.00407369
+E1 frame	ctrl_insert	also	2846	0.000899153
+E1 frame	neg_insert	no	1061	0.00589145
+E1 frame	ctrl_insert	usually	1412	0.00233096
+E1 frame	neg_insert	not	2901	0.00558768
+E1 frame	ctrl_insert	also	2846	0.00340001
+E1 frame	neg_insert	not	2901	0.00193539
+E1 frame	ctrl_insert	also	2846	0.00220272
+E1 frame	neg_insert	not	2901	0.00248596
+E1 frame	ctrl_insert	also	2846	0.000747756
+E1 frame	neg_insert	not	2901	0.00439915
+E1 frame	ctrl_insert	also	2846	0.00262566
+E1 frame	neg_insert	not	2901	0.000842383
+E1 frame	ctrl_insert	also	2846	0.00172296
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.0165137
+E1 frame	neg_insert	not	2901	0.00468524
+E1 frame	ctrl_insert	also	2846	0.00277178
+E1 frame	neg_insert	not	2901	0.00190689
+E1 frame	ctrl_insert	also	2846	0.00163107
+E1 frame	neg_insert	not	2901	0.00233592
+E1 frame	ctrl_insert	also	2846	0.00124159
+E1 frame	neg_insert	not	2901	0.0016088
+E1 frame	ctrl_insert	also	2846	0.00267024
+E1 frame	neg_insert	not	2901	0.00300029
+E1 frame	ctrl_insert	also	2846	0.00156533
+E1 frame	neg_insert	no	1061	0.0484955
+E1 frame	ctrl_insert	usually	1412	0.00892783
+E1 cont (no split)	neg_insert	not	2901	0.00303753
+E1 cont (no split)	ctrl_insert	also	2846	0.00262131
+E1 cont (no split)	neg_insert	no	1061	0.0343604
+E1 cont (no split)	ctrl_insert	usually	1412	0.00234406
+E1 cont (no split)	neg_insert	without	360	0.00534716
+E1 cont (no split)	ctrl_insert	very	301	0.0136725
+E1 cont (no split)	neg_insert	not	2901	0.000945202
+E1 cont (no split)	ctrl_insert	also	2846	0.000917111
+E1 cont (no split)	neg_insert	not	2901	0.00145969
+E1 cont (no split)	ctrl_insert	also	2846	0.000575967
+E1 cont (no split)	neg_insert	no	1061	0.0030567
+E1 cont (no split)	ctrl_insert	usually	1412	0.00136816
+E1 cont (no split)	neg_insert	not	2901	0.00127125
+E1 cont (no split)	ctrl_insert	also	2846	0.00162756
+E1 cont (no split)	neg_insert	not	2901	0.000903858
+E1 cont (no split)	ctrl_insert	also	2846	0.0010946
+E1 cont (no split)	neg_insert	no	1061	0.00276415
+E1 cont (no split)	ctrl_insert	usually	1412	0.00376482
+E1 cont (no split)	neg_insert	no	1061	0.00582489
+E1 cont (no split)	ctrl_insert	usually	1412	0.00378095
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.00678686
+E1 cont (no split)	neg_insert	not	2901	0.00213488
+E1 cont (no split)	ctrl_insert	also	2846	0.00257004
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.00952929
+E1 cont (no split)	neg_insert	not	2901	0.00325754
+E1 cont (no split)	ctrl_insert	also	2846	0.0065063
+E1 cont (no split)	neg_insert	not	2901	0.00206651
+E1 cont (no split)	ctrl_insert	also	2846	0.00111306
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.0096035
+E1 cont (no split)	neg_insert	no	1061	0.00312516
+E1 cont (no split)	ctrl_insert	usually	1412	0.00178597
+E1 cont (no split)	neg_insert	not	2901	0.000869058
+E1 cont (no split)	ctrl_insert	also	2846	0.00124214
+E1 cont (no split)	neg_insert	not	2901	0.00490455
+E1 cont (no split)	ctrl_insert	also	2846	0.00308544
+E1 cont (no split)	neg_insert	no	1061	0.0201995
+E1 cont (no split)	ctrl_insert	usually	1412	0.00226401
+E1 cont (no split)	neg_insert	no	1061	0.0141343
+E1 cont (no split)	ctrl_insert	usually	1412	0.00941118
+E1 cont (no split)	neg_insert	without	360	0.0124262
+E1 cont (no split)	ctrl_insert	very	301	0.0117745
+E1 cont (no split)	neg_insert	not	2901	0.00235459
+E1 cont (no split)	ctrl_insert	also	2846	0.00625814
+E1 cont (no split)	neg_insert	not	2901	0.00118615
+E1 cont (no split)	ctrl_insert	also	2846	0.000801375
+E1 cont (no split)	neg_insert	not	2901	0.000509179
+E1 cont (no split)	ctrl_insert	also	2846	0.00110811
+E1 cont (no split)	neg_insert	not	2901	0.00087964
+E1 cont (no split)	ctrl_insert	also	2846	0.00050616
+E1 cont (no split)	neg_insert	not	2901	0.00136204
+E1 cont (no split)	ctrl_insert	also	2846	0.00193482
+E1 cont (no split)	neg_insert	without	360	0.0263583
+E1 cont (no split)	ctrl_insert	very	301	0.00445792
+E1 cont (no split)	neg_insert	no	1061	0.00612695
+E1 cont (no split)	ctrl_insert	usually	1412	0.00525858
+E1 cont (no split)	neg_insert	not	2901	0.00229562
+E1 cont (no split)	ctrl_insert	also	2846	0.00162354
+E1 cont (no split)	neg_insert	not	2901	0.000729063
+E1 cont (no split)	ctrl_insert	also	2846	0.000457223
+E1 cont (no split)	neg_insert	not	2901	0.00136033
+E1 cont (no split)	ctrl_insert	also	2846	0.00127211
+E1 cont (no split)	neg_insert	no	1061	0.0107349
+E1 cont (no split)	ctrl_insert	usually	1412	0.00260654
+E1 cont (no split)	neg_insert	no	1061	0.00166728
+E1 cont (no split)	ctrl_insert	usually	1412	0.00305873
+E1 cont (no split)	neg_insert	not	2901	0.00163052
+E1 cont (no split)	ctrl_insert	also	2846	0.0012635
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.0111492
+E1 cont (no split)	neg_insert	without	360	0.0123885
+E1 cont (no split)	ctrl_insert	very	301	0.0156202
+E1 cont (no split)	neg_insert	not	2901	0.000781918
+E1 cont (no split)	ctrl_insert	also	2846	0.00140619
+E1 cont (no split)	neg_insert	not	2901	0.000900165
+E1 cont (no split)	ctrl_insert	also	2846	0.00153277
+E1 cont (no split)	neg_insert	not	2901	0.00182108
+E1 cont (no split)	ctrl_insert	also	2846	0.000874983
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.00481338
+E1 cont (no split)	neg_insert	not	2901	0.00294933
+E1 cont (no split)	ctrl_insert	also	2846	0.00418916
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.01618
+E1 cont (no split)	neg_insert	never	72	0.0115595
+E1 cont (no split)	ctrl_insert	further	77	0.0119799
+E1 cont (no split)	neg_insert	not	2901	0.00160292
+E1 cont (no split)	ctrl_insert	also	2846	0.00109838
+E1 cont (no split)	neg_insert	no	1061	0.00270831
+E1 cont (no split)	ctrl_insert	usually	1412	0.00376482
+E1 cont (no split)	neg_insert	not	2901	0.00115308
+E1 cont (no split)	ctrl_insert	also	2846	0.00252086
+E1 cont (no split)	neg_insert	not	2901	0.0015004
+E1 cont (no split)	ctrl_insert	also	2846	0.00203722
+E1 cont (no split)	neg_insert	not	2901	0.00119789
+E1 cont (no split)	ctrl_insert	also	2846	0.000954459
+E1 cont (no split)	neg_insert	not	2901	0.00247243
+E1 cont (no split)	ctrl_insert	also	2846	0.000997789
+E1 cont (no split)	neg_insert	not	2901	0.00186823
+E1 cont (no split)	ctrl_insert	also	2846	0.00225853
+E1 cont (no split)	neg_insert	not	2901	0.00659168
+E1 cont (no split)	ctrl_insert	also	2846	0.00377592
+E1 cont (no split)	neg_insert	without	360	0.00748482
+E1 cont (no split)	ctrl_insert	very	301	0.00339015
+E1 cont (no split)	neg_insert	not	2901	0.00290617
+E1 cont (no split)	ctrl_insert	also	2846	0.00117464
+E1 cont (no split)	neg_insert	not	2901	0.00163557
+E1 cont (no split)	ctrl_insert	also	2846	0.000744586
+E1 cont (no split)	neg_insert	not	2901	0.00137842
+E1 cont (no split)	ctrl_insert	also	2846	0.0016949
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.0239144
+E1 cont (no split)	neg_insert	no	1061	0.0026904
+E1 cont (no split)	ctrl_insert	usually	1412	0.00240988
+E1 cont (no split)	neg_insert	no	1061	0.00723487
+E1 cont (no split)	ctrl_insert	usually	1412	0.00456168
+E1 cont (no split)	neg_insert	not	2901	0.00303753
+E1 cont (no split)	ctrl_insert	also	2846	0.00188205
+E1 cont (no split)	neg_insert	not	2901	0.0019135
+E1 cont (no split)	ctrl_insert	also	2846	0.00231112
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.0194993
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.00817307
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.00820821
+E1 cont (no split)	neg_insert	without	360	0.00667278
+E1 cont (no split)	ctrl_insert	very	301	0.012781
+E1 cont (no split)	neg_insert	not	2901	0.000813295
+E1 cont (no split)	ctrl_insert	also	2846	0.000578442
+E1 cont (no split)	neg_insert	no	1061	0.0151093
+E1 cont (no split)	ctrl_insert	usually	1412	0.00938258
+E1 cont (no split)	neg_insert	no	1061	0.00599868
+E1 cont (no split)	ctrl_insert	usually	1412	0.00447535
+E1 cont (no split)	neg_insert	no	1061	0.00559968
+E1 cont (no split)	ctrl_insert	usually	1412	0.00277196
+E1 cont (no split)	neg_insert	no	1061	0.00820059
+E1 cont (no split)	ctrl_insert	usually	1412	0.00674833
+E1 cont (no split)	neg_insert	not	2901	0.00159802
+E1 cont (no split)	ctrl_insert	also	2846	0.000375245
+E1 cont (no split)	neg_insert	not	2901	0.00231992
+E1 cont (no split)	ctrl_insert	also	2846	0.0018728
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.0084895
+E1 cont (no split)	neg_insert	no	1061	0.00887071
+E1 cont (no split)	ctrl_insert	usually	1412	0.00788178
+E1 cont (no split)	neg_insert	not	2901	0.00239656
+E1 cont (no split)	ctrl_insert	also	2846	0.000988374
+E1 cont (no split)	neg_insert	no	1061	0.0028008
+E1 cont (no split)	ctrl_insert	usually	1412	0.00508235
+E1 cont (no split)	neg_insert	not	2901	0.00113192
+E1 cont (no split)	ctrl_insert	also	2846	0.00113568
+E1 cont (no split)	neg_insert	no	1061	0.00345652
+E1 cont (no split)	ctrl_insert	usually	1412	0.00853159
+E1 cont (no split)	neg_insert	without	360	0.0153378
+E1 cont (no split)	ctrl_insert	very	301	0.00765398
+E1 cont (no split)	neg_insert	not	2901	0.00154179
+E1 cont (no split)	ctrl_insert	also	2846	0.000628779
+E1 cont (no split)	neg_insert	not	2901	0.00303753
+E1 cont (no split)	ctrl_insert	also	2846	0.00354019
+E1 cont (no split)	neg_insert	not	2901	0.00195684
+E1 cont (no split)	ctrl_insert	also	2846	0.000296001
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.0114341
+E1 cont (no split)	neg_insert	not	2901	0.00256223
+E1 cont (no split)	ctrl_insert	also	2846	0.00206257
+E1 cont (no split)	neg_insert	no	1061	0.00270121
+E1 cont (no split)	ctrl_insert	usually	1412	0.00281623
+E1 cont (no split)	neg_insert	not	2901	0.00402304
+E1 cont (no split)	ctrl_insert	also	2846	0.00110588
+E1 cont (no split)	neg_insert	not	2901	0.00310849
+E1 cont (no split)	ctrl_insert	also	2846	0.00132115
+E1 cont (no split)	neg_insert	not	2901	0.00169298
+E1 cont (no split)	ctrl_insert	also	2846	0.0018727
+E1 cont (no split)	neg_insert	not	2901	0.00142416
+E1 cont (no split)	ctrl_insert	also	2846	0.00130481
+E1 cont (no split)	neg_insert	not	2901	0.000876981
+E1 cont (no split)	ctrl_insert	also	2846	0.00135806
+E1 cont (no split)	neg_insert	not	2901	0.00123256
+E1 cont (no split)	ctrl_insert	also	2846	0.000867241
+E1 cont (no split)	neg_insert	no	1061	0.0107349
+E1 cont (no split)	ctrl_insert	usually	1412	0.00243215
+E1 cont (no split)	neg_insert	never	72	0.0293725
+E1 cont (no split)	ctrl_insert	further	77	0.0327647
+E1 cont (no split)	neg_insert	not	2901	0.00150142
+E1 cont (no split)	ctrl_insert	also	2846	0.00142897
+E1 cont (no split)	neg_insert	not	2901	0.00192048
+E1 cont (no split)	ctrl_insert	also	2846	0.00131824
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.0117513
+E1 cont (no split)	neg_insert	no	1061	0.00359308
+E1 cont (no split)	ctrl_insert	usually	1412	0.00129323
+E1 cont (no split)	neg_insert	not	2901	0.00311712
+E1 cont (no split)	ctrl_insert	also	2846	0.0018728
+E1 cont (no split)	neg_insert	no	1061	0.00148895
+E1 cont (no split)	ctrl_insert	usually	1412	0.00129462
+E1 cont (no split)	neg_insert	not	2901	0.000842857
+E1 cont (no split)	ctrl_insert	also	2846	0.00111943
+E1 cont (no split)	neg_insert	no	1061	0.00419232
+E1 cont (no split)	ctrl_insert	usually	1412	0.00354343
+E1 cont (no split)	neg_insert	not	2901	0.000795317
+E1 cont (no split)	ctrl_insert	also	2846	0.000750004
+E1 cont (no split)	neg_insert	no	1061	0.00825205
+E1 cont (no split)	ctrl_insert	usually	1412	0.0103907
+E1 cont (no split)	neg_insert	not	2901	0.00609226
+E1 cont (no split)	ctrl_insert	also	2846	0.00239743
+E1 cont (no split)	neg_insert	without	360	0.00563966
+E1 cont (no split)	ctrl_insert	very	301	0.0163943
+E1 cont (no split)	neg_insert	no	1061	0.0107349
+E1 cont (no split)	ctrl_insert	usually	1412	0.00157717
+E1 cont (no split)	neg_insert	without	360	0.00433645
+E1 cont (no split)	ctrl_insert	very	301	0.00733368
+E1 cont (no split)	neg_insert	without	360	0.0281145
+E1 cont (no split)	ctrl_insert	very	301	0.0165726
+E1 cont (no split)	neg_insert	not	2901	0.00305477
+E1 cont (no split)	ctrl_insert	also	2846	0.00154092
+E1 cont (no split)	neg_insert	never	72	0.0403823
+E1 cont (no split)	ctrl_insert	further	77	0.0404766
+E1 cont (no split)	neg_insert	not	2901	0.00067685
+E1 cont (no split)	ctrl_insert	also	2846	0.000747588
+E1 cont (no split)	neg_insert	no	1061	0.00468282
+E1 cont (no split)	ctrl_insert	usually	1412	0.00172572
+E1 cont (no split)	neg_insert	no	1061	0.0188938
+E1 cont (no split)	ctrl_insert	usually	1412	0.00518641
+E1 cont (no split)	neg_insert	without	360	0.00814058
+E1 cont (no split)	ctrl_insert	very	301	0.0047579
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.0096035
+E1 cont (no split)	neg_insert	not	2901	0.000730603
+E1 cont (no split)	ctrl_insert	also	2846	0.00140493
+E1 cont (no split)	neg_insert	not	2901	0.00148185
+E1 cont (no split)	ctrl_insert	also	2846	0.00123139
+E1 cont (no split)	neg_insert	not	2901	0.00359867
+E1 cont (no split)	ctrl_insert	also	2846	0.00273097
+E1 cont (no split)	neg_insert	without	360	0.0487942
+E1 cont (no split)	ctrl_insert	very	301	0.0308675
+E1 cont (no split)	neg_insert	not	2901	0.00127396
+E1 cont (no split)	ctrl_insert	also	2846	0.00131615
+E1 cont (no split)	neg_insert	no	1061	0.00232767
+E1 cont (no split)	ctrl_insert	usually	1412	0.000671216
+E1 cont (no split)	neg_insert	no	1061	0.0182405
+E1 cont (no split)	ctrl_insert	usually	1412	0.00271181
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.00462074
+E1 cont (no split)	neg_insert	not	2901	0.000752947
+E1 cont (no split)	ctrl_insert	also	2846	0.000877879
+E1 cont (no split)	neg_insert	not	2901	0.00287971
+E1 cont (no split)	ctrl_insert	also	2846	0.00793869
+E1 cont (no split)	neg_insert	not	2901	0.00348429
+E1 cont (no split)	ctrl_insert	also	2846	0.00178368
+E1 cont (no split)	neg_insert	without	360	0.00815551
+E1 cont (no split)	ctrl_insert	very	301	0.00555712
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.0122286
+E1 cont (no split)	neg_insert	not	2901	0.00298446
+E1 cont (no split)	ctrl_insert	also	2846	0.00152691
+E1 cont (no split)	neg_insert	not	2901	0.00113267
+E1 cont (no split)	ctrl_insert	also	2846	0.00121625
+E1 cont (no split)	neg_insert	not	2901	0.00303753
+E1 cont (no split)	ctrl_insert	also	2846	0.002404
+E1 cont (no split)	neg_insert	not	2901	0.00132074
+E1 cont (no split)	ctrl_insert	also	2846	0.00224045
+E1 cont (no split)	neg_insert	no	1061	0.00621737
+E1 cont (no split)	ctrl_insert	usually	1412	0.0231484
+E1 cont (no split)	neg_insert	no	1061	0.000381414
+E1 cont (no split)	ctrl_insert	usually	1412	0.00208951
+E1 cont (no split)	neg_insert	without	360	0.00888207
+E1 cont (no split)	ctrl_insert	very	301	0.0222039
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.0114629
+E1 cont (no split)	neg_insert	not	2901	0.00214701
+E1 cont (no split)	ctrl_insert	also	2846	0.0006084
+E1 cont (no split)	neg_insert	no	1061	0.0030931
+E1 cont (no split)	ctrl_insert	usually	1412	0.00114661
+E1 cont (no split)	neg_insert	not	2901	0.00294933
+E1 cont (no split)	ctrl_insert	also	2846	0.00235635
+E1 cont (no split)	neg_insert	not	2901	0.00117091
+E1 cont (no split)	ctrl_insert	also	2846	0.0014575
+E1 cont (no split)	neg_insert	not	2901	0.00121869
+E1 cont (no split)	ctrl_insert	also	2846	0.000222597
+E1 cont (no split)	neg_insert	not	2901	0.00302801
+E1 cont (no split)	ctrl_insert	also	2846	0.00162123
+E1 cont (no split)	neg_insert	not	2901	0.000351395
+E1 cont (no split)	ctrl_insert	also	2846	0.000867241
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.0114341
+E1 cont (no split)	neg_insert	not	2901	0.00298229
+E1 cont (no split)	ctrl_insert	also	2846	0.00182165
+E1 cont (no split)	neg_insert	not	2901	0.00105493
+E1 cont (no split)	ctrl_insert	also	2846	0.00104325
+E1 cont (no split)	neg_insert	not	2901	0.00116811
+E1 cont (no split)	ctrl_insert	also	2846	0.000594594
+E1 cont (no split)	neg_insert	not	2901	0.00103082
+E1 cont (no split)	ctrl_insert	also	2846	0.00162184
+E1 cont (no split)	neg_insert	not	2901	0.00221778
+E1 cont (no split)	ctrl_insert	also	2846	0.00106142
+E1 cont (no split)	neg_insert	no	1061	0.0383995
+E1 cont (no split)	ctrl_insert	usually	1412	0.00700035
+E1 residual	neg_insert	not	2901	0.00253993
+E1 residual	ctrl_insert	also	2846	0.00291743
+E1 residual	neg_insert	no	1061	0.0411379
+E1 residual	ctrl_insert	usually	1412	0.00232909
+E1 residual	neg_insert	without	360	0.00543267
+E1 residual	ctrl_insert	very	301	0.0137903
+E1 residual	neg_insert	not	2901	0.000936261
+E1 residual	ctrl_insert	also	2846	0.0010174
+E1 residual	neg_insert	not	2901	0.00153679
+E1 residual	ctrl_insert	also	2846	0.000590581
+E1 residual	neg_insert	no	1061	0.00312064
+E1 residual	ctrl_insert	usually	1412	0.00471458
+E1 residual	neg_insert	not	2901	0.00127526
+E1 residual	ctrl_insert	also	2846	0.0353529
+E1 residual	neg_insert	not	2901	0.000917106
+E1 residual	ctrl_insert	also	2846	0.00125848
+E1 residual	neg_insert	no	1061	0.0028246
+E1 residual	ctrl_insert	usually	1412	0.00377043
+E1 residual	neg_insert	no	1061	0.00584254
+E1 residual	ctrl_insert	usually	1412	0.00375144
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.00672942
+E1 residual	neg_insert	not	2901	0.00208512
+E1 residual	ctrl_insert	also	2846	0.0713122
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.00932213
+E1 residual	neg_insert	not	2901	0.00335589
+E1 residual	ctrl_insert	also	2846	0.00729117
+E1 residual	neg_insert	not	2901	0.00212632
+E1 residual	ctrl_insert	also	2846	0.0011183
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.00976683
+E1 residual	neg_insert	no	1061	0.00371998
+E1 residual	ctrl_insert	usually	1412	0.00183869
+E1 residual	neg_insert	not	2901	0.00085688
+E1 residual	ctrl_insert	also	2846	0.00134375
+E1 residual	neg_insert	not	2901	0.00502839
+E1 residual	ctrl_insert	also	2846	0.00315914
+E1 residual	neg_insert	no	1061	0.0242285
+E1 residual	ctrl_insert	usually	1412	0.00218383
+E1 residual	neg_insert	no	1061	0.015353
+E1 residual	ctrl_insert	usually	1412	0.00956053
+E1 residual	neg_insert	without	360	0.0129258
+E1 residual	ctrl_insert	very	301	0.0138324
+E1 residual	neg_insert	not	2901	0.00239773
+E1 residual	ctrl_insert	also	2846	0.00710508
+E1 residual	neg_insert	not	2901	0.00124225
+E1 residual	ctrl_insert	also	2846	0.000833256
+E1 residual	neg_insert	not	2901	0.000462055
+E1 residual	ctrl_insert	also	2846	0.00101576
+E1 residual	neg_insert	not	2901	0.000933805
+E1 residual	ctrl_insert	also	2846	0.0005079
+E1 residual	neg_insert	not	2901	0.00151055
+E1 residual	ctrl_insert	also	2846	0.00204793
+E1 residual	neg_insert	without	360	0.0298038
+E1 residual	ctrl_insert	very	301	0.00428651
+E1 residual	neg_insert	no	1061	0.00707474
+E1 residual	ctrl_insert	usually	1412	0.00550263
+E1 residual	neg_insert	not	2901	0.00243823
+E1 residual	ctrl_insert	also	2846	0.00163343
+E1 residual	neg_insert	not	2901	0.000739513
+E1 residual	ctrl_insert	also	2846	0.000460363
+E1 residual	neg_insert	not	2901	0.00140707
+E1 residual	ctrl_insert	also	2846	0.00128134
+E1 residual	neg_insert	no	1061	0.0133024
+E1 residual	ctrl_insert	usually	1412	0.00276552
+E1 residual	neg_insert	no	1061	0.00174143
+E1 residual	ctrl_insert	usually	1412	0.00308488
+E1 residual	neg_insert	not	2901	0.00998366
+E1 residual	ctrl_insert	also	2846	0.00147421
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.0116237
+E1 residual	neg_insert	without	360	0.0122116
+E1 residual	ctrl_insert	very	301	0.0161287
+E1 residual	neg_insert	not	2901	0.000803474
+E1 residual	ctrl_insert	also	2846	0.00153211
+E1 residual	neg_insert	not	2901	0.00101053
+E1 residual	ctrl_insert	also	2846	0.00164916
+E1 residual	neg_insert	not	2901	0.00188894
+E1 residual	ctrl_insert	also	2846	0.000873191
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.00470707
+E1 residual	neg_insert	not	2901	0.0161811
+E1 residual	ctrl_insert	also	2846	0.00445793
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.0173566
+E1 residual	neg_insert	never	72	0.0119679
+E1 residual	ctrl_insert	further	77	0.0120692
+E1 residual	neg_insert	not	2901	0.00163192
+E1 residual	ctrl_insert	also	2846	0.00110424
+E1 residual	neg_insert	no	1061	0.00300749
+E1 residual	ctrl_insert	usually	1412	0.00377043
+E1 residual	neg_insert	not	2901	0.00112774
+E1 residual	ctrl_insert	also	2846	0.0025803
+E1 residual	neg_insert	not	2901	0.00149264
+E1 residual	ctrl_insert	also	2846	0.00200023
+E1 residual	neg_insert	not	2901	0.00119239
+E1 residual	ctrl_insert	also	2846	0.000961897
+E1 residual	neg_insert	not	2901	0.00276654
+E1 residual	ctrl_insert	also	2846	0.00103618
+E1 residual	neg_insert	not	2901	0.00208247
+E1 residual	ctrl_insert	also	2846	0.0531477
+E1 residual	neg_insert	not	2901	0.00714895
+E1 residual	ctrl_insert	also	2846	0.00665864
+E1 residual	neg_insert	without	360	0.00783232
+E1 residual	ctrl_insert	very	301	0.00357676
+E1 residual	neg_insert	not	2901	0.00323434
+E1 residual	ctrl_insert	also	2846	0.00116691
+E1 residual	neg_insert	not	2901	0.00179796
+E1 residual	ctrl_insert	also	2846	0.000807958
+E1 residual	neg_insert	not	2901	0.00148565
+E1 residual	ctrl_insert	also	2846	0.00184186
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.027414
+E1 residual	neg_insert	no	1061	0.00286935
+E1 residual	ctrl_insert	usually	1412	0.00243913
+E1 residual	neg_insert	no	1061	0.00714564
+E1 residual	ctrl_insert	usually	1412	0.104773
+E1 residual	neg_insert	not	2901	0.00253993
+E1 residual	ctrl_insert	also	2846	0.00198492
+E1 residual	neg_insert	not	2901	0.00196015
+E1 residual	ctrl_insert	also	2846	0.0025288
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.0217862
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.0085431
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.00832921
+E1 residual	neg_insert	without	360	0.00669252
+E1 residual	ctrl_insert	very	301	0.0136917
+E1 residual	neg_insert	not	2901	0.00473727
+E1 residual	ctrl_insert	also	2846	0.000587107
+E1 residual	neg_insert	no	1061	0.0153753
+E1 residual	ctrl_insert	usually	1412	0.00948364
+E1 residual	neg_insert	no	1061	0.00605521
+E1 residual	ctrl_insert	usually	1412	0.0044741
+E1 residual	neg_insert	no	1061	0.0058185
+E1 residual	ctrl_insert	usually	1412	0.00275718
+E1 residual	neg_insert	no	1061	0.00886092
+E1 residual	ctrl_insert	usually	1412	0.00701216
+E1 residual	neg_insert	not	2901	0.00172004
+E1 residual	ctrl_insert	also	2846	0.000381735
+E1 residual	neg_insert	not	2901	0.00237661
+E1 residual	ctrl_insert	also	2846	0.0371865
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.00855558
+E1 residual	neg_insert	no	1061	0.0104396
+E1 residual	ctrl_insert	usually	1412	0.00630594
+E1 residual	neg_insert	not	2901	0.00250341
+E1 residual	ctrl_insert	also	2846	0.000984184
+E1 residual	neg_insert	no	1061	0.00295259
+E1 residual	ctrl_insert	usually	1412	0.00509264
+E1 residual	neg_insert	not	2901	0.00113141
+E1 residual	ctrl_insert	also	2846	0.00117022
+E1 residual	neg_insert	no	1061	0.00364719
+E1 residual	ctrl_insert	usually	1412	0.00915263
+E1 residual	neg_insert	without	360	0.0163441
+E1 residual	ctrl_insert	very	301	0.00776734
+E1 residual	neg_insert	not	2901	0.00161951
+E1 residual	ctrl_insert	also	2846	0.000655003
+E1 residual	neg_insert	not	2901	0.00253993
+E1 residual	ctrl_insert	also	2846	0.081779
+E1 residual	neg_insert	not	2901	0.0020705
+E1 residual	ctrl_insert	also	2846	0.000293218
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.0120304
+E1 residual	neg_insert	not	2901	0.0153952
+E1 residual	ctrl_insert	also	2846	0.0021169
+E1 residual	neg_insert	no	1061	0.0026759
+E1 residual	ctrl_insert	usually	1412	0.00282193
+E1 residual	neg_insert	not	2901	0.00438041
+E1 residual	ctrl_insert	also	2846	0.00110368
+E1 residual	neg_insert	not	2901	0.00329999
+E1 residual	ctrl_insert	also	2846	0.00131279
+E1 residual	neg_insert	not	2901	0.00185386
+E1 residual	ctrl_insert	also	2846	0.00194023
+E1 residual	neg_insert	not	2901	0.00140348
+E1 residual	ctrl_insert	also	2846	0.0013219
+E1 residual	neg_insert	not	2901	0.000938928
+E1 residual	ctrl_insert	also	2846	0.00138612
+E1 residual	neg_insert	not	2901	0.00119558
+E1 residual	ctrl_insert	also	2846	0.000958598
+E1 residual	neg_insert	no	1061	0.0133024
+E1 residual	ctrl_insert	usually	1412	0.00258286
+E1 residual	neg_insert	never	72	0.0297801
+E1 residual	ctrl_insert	further	77	0.0334504
+E1 residual	neg_insert	not	2901	0.00150518
+E1 residual	ctrl_insert	also	2846	0.00142624
+E1 residual	neg_insert	not	2901	0.00196704
+E1 residual	ctrl_insert	also	2846	0.00142907
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.0119031
+E1 residual	neg_insert	no	1061	0.00373698
+E1 residual	ctrl_insert	usually	1412	0.00131039
+E1 residual	neg_insert	not	2901	0.003506
+E1 residual	ctrl_insert	also	2846	0.0371865
+E1 residual	neg_insert	no	1061	0.00153208
+E1 residual	ctrl_insert	usually	1412	0.00128736
+E1 residual	neg_insert	not	2901	0.0421494
+E1 residual	ctrl_insert	also	2846	0.00132156
+E1 residual	neg_insert	no	1061	0.00444221
+E1 residual	ctrl_insert	usually	1412	0.0035405
+E1 residual	neg_insert	not	2901	0.000803041
+E1 residual	ctrl_insert	also	2846	0.000738998
+E1 residual	neg_insert	no	1061	0.00853463
+E1 residual	ctrl_insert	usually	1412	0.0106111
+E1 residual	neg_insert	not	2901	0.00745886
+E1 residual	ctrl_insert	also	2846	0.00250119
+E1 residual	neg_insert	without	360	0.0056217
+E1 residual	ctrl_insert	very	301	0.0157451
+E1 residual	neg_insert	no	1061	0.0133024
+E1 residual	ctrl_insert	usually	1412	0.00154994
+E1 residual	neg_insert	without	360	0.00435818
+E1 residual	ctrl_insert	very	301	0.00659444
+E1 residual	neg_insert	without	360	0.0292017
+E1 residual	ctrl_insert	very	301	0.017113
+E1 residual	neg_insert	not	2901	0.00344332
+E1 residual	ctrl_insert	also	2846	0.0341903
+E1 residual	neg_insert	never	72	0.0437529
+E1 residual	ctrl_insert	further	77	0.040727
+E1 residual	neg_insert	not	2901	0.000680385
+E1 residual	ctrl_insert	also	2846	0.000814728
+E1 residual	neg_insert	no	1061	0.00471171
+E1 residual	ctrl_insert	usually	1412	0.00170636
+E1 residual	neg_insert	no	1061	0.0210411
+E1 residual	ctrl_insert	usually	1412	0.00511402
+E1 residual	neg_insert	without	360	0.00858311
+E1 residual	ctrl_insert	very	301	0.00481831
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.00976683
+E1 residual	neg_insert	not	2901	0.000740106
+E1 residual	ctrl_insert	also	2846	0.00147703
+E1 residual	neg_insert	not	2901	0.00153558
+E1 residual	ctrl_insert	also	2846	0.00124934
+E1 residual	neg_insert	not	2901	0.00369647
+E1 residual	ctrl_insert	also	2846	0.00310361
+E1 residual	neg_insert	without	360	0.0519038
+E1 residual	ctrl_insert	very	301	0.0328999
+E1 residual	neg_insert	not	2901	0.00129941
+E1 residual	ctrl_insert	also	2846	0.00131639
+E1 residual	neg_insert	no	1061	0.00256378
+E1 residual	ctrl_insert	usually	1412	0.000674672
+E1 residual	neg_insert	no	1061	0.0233844
+E1 residual	ctrl_insert	usually	1412	0.00280564
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.00482043
+E1 residual	neg_insert	not	2901	0.000750259
+E1 residual	ctrl_insert	also	2846	0.000988002
+E1 residual	neg_insert	not	2901	0.00455493
+E1 residual	ctrl_insert	also	2846	0.00931343
+E1 residual	neg_insert	not	2901	0.100358
+E1 residual	ctrl_insert	also	2846	0.00172206
+E1 residual	neg_insert	without	360	0.00821672
+E1 residual	ctrl_insert	very	301	0.00564997
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.012194
+E1 residual	neg_insert	not	2901	0.00301321
+E1 residual	ctrl_insert	also	2846	0.00160275
+E1 residual	neg_insert	not	2901	0.00115509
+E1 residual	ctrl_insert	also	2846	0.00125697
+E1 residual	neg_insert	not	2901	0.00253993
+E1 residual	ctrl_insert	also	2846	0.00246278
+E1 residual	neg_insert	not	2901	0.00134133
+E1 residual	ctrl_insert	also	2846	0.00241333
+E1 residual	neg_insert	no	1061	0.00629459
+E1 residual	ctrl_insert	usually	1412	0.0261785
+E1 residual	neg_insert	no	1061	0.000384714
+E1 residual	ctrl_insert	usually	1412	0.00211367
+E1 residual	neg_insert	without	360	0.00914657
+E1 residual	ctrl_insert	very	301	0.0231339
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.0117755
+E1 residual	neg_insert	not	2901	0.00234445
+E1 residual	ctrl_insert	also	2846	0.000638011
+E1 residual	neg_insert	no	1061	0.00309926
+E1 residual	ctrl_insert	usually	1412	0.00118259
+E1 residual	neg_insert	not	2901	0.0161811
+E1 residual	ctrl_insert	also	2846	0.00240115
+E1 residual	neg_insert	not	2901	0.00122509
+E1 residual	ctrl_insert	also	2846	0.0014798
+E1 residual	neg_insert	not	2901	0.00131394
+E1 residual	ctrl_insert	also	2846	0.000223871
+E1 residual	neg_insert	not	2901	0.0031365
+E1 residual	ctrl_insert	also	2846	0.00163826
+E1 residual	neg_insert	not	2901	0.00037482
+E1 residual	ctrl_insert	also	2846	0.000958598
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.0120304
+E1 residual	neg_insert	not	2901	0.00327106
+E1 residual	ctrl_insert	also	2846	0.00191029
+E1 residual	neg_insert	not	2901	0.00112251
+E1 residual	ctrl_insert	also	2846	0.00109113
+E1 residual	neg_insert	not	2901	0.00131893
+E1 residual	ctrl_insert	also	2846	0.000607103
+E1 residual	neg_insert	not	2901	0.00105435
+E1 residual	ctrl_insert	also	2846	0.0376576
+E1 residual	neg_insert	not	2901	0.00227915
+E1 residual	ctrl_insert	also	2846	0.00105542
+E1 residual	neg_insert	no	1061	0.0362517
+E1 residual	ctrl_insert	usually	1412	0.00700385
+E1 all	neg_insert	not	2901	0.00390796
+E1 all	ctrl_insert	also	2846	0.00358844
+E1 all	neg_insert	no	1061	0.047493
+E1 all	ctrl_insert	usually	1412	0.00344749
+E1 all	neg_insert	without	360	0.0093892
+E1 all	ctrl_insert	very	301	0.0194229
+E1 all	neg_insert	not	2901	0.0012582
+E1 all	ctrl_insert	also	2846	0.00142879
+E1 all	neg_insert	not	2901	0.00202141
+E1 all	ctrl_insert	also	2846	0.000960135
+E1 all	neg_insert	no	1061	0.00405986
+E1 all	ctrl_insert	usually	1412	0.0031708
+E1 all	neg_insert	not	2901	0.00158589
+E1 all	ctrl_insert	also	2846	0.0132562
+E1 all	neg_insert	not	2901	0.00112032
+E1 all	ctrl_insert	also	2846	0.00188051
+E1 all	neg_insert	no	1061	0.00404987
+E1 all	ctrl_insert	usually	1412	0.00512405
+E1 all	neg_insert	no	1061	0.00656371
+E1 all	ctrl_insert	usually	1412	0.00445257
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.00784826
+E1 all	neg_insert	not	2901	0.00290484
+E1 all	ctrl_insert	also	2846	0.0263439
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.010312
+E1 all	neg_insert	not	2901	0.00378093
+E1 all	ctrl_insert	also	2846	0.00809145
+E1 all	neg_insert	not	2901	0.00277286
+E1 all	ctrl_insert	also	2846	0.00141633
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.0102268
+E1 all	neg_insert	no	1061	0.00411188
+E1 all	ctrl_insert	usually	1412	0.00237453
+E1 all	neg_insert	not	2901	0.00124175
+E1 all	ctrl_insert	also	2846	0.00201312
+E1 all	neg_insert	not	2901	0.0056522
+E1 all	ctrl_insert	also	2846	0.00360661
+E1 all	neg_insert	no	1061	0.0318364
+E1 all	ctrl_insert	usually	1412	0.00320126
+E1 all	neg_insert	no	1061	0.0188734
+E1 all	ctrl_insert	usually	1412	0.0120331
+E1 all	neg_insert	without	360	0.0166872
+E1 all	ctrl_insert	very	301	0.0166259
+E1 all	neg_insert	not	2901	0.00261538
+E1 all	ctrl_insert	also	2846	0.00862121
+E1 all	neg_insert	not	2901	0.00159785
+E1 all	ctrl_insert	also	2846	0.00117526
+E1 all	neg_insert	not	2901	0.0009933
+E1 all	ctrl_insert	also	2846	0.00172449
+E1 all	neg_insert	not	2901	0.00140304
+E1 all	ctrl_insert	also	2846	0.000790138
+E1 all	neg_insert	not	2901	0.00185125
+E1 all	ctrl_insert	also	2846	0.00252217
+E1 all	neg_insert	without	360	0.0365667
+E1 all	ctrl_insert	very	301	0.00663367
+E1 all	neg_insert	no	1061	0.00886054
+E1 all	ctrl_insert	usually	1412	0.00776101
+E1 all	neg_insert	not	2901	0.00299174
+E1 all	ctrl_insert	also	2846	0.0022154
+E1 all	neg_insert	not	2901	0.00118365
+E1 all	ctrl_insert	also	2846	0.00065389
+E1 all	neg_insert	not	2901	0.0019226
+E1 all	ctrl_insert	also	2846	0.00178376
+E1 all	neg_insert	no	1061	0.0181791
+E1 all	ctrl_insert	usually	1412	0.00379015
+E1 all	neg_insert	no	1061	0.00217475
+E1 all	ctrl_insert	usually	1412	0.00415523
+E1 all	neg_insert	not	2901	0.00491245
+E1 all	ctrl_insert	also	2846	0.00187736
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.0127592
+E1 all	neg_insert	without	360	0.015294
+E1 all	ctrl_insert	very	301	0.0207475
+E1 all	neg_insert	not	2901	0.0010897
+E1 all	ctrl_insert	also	2846	0.00196864
+E1 all	neg_insert	not	2901	0.00125966
+E1 all	ctrl_insert	also	2846	0.00216563
+E1 all	neg_insert	not	2901	0.00235164
+E1 all	ctrl_insert	also	2846	0.00116911
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.00579866
+E1 all	neg_insert	not	2901	0.00871283
+E1 all	ctrl_insert	also	2846	0.00505637
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.0191794
+E1 all	neg_insert	never	72	0.0215004
+E1 all	ctrl_insert	further	77	0.0169988
+E1 all	neg_insert	not	2901	0.00198855
+E1 all	ctrl_insert	also	2846	0.00144018
+E1 all	neg_insert	no	1061	0.00406297
+E1 all	ctrl_insert	usually	1412	0.00512405
+E1 all	neg_insert	not	2901	0.00163087
+E1 all	ctrl_insert	also	2846	0.00316038
+E1 all	neg_insert	not	2901	0.00199301
+E1 all	ctrl_insert	also	2846	0.00278856
+E1 all	neg_insert	not	2901	0.00172585
+E1 all	ctrl_insert	also	2846	0.00139937
+E1 all	neg_insert	not	2901	0.00356792
+E1 all	ctrl_insert	also	2846	0.00137507
+E1 all	neg_insert	not	2901	0.00261802
+E1 all	ctrl_insert	also	2846	0.019924
+E1 all	neg_insert	not	2901	0.00759891
+E1 all	ctrl_insert	also	2846	0.00516054
+E1 all	neg_insert	without	360	0.0106653
+E1 all	ctrl_insert	very	301	0.00689706
+E1 all	neg_insert	not	2901	0.00445327
+E1 all	ctrl_insert	also	2846	0.00135762
+E1 all	neg_insert	not	2901	0.00230922
+E1 all	ctrl_insert	also	2846	0.00114641
+E1 all	neg_insert	not	2901	0.00202624
+E1 all	ctrl_insert	also	2846	0.00231325
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.0326714
+E1 all	neg_insert	no	1061	0.00369922
+E1 all	ctrl_insert	usually	1412	0.00309871
+E1 all	neg_insert	no	1061	0.00814447
+E1 all	ctrl_insert	usually	1412	0.0389445
+E1 all	neg_insert	not	2901	0.00390796
+E1 all	ctrl_insert	also	2846	0.00242789
+E1 all	neg_insert	not	2901	0.002888
+E1 all	ctrl_insert	also	2846	0.00299316
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.024317
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.00933555
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.00894864
+E1 all	neg_insert	without	360	0.011015
+E1 all	ctrl_insert	very	301	0.0180717
+E1 all	neg_insert	not	2901	0.00234269
+E1 all	ctrl_insert	also	2846	0.00074436
+E1 all	neg_insert	no	1061	0.0160767
+E1 all	ctrl_insert	usually	1412	0.0106045
+E1 all	neg_insert	no	1061	0.0075357
+E1 all	ctrl_insert	usually	1412	0.005591
+E1 all	neg_insert	no	1061	0.00710806
+E1 all	ctrl_insert	usually	1412	0.00408813
+E1 all	neg_insert	no	1061	0.0107647
+E1 all	ctrl_insert	usually	1412	0.00805986
+E1 all	neg_insert	not	2901	0.00228587
+E1 all	ctrl_insert	also	2846	0.000603416
+E1 all	neg_insert	not	2901	0.00304987
+E1 all	ctrl_insert	also	2846	0.0144692
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.00893821
+E1 all	neg_insert	no	1061	0.0139377
+E1 all	ctrl_insert	usually	1412	0.0107022
+E1 all	neg_insert	not	2901	0.00290986
+E1 all	ctrl_insert	also	2846	0.00130569
+E1 all	neg_insert	no	1061	0.00504767
+E1 all	ctrl_insert	usually	1412	0.0060363
+E1 all	neg_insert	not	2901	0.00171278
+E1 all	ctrl_insert	also	2846	0.00138044
+E1 all	neg_insert	no	1061	0.00463038
+E1 all	ctrl_insert	usually	1412	0.0121098
+E1 all	neg_insert	without	360	0.0188336
+E1 all	ctrl_insert	very	301	0.00970405
+E1 all	neg_insert	not	2901	0.00208123
+E1 all	ctrl_insert	also	2846	0.000858289
+E1 all	neg_insert	not	2901	0.00390796
+E1 all	ctrl_insert	also	2846	0.0301276
+E1 all	neg_insert	not	2901	0.00240288
+E1 all	ctrl_insert	also	2846	0.000694397
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.014241
+E1 all	neg_insert	not	2901	0.00777097
+E1 all	ctrl_insert	also	2846	0.00251898
+E1 all	neg_insert	no	1061	0.00403863
+E1 all	ctrl_insert	usually	1412	0.00369108
+E1 all	neg_insert	not	2901	0.00506567
+E1 all	ctrl_insert	also	2846	0.00151444
+E1 all	neg_insert	not	2901	0.00373376
+E1 all	ctrl_insert	also	2846	0.00178722
+E1 all	neg_insert	not	2901	0.00285392
+E1 all	ctrl_insert	also	2846	0.00231091
+E1 all	neg_insert	not	2901	0.00179879
+E1 all	ctrl_insert	also	2846	0.00161192
+E1 all	neg_insert	not	2901	0.00124095
+E1 all	ctrl_insert	also	2846	0.00195566
+E1 all	neg_insert	not	2901	0.0017603
+E1 all	ctrl_insert	also	2846	0.00130063
+E1 all	neg_insert	no	1061	0.0181791
+E1 all	ctrl_insert	usually	1412	0.00317789
+E1 all	neg_insert	never	72	0.0364252
+E1 all	ctrl_insert	further	77	0.0421225
+E1 all	neg_insert	not	2901	0.00166898
+E1 all	ctrl_insert	also	2846	0.00178151
+E1 all	neg_insert	not	2901	0.00246653
+E1 all	ctrl_insert	also	2846	0.00187178
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.0133282
+E1 all	neg_insert	no	1061	0.00443172
+E1 all	ctrl_insert	usually	1412	0.00192002
+E1 all	neg_insert	not	2901	0.00450445
+E1 all	ctrl_insert	also	2846	0.0144692
+E1 all	neg_insert	no	1061	0.00215409
+E1 all	ctrl_insert	usually	1412	0.00200781
+E1 all	neg_insert	not	2901	0.0149355
+E1 all	ctrl_insert	also	2846	0.00166751
+E1 all	neg_insert	no	1061	0.00566548
+E1 all	ctrl_insert	usually	1412	0.00438935
+E1 all	neg_insert	not	2901	0.00136792
+E1 all	ctrl_insert	also	2846	0.0012127
+E1 all	neg_insert	no	1061	0.00994104
+E1 all	ctrl_insert	usually	1412	0.0128107
+E1 all	neg_insert	not	2901	0.00893009
+E1 all	ctrl_insert	also	2846	0.00289776
+E1 all	neg_insert	without	360	0.00849288
+E1 all	ctrl_insert	very	301	0.0241893
+E1 all	neg_insert	no	1061	0.0181791
+E1 all	ctrl_insert	usually	1412	0.00233516
+E1 all	neg_insert	without	360	0.00562117
+E1 all	ctrl_insert	very	301	0.0128663
+E1 all	neg_insert	without	360	0.0335986
+E1 all	ctrl_insert	very	301	0.0212992
+E1 all	neg_insert	not	2901	0.00428067
+E1 all	ctrl_insert	also	2846	0.0128351
+E1 all	neg_insert	never	72	0.0583291
+E1 all	ctrl_insert	further	77	0.0489906
+E1 all	neg_insert	not	2901	0.00104276
+E1 all	ctrl_insert	also	2846	0.00105099
+E1 all	neg_insert	no	1061	0.00708203
+E1 all	ctrl_insert	usually	1412	0.00239018
+E1 all	neg_insert	no	1061	0.0259389
+E1 all	ctrl_insert	usually	1412	0.0060347
+E1 all	neg_insert	without	360	0.0131905
+E1 all	ctrl_insert	very	301	0.00723358
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.0102268
+E1 all	neg_insert	not	2901	0.00107507
+E1 all	ctrl_insert	also	2846	0.00203321
+E1 all	neg_insert	not	2901	0.00200684
+E1 all	ctrl_insert	also	2846	0.00175949
+E1 all	neg_insert	not	2901	0.00433038
+E1 all	ctrl_insert	also	2846	0.00407814
+E1 all	neg_insert	without	360	0.0579988
+E1 all	ctrl_insert	very	301	0.0389358
+E1 all	neg_insert	not	2901	0.00177929
+E1 all	ctrl_insert	also	2846	0.00172926
+E1 all	neg_insert	no	1061	0.00327588
+E1 all	ctrl_insert	usually	1412	0.000985458
+E1 all	neg_insert	no	1061	0.0301823
+E1 all	ctrl_insert	usually	1412	0.00405142
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.00574085
+E1 all	neg_insert	not	2901	0.00121906
+E1 all	ctrl_insert	also	2846	0.00116799
+E1 all	neg_insert	not	2901	0.00478807
+E1 all	ctrl_insert	also	2846	0.011023
+E1 all	neg_insert	not	2901	0.0364663
+E1 all	ctrl_insert	also	2846	0.00224308
+E1 all	neg_insert	without	360	0.0107729
+E1 all	ctrl_insert	very	301	0.00833361
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.0126398
+E1 all	neg_insert	not	2901	0.0037714
+E1 all	ctrl_insert	also	2846	0.00223228
+E1 all	neg_insert	not	2901	0.00159882
+E1 all	ctrl_insert	also	2846	0.00162856
+E1 all	neg_insert	not	2901	0.00390796
+E1 all	ctrl_insert	also	2846	0.0029625
+E1 all	neg_insert	not	2901	0.00160978
+E1 all	ctrl_insert	also	2846	0.00286348
+E1 all	neg_insert	no	1061	0.00766384
+E1 all	ctrl_insert	usually	1412	0.0280565
+E1 all	neg_insert	no	1061	0.000796512
+E1 all	ctrl_insert	usually	1412	0.00257465
+E1 all	neg_insert	without	360	0.0141472
+E1 all	ctrl_insert	very	301	0.0340157
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.0133388
+E1 all	neg_insert	not	2901	0.00316874
+E1 all	ctrl_insert	also	2846	0.000775264
+E1 all	neg_insert	no	1061	0.00454678
+E1 all	ctrl_insert	usually	1412	0.00179942
+E1 all	neg_insert	not	2901	0.00871283
+E1 all	ctrl_insert	also	2846	0.00292352
+E1 all	neg_insert	not	2901	0.00158631
+E1 all	ctrl_insert	also	2846	0.0018405
+E1 all	neg_insert	not	2901	0.00192881
+E1 all	ctrl_insert	also	2846	0.000510616
+E1 all	neg_insert	not	2901	0.00378573
+E1 all	ctrl_insert	also	2846	0.00218481
+E1 all	neg_insert	not	2901	0.000583941
+E1 all	ctrl_insert	also	2846	0.00130063
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.014241
+E1 all	neg_insert	not	2901	0.00393575
+E1 all	ctrl_insert	also	2846	0.0023695
+E1 all	neg_insert	not	2901	0.00149641
+E1 all	ctrl_insert	also	2846	0.00137051
+E1 all	neg_insert	not	2901	0.00181706
+E1 all	ctrl_insert	also	2846	0.000959644
+E1 all	neg_insert	not	2901	0.00135975
+E1 all	ctrl_insert	also	2846	0.0141783
+E1 all	neg_insert	not	2901	0.0026102
+E1 all	ctrl_insert	also	2846	0.00132836
+E1 all	neg_insert	no	1061	0.0432589
+E1 all	ctrl_insert	usually	1412	0.00809182
+E2 student	neg_insert	not	2901	0.00424811
+E2 student	ctrl_insert	also	2846	0.00380557
+E2 student	neg_insert	no	1061	0.0467013
+E2 student	ctrl_insert	usually	1412	0.00349935
+E2 student	neg_insert	without	360	0.00930305
+E2 student	ctrl_insert	very	301	0.019164
+E2 student	neg_insert	not	2901	0.00131537
+E2 student	ctrl_insert	also	2846	0.00143889
+E2 student	neg_insert	not	2901	0.00204686
+E2 student	ctrl_insert	also	2846	0.00100844
+E2 student	neg_insert	no	1061	0.00400569
+E2 student	ctrl_insert	usually	1412	0.00205179
+E2 student	neg_insert	not	2901	0.00163499
+E2 student	ctrl_insert	also	2846	0.00212777
+E2 student	neg_insert	not	2901	0.00116055
+E2 student	ctrl_insert	also	2846	0.00193768
+E2 student	neg_insert	no	1061	0.00405332
+E2 student	ctrl_insert	usually	1412	0.00508181
+E2 student	neg_insert	no	1061	0.00649968
+E2 student	ctrl_insert	usually	1412	0.00441146
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.00808988
+E2 student	neg_insert	not	2901	0.00305454
+E2 student	ctrl_insert	also	2846	0.00355494
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.0101912
+E2 student	neg_insert	not	2901	0.00385498
+E2 student	ctrl_insert	also	2846	0.00849564
+E2 student	neg_insert	not	2901	0.00282487
+E2 student	ctrl_insert	also	2846	0.00163101
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.0100899
+E2 student	neg_insert	no	1061	0.00386309
+E2 student	ctrl_insert	usually	1412	0.00231951
+E2 student	neg_insert	not	2901	0.00127028
+E2 student	ctrl_insert	also	2846	0.0020593
+E2 student	neg_insert	not	2901	0.00575799
+E2 student	ctrl_insert	also	2846	0.00391226
+E2 student	neg_insert	no	1061	0.0317373
+E2 student	ctrl_insert	usually	1412	0.00319864
+E2 student	neg_insert	no	1061	0.0185924
+E2 student	ctrl_insert	usually	1412	0.0119385
+E2 student	neg_insert	without	360	0.016454
+E2 student	ctrl_insert	very	301	0.0160733
+E2 student	neg_insert	not	2901	0.00266381
+E2 student	ctrl_insert	also	2846	0.00898965
+E2 student	neg_insert	not	2901	0.00165978
+E2 student	ctrl_insert	also	2846	0.0012567
+E2 student	neg_insert	not	2901	0.00102001
+E2 student	ctrl_insert	also	2846	0.00186623
+E2 student	neg_insert	not	2901	0.0014158
+E2 student	ctrl_insert	also	2846	0.000811491
+E2 student	neg_insert	not	2901	0.00186188
+E2 student	ctrl_insert	also	2846	0.002643
+E2 student	neg_insert	without	360	0.0360261
+E2 student	ctrl_insert	very	301	0.00657096
+E2 student	neg_insert	no	1061	0.0086701
+E2 student	ctrl_insert	usually	1412	0.00774136
+E2 student	neg_insert	not	2901	0.00321834
+E2 student	ctrl_insert	also	2846	0.00227323
+E2 student	neg_insert	not	2901	0.00118811
+E2 student	ctrl_insert	also	2846	0.000687179
+E2 student	neg_insert	not	2901	0.00194122
+E2 student	ctrl_insert	also	2846	0.00195011
+E2 student	neg_insert	no	1061	0.0179842
+E2 student	ctrl_insert	usually	1412	0.00372522
+E2 student	neg_insert	no	1061	0.00215976
+E2 student	ctrl_insert	usually	1412	0.00409784
+E2 student	neg_insert	not	2901	0.00214368
+E2 student	ctrl_insert	also	2846	0.00193306
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.0125738
+E2 student	neg_insert	without	360	0.0150858
+E2 student	ctrl_insert	very	301	0.0205535
+E2 student	neg_insert	not	2901	0.00111863
+E2 student	ctrl_insert	also	2846	0.00196675
+E2 student	neg_insert	not	2901	0.00128247
+E2 student	ctrl_insert	also	2846	0.00217822
+E2 student	neg_insert	not	2901	0.00235507
+E2 student	ctrl_insert	also	2846	0.00121858
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.00579929
+E2 student	neg_insert	not	2901	0.0044706
+E2 student	ctrl_insert	also	2846	0.00538174
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.0188413
+E2 student	neg_insert	never	72	0.0218994
+E2 student	ctrl_insert	further	77	0.0167718
+E2 student	neg_insert	not	2901	0.00205189
+E2 student	ctrl_insert	also	2846	0.00155853
+E2 student	neg_insert	no	1061	0.00397218
+E2 student	ctrl_insert	usually	1412	0.00508181
+E2 student	neg_insert	not	2901	0.00170492
+E2 student	ctrl_insert	also	2846	0.00319062
+E2 student	neg_insert	not	2901	0.00205266
+E2 student	ctrl_insert	also	2846	0.00297879
+E2 student	neg_insert	not	2901	0.00179577
+E2 student	ctrl_insert	also	2846	0.00154196
+E2 student	neg_insert	not	2901	0.00355784
+E2 student	ctrl_insert	also	2846	0.00145231
+E2 student	neg_insert	not	2901	0.002696
+E2 student	ctrl_insert	also	2846	0.00312128
+E2 student	neg_insert	not	2901	0.00749824
+E2 student	ctrl_insert	also	2846	0.00436619
+E2 student	neg_insert	without	360	0.0104986
+E2 student	ctrl_insert	very	301	0.00687645
+E2 student	neg_insert	not	2901	0.00456867
+E2 student	ctrl_insert	also	2846	0.00148565
+E2 student	neg_insert	not	2901	0.00228963
+E2 student	ctrl_insert	also	2846	0.00113925
+E2 student	neg_insert	not	2901	0.00202671
+E2 student	ctrl_insert	also	2846	0.00231593
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.0318422
+E2 student	neg_insert	no	1061	0.00374278
+E2 student	ctrl_insert	usually	1412	0.00306125
+E2 student	neg_insert	no	1061	0.00817897
+E2 student	ctrl_insert	usually	1412	0.0056034
+E2 student	neg_insert	not	2901	0.00424811
+E2 student	ctrl_insert	also	2846	0.00257205
+E2 student	neg_insert	not	2901	0.00296337
+E2 student	ctrl_insert	also	2846	0.00308282
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.0236262
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.00911113
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.00882984
+E2 student	neg_insert	without	360	0.0111014
+E2 student	ctrl_insert	very	301	0.017753
+E2 student	neg_insert	not	2901	0.00104732
+E2 student	ctrl_insert	also	2846	0.000826453
+E2 student	neg_insert	no	1061	0.0160955
+E2 student	ctrl_insert	usually	1412	0.0104933
+E2 student	neg_insert	no	1061	0.00756272
+E2 student	ctrl_insert	usually	1412	0.00554803
+E2 student	neg_insert	no	1061	0.00695858
+E2 student	ctrl_insert	usually	1412	0.00403736
+E2 student	neg_insert	no	1061	0.0106535
+E2 student	ctrl_insert	usually	1412	0.00787254
+E2 student	neg_insert	not	2901	0.00225818
+E2 student	ctrl_insert	also	2846	0.000625994
+E2 student	neg_insert	not	2901	0.00303745
+E2 student	ctrl_insert	also	2846	0.00288079
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.00881257
+E2 student	neg_insert	no	1061	0.0137965
+E2 student	ctrl_insert	usually	1412	0.0116812
+E2 student	neg_insert	not	2901	0.00300793
+E2 student	ctrl_insert	also	2846	0.00152753
+E2 student	neg_insert	no	1061	0.00507015
+E2 student	ctrl_insert	usually	1412	0.00603678
+E2 student	neg_insert	not	2901	0.00173607
+E2 student	ctrl_insert	also	2846	0.00139858
+E2 student	neg_insert	no	1061	0.00456601
+E2 student	ctrl_insert	usually	1412	0.0121279
+E2 student	neg_insert	without	360	0.0182512
+E2 student	ctrl_insert	very	301	0.00964033
+E2 student	neg_insert	not	2901	0.00210477
+E2 student	ctrl_insert	also	2846	0.000892012
+E2 student	neg_insert	not	2901	0.00424811
+E2 student	ctrl_insert	also	2846	0.00421994
+E2 student	neg_insert	not	2901	0.00244539
+E2 student	ctrl_insert	also	2846	0.000704437
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.0142132
+E2 student	neg_insert	not	2901	0.00351575
+E2 student	ctrl_insert	also	2846	0.00260801
+E2 student	neg_insert	no	1061	0.00410635
+E2 student	ctrl_insert	usually	1412	0.00365463
+E2 student	neg_insert	not	2901	0.0050146
+E2 student	ctrl_insert	also	2846	0.00174352
+E2 student	neg_insert	not	2901	0.00369747
+E2 student	ctrl_insert	also	2846	0.00189497
+E2 student	neg_insert	not	2901	0.00289259
+E2 student	ctrl_insert	also	2846	0.00252809
+E2 student	neg_insert	not	2901	0.00182847
+E2 student	ctrl_insert	also	2846	0.00170732
+E2 student	neg_insert	not	2901	0.00121859
+E2 student	ctrl_insert	also	2846	0.00196934
+E2 student	neg_insert	not	2901	0.00186296
+E2 student	ctrl_insert	also	2846	0.00133739
+E2 student	neg_insert	no	1061	0.0179842
+E2 student	ctrl_insert	usually	1412	0.00312971
+E2 student	neg_insert	never	72	0.0357938
+E2 student	ctrl_insert	further	77	0.041898
+E2 student	neg_insert	not	2901	0.00168643
+E2 student	ctrl_insert	also	2846	0.00204197
+E2 student	neg_insert	not	2901	0.00258895
+E2 student	ctrl_insert	also	2846	0.00189836
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.013286
+E2 student	neg_insert	no	1061	0.00435949
+E2 student	ctrl_insert	usually	1412	0.00193554
+E2 student	neg_insert	not	2901	0.00443078
+E2 student	ctrl_insert	also	2846	0.00288079
+E2 student	neg_insert	no	1061	0.00212662
+E2 student	ctrl_insert	usually	1412	0.00200479
+E2 student	neg_insert	not	2901	0.00121135
+E2 student	ctrl_insert	also	2846	0.00166896
+E2 student	neg_insert	no	1061	0.00556152
+E2 student	ctrl_insert	usually	1412	0.00433827
+E2 student	neg_insert	not	2901	0.00136309
+E2 student	ctrl_insert	also	2846	0.00123869
+E2 student	neg_insert	no	1061	0.0098102
+E2 student	ctrl_insert	usually	1412	0.0127561
+E2 student	neg_insert	not	2901	0.00891796
+E2 student	ctrl_insert	also	2846	0.00312439
+E2 student	neg_insert	without	360	0.00838295
+E2 student	ctrl_insert	very	301	0.0247885
+E2 student	neg_insert	no	1061	0.0179842
+E2 student	ctrl_insert	usually	1412	0.00232459
+E2 student	neg_insert	without	360	0.00557704
+E2 student	ctrl_insert	very	301	0.0135857
+E2 student	neg_insert	without	360	0.0330657
+E2 student	ctrl_insert	very	301	0.0210873
+E2 student	neg_insert	not	2901	0.00431186
+E2 student	ctrl_insert	also	2846	0.00203171
+E2 student	neg_insert	never	72	0.0574323
+E2 student	ctrl_insert	further	77	0.0483068
+E2 student	neg_insert	not	2901	0.0010336
+E2 student	ctrl_insert	also	2846	0.00105254
+E2 student	neg_insert	no	1061	0.00719058
+E2 student	ctrl_insert	usually	1412	0.00242575
+E2 student	neg_insert	no	1061	0.0253554
+E2 student	ctrl_insert	usually	1412	0.00602698
+E2 student	neg_insert	without	360	0.0131047
+E2 student	ctrl_insert	very	301	0.00715204
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.0100899
+E2 student	neg_insert	not	2901	0.00110912
+E2 student	ctrl_insert	also	2846	0.00201698
+E2 student	neg_insert	not	2901	0.00202336
+E2 student	ctrl_insert	also	2846	0.00199741
+E2 student	neg_insert	not	2901	0.00441454
+E2 student	ctrl_insert	also	2846	0.00410786
+E2 student	neg_insert	without	360	0.0566216
+E2 student	ctrl_insert	very	301	0.0379695
+E2 student	neg_insert	not	2901	0.00178215
+E2 student	ctrl_insert	also	2846	0.00183242
+E2 student	neg_insert	no	1061	0.00321835
+E2 student	ctrl_insert	usually	1412	0.000980635
+E2 student	neg_insert	no	1061	0.0298623
+E2 student	ctrl_insert	usually	1412	0.00404756
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.00568444
+E2 student	neg_insert	not	2901	0.00126212
+E2 student	ctrl_insert	also	2846	0.00115272
+E2 student	neg_insert	not	2901	0.00437701
+E2 student	ctrl_insert	also	2846	0.0111998
+E2 student	neg_insert	not	2901	0.00424513
+E2 student	ctrl_insert	also	2846	0.00242307
+E2 student	neg_insert	without	360	0.0105894
+E2 student	ctrl_insert	very	301	0.00825708
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.0125129
+E2 student	neg_insert	not	2901	0.00389667
+E2 student	ctrl_insert	also	2846	0.00245634
+E2 student	neg_insert	not	2901	0.00160241
+E2 student	ctrl_insert	also	2846	0.00164397
+E2 student	neg_insert	not	2901	0.00424811
+E2 student	ctrl_insert	also	2846	0.00320818
+E2 student	neg_insert	not	2901	0.00172302
+E2 student	ctrl_insert	also	2846	0.00287591
+E2 student	neg_insert	no	1061	0.00768607
+E2 student	ctrl_insert	usually	1412	0.0265973
+E2 student	neg_insert	no	1061	0.000796768
+E2 student	ctrl_insert	usually	1412	0.00253428
+E2 student	neg_insert	without	360	0.0140161
+E2 student	ctrl_insert	very	301	0.0342875
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.0132722
+E2 student	neg_insert	not	2901	0.00315912
+E2 student	ctrl_insert	also	2846	0.000796127
+E2 student	neg_insert	no	1061	0.00449287
+E2 student	ctrl_insert	usually	1412	0.00182044
+E2 student	neg_insert	not	2901	0.0044706
+E2 student	ctrl_insert	also	2846	0.00313127
+E2 student	neg_insert	not	2901	0.00167449
+E2 student	ctrl_insert	also	2846	0.00195616
+E2 student	neg_insert	not	2901	0.00191517
+E2 student	ctrl_insert	also	2846	0.000553118
+E2 student	neg_insert	not	2901	0.00377245
+E2 student	ctrl_insert	also	2846	0.00221562
+E2 student	neg_insert	not	2901	0.000598367
+E2 student	ctrl_insert	also	2846	0.00133739
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.0142132
+E2 student	neg_insert	not	2901	0.00399892
+E2 student	ctrl_insert	also	2846	0.00255388
+E2 student	neg_insert	not	2901	0.00149396
+E2 student	ctrl_insert	also	2846	0.00134829
+E2 student	neg_insert	not	2901	0.00184062
+E2 student	ctrl_insert	also	2846	0.000981102
+E2 student	neg_insert	not	2901	0.00141866
+E2 student	ctrl_insert	also	2846	0.00223609
+E2 student	neg_insert	not	2901	0.00273943
+E2 student	ctrl_insert	also	2846	0.00147105
+E2 student	neg_insert	no	1061	0.0444378
+E2 student	ctrl_insert	usually	1412	0.00803466
+E2 student cont	neg_insert	not	2901	0.00356036
+E2 student cont	ctrl_insert	also	2846	0.00356884
+E2 student cont	neg_insert	no	1061	0.0387626
+E2 student cont	ctrl_insert	usually	1412	0.00248467
+E2 student cont	neg_insert	without	360	0.00517421
+E2 student cont	ctrl_insert	very	301	0.0130137
+E2 student cont	neg_insert	not	2901	0.00110776
+E2 student cont	ctrl_insert	also	2846	0.00104773
+E2 student cont	neg_insert	not	2901	0.00161314
+E2 student cont	ctrl_insert	also	2846	0.000735502
+E2 student cont	neg_insert	no	1061	0.00295814
+E2 student cont	ctrl_insert	usually	1412	0.00135755
+E2 student cont	neg_insert	not	2901	0.00142257
+E2 student cont	ctrl_insert	also	2846	0.00196768
+E2 student cont	neg_insert	not	2901	0.00103779
+E2 student cont	ctrl_insert	also	2846	0.00142998
+E2 student cont	neg_insert	no	1061	0.00283497
+E2 student cont	ctrl_insert	usually	1412	0.00364373
+E2 student cont	neg_insert	no	1061	0.00565046
+E2 student cont	ctrl_insert	usually	1412	0.00362812
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.00745428
+E2 student cont	neg_insert	not	2901	0.00253422
+E2 student cont	ctrl_insert	also	2846	0.00294538
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.0089598
+E2 student cont	neg_insert	not	2901	0.00357806
+E2 student cont	ctrl_insert	also	2846	0.00850374
+E2 student cont	neg_insert	not	2901	0.00228236
+E2 student cont	ctrl_insert	also	2846	0.00176234
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.00935623
+E2 student cont	neg_insert	no	1061	0.0029736
+E2 student cont	ctrl_insert	usually	1412	0.00167362
+E2 student cont	neg_insert	not	2901	0.000942452
+E2 student cont	ctrl_insert	also	2846	0.00148229
+E2 student cont	neg_insert	not	2901	0.00534578
+E2 student cont	ctrl_insert	also	2846	0.00407609
+E2 student cont	neg_insert	no	1061	0.0239312
+E2 student cont	ctrl_insert	usually	1412	0.00217596
+E2 student cont	neg_insert	no	1061	0.0145099
+E2 student cont	ctrl_insert	usually	1412	0.00927666
+E2 student cont	neg_insert	without	360	0.0122261
+E2 student cont	ctrl_insert	very	301	0.0121748
+E2 student cont	neg_insert	not	2901	0.00254301
+E2 student cont	ctrl_insert	also	2846	0.00821038
+E2 student cont	neg_insert	not	2901	0.00142803
+E2 student cont	ctrl_insert	also	2846	0.00107758
+E2 student cont	neg_insert	not	2901	0.000542176
+E2 student cont	ctrl_insert	also	2846	0.00144098
+E2 student cont	neg_insert	not	2901	0.000972073
+E2 student cont	ctrl_insert	also	2846	0.000571958
+E2 student cont	neg_insert	not	2901	0.00154244
+E2 student cont	ctrl_insert	also	2846	0.00241042
+E2 student cont	neg_insert	without	360	0.0281818
+E2 student cont	ctrl_insert	very	301	0.00409837
+E2 student cont	neg_insert	no	1061	0.00650343
+E2 student cont	ctrl_insert	usually	1412	0.00544368
+E2 student cont	neg_insert	not	2901	0.00311804
+E2 student cont	ctrl_insert	also	2846	0.00180691
+E2 student cont	neg_insert	not	2901	0.000752895
+E2 student cont	ctrl_insert	also	2846	0.00056023
+E2 student cont	neg_insert	not	2901	0.00146293
+E2 student cont	ctrl_insert	also	2846	0.00178037
+E2 student cont	neg_insert	no	1061	0.0127177
+E2 student cont	ctrl_insert	usually	1412	0.00257074
+E2 student cont	neg_insert	no	1061	0.00169645
+E2 student cont	ctrl_insert	usually	1412	0.00291269
+E2 student cont	neg_insert	not	2901	0.00167736
+E2 student cont	ctrl_insert	also	2846	0.00164129
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.0110676
+E2 student cont	neg_insert	without	360	0.0115868
+E2 student cont	ctrl_insert	very	301	0.0155467
+E2 student cont	neg_insert	not	2901	0.000890272
+E2 student cont	ctrl_insert	also	2846	0.00152643
+E2 student cont	neg_insert	not	2901	0.00107897
+E2 student cont	ctrl_insert	also	2846	0.00168693
+E2 student cont	neg_insert	not	2901	0.00189924
+E2 student cont	ctrl_insert	also	2846	0.0010216
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.00470895
+E2 student cont	neg_insert	not	2901	0.00345443
+E2 student cont	ctrl_insert	also	2846	0.00543405
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.0163423
+E2 student cont	neg_insert	never	72	0.013165
+E2 student cont	ctrl_insert	further	77	0.0113883
+E2 student cont	neg_insert	not	2901	0.00182194
+E2 student cont	ctrl_insert	also	2846	0.0014593
+E2 student cont	neg_insert	no	1061	0.00273512
+E2 student cont	ctrl_insert	usually	1412	0.00364373
+E2 student cont	neg_insert	not	2901	0.00134989
+E2 student cont	ctrl_insert	also	2846	0.00267101
+E2 student cont	neg_insert	not	2901	0.00167157
+E2 student cont	ctrl_insert	also	2846	0.00257094
+E2 student cont	neg_insert	not	2901	0.00140215
+E2 student cont	ctrl_insert	also	2846	0.00138967
+E2 student cont	neg_insert	not	2901	0.0027363
+E2 student cont	ctrl_insert	also	2846	0.0012679
+E2 student cont	neg_insert	not	2901	0.00231641
+E2 student cont	ctrl_insert	also	2846	0.00273947
+E2 student cont	neg_insert	not	2901	0.00684695
+E2 student cont	ctrl_insert	also	2846	0.00427559
+E2 student cont	neg_insert	without	360	0.00733208
+E2 student cont	ctrl_insert	very	301	0.00351495
+E2 student cont	neg_insert	not	2901	0.00358056
+E2 student cont	ctrl_insert	also	2846	0.00155101
+E2 student cont	neg_insert	not	2901	0.00173918
+E2 student cont	ctrl_insert	also	2846	0.00078649
+E2 student cont	neg_insert	not	2901	0.00148706
+E2 student cont	ctrl_insert	also	2846	0.00184992
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.0249264
+E2 student cont	neg_insert	no	1061	0.00300002
+E2 student cont	ctrl_insert	usually	1412	0.00232675
+E2 student cont	neg_insert	no	1061	0.00724914
+E2 student cont	ctrl_insert	usually	1412	0.00474925
+E2 student cont	neg_insert	not	2901	0.00356036
+E2 student cont	ctrl_insert	also	2846	0.00241741
+E2 student cont	neg_insert	not	2901	0.00218627
+E2 student cont	ctrl_insert	also	2846	0.00279776
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.0197136
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.00786985
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.00797281
+E2 student cont	neg_insert	without	360	0.0069518
+E2 student cont	ctrl_insert	very	301	0.0127354
+E2 student cont	neg_insert	not	2901	0.000851165
+E2 student cont	ctrl_insert	also	2846	0.000833386
+E2 student cont	neg_insert	no	1061	0.0154317
+E2 student cont	ctrl_insert	usually	1412	0.00914996
+E2 student cont	neg_insert	no	1061	0.00613627
+E2 student cont	ctrl_insert	usually	1412	0.00434519
+E2 student cont	neg_insert	no	1061	0.00537005
+E2 student cont	ctrl_insert	usually	1412	0.00260487
+E2 student cont	neg_insert	no	1061	0.00852717
+E2 student cont	ctrl_insert	usually	1412	0.0064502
+E2 student cont	neg_insert	not	2901	0.00163698
+E2 student cont	ctrl_insert	also	2846	0.000449468
+E2 student cont	neg_insert	not	2901	0.00233934
+E2 student cont	ctrl_insert	also	2846	0.00242128
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.00817867
+E2 student cont	neg_insert	no	1061	0.0100159
+E2 student cont	ctrl_insert	usually	1412	0.00924295
+E2 student cont	neg_insert	not	2901	0.00279763
+E2 student cont	ctrl_insert	also	2846	0.00164971
+E2 student cont	neg_insert	no	1061	0.00302003
+E2 student cont	ctrl_insert	usually	1412	0.00509409
+E2 student cont	neg_insert	not	2901	0.00120128
+E2 student cont	ctrl_insert	also	2846	0.00122465
+E2 student cont	neg_insert	no	1061	0.00345406
+E2 student cont	ctrl_insert	usually	1412	0.00920696
+E2 student cont	neg_insert	without	360	0.014597
+E2 student cont	ctrl_insert	very	301	0.00757618
+E2 student cont	neg_insert	not	2901	0.00169013
+E2 student cont	ctrl_insert	also	2846	0.000756171
+E2 student cont	neg_insert	not	2901	0.00356036
+E2 student cont	ctrl_insert	also	2846	0.00405596
+E2 student cont	neg_insert	not	2901	0.00219803
+E2 student cont	ctrl_insert	also	2846	0.000323336
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.0119469
+E2 student cont	neg_insert	not	2901	0.00262951
+E2 student cont	ctrl_insert	also	2846	0.002384
+E2 student cont	neg_insert	no	1061	0.00287907
+E2 student cont	ctrl_insert	usually	1412	0.00271257
+E2 student cont	neg_insert	not	2901	0.00422719
+E2 student cont	ctrl_insert	also	2846	0.00179091
+E2 student cont	neg_insert	not	2901	0.00319112
+E2 student cont	ctrl_insert	also	2846	0.00163604
+E2 student cont	neg_insert	not	2901	0.00196988
+E2 student cont	ctrl_insert	also	2846	0.00259175
+E2 student cont	neg_insert	not	2901	0.00149254
+E2 student cont	ctrl_insert	also	2846	0.0016081
+E2 student cont	neg_insert	not	2901	0.000871863
+E2 student cont	ctrl_insert	also	2846	0.00142717
+E2 student cont	neg_insert	not	2901	0.00150357
+E2 student cont	ctrl_insert	also	2846	0.00106887
+E2 student cont	neg_insert	no	1061	0.0127177
+E2 student cont	ctrl_insert	usually	1412	0.00243831
+E2 student cont	neg_insert	never	72	0.0278859
+E2 student cont	ctrl_insert	further	77	0.0327766
+E2 student cont	neg_insert	not	2901	0.00155752
+E2 student cont	ctrl_insert	also	2846	0.00220761
+E2 student cont	neg_insert	not	2901	0.00233429
+E2 student cont	ctrl_insert	also	2846	0.00150881
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.0117765
+E2 student cont	neg_insert	no	1061	0.0035203
+E2 student cont	ctrl_insert	usually	1412	0.00135695
+E2 student cont	neg_insert	not	2901	0.00328499
+E2 student cont	ctrl_insert	also	2846	0.00242128
+E2 student cont	neg_insert	no	1061	0.00144969
+E2 student cont	ctrl_insert	usually	1412	0.00127829
+E2 student cont	neg_insert	not	2901	0.000976884
+E2 student cont	ctrl_insert	also	2846	0.00132592
+E2 student cont	neg_insert	no	1061	0.00413035
+E2 student cont	ctrl_insert	usually	1412	0.00338727
+E2 student cont	neg_insert	not	2901	0.000788532
+E2 student cont	ctrl_insert	also	2846	0.000816963
+E2 student cont	neg_insert	no	1061	0.00814213
+E2 student cont	ctrl_insert	usually	1412	0.0104473
+E2 student cont	neg_insert	not	2901	0.00742246
+E2 student cont	ctrl_insert	also	2846	0.00318108
+E2 student cont	neg_insert	without	360	0.00529191
+E2 student cont	ctrl_insert	very	301	0.0175428
+E2 student cont	neg_insert	no	1061	0.0127177
+E2 student cont	ctrl_insert	usually	1412	0.00151825
+E2 student cont	neg_insert	without	360	0.00422579
+E2 student cont	ctrl_insert	very	301	0.00875277
+E2 student cont	neg_insert	without	360	0.0276029
+E2 student cont	ctrl_insert	very	301	0.0164773
+E2 student cont	neg_insert	not	2901	0.0035369
+E2 student cont	ctrl_insert	also	2846	0.00178017
+E2 student cont	neg_insert	never	72	0.0410623
+E2 student cont	ctrl_insert	further	77	0.0386755
+E2 student cont	neg_insert	not	2901	0.000652899
+E2 student cont	ctrl_insert	also	2846	0.000819386
+E2 student cont	neg_insert	no	1061	0.00503736
+E2 student cont	ctrl_insert	usually	1412	0.00181308
+E2 student cont	neg_insert	no	1061	0.0192905
+E2 student cont	ctrl_insert	usually	1412	0.00509086
+E2 student cont	neg_insert	without	360	0.00832563
+E2 student cont	ctrl_insert	very	301	0.00457369
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.00935623
+E2 student cont	neg_insert	not	2901	0.000842249
+E2 student cont	ctrl_insert	also	2846	0.00142833
+E2 student cont	neg_insert	not	2901	0.00158513
+E2 student cont	ctrl_insert	also	2846	0.00196309
+E2 student cont	neg_insert	not	2901	0.00394895
+E2 student cont	ctrl_insert	also	2846	0.0031928
+E2 student cont	neg_insert	without	360	0.0477723
+E2 student cont	ctrl_insert	very	301	0.0300009
+E2 student cont	neg_insert	not	2901	0.001308
+E2 student cont	ctrl_insert	also	2846	0.00162588
+E2 student cont	neg_insert	no	1061	0.00239118
+E2 student cont	ctrl_insert	usually	1412	0.000660203
+E2 student cont	neg_insert	no	1061	0.0224244
+E2 student cont	ctrl_insert	usually	1412	0.00279407
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.00465121
+E2 student cont	neg_insert	not	2901	0.000879447
+E2 student cont	ctrl_insert	also	2846	0.00094219
+E2 student cont	neg_insert	not	2901	0.00332173
+E2 student cont	ctrl_insert	also	2846	0.00984385
+E2 student cont	neg_insert	not	2901	0.00369436
+E2 student cont	ctrl_insert	also	2846	0.00226204
+E2 student cont	neg_insert	without	360	0.00766636
+E2 student cont	ctrl_insert	very	301	0.00542037
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.0118133
+E2 student cont	neg_insert	not	2901	0.00338903
+E2 student cont	ctrl_insert	also	2846	0.00227492
+E2 student cont	neg_insert	not	2901	0.00116586
+E2 student cont	ctrl_insert	also	2846	0.0013032
+E2 student cont	neg_insert	not	2901	0.00356036
+E2 student cont	ctrl_insert	also	2846	0.0031998
+E2 student cont	neg_insert	not	2901	0.00168104
+E2 student cont	ctrl_insert	also	2846	0.0024506
+E2 student cont	neg_insert	no	1061	0.00636127
+E2 student cont	ctrl_insert	usually	1412	0.0218007
+E2 student cont	neg_insert	no	1061	0.000385481
+E2 student cont	ctrl_insert	usually	1412	0.00199257
+E2 student cont	neg_insert	without	360	0.00875312
+E2 student cont	ctrl_insert	very	301	0.0239493
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.0115757
+E2 student cont	neg_insert	not	2901	0.00231558
+E2 student cont	ctrl_insert	also	2846	0.000700598
+E2 student cont	neg_insert	no	1061	0.00293752
+E2 student cont	ctrl_insert	usually	1412	0.00124566
+E2 student cont	neg_insert	not	2901	0.00345443
+E2 student cont	ctrl_insert	also	2846	0.00302441
+E2 student cont	neg_insert	not	2901	0.00148965
+E2 student cont	ctrl_insert	also	2846	0.00182677
+E2 student cont	neg_insert	not	2901	0.00127302
+E2 student cont	ctrl_insert	also	2846	0.000351376
+E2 student cont	neg_insert	not	2901	0.00309664
+E2 student cont	ctrl_insert	also	2846	0.00173069
+E2 student cont	neg_insert	not	2901	0.000418099
+E2 student cont	ctrl_insert	also	2846	0.00106887
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.0119469
+E2 student cont	neg_insert	not	2901	0.00346055
+E2 student cont	ctrl_insert	also	2846	0.00246344
+E2 student cont	neg_insert	not	2901	0.00111515
+E2 student cont	ctrl_insert	also	2846	0.00102447
+E2 student cont	neg_insert	not	2901	0.00138959
+E2 student cont	ctrl_insert	also	2846	0.000671478
+E2 student cont	neg_insert	not	2901	0.00123108
+E2 student cont	ctrl_insert	also	2846	0.00183108
+E2 student cont	neg_insert	not	2901	0.00266683
+E2 student cont	ctrl_insert	also	2846	0.0014835
+E2 student cont	neg_insert	no	1061	0.0397883
+E2 student cont	ctrl_insert	usually	1412	0.00683235

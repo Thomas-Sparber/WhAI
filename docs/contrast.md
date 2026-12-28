@@ -169,3 +169,9 @@ size says nothing.
 
   None of these effects disappears by itself: it takes exact balancing, a null corpus and stratified tests to remove
   them.
+
+## Follow-up
+
+The final reality check in [docs/coupling.md](coupling.md) measures the claim -> consequence coupling of real corpora
+(encyclopedia, Q&A, case reports) before training and finds it below the threshold where the synthetic separation
+appears.

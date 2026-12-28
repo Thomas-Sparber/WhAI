@@ -47,6 +47,9 @@ def main():
     real, shuf = load(sys.argv[1]), load(sys.argv[2])
     matched = lambda a, b: abs(math.log((a[1] + 1) / (b[1] + 1))) <= math.log(2)
     for contrast, control in (("neg_insert", "ctrl_insert"), ("antonym", "ctrl_synonym")):
+        first = real[next(iter(real))]
+        if not first[contrast] or not first[control]:
+            continue  # e.g. corpus-derived pairs have no antonym / synonym kinds
         print(f"=== {contrast} vs {control}")
         print(f"{'representation':22s} {'plain real':>10s} {'shuffled':>9s} {'matched real':>13s} {'shuffled':>9s} {'(n pairs)':>9s} {'adjusted real':>14s} {'shuffled':>9s}")
         for rep in real:

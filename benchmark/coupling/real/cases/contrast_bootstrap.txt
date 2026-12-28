@@ -1,0 +1,20 @@
+E0 ppmi: real 0.233 [0.183,0.291]  shuffled 0.224  diff +0.009 95% CI [-0.070,+0.082]  n=150/150
+    never    real 0.947  shuffled 0.980
+    no       real 0.328  shuffled 0.316
+    not      real 0.057  shuffled 0.046
+    without  real 0.443  shuffled 0.441
+E1 residual: real 0.367 [0.303,0.432]  shuffled 0.236  diff +0.131 95% CI [+0.041,+0.223]  n=150/150
+    never    real 0.893  shuffled 0.967
+    no       real 0.439  shuffled 0.327
+    not      real 0.247  shuffled 0.065
+    without  real 0.484  shuffled 0.434
+E1 all: real 0.313 [0.253,0.377]  shuffled 0.220  diff +0.093 95% CI [+0.008,+0.177]  n=150/150
+    never    real 0.953  shuffled 0.973
+    no       real 0.405  shuffled 0.312
+    not      real 0.157  shuffled 0.044
+    without  real 0.476  shuffled 0.431
+E2 student cont: real 0.263 [0.211,0.319]  shuffled 0.242  diff +0.021 95% CI [-0.060,+0.095]  n=150/150
+    never    real 0.920  shuffled 0.963
+    no       real 0.364  shuffled 0.331
+    not      real 0.093  shuffled 0.074
+    without  real 0.446  shuffled 0.442

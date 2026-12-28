@@ -18,7 +18,7 @@ Controls built in:
 Writes <out>/train/case_<n>.txt (10 files), <out>/labels.tsv (head and polarity of every training claim), <out>/pairs.tsv (kind, s1, s2, head, heldout) and <out>/queries.tsv
 (text, head, polarity) with unseen and seen subjects.
 
-usage: tools_gen_contrast_corpus.py <out> [--null] [--seed N] [--cases N]"""
+usage: tools_gen_contrast_corpus.py <out> [--null | --coupling p] [--seed N] [--cases N]"""
 import os
 import random
 import sys
@@ -42,6 +42,12 @@ def consequence(rnd, positive, words):
 def main():
     out = sys.argv[1]
     null = "--null" in sys.argv
+    # --coupling p: with probability p the consequence follows the claim, otherwise it is drawn at random
+    # (p = 1: full coupling, p = 0: the same as --null)
+    # Without --coupling no extra random number is drawn, so the default and --null corpora stay identical to the
+    # versions used in docs/contrast.md.
+    coupling = float(sys.argv[sys.argv.index("--coupling") + 1]) if "--coupling" in sys.argv else None
+    decouple = (lambda: null) if coupling is None else (lambda: rnd.random() >= coupling)
     seed = int(sys.argv[sys.argv.index("--seed") + 1]) if "--seed" in sys.argv else 1
     cases = int(sys.argv[sys.argv.index("--cases") + 1]) if "--cases" in sys.argv else 3000
     rnd = random.Random(seed)
@@ -74,7 +80,7 @@ def main():
             positive = level in ("high", "elevated")
             labels.append(("temperature", int(positive)))
             claim = f"the temperature of {subj} is {level} ."
-            if null:
+            if decouple():
                 positive = rnd.random() < 0.5
             words = ["cooling", "fluids"] if positive else ["blankets", "warming"]
             rnd.shuffle(words)
@@ -87,7 +93,7 @@ def main():
             claim = f"{subj} presents {mod} {sym} today ."
             positive = mod == "with"
         labels.append((sym, int(positive)))
-        if null:
+        if decouple():
             positive = rnd.random() < 0.5
         lines.append(f"{claim} {consequence(rnd, positive, TREATMENT[sym])}")
     with open(f"{out}/labels.tsv", "w") as lab:

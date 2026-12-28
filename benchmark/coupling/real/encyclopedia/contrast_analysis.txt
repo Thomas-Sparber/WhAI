@@ -1,0 +1,16 @@
+=== neg_insert vs ctrl_insert
+representation         plain real  shuffled  matched real  shuffled (n pairs)  adjusted real  shuffled
+E0 ppmi                     0.502     0.501         0.496     0.497     12132          0.599     0.608
+E0 clusters                 0.500     0.500         0.500     0.500     12132          0.500     0.500
+N1 sym bootstrap            0.503     0.492         0.498     0.486     12132          0.601     0.589
+N2 sym bootstrap            0.412     0.387         0.362     0.350     12132          0.500     0.460
+E1 asym                     0.496     0.498         0.490     0.493     12132          0.597     0.599
+E1 frame                    0.504     0.501         0.501     0.497     12132          0.613     0.610
+E1 cont (no split)          0.499     0.498         0.496     0.494     12132          0.594     0.597
+E1 residual                 0.571     0.503         0.572     0.500     12132          0.627     0.594
+E1 all                      0.550     0.502         0.556     0.496     12132          0.632     0.598
+E2 student                  0.501     0.500         0.496     0.495     12132          0.603     0.604
+E2 student cont             0.501     0.501         0.500     0.498     12132          0.596     0.602
+changed tokens: neg_insert: no(772), not(2510), without(430)
+                ctrl_insert: also(2126), commonly(420), usually(702)
+
