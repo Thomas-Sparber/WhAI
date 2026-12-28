@@ -5,11 +5,13 @@
            with answers only (CancerGov, GARD, GHR, NIDDK, NINDS, SeniorHealth, NHLBI, CDC; the MedlinePlus subsets are
            skipped, they overlap with the encyclopedia corpus or have no answers). One file per focus (disease), one
            line per answer; the questions go to queries.tsv (focus file <TAB> question) and are not in the corpus.
+           sources.tsv lists file <TAB> url <TAB> title (the focus) for whai_mcp --sources.
   cases    PubMed Central open-access case reports, via the official E-utilities API (esearch + efetch, at most 3
            requests per second). One file per article, one line per body paragraph (no references, tables, figures);
            the titles go to queries.tsv (article file <TAB> title).
 
 usage: tools_fetch_coupled_corpora.py medquad <out> [max focus files=900]
+       tools_fetch_coupled_corpora.py medquad-sources <out>   (only sources.tsv, for an existing <out>/train)
        tools_fetch_coupled_corpora.py cases <out> [articles=500]"""
 import io
 import os
@@ -47,14 +49,18 @@ def safe(name):
     return re.sub(r"[^A-Za-z0-9_.-]+", "_", name)[:80]
 
 
-def medquad(out, max_files):
+def medquad(out, max_files, sources_only=False):
     subsets = ["1_CancerGov_QA", "2_GARD_QA", "3_GHR_QA", "5_NIDDK_QA", "6_NINDS_QA", "7_SeniorHealth_QA", "8_NHLBI_QA_XML", "9_CDC_QA"]
     z = zipfile.ZipFile(io.BytesIO(get("https://github.com/abachaa/MedQuAD/archive/refs/heads/master.zip")))
     files = [n for n in z.namelist() if n.endswith(".xml") and any(f"/{s}/" in n for s in subsets)]
     random.Random(1).shuffle(files)
-    os.makedirs(f"{out}/train", exist_ok=True)
+    existing = set(os.listdir(f"{out}/train")) if sources_only else None
+    if not sources_only:
+        os.makedirs(f"{out}/train", exist_ok=True)
     written = 0
-    with open(f"{out}/queries.tsv", "w") as q:
+    q = None if sources_only else open(f"{out}/queries.tsv", "w")
+    with open(f"{out}/sources.tsv", "w") as src:
+        src.write("file\turl\ttitle\n")
         for name in files:
             if written >= max_files:
                 break
@@ -71,11 +77,17 @@ def medquad(out, max_files):
             if len(pairs) < 2:
                 continue
             fname = safe(name.split("/")[-2].split("_")[0] + "_" + os.path.basename(name)[:-4]) + ".txt"
-            with open(f"{out}/train/{fname}", "w") as f:
-                for question, answer in pairs:
-                    f.write(answer + "\n")
-                    q.write(f"{fname}\t{question}\n")
+            if sources_only and fname not in existing:
+                continue
+            src.write(f"{fname}\t{clean(root.get('url'))}\t{clean(root.findtext('Focus'))}\n")
+            if not sources_only:
+                with open(f"{out}/train/{fname}", "w") as f:
+                    for question, answer in pairs:
+                        f.write(answer + "\n")
+                        q.write(f"{fname}\t{question}\n")
             written += 1
+    if q:
+        q.close()
     print(f"medquad: {written} focus files")
 
 
@@ -123,5 +135,7 @@ def cases(out, articles):
 if __name__ == "__main__":
     if sys.argv[1] == "medquad":
         medquad(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 900)
+    elif sys.argv[1] == "medquad-sources":
+        medquad(sys.argv[2], 10 ** 9, sources_only=True)
     else:
         cases(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 500)
