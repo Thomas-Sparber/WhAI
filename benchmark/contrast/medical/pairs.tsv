@@ -1,0 +1,161 @@
+kind	s1	s2	head	heldout
+neg_insert	Blood pressure is high in many older adults.	Blood pressure is not high in many older adults.	pressure	0
+ctrl_insert	Blood pressure is high in many older adults.	Blood pressure is usually high in many older adults.	pressure	0
+antonym	Blood pressure is high in many older adults.	Blood pressure is low in many older adults.	pressure	0
+ctrl_synonym	Blood pressure is high in many older adults.	Blood pressure is elevated in many older adults.	pressure	0
+neg_insert	The wound is painful for the first few days.	The wound is never painful for the first few days.	wound	0
+ctrl_insert	The wound is painful for the first few days.	The wound is often painful for the first few days.	wound	0
+antonym	The wound is painful for the first few days.	The wound is painless for the first few days.	wound	0
+ctrl_synonym	The wound is painful for the first few days.	The wound is sore for the first few days.	wound	0
+neg_insert	The fever is mild in most healthy children.	The fever is not mild in most healthy children.	fever	0
+ctrl_insert	The fever is mild in most healthy children.	The fever is typically mild in most healthy children.	fever	0
+antonym	The fever is mild in most healthy children.	The fever is severe in most healthy children.	fever	0
+ctrl_synonym	The fever is mild in most healthy children.	The fever is slight in most healthy children.	fever	0
+neg_insert	The cough is severe during the first week.	The cough is rarely severe during the first week.	cough	0
+ctrl_insert	The cough is severe during the first week.	The cough is still severe during the first week.	cough	0
+antonym	The cough is severe during the first week.	The cough is mild during the first week.	cough	0
+ctrl_synonym	The cough is severe during the first week.	The cough is serious during the first week.	cough	0
+neg_insert	The swelling is large around the injured ankle.	The swelling is not large around the injured ankle.	swelling	0
+ctrl_insert	The swelling is large around the injured ankle.	The swelling is quite large around the injured ankle.	swelling	0
+antonym	The swelling is large around the injured ankle.	The swelling is small around the injured ankle.	swelling	0
+ctrl_synonym	The swelling is large around the injured ankle.	The swelling is big around the injured ankle.	swelling	0
+neg_insert	The tumor is benign in most cases of this type.	The tumor is not benign in most cases of this type.	tumor	0
+ctrl_insert	The tumor is benign in most cases of this type.	The tumor is generally benign in most cases of this type.	tumor	0
+antonym	The tumor is benign in most cases of this type.	The tumor is malignant in most cases of this type.	tumor	0
+ctrl_synonym	The tumor is benign in most cases of this type.	The tumor is harmless in most cases of this type.	tumor	0
+neg_insert	The disease is rare in young adults.	The disease is not rare in young adults.	disease	0
+ctrl_insert	The disease is rare in young adults.	The disease is very rare in young adults.	disease	0
+antonym	The disease is rare in young adults.	The disease is common in young adults.	disease	0
+ctrl_synonym	The disease is rare in young adults.	The disease is unusual in young adults.	disease	0
+neg_insert	The blood test is accurate for most infections.	The blood test is not accurate for most infections.	test	0
+ctrl_insert	The blood test is accurate for most infections.	The blood test is highly accurate for most infections.	test	0
+antonym	The blood test is accurate for most infections.	The blood test is inaccurate for most infections.	test	0
+ctrl_synonym	The blood test is accurate for most infections.	The blood test is precise for most infections.	test	0
+neg_insert	The infection is serious in people with weak immunity.	The infection is not serious in people with weak immunity.	infection	0
+ctrl_insert	The infection is serious in people with weak immunity.	The infection is also serious in people with weak immunity.	infection	0
+antonym	The infection is serious in people with weak immunity.	The infection is minor in people with weak immunity.	infection	0
+ctrl_synonym	The infection is serious in people with weak immunity.	The infection is grave in people with weak immunity.	infection	0
+neg_insert	The pain is constant during the first night.	The pain is never constant during the first night.	pain	0
+ctrl_insert	The pain is constant during the first night.	The pain is really constant during the first night.	pain	0
+antonym	The pain is constant during the first night.	The pain is occasional during the first night.	pain	0
+ctrl_synonym	The pain is constant during the first night.	The pain is continuous during the first night.	pain	0
+neg_insert	The medicine is safe for use during pregnancy.	The medicine is not safe for use during pregnancy.	medicine	0
+ctrl_insert	The medicine is safe for use during pregnancy.	The medicine is generally safe for use during pregnancy.	medicine	0
+antonym	The medicine is safe for use during pregnancy.	The medicine is dangerous for use during pregnancy.	medicine	0
+ctrl_synonym	The medicine is safe for use during pregnancy.	The medicine is harmless for use during pregnancy.	medicine	0
+neg_insert	The vaccine is effective against the common flu.	The vaccine is not effective against the common flu.	vaccine	0
+ctrl_insert	The vaccine is effective against the common flu.	The vaccine is highly effective against the common flu.	vaccine	0
+antonym	The vaccine is effective against the common flu.	The vaccine is ineffective against the common flu.	vaccine	0
+ctrl_synonym	The vaccine is effective against the common flu.	The vaccine is potent against the common flu.	vaccine	0
+neg_insert	These symptoms are common in people with allergies.	These symptoms are not common in people with allergies.	symptoms	0
+ctrl_insert	These symptoms are common in people with allergies.	These symptoms are also common in people with allergies.	symptoms	0
+antonym	These symptoms are common in people with allergies.	These symptoms are rare in people with allergies.	symptoms	0
+ctrl_synonym	These symptoms are common in people with allergies.	These symptoms are frequent in people with allergies.	symptoms	0
+neg_insert	The surgery is risky for elderly patients.	The surgery is never risky for elderly patients.	surgery	0
+ctrl_insert	The surgery is risky for elderly patients.	The surgery is usually risky for elderly patients.	surgery	0
+antonym	The surgery is risky for elderly patients.	The surgery is safe for elderly patients.	surgery	0
+ctrl_synonym	The surgery is risky for elderly patients.	The surgery is dangerous for elderly patients.	surgery	0
+neg_insert	The scar is visible on the upper arm.	The scar is hardly visible on the upper arm.	scar	0
+ctrl_insert	The scar is visible on the upper arm.	The scar is still visible on the upper arm.	scar	0
+antonym	The scar is visible on the upper arm.	The scar is invisible on the upper arm.	scar	0
+ctrl_synonym	The scar is visible on the upper arm.	The scar is noticeable on the upper arm.	scar	0
+neg_insert	The bone is broken near the wrist after the fall.	The bone is not broken near the wrist after the fall.	bone	0
+ctrl_insert	The bone is broken near the wrist after the fall.	The bone is still broken near the wrist after the fall.	bone	0
+antonym	The bone is broken near the wrist after the fall.	The bone is intact near the wrist after the fall.	bone	0
+ctrl_synonym	The bone is broken near the wrist after the fall.	The bone is fractured near the wrist after the fall.	bone	0
+neg_insert	The patient is awake during the minor procedure.	The patient is never awake during the minor procedure.	patient	0
+ctrl_insert	The patient is awake during the minor procedure.	The patient is usually awake during the minor procedure.	patient	0
+antonym	The patient is awake during the minor procedure.	The patient is asleep during the minor procedure.	patient	0
+ctrl_synonym	The patient is awake during the minor procedure.	The patient is conscious during the minor procedure.	patient	0
+neg_insert	The skin is pale around the mouth in this illness.	The skin is rarely pale around the mouth in this illness.	skin	0
+ctrl_insert	The skin is pale around the mouth in this illness.	The skin is often pale around the mouth in this illness.	skin	0
+antonym	The skin is pale around the mouth in this illness.	The skin is flushed around the mouth in this illness.	skin	0
+ctrl_synonym	The skin is pale around the mouth in this illness.	The skin is pallid around the mouth in this illness.	skin	0
+neg_insert	The lump is hard when pressed with the fingers.	The lump is not hard when pressed with the fingers.	lump	0
+ctrl_insert	The lump is hard when pressed with the fingers.	The lump is usually hard when pressed with the fingers.	lump	0
+antonym	The lump is hard when pressed with the fingers.	The lump is soft when pressed with the fingers.	lump	0
+ctrl_synonym	The lump is hard when pressed with the fingers.	The lump is firm when pressed with the fingers.	lump	0
+neg_insert	The bleeding is heavy during the first two days.	The bleeding is seldom heavy during the first two days.	bleeding	0
+ctrl_insert	The bleeding is heavy during the first two days.	The bleeding is often heavy during the first two days.	bleeding	0
+antonym	The bleeding is heavy during the first two days.	The bleeding is light during the first two days.	bleeding	0
+ctrl_synonym	The bleeding is heavy during the first two days.	The bleeding is profuse during the first two days.	bleeding	0
+neg_insert	The heartbeat is fast during a panic attack.	The heartbeat is rarely fast during a panic attack.	heartbeat	0
+ctrl_insert	The heartbeat is fast during a panic attack.	The heartbeat is typically fast during a panic attack.	heartbeat	0
+antonym	The heartbeat is fast during a panic attack.	The heartbeat is slow during a panic attack.	heartbeat	0
+ctrl_synonym	The heartbeat is fast during a panic attack.	The heartbeat is rapid during a panic attack.	heartbeat	0
+neg_insert	The pulse is regular in a healthy adult.	The pulse is seldom regular in a healthy adult.	pulse	0
+ctrl_insert	The pulse is regular in a healthy adult.	The pulse is normally regular in a healthy adult.	pulse	0
+antonym	The pulse is regular in a healthy adult.	The pulse is irregular in a healthy adult.	pulse	0
+ctrl_synonym	The pulse is regular in a healthy adult.	The pulse is steady in a healthy adult.	pulse	0
+neg_insert	The condition is chronic and needs lifelong care.	The condition is never chronic and needs lifelong care.	condition	0
+ctrl_insert	The condition is chronic and needs lifelong care.	The condition is often chronic and needs lifelong care.	condition	0
+antonym	The condition is chronic and needs lifelong care.	The condition is acute and needs lifelong care.	condition	0
+ctrl_synonym	The condition is chronic and needs lifelong care.	The condition is persistent and needs lifelong care.	condition	0
+neg_insert	The disorder is hereditary in about half of cases.	The disorder is rarely hereditary in about half of cases.	disorder	0
+ctrl_insert	The disorder is hereditary in about half of cases.	The disorder is commonly hereditary in about half of cases.	disorder	0
+antonym	The disorder is hereditary in about half of cases.	The disorder is acquired in about half of cases.	disorder	0
+ctrl_synonym	The disorder is hereditary in about half of cases.	The disorder is inherited in about half of cases.	disorder	0
+neg_insert	The virus is deadly for newborn babies.	The virus is never deadly for newborn babies.	virus	0
+ctrl_insert	The virus is deadly for newborn babies.	The virus is very deadly for newborn babies.	virus	0
+antonym	The virus is deadly for newborn babies.	The virus is harmless for newborn babies.	virus	0
+ctrl_synonym	The virus is deadly for newborn babies.	The virus is lethal for newborn babies.	virus	0
+neg_insert	The headache is sudden and lasts several hours.	The headache is seldom sudden and lasts several hours.	headache	0
+ctrl_insert	The headache is sudden and lasts several hours.	The headache is typically sudden and lasts several hours.	headache	0
+antonym	The headache is sudden and lasts several hours.	The headache is gradual and lasts several hours.	headache	0
+ctrl_synonym	The headache is sudden and lasts several hours.	The headache is abrupt and lasts several hours.	headache	0
+neg_insert	The rash is widespread across the chest and back.	The rash is hardly widespread across the chest and back.	rash	0
+ctrl_insert	The rash is widespread across the chest and back.	The rash is also widespread across the chest and back.	rash	0
+antonym	The rash is widespread across the chest and back.	The rash is localized across the chest and back.	rash	0
+ctrl_synonym	The rash is widespread across the chest and back.	The rash is extensive across the chest and back.	rash	0
+neg_insert	The treatment is expensive for most patients.	The treatment is never expensive for most patients.	treatment	0
+ctrl_insert	The treatment is expensive for most patients.	The treatment is often expensive for most patients.	treatment	0
+antonym	The treatment is expensive for most patients.	The treatment is cheap for most patients.	treatment	0
+ctrl_synonym	The treatment is expensive for most patients.	The treatment is costly for most patients.	treatment	0
+neg_insert	The recovery is slow after a major operation.	The recovery is seldom slow after a major operation.	recovery	0
+ctrl_insert	The recovery is slow after a major operation.	The recovery is typically slow after a major operation.	recovery	0
+antonym	The recovery is slow after a major operation.	The recovery is fast after a major operation.	recovery	0
+ctrl_synonym	The recovery is slow after a major operation.	The recovery is gradual after a major operation.	recovery	0
+neg_insert	The diagnosis is certain after the biopsy result.	The diagnosis is hardly certain after the biopsy result.	diagnosis	0
+ctrl_insert	The diagnosis is certain after the biopsy result.	The diagnosis is still certain after the biopsy result.	diagnosis	0
+antonym	The diagnosis is certain after the biopsy result.	The diagnosis is doubtful after the biopsy result.	diagnosis	0
+ctrl_synonym	The diagnosis is certain after the biopsy result.	The diagnosis is definite after the biopsy result.	diagnosis	0
+neg_insert	The blood sugar is low before the morning meal.	The blood sugar is never low before the morning meal.	sugar	0
+ctrl_insert	The blood sugar is low before the morning meal.	The blood sugar is usually low before the morning meal.	sugar	0
+antonym	The blood sugar is low before the morning meal.	The blood sugar is high before the morning meal.	sugar	0
+ctrl_synonym	The blood sugar is low before the morning meal.	The blood sugar is reduced before the morning meal.	sugar	0
+neg_insert	The dose is small for children under five.	The dose is rarely small for children under five.	dose	0
+ctrl_insert	The dose is small for children under five.	The dose is usually small for children under five.	dose	0
+antonym	The dose is small for children under five.	The dose is large for children under five.	dose	0
+ctrl_synonym	The dose is small for children under five.	The dose is tiny for children under five.	dose	0
+neg_insert	The cough syrup is sweet and easy to swallow.	The cough syrup is never sweet and easy to swallow.	syrup	0
+ctrl_insert	The cough syrup is sweet and easy to swallow.	The cough syrup is very sweet and easy to swallow.	syrup	0
+antonym	The cough syrup is sweet and easy to swallow.	The cough syrup is bitter and easy to swallow.	syrup	0
+ctrl_synonym	The cough syrup is sweet and easy to swallow.	The cough syrup is sugary and easy to swallow.	syrup	0
+neg_insert	The migraine is frequent in people under stress.	The migraine is seldom frequent in people under stress.	migraine	0
+ctrl_insert	The migraine is frequent in people under stress.	The migraine is also frequent in people under stress.	migraine	0
+antonym	The migraine is frequent in people under stress.	The migraine is rare in people under stress.	migraine	0
+ctrl_synonym	The migraine is frequent in people under stress.	The migraine is regular in people under stress.	migraine	0
+neg_insert	The lungs are clear on the chest x-ray.	The lungs are hardly clear on the chest x-ray.	lungs	0
+ctrl_insert	The lungs are clear on the chest x-ray.	The lungs are still clear on the chest x-ray.	lungs	0
+antonym	The lungs are clear on the chest x-ray.	The lungs are congested on the chest x-ray.	lungs	0
+ctrl_synonym	The lungs are clear on the chest x-ray.	The lungs are normal on the chest x-ray.	lungs	0
+neg_insert	The kidney is healthy in most blood donors.	The kidney is never healthy in most blood donors.	kidney	0
+ctrl_insert	The kidney is healthy in most blood donors.	The kidney is still healthy in most blood donors.	kidney	0
+antonym	The kidney is healthy in most blood donors.	The kidney is diseased in most blood donors.	kidney	0
+ctrl_synonym	The kidney is healthy in most blood donors.	The kidney is sound in most blood donors.	kidney	0
+neg_insert	The stomach is empty before the scan.	The stomach is rarely empty before the scan.	stomach	0
+ctrl_insert	The stomach is empty before the scan.	The stomach is usually empty before the scan.	stomach	0
+antonym	The stomach is empty before the scan.	The stomach is full before the scan.	stomach	0
+ctrl_synonym	The stomach is empty before the scan.	The stomach is vacant before the scan.	stomach	0
+neg_insert	The needle is sharp and passes through the skin.	The needle is hardly sharp and passes through the skin.	needle	0
+ctrl_insert	The needle is sharp and passes through the skin.	The needle is very sharp and passes through the skin.	needle	0
+antonym	The needle is sharp and passes through the skin.	The needle is blunt and passes through the skin.	needle	0
+ctrl_synonym	The needle is sharp and passes through the skin.	The needle is pointed and passes through the skin.	needle	0
+neg_insert	The bandage is tight around the swollen knee.	The bandage is never tight around the swollen knee.	bandage	0
+ctrl_insert	The bandage is tight around the swollen knee.	The bandage is very tight around the swollen knee.	bandage	0
+antonym	The bandage is tight around the swollen knee.	The bandage is loose around the swollen knee.	bandage	0
+ctrl_synonym	The bandage is tight around the swollen knee.	The bandage is snug around the swollen knee.	bandage	0
+neg_insert	The baby is healthy at the first checkup.	The baby is rarely healthy at the first checkup.	baby	0
+ctrl_insert	The baby is healthy at the first checkup.	The baby is also healthy at the first checkup.	baby	0
+antonym	The baby is healthy at the first checkup.	The baby is sick at the first checkup.	baby	0
+ctrl_synonym	The baby is healthy at the first checkup.	The baby is well at the first checkup.	baby	0

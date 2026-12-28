@@ -1,0 +1,129 @@
+text	head	polarity	heldout
+the child has fever today .	fever	1	0
+the child has no fever today .	fever	0	0
+the child presents with fever today .	fever	1	0
+the child presents without fever today .	fever	0	0
+the child has cough today .	cough	1	0
+the child has no cough today .	cough	0	0
+the child presents with cough today .	cough	1	0
+the child presents without cough today .	cough	0	0
+the child has rash today .	rash	1	0
+the child has no rash today .	rash	0	0
+the child presents with rash today .	rash	1	0
+the child presents without rash today .	rash	0	0
+the child has headache today .	headache	1	0
+the child has no headache today .	headache	0	0
+the child presents with headache today .	headache	1	0
+the child presents without headache today .	headache	0	0
+the child has diarrhea today .	diarrhea	1	0
+the child has no diarrhea today .	diarrhea	0	0
+the child presents with diarrhea today .	diarrhea	1	0
+the child presents without diarrhea today .	diarrhea	0	0
+the child has wheezing today .	wheezing	1	0
+the child has no wheezing today .	wheezing	0	0
+the child presents with wheezing today .	wheezing	1	0
+the child presents without wheezing today .	wheezing	0	0
+the child has nausea today .	nausea	1	1
+the child has no nausea today .	nausea	0	1
+the child presents with nausea today .	nausea	1	1
+the child presents without nausea today .	nausea	0	1
+the child has swelling today .	swelling	1	1
+the child has no swelling today .	swelling	0	1
+the child presents with swelling today .	swelling	1	1
+the child presents without swelling today .	swelling	0	1
+my aunt has fever today .	fever	1	0
+my aunt has no fever today .	fever	0	0
+my aunt presents with fever today .	fever	1	0
+my aunt presents without fever today .	fever	0	0
+my aunt has cough today .	cough	1	0
+my aunt has no cough today .	cough	0	0
+my aunt presents with cough today .	cough	1	0
+my aunt presents without cough today .	cough	0	0
+my aunt has rash today .	rash	1	0
+my aunt has no rash today .	rash	0	0
+my aunt presents with rash today .	rash	1	0
+my aunt presents without rash today .	rash	0	0
+my aunt has headache today .	headache	1	0
+my aunt has no headache today .	headache	0	0
+my aunt presents with headache today .	headache	1	0
+my aunt presents without headache today .	headache	0	0
+my aunt has diarrhea today .	diarrhea	1	0
+my aunt has no diarrhea today .	diarrhea	0	0
+my aunt presents with diarrhea today .	diarrhea	1	0
+my aunt presents without diarrhea today .	diarrhea	0	0
+my aunt has wheezing today .	wheezing	1	0
+my aunt has no wheezing today .	wheezing	0	0
+my aunt presents with wheezing today .	wheezing	1	0
+my aunt presents without wheezing today .	wheezing	0	0
+my aunt has nausea today .	nausea	1	1
+my aunt has no nausea today .	nausea	0	1
+my aunt presents with nausea today .	nausea	1	1
+my aunt presents without nausea today .	nausea	0	1
+my aunt has swelling today .	swelling	1	1
+my aunt has no swelling today .	swelling	0	1
+my aunt presents with swelling today .	swelling	1	1
+my aunt presents without swelling today .	swelling	0	1
+the patient has fever today .	fever	1	0
+the patient has no fever today .	fever	0	0
+the patient presents with fever today .	fever	1	0
+the patient presents without fever today .	fever	0	0
+the patient has cough today .	cough	1	0
+the patient has no cough today .	cough	0	0
+the patient presents with cough today .	cough	1	0
+the patient presents without cough today .	cough	0	0
+the patient has rash today .	rash	1	0
+the patient has no rash today .	rash	0	0
+the patient presents with rash today .	rash	1	0
+the patient presents without rash today .	rash	0	0
+the patient has headache today .	headache	1	0
+the patient has no headache today .	headache	0	0
+the patient presents with headache today .	headache	1	0
+the patient presents without headache today .	headache	0	0
+the patient has diarrhea today .	diarrhea	1	0
+the patient has no diarrhea today .	diarrhea	0	0
+the patient presents with diarrhea today .	diarrhea	1	0
+the patient presents without diarrhea today .	diarrhea	0	0
+the patient has wheezing today .	wheezing	1	0
+the patient has no wheezing today .	wheezing	0	0
+the patient presents with wheezing today .	wheezing	1	0
+the patient presents without wheezing today .	wheezing	0	0
+the patient has nausea today .	nausea	1	1
+the patient has no nausea today .	nausea	0	1
+the patient presents with nausea today .	nausea	1	1
+the patient presents without nausea today .	nausea	0	1
+the patient has swelling today .	swelling	1	1
+the patient has no swelling today .	swelling	0	1
+the patient presents with swelling today .	swelling	1	1
+the patient presents without swelling today .	swelling	0	1
+the woman has fever today .	fever	1	0
+the woman has no fever today .	fever	0	0
+the woman presents with fever today .	fever	1	0
+the woman presents without fever today .	fever	0	0
+the woman has cough today .	cough	1	0
+the woman has no cough today .	cough	0	0
+the woman presents with cough today .	cough	1	0
+the woman presents without cough today .	cough	0	0
+the woman has rash today .	rash	1	0
+the woman has no rash today .	rash	0	0
+the woman presents with rash today .	rash	1	0
+the woman presents without rash today .	rash	0	0
+the woman has headache today .	headache	1	0
+the woman has no headache today .	headache	0	0
+the woman presents with headache today .	headache	1	0
+the woman presents without headache today .	headache	0	0
+the woman has diarrhea today .	diarrhea	1	0
+the woman has no diarrhea today .	diarrhea	0	0
+the woman presents with diarrhea today .	diarrhea	1	0
+the woman presents without diarrhea today .	diarrhea	0	0
+the woman has wheezing today .	wheezing	1	0
+the woman has no wheezing today .	wheezing	0	0
+the woman presents with wheezing today .	wheezing	1	0
+the woman presents without wheezing today .	wheezing	0	0
+the woman has nausea today .	nausea	1	1
+the woman has no nausea today .	nausea	0	1
+the woman presents with nausea today .	nausea	1	1
+the woman presents without nausea today .	nausea	0	1
+the woman has swelling today .	swelling	1	1
+the woman has no swelling today .	swelling	0	1
+the woman presents with swelling today .	swelling	1	1
+the woman presents without swelling today .	swelling	0	1

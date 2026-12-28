@@ -1,0 +1,177 @@
+kind	s1	s2	head	heldout
+neg_insert	the child has fever today .	the child has no fever today .	fever	0
+ctrl_insert	the child has fever today .	the child has some fever today .	fever	0
+ctrl_insert	the child has fever today .	the child has a fever today .	fever	0
+neg_subst	the child presents with fever today .	the child presents without fever today .	fever	0
+ctrl_subst	the child has a fever today .	the child has some fever today .	fever	0
+neg_insert	the child has cough today .	the child has no cough today .	cough	0
+ctrl_insert	the child has cough today .	the child has some cough today .	cough	0
+ctrl_insert	the child has cough today .	the child has a cough today .	cough	0
+neg_subst	the child presents with cough today .	the child presents without cough today .	cough	0
+ctrl_subst	the child has a cough today .	the child has some cough today .	cough	0
+neg_insert	the child has rash today .	the child has no rash today .	rash	0
+ctrl_insert	the child has rash today .	the child has some rash today .	rash	0
+ctrl_insert	the child has rash today .	the child has a rash today .	rash	0
+neg_subst	the child presents with rash today .	the child presents without rash today .	rash	0
+ctrl_subst	the child has a rash today .	the child has some rash today .	rash	0
+neg_insert	the child has headache today .	the child has no headache today .	headache	0
+ctrl_insert	the child has headache today .	the child has some headache today .	headache	0
+ctrl_insert	the child has headache today .	the child has a headache today .	headache	0
+neg_subst	the child presents with headache today .	the child presents without headache today .	headache	0
+ctrl_subst	the child has a headache today .	the child has some headache today .	headache	0
+neg_insert	the child has diarrhea today .	the child has no diarrhea today .	diarrhea	0
+ctrl_insert	the child has diarrhea today .	the child has some diarrhea today .	diarrhea	0
+ctrl_insert	the child has diarrhea today .	the child has a diarrhea today .	diarrhea	0
+neg_subst	the child presents with diarrhea today .	the child presents without diarrhea today .	diarrhea	0
+ctrl_subst	the child has a diarrhea today .	the child has some diarrhea today .	diarrhea	0
+neg_insert	the child has wheezing today .	the child has no wheezing today .	wheezing	0
+ctrl_insert	the child has wheezing today .	the child has some wheezing today .	wheezing	0
+ctrl_insert	the child has wheezing today .	the child has a wheezing today .	wheezing	0
+neg_subst	the child presents with wheezing today .	the child presents without wheezing today .	wheezing	0
+ctrl_subst	the child has a wheezing today .	the child has some wheezing today .	wheezing	0
+neg_insert	the child has nausea today .	the child has no nausea today .	nausea	1
+ctrl_insert	the child has nausea today .	the child has some nausea today .	nausea	1
+ctrl_insert	the child has nausea today .	the child has a nausea today .	nausea	1
+neg_subst	the child presents with nausea today .	the child presents without nausea today .	nausea	1
+ctrl_subst	the child has a nausea today .	the child has some nausea today .	nausea	1
+neg_insert	the child has swelling today .	the child has no swelling today .	swelling	1
+ctrl_insert	the child has swelling today .	the child has some swelling today .	swelling	1
+ctrl_insert	the child has swelling today .	the child has a swelling today .	swelling	1
+neg_subst	the child presents with swelling today .	the child presents without swelling today .	swelling	1
+ctrl_subst	the child has a swelling today .	the child has some swelling today .	swelling	1
+antonym	the temperature of the child is high .	the temperature of the child is low .	temperature	0
+antonym	the temperature of the child is elevated .	the temperature of the child is reduced .	temperature	0
+ctrl_synonym	the temperature of the child is high .	the temperature of the child is elevated .	temperature	0
+ctrl_synonym	the temperature of the child is low .	the temperature of the child is reduced .	temperature	0
+neg_insert	my aunt has fever today .	my aunt has no fever today .	fever	0
+ctrl_insert	my aunt has fever today .	my aunt has some fever today .	fever	0
+ctrl_insert	my aunt has fever today .	my aunt has a fever today .	fever	0
+neg_subst	my aunt presents with fever today .	my aunt presents without fever today .	fever	0
+ctrl_subst	my aunt has a fever today .	my aunt has some fever today .	fever	0
+neg_insert	my aunt has cough today .	my aunt has no cough today .	cough	0
+ctrl_insert	my aunt has cough today .	my aunt has some cough today .	cough	0
+ctrl_insert	my aunt has cough today .	my aunt has a cough today .	cough	0
+neg_subst	my aunt presents with cough today .	my aunt presents without cough today .	cough	0
+ctrl_subst	my aunt has a cough today .	my aunt has some cough today .	cough	0
+neg_insert	my aunt has rash today .	my aunt has no rash today .	rash	0
+ctrl_insert	my aunt has rash today .	my aunt has some rash today .	rash	0
+ctrl_insert	my aunt has rash today .	my aunt has a rash today .	rash	0
+neg_subst	my aunt presents with rash today .	my aunt presents without rash today .	rash	0
+ctrl_subst	my aunt has a rash today .	my aunt has some rash today .	rash	0
+neg_insert	my aunt has headache today .	my aunt has no headache today .	headache	0
+ctrl_insert	my aunt has headache today .	my aunt has some headache today .	headache	0
+ctrl_insert	my aunt has headache today .	my aunt has a headache today .	headache	0
+neg_subst	my aunt presents with headache today .	my aunt presents without headache today .	headache	0
+ctrl_subst	my aunt has a headache today .	my aunt has some headache today .	headache	0
+neg_insert	my aunt has diarrhea today .	my aunt has no diarrhea today .	diarrhea	0
+ctrl_insert	my aunt has diarrhea today .	my aunt has some diarrhea today .	diarrhea	0
+ctrl_insert	my aunt has diarrhea today .	my aunt has a diarrhea today .	diarrhea	0
+neg_subst	my aunt presents with diarrhea today .	my aunt presents without diarrhea today .	diarrhea	0
+ctrl_subst	my aunt has a diarrhea today .	my aunt has some diarrhea today .	diarrhea	0
+neg_insert	my aunt has wheezing today .	my aunt has no wheezing today .	wheezing	0
+ctrl_insert	my aunt has wheezing today .	my aunt has some wheezing today .	wheezing	0
+ctrl_insert	my aunt has wheezing today .	my aunt has a wheezing today .	wheezing	0
+neg_subst	my aunt presents with wheezing today .	my aunt presents without wheezing today .	wheezing	0
+ctrl_subst	my aunt has a wheezing today .	my aunt has some wheezing today .	wheezing	0
+neg_insert	my aunt has nausea today .	my aunt has no nausea today .	nausea	1
+ctrl_insert	my aunt has nausea today .	my aunt has some nausea today .	nausea	1
+ctrl_insert	my aunt has nausea today .	my aunt has a nausea today .	nausea	1
+neg_subst	my aunt presents with nausea today .	my aunt presents without nausea today .	nausea	1
+ctrl_subst	my aunt has a nausea today .	my aunt has some nausea today .	nausea	1
+neg_insert	my aunt has swelling today .	my aunt has no swelling today .	swelling	1
+ctrl_insert	my aunt has swelling today .	my aunt has some swelling today .	swelling	1
+ctrl_insert	my aunt has swelling today .	my aunt has a swelling today .	swelling	1
+neg_subst	my aunt presents with swelling today .	my aunt presents without swelling today .	swelling	1
+ctrl_subst	my aunt has a swelling today .	my aunt has some swelling today .	swelling	1
+antonym	the temperature of my aunt is high .	the temperature of my aunt is low .	temperature	0
+antonym	the temperature of my aunt is elevated .	the temperature of my aunt is reduced .	temperature	0
+ctrl_synonym	the temperature of my aunt is high .	the temperature of my aunt is elevated .	temperature	0
+ctrl_synonym	the temperature of my aunt is low .	the temperature of my aunt is reduced .	temperature	0
+neg_insert	the patient has fever today .	the patient has no fever today .	fever	0
+ctrl_insert	the patient has fever today .	the patient has some fever today .	fever	0
+ctrl_insert	the patient has fever today .	the patient has a fever today .	fever	0
+neg_subst	the patient presents with fever today .	the patient presents without fever today .	fever	0
+ctrl_subst	the patient has a fever today .	the patient has some fever today .	fever	0
+neg_insert	the patient has cough today .	the patient has no cough today .	cough	0
+ctrl_insert	the patient has cough today .	the patient has some cough today .	cough	0
+ctrl_insert	the patient has cough today .	the patient has a cough today .	cough	0
+neg_subst	the patient presents with cough today .	the patient presents without cough today .	cough	0
+ctrl_subst	the patient has a cough today .	the patient has some cough today .	cough	0
+neg_insert	the patient has rash today .	the patient has no rash today .	rash	0
+ctrl_insert	the patient has rash today .	the patient has some rash today .	rash	0
+ctrl_insert	the patient has rash today .	the patient has a rash today .	rash	0
+neg_subst	the patient presents with rash today .	the patient presents without rash today .	rash	0
+ctrl_subst	the patient has a rash today .	the patient has some rash today .	rash	0
+neg_insert	the patient has headache today .	the patient has no headache today .	headache	0
+ctrl_insert	the patient has headache today .	the patient has some headache today .	headache	0
+ctrl_insert	the patient has headache today .	the patient has a headache today .	headache	0
+neg_subst	the patient presents with headache today .	the patient presents without headache today .	headache	0
+ctrl_subst	the patient has a headache today .	the patient has some headache today .	headache	0
+neg_insert	the patient has diarrhea today .	the patient has no diarrhea today .	diarrhea	0
+ctrl_insert	the patient has diarrhea today .	the patient has some diarrhea today .	diarrhea	0
+ctrl_insert	the patient has diarrhea today .	the patient has a diarrhea today .	diarrhea	0
+neg_subst	the patient presents with diarrhea today .	the patient presents without diarrhea today .	diarrhea	0
+ctrl_subst	the patient has a diarrhea today .	the patient has some diarrhea today .	diarrhea	0
+neg_insert	the patient has wheezing today .	the patient has no wheezing today .	wheezing	0
+ctrl_insert	the patient has wheezing today .	the patient has some wheezing today .	wheezing	0
+ctrl_insert	the patient has wheezing today .	the patient has a wheezing today .	wheezing	0
+neg_subst	the patient presents with wheezing today .	the patient presents without wheezing today .	wheezing	0
+ctrl_subst	the patient has a wheezing today .	the patient has some wheezing today .	wheezing	0
+neg_insert	the patient has nausea today .	the patient has no nausea today .	nausea	1
+ctrl_insert	the patient has nausea today .	the patient has some nausea today .	nausea	1
+ctrl_insert	the patient has nausea today .	the patient has a nausea today .	nausea	1
+neg_subst	the patient presents with nausea today .	the patient presents without nausea today .	nausea	1
+ctrl_subst	the patient has a nausea today .	the patient has some nausea today .	nausea	1
+neg_insert	the patient has swelling today .	the patient has no swelling today .	swelling	1
+ctrl_insert	the patient has swelling today .	the patient has some swelling today .	swelling	1
+ctrl_insert	the patient has swelling today .	the patient has a swelling today .	swelling	1
+neg_subst	the patient presents with swelling today .	the patient presents without swelling today .	swelling	1
+ctrl_subst	the patient has a swelling today .	the patient has some swelling today .	swelling	1
+antonym	the temperature of the patient is high .	the temperature of the patient is low .	temperature	0
+antonym	the temperature of the patient is elevated .	the temperature of the patient is reduced .	temperature	0
+ctrl_synonym	the temperature of the patient is high .	the temperature of the patient is elevated .	temperature	0
+ctrl_synonym	the temperature of the patient is low .	the temperature of the patient is reduced .	temperature	0
+neg_insert	the woman has fever today .	the woman has no fever today .	fever	0
+ctrl_insert	the woman has fever today .	the woman has some fever today .	fever	0
+ctrl_insert	the woman has fever today .	the woman has a fever today .	fever	0
+neg_subst	the woman presents with fever today .	the woman presents without fever today .	fever	0
+ctrl_subst	the woman has a fever today .	the woman has some fever today .	fever	0
+neg_insert	the woman has cough today .	the woman has no cough today .	cough	0
+ctrl_insert	the woman has cough today .	the woman has some cough today .	cough	0
+ctrl_insert	the woman has cough today .	the woman has a cough today .	cough	0
+neg_subst	the woman presents with cough today .	the woman presents without cough today .	cough	0
+ctrl_subst	the woman has a cough today .	the woman has some cough today .	cough	0
+neg_insert	the woman has rash today .	the woman has no rash today .	rash	0
+ctrl_insert	the woman has rash today .	the woman has some rash today .	rash	0
+ctrl_insert	the woman has rash today .	the woman has a rash today .	rash	0
+neg_subst	the woman presents with rash today .	the woman presents without rash today .	rash	0
+ctrl_subst	the woman has a rash today .	the woman has some rash today .	rash	0
+neg_insert	the woman has headache today .	the woman has no headache today .	headache	0
+ctrl_insert	the woman has headache today .	the woman has some headache today .	headache	0
+ctrl_insert	the woman has headache today .	the woman has a headache today .	headache	0
+neg_subst	the woman presents with headache today .	the woman presents without headache today .	headache	0
+ctrl_subst	the woman has a headache today .	the woman has some headache today .	headache	0
+neg_insert	the woman has diarrhea today .	the woman has no diarrhea today .	diarrhea	0
+ctrl_insert	the woman has diarrhea today .	the woman has some diarrhea today .	diarrhea	0
+ctrl_insert	the woman has diarrhea today .	the woman has a diarrhea today .	diarrhea	0
+neg_subst	the woman presents with diarrhea today .	the woman presents without diarrhea today .	diarrhea	0
+ctrl_subst	the woman has a diarrhea today .	the woman has some diarrhea today .	diarrhea	0
+neg_insert	the woman has wheezing today .	the woman has no wheezing today .	wheezing	0
+ctrl_insert	the woman has wheezing today .	the woman has some wheezing today .	wheezing	0
+ctrl_insert	the woman has wheezing today .	the woman has a wheezing today .	wheezing	0
+neg_subst	the woman presents with wheezing today .	the woman presents without wheezing today .	wheezing	0
+ctrl_subst	the woman has a wheezing today .	the woman has some wheezing today .	wheezing	0
+neg_insert	the woman has nausea today .	the woman has no nausea today .	nausea	1
+ctrl_insert	the woman has nausea today .	the woman has some nausea today .	nausea	1
+ctrl_insert	the woman has nausea today .	the woman has a nausea today .	nausea	1
+neg_subst	the woman presents with nausea today .	the woman presents without nausea today .	nausea	1
+ctrl_subst	the woman has a nausea today .	the woman has some nausea today .	nausea	1
+neg_insert	the woman has swelling today .	the woman has no swelling today .	swelling	1
+ctrl_insert	the woman has swelling today .	the woman has some swelling today .	swelling	1
+ctrl_insert	the woman has swelling today .	the woman has a swelling today .	swelling	1
+neg_subst	the woman presents with swelling today .	the woman presents without swelling today .	swelling	1
+ctrl_subst	the woman has a swelling today .	the woman has some swelling today .	swelling	1
+antonym	the temperature of the woman is high .	the temperature of the woman is low .	temperature	0
+antonym	the temperature of the woman is elevated .	the temperature of the woman is reduced .	temperature	0
+ctrl_synonym	the temperature of the woman is high .	the temperature of the woman is elevated .	temperature	0
+ctrl_synonym	the temperature of the woman is low .	the temperature of the woman is reduced .	temperature	0

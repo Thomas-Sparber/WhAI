@@ -1,0 +1,1761 @@
+representation	kind	changed	changed_count	distance
+E0 ppmi	neg_insert	not	2510	0.0131081
+E0 ppmi	ctrl_insert	usually	702	0.0390549
+E0 ppmi	antonym	low	502	0.0848179
+E0 ppmi	ctrl_synonym	elevated	165	0.12698
+E0 ppmi	neg_insert	never	25	0.130123
+E0 ppmi	ctrl_insert	often	945	0.0244911
+E0 ppmi	antonym	painless	14	0.28113
+E0 ppmi	ctrl_synonym	sore	42	0.235776
+E0 ppmi	neg_insert	not	2510	0.0179093
+E0 ppmi	ctrl_insert	typically	537	0.0616408
+E0 ppmi	antonym	severe	778	0.163337
+E0 ppmi	ctrl_synonym	slight	18	0.348816
+E0 ppmi	neg_insert	rarely	111	0.115985
+E0 ppmi	ctrl_insert	still	190	0.0939021
+E0 ppmi	antonym	mild	255	0.130519
+E0 ppmi	ctrl_synonym	serious	166	0.148356
+E0 ppmi	neg_insert	not	2510	0.00779158
+E0 ppmi	ctrl_insert	quite	12	0.123153
+E0 ppmi	antonym	small	422	0.0791984
+E0 ppmi	ctrl_synonym	big	6	0.196585
+E0 ppmi	neg_insert	not	2510	0.0136891
+E0 ppmi	ctrl_insert	generally	235	0.0747095
+E0 ppmi	antonym	malignant	31	0.383596
+E0 ppmi	ctrl_synonym	harmless	4	0.46455
+E0 ppmi	neg_insert	not	2510	0.0215516
+E0 ppmi	ctrl_insert	very	230	0.108351
+E0 ppmi	antonym	common	1163	0.20156
+E0 ppmi	ctrl_synonym	unusual	28	0.381904
+E0 ppmi	neg_insert	not	2510	0.0163957
+E0 ppmi	ctrl_insert	highly	107	0.12047
+E0 ppmi	antonym	inaccurate	6	0.518525
+E0 ppmi	ctrl_synonym	precise	12	0.472733
+E0 ppmi	neg_insert	not	2510	0.0137
+E0 ppmi	ctrl_insert	also	2126	0.0151372
+E0 ppmi	antonym	minor	38	0.260783
+E0 ppmi	ctrl_synonym	grave	1	0.391267
+E0 ppmi	neg_insert	never	25	0.149554
+E0 ppmi	ctrl_insert	really	2	0.244252
+E0 ppmi	antonym	occasional	14	0.434792
+E0 ppmi	ctrl_synonym	continuous	39	0.390984
+E0 ppmi	neg_insert	not	2510	0.0130916
+E0 ppmi	ctrl_insert	generally	235	0.0709689
+E0 ppmi	antonym	dangerous	29	0.297159
+E0 ppmi	ctrl_synonym	harmless	4	0.381068
+E0 ppmi	neg_insert	not	2510	0.01383
+E0 ppmi	ctrl_insert	highly	107	0.1041
+E0 ppmi	antonym	ineffective	42	0.196229
+E0 ppmi	ctrl_synonym	potent	16	0.252323
+E0 ppmi	neg_insert	not	2510	0.0208185
+E0 ppmi	ctrl_insert	also	2126	0.0227243
+E0 ppmi	antonym	rare	220	0.164416
+E0 ppmi	ctrl_synonym	frequent	139	0.181524
+E0 ppmi	neg_insert	never	25	0.140774
+E0 ppmi	ctrl_insert	usually	702	0.0341022
+E0 ppmi	antonym	safe	99	0.406375
+E0 ppmi	ctrl_synonym	dangerous	29	0.45721
+E0 ppmi	neg_insert	hardly	2	0.177269
+E0 ppmi	ctrl_insert	still	190	0.0535428
+E0 ppmi	antonym	invisible	3	0.312889
+E0 ppmi	ctrl_synonym	noticeable	12	0.266646
+E0 ppmi	neg_insert	not	2510	0.00716643
+E0 ppmi	ctrl_insert	still	190	0.0450464
+E0 ppmi	antonym	intact	14	0.253024
+E0 ppmi	ctrl_synonym	fractured	1	0.32682
+E0 ppmi	neg_insert	never	25	0.114432
+E0 ppmi	ctrl_insert	usually	702	0.0266541
+E0 ppmi	antonym	asleep	35	0.294427
+E0 ppmi	ctrl_synonym	conscious	4	0.393131
+E0 ppmi	neg_insert	rarely	111	0.0770012
+E0 ppmi	ctrl_insert	often	945	0.0236976
+E0 ppmi	antonym	flushed	2	0.428747
+E0 ppmi	ctrl_synonym	pallid	0	0.214066
+E0 ppmi	neg_insert	not	2510	0.00608121
+E0 ppmi	ctrl_insert	usually	702	0.0184783
+E0 ppmi	antonym	soft	32	0.163872
+E0 ppmi	ctrl_synonym	firm	12	0.187076
+E0 ppmi	neg_insert	seldom	2	0.244426
+E0 ppmi	ctrl_insert	often	945	0.0290104
+E0 ppmi	antonym	light	122	0.276851
+E0 ppmi	ctrl_synonym	profuse	0	0.169598
+E0 ppmi	neg_insert	rarely	111	0.0584359
+E0 ppmi	ctrl_insert	typically	537	0.0268445
+E0 ppmi	antonym	slow	90	0.152324
+E0 ppmi	ctrl_synonym	rapid	157	0.147974
+E0 ppmi	neg_insert	seldom	2	0.216609
+E0 ppmi	ctrl_insert	normally	91	0.0883336
+E0 ppmi	antonym	irregular	59	0.208331
+E0 ppmi	ctrl_synonym	steady	6	0.277687
+E0 ppmi	neg_insert	never	25	0.144913
+E0 ppmi	ctrl_insert	often	945	0.0276945
+E0 ppmi	antonym	acute	461	0.0894809
+E0 ppmi	ctrl_synonym	persistent	95	0.13937
+E0 ppmi	neg_insert	rarely	111	0.101799
+E0 ppmi	ctrl_insert	commonly	420	0.0551257
+E0 ppmi	antonym	acquired	61	0.395275
+E0 ppmi	ctrl_synonym	inherited	37	0.417049
+E0 ppmi	neg_insert	never	25	0.107678
+E0 ppmi	ctrl_insert	very	230	0.0469918
+E0 ppmi	antonym	harmless	4	0.354379
+E0 ppmi	ctrl_synonym	lethal	9	0.316036
+E0 ppmi	neg_insert	seldom	2	0.220296
+E0 ppmi	ctrl_insert	typically	537	0.0376404
+E0 ppmi	antonym	gradual	30	0.256045
+E0 ppmi	ctrl_synonym	abrupt	7	0.310815
+E0 ppmi	neg_insert	hardly	2	0.223439
+E0 ppmi	ctrl_insert	also	2126	0.0119059
+E0 ppmi	antonym	localized	41	0.257782
+E0 ppmi	ctrl_synonym	extensive	25	0.269217
+E0 ppmi	neg_insert	never	25	0.212392
+E0 ppmi	ctrl_insert	often	945	0.0451128
+E0 ppmi	antonym	cheap	0	0.342726
+E0 ppmi	ctrl_synonym	costly	16	0.53818
+E0 ppmi	neg_insert	seldom	2	0.200578
+E0 ppmi	ctrl_insert	typically	537	0.0334217
+E0 ppmi	antonym	fast	45	0.183387
+E0 ppmi	ctrl_synonym	gradual	30	0.210931
+E0 ppmi	neg_insert	hardly	2	0.301658
+E0 ppmi	ctrl_insert	still	190	0.0975268
+E0 ppmi	antonym	doubtful	1	0.424752
+E0 ppmi	ctrl_synonym	definite	7	0.342903
+E0 ppmi	neg_insert	never	25	0.111088
+E0 ppmi	ctrl_insert	usually	702	0.0259245
+E0 ppmi	antonym	high	700	0.0556087
+E0 ppmi	ctrl_synonym	reduced	300	0.0766182
+E0 ppmi	neg_insert	rarely	111	0.103444
+E0 ppmi	ctrl_insert	usually	702	0.0417026
+E0 ppmi	antonym	large	231	0.139702
+E0 ppmi	ctrl_synonym	tiny	17	0.246421
+E0 ppmi	neg_insert	never	25	0.0628102
+E0 ppmi	ctrl_insert	very	230	0.0263425
+E0 ppmi	antonym	bitter	0	0.165013
+E0 ppmi	ctrl_synonym	sugary	1	0.303737
+E0 ppmi	neg_insert	seldom	2	0.267873
+E0 ppmi	ctrl_insert	also	2126	0.0157474
+E0 ppmi	antonym	rare	220	0.209893
+E0 ppmi	ctrl_synonym	regular	101	0.231096
+E0 ppmi	neg_insert	hardly	2	0.209018
+E0 ppmi	ctrl_insert	still	190	0.0629875
+E0 ppmi	antonym	congested	1	0.340651
+E0 ppmi	ctrl_synonym	normal	396	0.145249
+E0 ppmi	neg_insert	never	25	0.146166
+E0 ppmi	ctrl_insert	still	190	0.0719532
+E0 ppmi	antonym	diseased	7	0.291777
+E0 ppmi	ctrl_synonym	sound	43	0.227368
+E0 ppmi	neg_insert	rarely	111	0.0786039
+E0 ppmi	ctrl_insert	usually	702	0.0313577
+E0 ppmi	antonym	full	65	0.365225
+E0 ppmi	ctrl_synonym	vacant	1	0.508195
+E0 ppmi	neg_insert	hardly	2	0.163524
+E0 ppmi	ctrl_insert	very	230	0.0409341
+E0 ppmi	antonym	blunt	2	0.318905
+E0 ppmi	ctrl_synonym	pointed	5	0.299484
+E0 ppmi	neg_insert	never	25	0.076709
+E0 ppmi	ctrl_insert	very	230	0.0323617
+E0 ppmi	antonym	loose	9	0.239778
+E0 ppmi	ctrl_synonym	snug	0	0.140054
+E0 ppmi	neg_insert	rarely	111	0.121504
+E0 ppmi	ctrl_insert	also	2126	0.0186968
+E0 ppmi	antonym	sick	60	0.30819
+E0 ppmi	ctrl_synonym	well	387	0.206128
+E0 clusters	neg_insert	not	2510	0.0119514
+E0 clusters	ctrl_insert	usually	702	0.0363828
+E0 clusters	antonym	low	502	0.0820608
+E0 clusters	ctrl_synonym	elevated	165	0.132161
+E0 clusters	neg_insert	never	25	0.120262
+E0 clusters	ctrl_insert	often	945	0.0219838
+E0 clusters	antonym	painless	14	0.139638
+E0 clusters	ctrl_synonym	sore	42	0.222327
+E0 clusters	neg_insert	not	2510	0.0187532
+E0 clusters	ctrl_insert	typically	537	0.0390136
+E0 clusters	antonym	severe	778	0.164986
+E0 clusters	ctrl_synonym	slight	18	0.359858
+E0 clusters	neg_insert	rarely	111	0.122603
+E0 clusters	ctrl_insert	still	190	0.098881
+E0 clusters	antonym	mild	255	0.131128
+E0 clusters	ctrl_synonym	serious	166	0.161496
+E0 clusters	neg_insert	not	2510	0.00803145
+E0 clusters	ctrl_insert	quite	12	0.127311
+E0 clusters	antonym	small	422	0.0664385
+E0 clusters	ctrl_synonym	big	6	0.196788
+E0 clusters	neg_insert	not	2510	0.0134892
+E0 clusters	ctrl_insert	generally	235	0.0743299
+E0 clusters	antonym	malignant	31	0.371404
+E0 clusters	ctrl_synonym	harmless	4	0.442195
+E0 clusters	neg_insert	not	2510	0.0229836
+E0 clusters	ctrl_insert	very	230	0.0742342
+E0 clusters	antonym	common	1163	0.219574
+E0 clusters	ctrl_synonym	unusual	28	0.409436
+E0 clusters	neg_insert	not	2510	0.0176172
+E0 clusters	ctrl_insert	highly	107	0.129418
+E0 clusters	antonym	inaccurate	6	0.536238
+E0 clusters	ctrl_synonym	precise	12	0.494968
+E0 clusters	neg_insert	not	2510	0.0138378
+E0 clusters	ctrl_insert	also	2126	0.0155346
+E0 clusters	antonym	minor	38	0.269408
+E0 clusters	ctrl_synonym	grave	1	0.405304
+E0 clusters	neg_insert	never	25	0.155343
+E0 clusters	ctrl_insert	really	2	0.249353
+E0 clusters	antonym	occasional	14	0.448486
+E0 clusters	ctrl_synonym	continuous	39	0.408202
+E0 clusters	neg_insert	not	2510	0.014379
+E0 clusters	ctrl_insert	generally	235	0.0786987
+E0 clusters	antonym	dangerous	29	0.327834
+E0 clusters	ctrl_synonym	harmless	4	0.406612
+E0 clusters	neg_insert	not	2510	0.0147842
+E0 clusters	ctrl_insert	highly	107	0.111062
+E0 clusters	antonym	ineffective	42	0.211883
+E0 clusters	ctrl_synonym	potent	16	0.260102
+E0 clusters	neg_insert	not	2510	0.0175421
+E0 clusters	ctrl_insert	also	2126	0.0173272
+E0 clusters	antonym	rare	220	0.157903
+E0 clusters	ctrl_synonym	frequent	139	0.180626
+E0 clusters	neg_insert	never	25	0.143713
+E0 clusters	ctrl_insert	usually	702	0.0349997
+E0 clusters	antonym	safe	99	0.414833
+E0 clusters	ctrl_synonym	dangerous	29	0.461536
+E0 clusters	neg_insert	hardly	2	0.189308
+E0 clusters	ctrl_insert	still	190	0.0536576
+E0 clusters	antonym	invisible	3	0.311631
+E0 clusters	ctrl_synonym	noticeable	12	0.268276
+E0 clusters	neg_insert	not	2510	0.00731988
+E0 clusters	ctrl_insert	still	190	0.0460407
+E0 clusters	antonym	intact	14	0.257944
+E0 clusters	ctrl_synonym	fractured	1	0.329042
+E0 clusters	neg_insert	never	25	0.116184
+E0 clusters	ctrl_insert	usually	702	0.0228202
+E0 clusters	antonym	asleep	35	0.328194
+E0 clusters	ctrl_synonym	conscious	4	0.395946
+E0 clusters	neg_insert	rarely	111	0.0804601
+E0 clusters	ctrl_insert	often	945	0.0249655
+E0 clusters	antonym	flushed	2	0.458246
+E0 clusters	ctrl_synonym	pallid	0	0.224124
+E0 clusters	neg_insert	not	2510	0.00599647
+E0 clusters	ctrl_insert	usually	702	0.0185088
+E0 clusters	antonym	soft	32	0.163515
+E0 clusters	ctrl_synonym	firm	12	0.18428
+E0 clusters	neg_insert	seldom	2	0.256352
+E0 clusters	ctrl_insert	often	945	0.026662
+E0 clusters	antonym	light	122	0.303809
+E0 clusters	ctrl_synonym	profuse	0	0.183031
+E0 clusters	neg_insert	rarely	111	0.0622579
+E0 clusters	ctrl_insert	typically	537	0.028662
+E0 clusters	antonym	slow	90	0.179235
+E0 clusters	ctrl_synonym	rapid	157	0.167698
+E0 clusters	neg_insert	seldom	2	0.226061
+E0 clusters	ctrl_insert	normally	91	0.094035
+E0 clusters	antonym	irregular	59	0.228604
+E0 clusters	ctrl_synonym	steady	6	0.306624
+E0 clusters	neg_insert	never	25	0.138379
+E0 clusters	ctrl_insert	often	945	0.0263685
+E0 clusters	antonym	acute	461	0.0732152
+E0 clusters	ctrl_synonym	persistent	95	0.136571
+E0 clusters	neg_insert	rarely	111	0.105561
+E0 clusters	ctrl_insert	commonly	420	0.0575373
+E0 clusters	antonym	acquired	61	0.411494
+E0 clusters	ctrl_synonym	inherited	37	0.433825
+E0 clusters	neg_insert	never	25	0.0823288
+E0 clusters	ctrl_insert	very	230	0.0352084
+E0 clusters	antonym	harmless	4	0.274257
+E0 clusters	ctrl_synonym	lethal	9	0.251111
+E0 clusters	neg_insert	seldom	2	0.230744
+E0 clusters	ctrl_insert	typically	537	0.0409267
+E0 clusters	antonym	gradual	30	0.252496
+E0 clusters	ctrl_synonym	abrupt	7	0.32742
+E0 clusters	neg_insert	hardly	2	0.227472
+E0 clusters	ctrl_insert	also	2126	0.0122552
+E0 clusters	antonym	localized	41	0.2659
+E0 clusters	ctrl_synonym	extensive	25	0.276691
+E0 clusters	neg_insert	never	25	0.22096
+E0 clusters	ctrl_insert	often	945	0.0462033
+E0 clusters	antonym	cheap	0	0.35239
+E0 clusters	ctrl_synonym	costly	16	0.61452
+E0 clusters	neg_insert	seldom	2	0.201701
+E0 clusters	ctrl_insert	typically	537	0.0340545
+E0 clusters	antonym	fast	45	0.203855
+E0 clusters	ctrl_synonym	gradual	30	0.209075
+E0 clusters	neg_insert	hardly	2	0.307321
+E0 clusters	ctrl_insert	still	190	0.102919
+E0 clusters	antonym	doubtful	1	0.431931
+E0 clusters	ctrl_synonym	definite	7	0.358877
+E0 clusters	neg_insert	never	25	0.116699
+E0 clusters	ctrl_insert	usually	702	0.0273391
+E0 clusters	antonym	high	700	0.0591018
+E0 clusters	ctrl_synonym	reduced	300	0.0849354
+E0 clusters	neg_insert	rarely	111	0.109217
+E0 clusters	ctrl_insert	usually	702	0.0442812
+E0 clusters	antonym	large	231	0.118303
+E0 clusters	ctrl_synonym	tiny	17	0.268825
+E0 clusters	neg_insert	never	25	0.0633847
+E0 clusters	ctrl_insert	very	230	0.026628
+E0 clusters	antonym	bitter	0	0.1662
+E0 clusters	ctrl_synonym	sugary	1	0.304778
+E0 clusters	neg_insert	seldom	2	0.26302
+E0 clusters	ctrl_insert	also	2126	0.0151302
+E0 clusters	antonym	rare	220	0.202793
+E0 clusters	ctrl_synonym	regular	101	0.234107
+E0 clusters	neg_insert	hardly	2	0.220997
+E0 clusters	ctrl_insert	still	190	0.0641225
+E0 clusters	antonym	congested	1	0.34763
+E0 clusters	ctrl_synonym	normal	396	0.151098
+E0 clusters	neg_insert	never	25	0.149503
+E0 clusters	ctrl_insert	still	190	0.073523
+E0 clusters	antonym	diseased	7	0.29458
+E0 clusters	ctrl_synonym	sound	43	0.229667
+E0 clusters	neg_insert	rarely	111	0.0793184
+E0 clusters	ctrl_insert	usually	702	0.0311061
+E0 clusters	antonym	full	65	0.354329
+E0 clusters	ctrl_synonym	vacant	1	0.49825
+E0 clusters	neg_insert	hardly	2	0.168465
+E0 clusters	ctrl_insert	very	230	0.0429202
+E0 clusters	antonym	blunt	2	0.329801
+E0 clusters	ctrl_synonym	pointed	5	0.311324
+E0 clusters	neg_insert	never	25	0.0787952
+E0 clusters	ctrl_insert	very	230	0.0335828
+E0 clusters	antonym	loose	9	0.25787
+E0 clusters	ctrl_synonym	snug	0	0.144515
+E0 clusters	neg_insert	rarely	111	0.124432
+E0 clusters	ctrl_insert	also	2126	0.0189034
+E0 clusters	antonym	sick	60	0.313478
+E0 clusters	ctrl_synonym	well	387	0.208736
+N1 sym bootstrap	neg_insert	not	2510	0.00642115
+N1 sym bootstrap	ctrl_insert	usually	702	0.0190968
+N1 sym bootstrap	antonym	low	502	0.0518622
+N1 sym bootstrap	ctrl_synonym	elevated	165	0.0775803
+N1 sym bootstrap	neg_insert	never	25	0.0941024
+N1 sym bootstrap	ctrl_insert	often	945	0.0129305
+N1 sym bootstrap	antonym	painless	14	0.189953
+N1 sym bootstrap	ctrl_synonym	sore	42	0.143614
+N1 sym bootstrap	neg_insert	not	2510	0.00516474
+N1 sym bootstrap	ctrl_insert	typically	537	0.0166964
+N1 sym bootstrap	antonym	severe	778	0.0372773
+N1 sym bootstrap	ctrl_synonym	slight	18	0.196385
+N1 sym bootstrap	neg_insert	rarely	111	0.0518838
+N1 sym bootstrap	ctrl_insert	still	190	0.0322851
+N1 sym bootstrap	antonym	mild	255	0.0273937
+N1 sym bootstrap	ctrl_synonym	serious	166	0.0612054
+N1 sym bootstrap	neg_insert	not	2510	0.00673765
+N1 sym bootstrap	ctrl_insert	quite	12	0.107441
+N1 sym bootstrap	antonym	small	422	0.063435
+N1 sym bootstrap	ctrl_synonym	big	6	0.152265
+N1 sym bootstrap	neg_insert	not	2510	0.00676114
+N1 sym bootstrap	ctrl_insert	generally	235	0.0495102
+N1 sym bootstrap	antonym	malignant	31	0.232401
+N1 sym bootstrap	ctrl_synonym	harmless	4	0.33394
+N1 sym bootstrap	neg_insert	not	2510	0.0104462
+N1 sym bootstrap	ctrl_insert	very	230	0.063653
+N1 sym bootstrap	antonym	common	1163	0.105493
+N1 sym bootstrap	ctrl_synonym	unusual	28	0.246823
+N1 sym bootstrap	neg_insert	not	2510	0.00840506
+N1 sym bootstrap	ctrl_insert	highly	107	0.0752076
+N1 sym bootstrap	antonym	inaccurate	6	0.341616
+N1 sym bootstrap	ctrl_synonym	precise	12	0.307882
+N1 sym bootstrap	neg_insert	not	2510	0.00537788
+N1 sym bootstrap	ctrl_insert	also	2126	0.00503239
+N1 sym bootstrap	antonym	minor	38	0.147261
+N1 sym bootstrap	ctrl_synonym	grave	1	0.268139
+N1 sym bootstrap	neg_insert	never	25	0.117622
+N1 sym bootstrap	ctrl_insert	really	2	0.189421
+N1 sym bootstrap	antonym	occasional	14	0.326745
+N1 sym bootstrap	ctrl_synonym	continuous	39	0.24383
+N1 sym bootstrap	neg_insert	not	2510	0.00775725
+N1 sym bootstrap	ctrl_insert	generally	235	0.0446049
+N1 sym bootstrap	antonym	dangerous	29	0.228115
+N1 sym bootstrap	ctrl_synonym	harmless	4	0.29938
+N1 sym bootstrap	neg_insert	not	2510	0.00504123
+N1 sym bootstrap	ctrl_insert	highly	107	0.0484392
+N1 sym bootstrap	antonym	ineffective	42	0.111126
+N1 sym bootstrap	ctrl_synonym	potent	16	0.149488
+N1 sym bootstrap	neg_insert	not	2510	0.00936149
+N1 sym bootstrap	ctrl_insert	also	2126	0.0102001
+N1 sym bootstrap	antonym	rare	220	0.0896135
+N1 sym bootstrap	ctrl_synonym	frequent	139	0.113518
+N1 sym bootstrap	neg_insert	never	25	0.125238
+N1 sym bootstrap	ctrl_insert	usually	702	0.02916
+N1 sym bootstrap	antonym	safe	99	0.350352
+N1 sym bootstrap	ctrl_synonym	dangerous	29	0.410996
+N1 sym bootstrap	neg_insert	hardly	2	0.167415
+N1 sym bootstrap	ctrl_insert	still	190	0.0461943
+N1 sym bootstrap	antonym	invisible	3	0.290819
+N1 sym bootstrap	ctrl_synonym	noticeable	12	0.246477
+N1 sym bootstrap	neg_insert	not	2510	0.00510125
+N1 sym bootstrap	ctrl_insert	still	190	0.0325744
+N1 sym bootstrap	antonym	intact	14	0.195941
+N1 sym bootstrap	ctrl_synonym	fractured	1	0.228367
+N1 sym bootstrap	neg_insert	never	25	0.0951615
+N1 sym bootstrap	ctrl_insert	usually	702	0.0195291
+N1 sym bootstrap	antonym	asleep	35	0.161986
+N1 sym bootstrap	ctrl_synonym	conscious	4	0.307252
+N1 sym bootstrap	neg_insert	rarely	111	0.0514765
+N1 sym bootstrap	ctrl_insert	often	945	0.0123953
+N1 sym bootstrap	antonym	flushed	2	0.304871
+N1 sym bootstrap	ctrl_synonym	pallid	0	0.147212
+N1 sym bootstrap	neg_insert	not	2510	0.00425743
+N1 sym bootstrap	ctrl_insert	usually	702	0.0120386
+N1 sym bootstrap	antonym	soft	32	0.123075
+N1 sym bootstrap	ctrl_synonym	firm	12	0.141571
+N1 sym bootstrap	neg_insert	seldom	2	0.152835
+N1 sym bootstrap	ctrl_insert	often	945	0.00951412
+N1 sym bootstrap	antonym	light	122	0.145986
+N1 sym bootstrap	ctrl_synonym	profuse	0	0.0858671
+N1 sym bootstrap	neg_insert	rarely	111	0.049227
+N1 sym bootstrap	ctrl_insert	typically	537	0.0210503
+N1 sym bootstrap	antonym	slow	90	0.142386
+N1 sym bootstrap	ctrl_synonym	rapid	157	0.126216
+N1 sym bootstrap	neg_insert	seldom	2	0.191953
+N1 sym bootstrap	ctrl_insert	normally	91	0.072349
+N1 sym bootstrap	antonym	irregular	59	0.190208
+N1 sym bootstrap	ctrl_synonym	steady	6	0.24489
+N1 sym bootstrap	neg_insert	never	25	0.127361
+N1 sym bootstrap	ctrl_insert	often	945	0.0203798
+N1 sym bootstrap	antonym	acute	461	0.0662796
+N1 sym bootstrap	ctrl_synonym	persistent	95	0.113603
+N1 sym bootstrap	neg_insert	rarely	111	0.0690333
+N1 sym bootstrap	ctrl_insert	commonly	420	0.0359171
+N1 sym bootstrap	antonym	acquired	61	0.273048
+N1 sym bootstrap	ctrl_synonym	inherited	37	0.25146
+N1 sym bootstrap	neg_insert	never	25	0.0842621
+N1 sym bootstrap	ctrl_insert	very	230	0.033317
+N1 sym bootstrap	antonym	harmless	4	0.285128
+N1 sym bootstrap	ctrl_synonym	lethal	9	0.235507
+N1 sym bootstrap	neg_insert	seldom	2	0.184707
+N1 sym bootstrap	ctrl_insert	typically	537	0.0217948
+N1 sym bootstrap	antonym	gradual	30	0.196819
+N1 sym bootstrap	ctrl_synonym	abrupt	7	0.254986
+N1 sym bootstrap	neg_insert	hardly	2	0.18269
+N1 sym bootstrap	ctrl_insert	also	2126	0.00789931
+N1 sym bootstrap	antonym	localized	41	0.202743
+N1 sym bootstrap	ctrl_synonym	extensive	25	0.222995
+N1 sym bootstrap	neg_insert	never	25	0.186738
+N1 sym bootstrap	ctrl_insert	often	945	0.0271174
+N1 sym bootstrap	antonym	cheap	0	0.275543
+N1 sym bootstrap	ctrl_synonym	costly	16	0.388427
+N1 sym bootstrap	neg_insert	seldom	2	0.184379
+N1 sym bootstrap	ctrl_insert	typically	537	0.0263554
+N1 sym bootstrap	antonym	fast	45	0.176447
+N1 sym bootstrap	ctrl_synonym	gradual	30	0.18158
+N1 sym bootstrap	neg_insert	hardly	2	0.249264
+N1 sym bootstrap	ctrl_insert	still	190	0.0666107
+N1 sym bootstrap	antonym	doubtful	1	0.354408
+N1 sym bootstrap	ctrl_synonym	definite	7	0.274633
+N1 sym bootstrap	neg_insert	never	25	0.0888953
+N1 sym bootstrap	ctrl_insert	usually	702	0.0192563
+N1 sym bootstrap	antonym	high	700	0.0409049
+N1 sym bootstrap	ctrl_synonym	reduced	300	0.0617733
+N1 sym bootstrap	neg_insert	rarely	111	0.0743762
+N1 sym bootstrap	ctrl_insert	usually	702	0.0264543
+N1 sym bootstrap	antonym	large	231	0.0967287
+N1 sym bootstrap	ctrl_synonym	tiny	17	0.209067
+N1 sym bootstrap	neg_insert	never	25	0.0564865
+N1 sym bootstrap	ctrl_insert	very	230	0.0217916
+N1 sym bootstrap	antonym	bitter	0	0.147209
+N1 sym bootstrap	ctrl_synonym	sugary	1	0.261096
+N1 sym bootstrap	neg_insert	seldom	2	0.234854
+N1 sym bootstrap	ctrl_insert	also	2126	0.00999868
+N1 sym bootstrap	antonym	rare	220	0.170557
+N1 sym bootstrap	ctrl_synonym	regular	101	0.196529
+N1 sym bootstrap	neg_insert	hardly	2	0.182962
+N1 sym bootstrap	ctrl_insert	still	190	0.0447096
+N1 sym bootstrap	antonym	congested	1	0.284033
+N1 sym bootstrap	ctrl_synonym	normal	396	0.101946
+N1 sym bootstrap	neg_insert	never	25	0.120159
+N1 sym bootstrap	ctrl_insert	still	190	0.0512366
+N1 sym bootstrap	antonym	diseased	7	0.22566
+N1 sym bootstrap	ctrl_synonym	sound	43	0.183517
+N1 sym bootstrap	neg_insert	rarely	111	0.0709001
+N1 sym bootstrap	ctrl_insert	usually	702	0.026411
+N1 sym bootstrap	antonym	full	65	0.341551
+N1 sym bootstrap	ctrl_synonym	vacant	1	0.472677
+N1 sym bootstrap	neg_insert	hardly	2	0.146472
+N1 sym bootstrap	ctrl_insert	very	230	0.0333786
+N1 sym bootstrap	antonym	blunt	2	0.292861
+N1 sym bootstrap	ctrl_synonym	pointed	5	0.277217
+N1 sym bootstrap	neg_insert	never	25	0.0698878
+N1 sym bootstrap	ctrl_insert	very	230	0.0285019
+N1 sym bootstrap	antonym	loose	9	0.213232
+N1 sym bootstrap	ctrl_synonym	snug	0	0.127698
+N1 sym bootstrap	neg_insert	rarely	111	0.0915035
+N1 sym bootstrap	ctrl_insert	also	2126	0.0110059
+N1 sym bootstrap	antonym	sick	60	0.209386
+N1 sym bootstrap	ctrl_synonym	well	387	0.139607
+N2 sym bootstrap	neg_insert	not	2510	0.000658877
+N2 sym bootstrap	ctrl_insert	usually	702	0.0025452
+N2 sym bootstrap	antonym	low	502	0.00405716
+N2 sym bootstrap	ctrl_synonym	elevated	165	0.0105492
+N2 sym bootstrap	neg_insert	never	25	0.00871501
+N2 sym bootstrap	ctrl_insert	often	945	0.000817369
+N2 sym bootstrap	antonym	painless	14	0.0190308
+N2 sym bootstrap	ctrl_synonym	sore	42	0.0124308
+N2 sym bootstrap	neg_insert	not	2510	0.000697641
+N2 sym bootstrap	ctrl_insert	typically	537	0.00355258
+N2 sym bootstrap	antonym	severe	778	0.00445383
+N2 sym bootstrap	ctrl_synonym	slight	18	0.0163753
+N2 sym bootstrap	neg_insert	rarely	111	0.0110846
+N2 sym bootstrap	ctrl_insert	still	190	0.00250804
+N2 sym bootstrap	antonym	mild	255	0.00338809
+N2 sym bootstrap	ctrl_synonym	serious	166	0.00926858
+N2 sym bootstrap	neg_insert	not	2510	0.000775391
+N2 sym bootstrap	ctrl_insert	quite	12	0.00798359
+N2 sym bootstrap	antonym	small	422	0.00398662
+N2 sym bootstrap	ctrl_synonym	big	6	0.0254376
+N2 sym bootstrap	neg_insert	not	2510	0.000594413
+N2 sym bootstrap	ctrl_insert	generally	235	0.00477027
+N2 sym bootstrap	antonym	malignant	31	0.0149696
+N2 sym bootstrap	ctrl_synonym	harmless	4	0.0540951
+N2 sym bootstrap	neg_insert	not	2510	0.00112912
+N2 sym bootstrap	ctrl_insert	very	230	0.00744338
+N2 sym bootstrap	antonym	common	1163	0.0147312
+N2 sym bootstrap	ctrl_synonym	unusual	28	0.0263578
+N2 sym bootstrap	neg_insert	not	2510	0.000997042
+N2 sym bootstrap	ctrl_insert	highly	107	0.00667623
+N2 sym bootstrap	antonym	inaccurate	6	0.0788831
+N2 sym bootstrap	ctrl_synonym	precise	12	0.0270693
+N2 sym bootstrap	neg_insert	not	2510	0.000571426
+N2 sym bootstrap	ctrl_insert	also	2126	0.00084604
+N2 sym bootstrap	antonym	minor	38	0.0248316
+N2 sym bootstrap	ctrl_synonym	grave	1	0.0986148
+N2 sym bootstrap	neg_insert	never	25	0.0119292
+N2 sym bootstrap	ctrl_insert	really	2	0.0463353
+N2 sym bootstrap	antonym	occasional	14	0.0364001
+N2 sym bootstrap	ctrl_synonym	continuous	39	0.0292909
+N2 sym bootstrap	neg_insert	not	2510	0.000766429
+N2 sym bootstrap	ctrl_insert	generally	235	0.00448979
+N2 sym bootstrap	antonym	dangerous	29	0.028219
+N2 sym bootstrap	ctrl_synonym	harmless	4	0.0533513
+N2 sym bootstrap	neg_insert	not	2510	0.000703394
+N2 sym bootstrap	ctrl_insert	highly	107	0.00407982
+N2 sym bootstrap	antonym	ineffective	42	0.0180324
+N2 sym bootstrap	ctrl_synonym	potent	16	0.0198393
+N2 sym bootstrap	neg_insert	not	2510	0.00105493
+N2 sym bootstrap	ctrl_insert	also	2126	0.00137536
+N2 sym bootstrap	antonym	rare	220	0.0102561
+N2 sym bootstrap	ctrl_synonym	frequent	139	0.0123099
+N2 sym bootstrap	neg_insert	never	25	0.0137714
+N2 sym bootstrap	ctrl_insert	usually	702	0.00345856
+N2 sym bootstrap	antonym	safe	99	0.0537037
+N2 sym bootstrap	ctrl_synonym	dangerous	29	0.0651418
+N2 sym bootstrap	neg_insert	hardly	2	0.0555284
+N2 sym bootstrap	ctrl_insert	still	190	0.00389218
+N2 sym bootstrap	antonym	invisible	3	0.07066
+N2 sym bootstrap	ctrl_synonym	noticeable	12	0.0241477
+N2 sym bootstrap	neg_insert	not	2510	0.000423178
+N2 sym bootstrap	ctrl_insert	still	190	0.00205044
+N2 sym bootstrap	antonym	intact	14	0.0181752
+N2 sym bootstrap	ctrl_synonym	fractured	1	0.0456742
+N2 sym bootstrap	neg_insert	never	25	0.011703
+N2 sym bootstrap	ctrl_insert	usually	702	0.00269246
+N2 sym bootstrap	antonym	asleep	35	0.0166523
+N2 sym bootstrap	ctrl_synonym	conscious	4	0.0691171
+N2 sym bootstrap	neg_insert	rarely	111	0.00651528
+N2 sym bootstrap	ctrl_insert	often	945	0.000753897
+N2 sym bootstrap	antonym	flushed	2	0.0579619
+N2 sym bootstrap	ctrl_synonym	pallid	0	0.014947
+N2 sym bootstrap	neg_insert	not	2510	0.00057913
+N2 sym bootstrap	ctrl_insert	usually	702	0.0013026
+N2 sym bootstrap	antonym	soft	32	0.0177619
+N2 sym bootstrap	ctrl_synonym	firm	12	0.0228898
+N2 sym bootstrap	neg_insert	seldom	2	0.0496065
+N2 sym bootstrap	ctrl_insert	often	945	0.000740262
+N2 sym bootstrap	antonym	light	122	0.0200381
+N2 sym bootstrap	ctrl_synonym	profuse	0	0.0130524
+N2 sym bootstrap	neg_insert	rarely	111	0.00605696
+N2 sym bootstrap	ctrl_insert	typically	537	0.00204082
+N2 sym bootstrap	antonym	slow	90	0.0131577
+N2 sym bootstrap	ctrl_synonym	rapid	157	0.00979922
+N2 sym bootstrap	neg_insert	seldom	2	0.0580603
+N2 sym bootstrap	ctrl_insert	normally	91	0.0133955
+N2 sym bootstrap	antonym	irregular	59	0.0300468
+N2 sym bootstrap	ctrl_synonym	steady	6	0.038012
+N2 sym bootstrap	neg_insert	never	25	0.0108627
+N2 sym bootstrap	ctrl_insert	often	945	0.000997451
+N2 sym bootstrap	antonym	acute	461	0.00694533
+N2 sym bootstrap	ctrl_synonym	persistent	95	0.00685501
+N2 sym bootstrap	neg_insert	rarely	111	0.00862321
+N2 sym bootstrap	ctrl_insert	commonly	420	0.0044692
+N2 sym bootstrap	antonym	acquired	61	0.0289053
+N2 sym bootstrap	ctrl_synonym	inherited	37	0.0238055
+N2 sym bootstrap	neg_insert	never	25	0.00862765
+N2 sym bootstrap	ctrl_insert	very	230	0.00289252
+N2 sym bootstrap	antonym	harmless	4	0.0457827
+N2 sym bootstrap	ctrl_synonym	lethal	9	0.0246661
+N2 sym bootstrap	neg_insert	seldom	2	0.04839
+N2 sym bootstrap	ctrl_insert	typically	537	0.00197335
+N2 sym bootstrap	antonym	gradual	30	0.0201881
+N2 sym bootstrap	ctrl_synonym	abrupt	7	0.027704
+N2 sym bootstrap	neg_insert	hardly	2	0.053952
+N2 sym bootstrap	ctrl_insert	also	2126	0.000789689
+N2 sym bootstrap	antonym	localized	41	0.0195835
+N2 sym bootstrap	ctrl_synonym	extensive	25	0.0357077
+N2 sym bootstrap	neg_insert	never	25	0.0211441
+N2 sym bootstrap	ctrl_insert	often	945	0.00230915
+N2 sym bootstrap	antonym	cheap	0	0.0405339
+N2 sym bootstrap	ctrl_synonym	costly	16	0.0393389
+N2 sym bootstrap	neg_insert	seldom	2	0.0498668
+N2 sym bootstrap	ctrl_insert	typically	537	0.00296378
+N2 sym bootstrap	antonym	fast	45	0.0155483
+N2 sym bootstrap	ctrl_synonym	gradual	30	0.0156074
+N2 sym bootstrap	neg_insert	hardly	2	0.0836107
+N2 sym bootstrap	ctrl_insert	still	190	0.00440941
+N2 sym bootstrap	antonym	doubtful	1	0.128314
+N2 sym bootstrap	ctrl_synonym	definite	7	0.0220891
+N2 sym bootstrap	neg_insert	never	25	0.00816068
+N2 sym bootstrap	ctrl_insert	usually	702	0.00207059
+N2 sym bootstrap	antonym	high	700	0.00308625
+N2 sym bootstrap	ctrl_synonym	reduced	300	0.00488286
+N2 sym bootstrap	neg_insert	rarely	111	0.00954877
+N2 sym bootstrap	ctrl_insert	usually	702	0.00328034
+N2 sym bootstrap	antonym	large	231	0.00559703
+N2 sym bootstrap	ctrl_synonym	tiny	17	0.0226538
+N2 sym bootstrap	neg_insert	never	25	0.0118934
+N2 sym bootstrap	ctrl_insert	very	230	0.00433903
+N2 sym bootstrap	antonym	bitter	0	0.0682817
+N2 sym bootstrap	ctrl_synonym	sugary	1	0.114736
+N2 sym bootstrap	neg_insert	seldom	2	0.0666802
+N2 sym bootstrap	ctrl_insert	also	2126	0.00131057
+N2 sym bootstrap	antonym	rare	220	0.0216929
+N2 sym bootstrap	ctrl_synonym	regular	101	0.0247466
+N2 sym bootstrap	neg_insert	hardly	2	0.0617281
+N2 sym bootstrap	ctrl_insert	still	190	0.00373885
+N2 sym bootstrap	antonym	congested	1	0.0861462
+N2 sym bootstrap	ctrl_synonym	normal	396	0.0111038
+N2 sym bootstrap	neg_insert	never	25	0.0138752
+N2 sym bootstrap	ctrl_insert	still	190	0.00428048
+N2 sym bootstrap	antonym	diseased	7	0.0480597
+N2 sym bootstrap	ctrl_synonym	sound	43	0.0341446
+N2 sym bootstrap	neg_insert	rarely	111	0.0104019
+N2 sym bootstrap	ctrl_insert	usually	702	0.00332928
+N2 sym bootstrap	antonym	full	65	0.0401812
+N2 sym bootstrap	ctrl_synonym	vacant	1	0.137761
+N2 sym bootstrap	neg_insert	hardly	2	0.0454647
+N2 sym bootstrap	ctrl_insert	very	230	0.00310746
+N2 sym bootstrap	antonym	blunt	2	0.0731668
+N2 sym bootstrap	ctrl_synonym	pointed	5	0.0513683
+N2 sym bootstrap	neg_insert	never	25	0.0121278
+N2 sym bootstrap	ctrl_insert	very	230	0.00413718
+N2 sym bootstrap	antonym	loose	9	0.0456439
+N2 sym bootstrap	ctrl_synonym	snug	0	0.0366092
+N2 sym bootstrap	neg_insert	rarely	111	0.0130811
+N2 sym bootstrap	ctrl_insert	also	2126	0.00160907
+N2 sym bootstrap	antonym	sick	60	0.0250322
+N2 sym bootstrap	ctrl_synonym	well	387	0.0139142
+E1 asym	neg_insert	not	2510	0.0124341
+E1 asym	ctrl_insert	usually	702	0.037128
+E1 asym	antonym	low	502	0.0749947
+E1 asym	ctrl_synonym	elevated	165	0.113554
+E1 asym	neg_insert	never	25	0.122652
+E1 asym	ctrl_insert	often	945	0.0231587
+E1 asym	antonym	painless	14	0.270863
+E1 asym	ctrl_synonym	sore	42	0.225322
+E1 asym	neg_insert	not	2510	0.0169707
+E1 asym	ctrl_insert	typically	537	0.0580324
+E1 asym	antonym	severe	778	0.149003
+E1 asym	ctrl_synonym	slight	18	0.322445
+E1 asym	neg_insert	rarely	111	0.109486
+E1 asym	ctrl_insert	still	190	0.0897147
+E1 asym	antonym	mild	255	0.120692
+E1 asym	ctrl_synonym	serious	166	0.129544
+E1 asym	neg_insert	not	2510	0.00765734
+E1 asym	ctrl_insert	quite	12	0.118833
+E1 asym	antonym	small	422	0.0739675
+E1 asym	ctrl_synonym	big	6	0.184083
+E1 asym	neg_insert	not	2510	0.0134303
+E1 asym	ctrl_insert	generally	235	0.0729008
+E1 asym	antonym	malignant	31	0.341501
+E1 asym	ctrl_synonym	harmless	4	0.450069
+E1 asym	neg_insert	not	2510	0.020484
+E1 asym	ctrl_insert	very	230	0.103801
+E1 asym	antonym	common	1163	0.184987
+E1 asym	ctrl_synonym	unusual	28	0.350897
+E1 asym	neg_insert	not	2510	0.0161291
+E1 asym	ctrl_insert	highly	107	0.116327
+E1 asym	antonym	inaccurate	6	0.506976
+E1 asym	ctrl_synonym	precise	12	0.456393
+E1 asym	neg_insert	not	2510	0.0131991
+E1 asym	ctrl_insert	also	2126	0.0145693
+E1 asym	antonym	minor	38	0.241037
+E1 asym	ctrl_synonym	grave	1	0.358551
+E1 asym	neg_insert	never	25	0.145674
+E1 asym	ctrl_insert	really	2	0.241381
+E1 asym	antonym	occasional	14	0.422721
+E1 asym	ctrl_synonym	continuous	39	0.372871
+E1 asym	neg_insert	not	2510	0.0128388
+E1 asym	ctrl_insert	generally	235	0.0694917
+E1 asym	antonym	dangerous	29	0.28411
+E1 asym	ctrl_synonym	harmless	4	0.363475
+E1 asym	neg_insert	not	2510	0.0136391
+E1 asym	ctrl_insert	highly	107	0.101471
+E1 asym	antonym	ineffective	42	0.183896
+E1 asym	ctrl_synonym	potent	16	0.236183
+E1 asym	neg_insert	not	2510	0.0198426
+E1 asym	ctrl_insert	also	2126	0.0219095
+E1 asym	antonym	rare	220	0.151032
+E1 asym	ctrl_synonym	frequent	139	0.165339
+E1 asym	neg_insert	never	25	0.137934
+E1 asym	ctrl_insert	usually	702	0.0330399
+E1 asym	antonym	safe	99	0.396884
+E1 asym	ctrl_synonym	dangerous	29	0.437262
+E1 asym	neg_insert	hardly	2	0.183301
+E1 asym	ctrl_insert	still	190	0.0532815
+E1 asym	antonym	invisible	3	0.308654
+E1 asym	ctrl_synonym	noticeable	12	0.248956
+E1 asym	neg_insert	not	2510	0.00689382
+E1 asym	ctrl_insert	still	190	0.0430887
+E1 asym	antonym	intact	14	0.244434
+E1 asym	ctrl_synonym	fractured	1	0.300796
+E1 asym	neg_insert	never	25	0.110886
+E1 asym	ctrl_insert	usually	702	0.0256477
+E1 asym	antonym	asleep	35	0.269485
+E1 asym	ctrl_synonym	conscious	4	0.383837
+E1 asym	neg_insert	rarely	111	0.0750662
+E1 asym	ctrl_insert	often	945	0.023176
+E1 asym	antonym	flushed	2	0.395518
+E1 asym	ctrl_synonym	pallid	0	0.210882
+E1 asym	neg_insert	not	2510	0.00603743
+E1 asym	ctrl_insert	usually	702	0.0184105
+E1 asym	antonym	soft	32	0.15798
+E1 asym	ctrl_synonym	firm	12	0.181412
+E1 asym	neg_insert	seldom	2	0.237087
+E1 asym	ctrl_insert	often	945	0.0279671
+E1 asym	antonym	light	122	0.26672
+E1 asym	ctrl_synonym	profuse	0	0.164561
+E1 asym	neg_insert	rarely	111	0.0580084
+E1 asym	ctrl_insert	typically	537	0.0269113
+E1 asym	antonym	slow	90	0.140476
+E1 asym	ctrl_synonym	rapid	157	0.142508
+E1 asym	neg_insert	seldom	2	0.217089
+E1 asym	ctrl_insert	normally	91	0.08861
+E1 asym	antonym	irregular	59	0.206025
+E1 asym	ctrl_synonym	steady	6	0.278401
+E1 asym	neg_insert	never	25	0.137761
+E1 asym	ctrl_insert	often	945	0.0260862
+E1 asym	antonym	acute	461	0.0797458
+E1 asym	ctrl_synonym	persistent	95	0.129058
+E1 asym	neg_insert	rarely	111	0.0979558
+E1 asym	ctrl_insert	commonly	420	0.0534028
+E1 asym	antonym	acquired	61	0.377833
+E1 asym	ctrl_synonym	inherited	37	0.387267
+E1 asym	neg_insert	never	25	0.106755
+E1 asym	ctrl_insert	very	230	0.0454363
+E1 asym	antonym	harmless	4	0.345388
+E1 asym	ctrl_synonym	lethal	9	0.273581
+E1 asym	neg_insert	seldom	2	0.210553
+E1 asym	ctrl_insert	typically	537	0.0364526
+E1 asym	antonym	gradual	30	0.23564
+E1 asym	ctrl_synonym	abrupt	7	0.296833
+E1 asym	neg_insert	hardly	2	0.216477
+E1 asym	ctrl_insert	also	2126	0.0114398
+E1 asym	antonym	localized	41	0.244298
+E1 asym	ctrl_synonym	extensive	25	0.253333
+E1 asym	neg_insert	never	25	0.204765
+E1 asym	ctrl_insert	often	945	0.042662
+E1 asym	antonym	cheap	0	0.333399
+E1 asym	ctrl_synonym	costly	16	0.444926
+E1 asym	neg_insert	seldom	2	0.190948
+E1 asym	ctrl_insert	typically	537	0.0322072
+E1 asym	antonym	fast	45	0.162363
+E1 asym	ctrl_synonym	gradual	30	0.198914
+E1 asym	neg_insert	hardly	2	0.294268
+E1 asym	ctrl_insert	still	190	0.0927966
+E1 asym	antonym	doubtful	1	0.413457
+E1 asym	ctrl_synonym	definite	7	0.335
+E1 asym	neg_insert	never	25	0.106688
+E1 asym	ctrl_insert	usually	702	0.0249515
+E1 asym	antonym	high	700	0.0499367
+E1 asym	ctrl_synonym	reduced	300	0.0709073
+E1 asym	neg_insert	rarely	111	0.0995251
+E1 asym	ctrl_insert	usually	702	0.0403708
+E1 asym	antonym	large	231	0.129041
+E1 asym	ctrl_synonym	tiny	17	0.242215
+E1 asym	neg_insert	never	25	0.0587417
+E1 asym	ctrl_insert	very	230	0.02458
+E1 asym	antonym	bitter	0	0.152153
+E1 asym	ctrl_synonym	sugary	1	0.285012
+E1 asym	neg_insert	seldom	2	0.25774
+E1 asym	ctrl_insert	also	2126	0.0151019
+E1 asym	antonym	rare	220	0.198462
+E1 asym	ctrl_synonym	regular	101	0.221636
+E1 asym	neg_insert	hardly	2	0.211436
+E1 asym	ctrl_insert	still	190	0.0600527
+E1 asym	antonym	congested	1	0.325333
+E1 asym	ctrl_synonym	normal	396	0.138262
+E1 asym	neg_insert	never	25	0.140366
+E1 asym	ctrl_insert	still	190	0.0691072
+E1 asym	antonym	diseased	7	0.274053
+E1 asym	ctrl_synonym	sound	43	0.220167
+E1 asym	neg_insert	rarely	111	0.0765456
+E1 asym	ctrl_insert	usually	702	0.0305193
+E1 asym	antonym	full	65	0.350967
+E1 asym	ctrl_synonym	vacant	1	0.497273
+E1 asym	neg_insert	hardly	2	0.160469
+E1 asym	ctrl_insert	very	230	0.0396657
+E1 asym	antonym	blunt	2	0.305311
+E1 asym	ctrl_synonym	pointed	5	0.280988
+E1 asym	neg_insert	never	25	0.0749925
+E1 asym	ctrl_insert	very	230	0.0317021
+E1 asym	antonym	loose	9	0.22504
+E1 asym	ctrl_synonym	snug	0	0.137351
+E1 asym	neg_insert	rarely	111	0.117117
+E1 asym	ctrl_insert	also	2126	0.0180693
+E1 asym	antonym	sick	60	0.296903
+E1 asym	ctrl_synonym	well	387	0.197169
+E1 frame	neg_insert	not	2510	0.0141817
+E1 frame	ctrl_insert	usually	702	0.0425708
+E1 frame	antonym	low	502	0.0911814
+E1 frame	ctrl_synonym	elevated	165	0.137644
+E1 frame	neg_insert	never	25	0.135581
+E1 frame	ctrl_insert	often	945	0.0257996
+E1 frame	antonym	painless	14	0.293281
+E1 frame	ctrl_synonym	sore	42	0.258681
+E1 frame	neg_insert	not	2510	0.0192368
+E1 frame	ctrl_insert	typically	537	0.0671862
+E1 frame	antonym	severe	778	0.176695
+E1 frame	ctrl_synonym	slight	18	0.357198
+E1 frame	neg_insert	rarely	111	0.124715
+E1 frame	ctrl_insert	still	190	0.100702
+E1 frame	antonym	mild	255	0.14116
+E1 frame	ctrl_synonym	serious	166	0.15505
+E1 frame	neg_insert	not	2510	0.00814599
+E1 frame	ctrl_insert	quite	12	0.128547
+E1 frame	antonym	small	422	0.0818902
+E1 frame	ctrl_synonym	big	6	0.206594
+E1 frame	neg_insert	not	2510	0.015363
+E1 frame	ctrl_insert	generally	235	0.0835307
+E1 frame	antonym	malignant	31	0.399656
+E1 frame	ctrl_synonym	harmless	4	0.494403
+E1 frame	neg_insert	not	2510	0.0233802
+E1 frame	ctrl_insert	very	230	0.121919
+E1 frame	antonym	common	1163	0.209749
+E1 frame	ctrl_synonym	unusual	28	0.395171
+E1 frame	neg_insert	not	2510	0.0182367
+E1 frame	ctrl_insert	highly	107	0.131352
+E1 frame	antonym	inaccurate	6	0.547861
+E1 frame	ctrl_synonym	precise	12	0.506816
+E1 frame	neg_insert	not	2510	0.014429
+E1 frame	ctrl_insert	also	2126	0.0159153
+E1 frame	antonym	minor	38	0.272151
+E1 frame	ctrl_synonym	grave	1	0.411791
+E1 frame	neg_insert	never	25	0.155233
+E1 frame	ctrl_insert	really	2	0.249882
+E1 frame	antonym	occasional	14	0.453216
+E1 frame	ctrl_synonym	continuous	39	0.412383
+E1 frame	neg_insert	not	2510	0.0146411
+E1 frame	ctrl_insert	generally	235	0.0800104
+E1 frame	antonym	dangerous	29	0.331489
+E1 frame	ctrl_synonym	harmless	4	0.410913
+E1 frame	neg_insert	not	2510	0.0153128
+E1 frame	ctrl_insert	highly	107	0.114067
+E1 frame	antonym	ineffective	42	0.203247
+E1 frame	ctrl_synonym	potent	16	0.259872
+E1 frame	neg_insert	not	2510	0.0224245
+E1 frame	ctrl_insert	also	2126	0.0246971
+E1 frame	antonym	rare	220	0.166014
+E1 frame	ctrl_synonym	frequent	139	0.190663
+E1 frame	neg_insert	never	25	0.145937
+E1 frame	ctrl_insert	usually	702	0.0357768
+E1 frame	antonym	safe	99	0.42615
+E1 frame	ctrl_synonym	dangerous	29	0.460512
+E1 frame	neg_insert	hardly	2	0.19857
+E1 frame	ctrl_insert	still	190	0.0569828
+E1 frame	antonym	invisible	3	0.329855
+E1 frame	ctrl_synonym	noticeable	12	0.285214
+E1 frame	neg_insert	not	2510	0.00754883
+E1 frame	ctrl_insert	still	190	0.0472719
+E1 frame	antonym	intact	14	0.264121
+E1 frame	ctrl_synonym	fractured	1	0.336024
+E1 frame	neg_insert	never	25	0.117367
+E1 frame	ctrl_insert	usually	702	0.027598
+E1 frame	antonym	asleep	35	0.3366
+E1 frame	ctrl_synonym	conscious	4	0.399203
+E1 frame	neg_insert	rarely	111	0.0793165
+E1 frame	ctrl_insert	often	945	0.0246147
+E1 frame	antonym	flushed	2	0.453659
+E1 frame	ctrl_synonym	pallid	0	0.220151
+E1 frame	neg_insert	not	2510	0.00636463
+E1 frame	ctrl_insert	usually	702	0.0195603
+E1 frame	antonym	soft	32	0.172407
+E1 frame	ctrl_synonym	firm	12	0.192998
+E1 frame	neg_insert	seldom	2	0.26014
+E1 frame	ctrl_insert	often	945	0.0322557
+E1 frame	antonym	light	122	0.310918
+E1 frame	ctrl_synonym	profuse	0	0.187718
+E1 frame	neg_insert	rarely	111	0.063283
+E1 frame	ctrl_insert	typically	537	0.029215
+E1 frame	antonym	slow	90	0.160715
+E1 frame	ctrl_synonym	rapid	157	0.153187
+E1 frame	neg_insert	seldom	2	0.22802
+E1 frame	ctrl_insert	normally	91	0.0950594
+E1 frame	antonym	irregular	59	0.229012
+E1 frame	ctrl_synonym	steady	6	0.302369
+E1 frame	neg_insert	never	25	0.149214
+E1 frame	ctrl_insert	often	945	0.028893
+E1 frame	antonym	acute	461	0.0936652
+E1 frame	ctrl_synonym	persistent	95	0.143056
+E1 frame	neg_insert	rarely	111	0.107117
+E1 frame	ctrl_insert	commonly	420	0.0584164
+E1 frame	antonym	acquired	61	0.419577
+E1 frame	ctrl_synonym	inherited	37	0.441968
+E1 frame	neg_insert	never	25	0.10996
+E1 frame	ctrl_insert	very	230	0.0482614
+E1 frame	antonym	harmless	4	0.355121
+E1 frame	ctrl_synonym	lethal	9	0.330128
+E1 frame	neg_insert	seldom	2	0.234039
+E1 frame	ctrl_insert	typically	537	0.0417287
+E1 frame	antonym	gradual	30	0.274685
+E1 frame	ctrl_synonym	abrupt	7	0.335011
+E1 frame	neg_insert	hardly	2	0.224406
+E1 frame	ctrl_insert	also	2126	0.0120654
+E1 frame	antonym	localized	41	0.259279
+E1 frame	ctrl_synonym	extensive	25	0.262538
+E1 frame	neg_insert	never	25	0.226932
+E1 frame	ctrl_insert	often	945	0.0492027
+E1 frame	antonym	cheap	0	0.37379
+E1 frame	ctrl_synonym	costly	16	0.422067
+E1 frame	neg_insert	seldom	2	0.206109
+E1 frame	ctrl_insert	typically	537	0.0351175
+E1 frame	antonym	fast	45	0.184985
+E1 frame	ctrl_synonym	gradual	30	0.219367
+E1 frame	neg_insert	hardly	2	0.309633
+E1 frame	ctrl_insert	still	190	0.104029
+E1 frame	antonym	doubtful	1	0.434056
+E1 frame	ctrl_synonym	definite	7	0.365768
+E1 frame	neg_insert	never	25	0.115526
+E1 frame	ctrl_insert	usually	702	0.0270931
+E1 frame	antonym	high	700	0.0577559
+E1 frame	ctrl_synonym	reduced	300	0.0815508
+E1 frame	neg_insert	rarely	111	0.115092
+E1 frame	ctrl_insert	usually	702	0.0470865
+E1 frame	antonym	large	231	0.153926
+E1 frame	ctrl_synonym	tiny	17	0.280889
+E1 frame	neg_insert	never	25	0.0635988
+E1 frame	ctrl_insert	very	230	0.0267256
+E1 frame	antonym	bitter	0	0.166884
+E1 frame	ctrl_synonym	sugary	1	0.305917
+E1 frame	neg_insert	seldom	2	0.279203
+E1 frame	ctrl_insert	also	2126	0.0166975
+E1 frame	antonym	rare	220	0.220245
+E1 frame	ctrl_synonym	regular	101	0.25356
+E1 frame	neg_insert	hardly	2	0.219646
+E1 frame	ctrl_insert	still	190	0.0648459
+E1 frame	antonym	congested	1	0.344544
+E1 frame	ctrl_synonym	normal	396	0.149067
+E1 frame	neg_insert	never	25	0.150791
+E1 frame	ctrl_insert	still	190	0.0740318
+E1 frame	antonym	diseased	7	0.297771
+E1 frame	ctrl_synonym	sound	43	0.232263
+E1 frame	neg_insert	rarely	111	0.0811745
+E1 frame	ctrl_insert	usually	702	0.0319587
+E1 frame	antonym	full	65	0.379653
+E1 frame	ctrl_synonym	vacant	1	0.512743
+E1 frame	neg_insert	hardly	2	0.169604
+E1 frame	ctrl_insert	very	230	0.0432821
+E1 frame	antonym	blunt	2	0.332528
+E1 frame	ctrl_synonym	pointed	5	0.31398
+E1 frame	neg_insert	never	25	0.0784992
+E1 frame	ctrl_insert	very	230	0.0334478
+E1 frame	antonym	loose	9	0.256752
+E1 frame	ctrl_synonym	snug	0	0.14385
+E1 frame	neg_insert	rarely	111	0.127337
+E1 frame	ctrl_insert	also	2126	0.0195107
+E1 frame	antonym	sick	60	0.318404
+E1 frame	ctrl_synonym	well	387	0.215272
+E1 cont (no split)	neg_insert	not	2510	0.0102732
+E1 cont (no split)	ctrl_insert	usually	702	0.0305087
+E1 cont (no split)	antonym	low	502	0.069306
+E1 cont (no split)	ctrl_synonym	elevated	165	0.103569
+E1 cont (no split)	neg_insert	never	25	0.111016
+E1 cont (no split)	ctrl_insert	often	945	0.0204505
+E1 cont (no split)	antonym	painless	14	0.234834
+E1 cont (no split)	ctrl_synonym	sore	42	0.191481
+E1 cont (no split)	neg_insert	not	2510	0.0143617
+E1 cont (no split)	ctrl_insert	typically	537	0.0480412
+E1 cont (no split)	antonym	severe	778	0.129172
+E1 cont (no split)	ctrl_synonym	slight	18	0.288264
+E1 cont (no split)	neg_insert	rarely	111	0.0957618
+E1 cont (no split)	ctrl_insert	still	190	0.0775185
+E1 cont (no split)	antonym	mild	255	0.10514
+E1 cont (no split)	ctrl_synonym	serious	166	0.125006
+E1 cont (no split)	neg_insert	not	2510	0.00717693
+E1 cont (no split)	ctrl_insert	quite	12	0.112109
+E1 cont (no split)	antonym	small	422	0.0738312
+E1 cont (no split)	ctrl_synonym	big	6	0.182763
+E1 cont (no split)	neg_insert	not	2510	0.0114493
+E1 cont (no split)	ctrl_insert	generally	235	0.0620602
+E1 cont (no split)	antonym	malignant	31	0.318104
+E1 cont (no split)	ctrl_synonym	harmless	4	0.412564
+E1 cont (no split)	neg_insert	not	2510	0.0178914
+E1 cont (no split)	ctrl_insert	very	230	0.085876
+E1 cont (no split)	antonym	common	1163	0.163317
+E1 cont (no split)	ctrl_synonym	unusual	28	0.343575
+E1 cont (no split)	neg_insert	not	2510	0.0134677
+E1 cont (no split)	ctrl_insert	highly	107	0.0973686
+E1 cont (no split)	antonym	inaccurate	6	0.439535
+E1 cont (no split)	ctrl_synonym	precise	12	0.406673
+E1 cont (no split)	neg_insert	not	2510	0.0112479
+E1 cont (no split)	ctrl_insert	also	2126	0.0125551
+E1 cont (no split)	antonym	minor	38	0.21927
+E1 cont (no split)	ctrl_synonym	grave	1	0.360945
+E1 cont (no split)	neg_insert	never	25	0.133118
+E1 cont (no split)	ctrl_insert	really	2	0.221645
+E1 cont (no split)	antonym	occasional	14	0.372835
+E1 cont (no split)	ctrl_synonym	continuous	39	0.347643
+E1 cont (no split)	neg_insert	not	2510	0.0106892
+E1 cont (no split)	ctrl_insert	generally	235	0.0568902
+E1 cont (no split)	antonym	dangerous	29	0.26105
+E1 cont (no split)	ctrl_synonym	harmless	4	0.334348
+E1 cont (no split)	neg_insert	not	2510	0.0115933
+E1 cont (no split)	ctrl_insert	highly	107	0.0851249
+E1 cont (no split)	antonym	ineffective	42	0.168865
+E1 cont (no split)	ctrl_synonym	potent	16	0.219284
+E1 cont (no split)	neg_insert	not	2510	0.0172562
+E1 cont (no split)	ctrl_insert	also	2126	0.0193155
+E1 cont (no split)	antonym	rare	220	0.138641
+E1 cont (no split)	ctrl_synonym	frequent	139	0.160122
+E1 cont (no split)	neg_insert	never	25	0.128185
+E1 cont (no split)	ctrl_insert	usually	702	0.0306547
+E1 cont (no split)	antonym	safe	99	0.367093
+E1 cont (no split)	ctrl_synonym	dangerous	29	0.416215
+E1 cont (no split)	neg_insert	hardly	2	0.162304
+E1 cont (no split)	ctrl_insert	still	190	0.0481422
+E1 cont (no split)	antonym	invisible	3	0.295019
+E1 cont (no split)	ctrl_synonym	noticeable	12	0.242346
+E1 cont (no split)	neg_insert	not	2510	0.00626412
+E1 cont (no split)	ctrl_insert	still	190	0.0389242
+E1 cont (no split)	antonym	intact	14	0.226805
+E1 cont (no split)	ctrl_synonym	fractured	1	0.297123
+E1 cont (no split)	neg_insert	never	25	0.101568
+E1 cont (no split)	ctrl_insert	usually	702	0.0230628
+E1 cont (no split)	antonym	asleep	35	0.272236
+E1 cont (no split)	ctrl_synonym	conscious	4	0.35656
+E1 cont (no split)	neg_insert	rarely	111	0.0642983
+E1 cont (no split)	ctrl_insert	often	945	0.0200729
+E1 cont (no split)	antonym	flushed	2	0.386401
+E1 cont (no split)	ctrl_synonym	pallid	0	0.185854
+E1 cont (no split)	neg_insert	not	2510	0.00565787
+E1 cont (no split)	ctrl_insert	usually	702	0.0169479
+E1 cont (no split)	antonym	soft	32	0.154396
+E1 cont (no split)	ctrl_synonym	firm	12	0.173638
+E1 cont (no split)	neg_insert	seldom	2	0.217309
+E1 cont (no split)	ctrl_insert	often	945	0.0240383
+E1 cont (no split)	antonym	light	122	0.238725
+E1 cont (no split)	ctrl_synonym	profuse	0	0.143999
+E1 cont (no split)	neg_insert	rarely	111	0.0506481
+E1 cont (no split)	ctrl_insert	typically	537	0.0227751
+E1 cont (no split)	antonym	slow	90	0.139767
+E1 cont (no split)	ctrl_synonym	rapid	157	0.128326
+E1 cont (no split)	neg_insert	seldom	2	0.206521
+E1 cont (no split)	ctrl_insert	normally	91	0.0826337
+E1 cont (no split)	antonym	irregular	59	0.191154
+E1 cont (no split)	ctrl_synonym	steady	6	0.281012
+E1 cont (no split)	neg_insert	never	25	0.12828
+E1 cont (no split)	ctrl_insert	often	945	0.0239274
+E1 cont (no split)	antonym	acute	461	0.0754592
+E1 cont (no split)	ctrl_synonym	persistent	95	0.124109
+E1 cont (no split)	neg_insert	rarely	111	0.0839611
+E1 cont (no split)	ctrl_insert	commonly	420	0.0453425
+E1 cont (no split)	antonym	acquired	61	0.327872
+E1 cont (no split)	ctrl_synonym	inherited	37	0.319442
+E1 cont (no split)	neg_insert	never	25	0.0947491
+E1 cont (no split)	ctrl_insert	very	230	0.0412321
+E1 cont (no split)	antonym	harmless	4	0.320253
+E1 cont (no split)	ctrl_synonym	lethal	9	0.292403
+E1 cont (no split)	neg_insert	seldom	2	0.194617
+E1 cont (no split)	ctrl_insert	typically	537	0.0307228
+E1 cont (no split)	antonym	gradual	30	0.210967
+E1 cont (no split)	ctrl_synonym	abrupt	7	0.261749
+E1 cont (no split)	neg_insert	hardly	2	0.19813
+E1 cont (no split)	ctrl_insert	also	2126	0.00991268
+E1 cont (no split)	antonym	localized	41	0.211698
+E1 cont (no split)	ctrl_synonym	extensive	25	0.232704
+E1 cont (no split)	neg_insert	never	25	0.191384
+E1 cont (no split)	ctrl_insert	often	945	0.0383457
+E1 cont (no split)	antonym	cheap	0	0.293533
+E1 cont (no split)	ctrl_synonym	costly	16	0.532215
+E1 cont (no split)	neg_insert	seldom	2	0.183593
+E1 cont (no split)	ctrl_insert	typically	537	0.0297063
+E1 cont (no split)	antonym	fast	45	0.17103
+E1 cont (no split)	ctrl_synonym	gradual	30	0.188265
+E1 cont (no split)	neg_insert	hardly	2	0.270728
+E1 cont (no split)	ctrl_insert	still	190	0.0801378
+E1 cont (no split)	antonym	doubtful	1	0.387365
+E1 cont (no split)	ctrl_synonym	definite	7	0.301949
+E1 cont (no split)	neg_insert	never	25	0.0931072
+E1 cont (no split)	ctrl_insert	usually	702	0.0211696
+E1 cont (no split)	antonym	high	700	0.0467053
+E1 cont (no split)	ctrl_synonym	reduced	300	0.0643254
+E1 cont (no split)	neg_insert	rarely	111	0.0857167
+E1 cont (no split)	ctrl_insert	usually	702	0.0335728
+E1 cont (no split)	antonym	large	231	0.119125
+E1 cont (no split)	ctrl_synonym	tiny	17	0.221822
+E1 cont (no split)	neg_insert	never	25	0.0602624
+E1 cont (no split)	ctrl_insert	very	230	0.0249314
+E1 cont (no split)	antonym	bitter	0	0.158308
+E1 cont (no split)	ctrl_synonym	sugary	1	0.278512
+E1 cont (no split)	neg_insert	seldom	2	0.248987
+E1 cont (no split)	ctrl_insert	also	2126	0.0137274
+E1 cont (no split)	antonym	rare	220	0.183351
+E1 cont (no split)	ctrl_synonym	regular	101	0.207997
+E1 cont (no split)	neg_insert	hardly	2	0.197958
+E1 cont (no split)	ctrl_insert	still	190	0.0550626
+E1 cont (no split)	antonym	congested	1	0.308141
+E1 cont (no split)	ctrl_synonym	normal	396	0.124763
+E1 cont (no split)	neg_insert	never	25	0.131765
+E1 cont (no split)	ctrl_insert	still	190	0.0635363
+E1 cont (no split)	antonym	diseased	7	0.259151
+E1 cont (no split)	ctrl_synonym	sound	43	0.205187
+E1 cont (no split)	neg_insert	rarely	111	0.0702394
+E1 cont (no split)	ctrl_insert	usually	702	0.0272228
+E1 cont (no split)	antonym	full	65	0.324937
+E1 cont (no split)	ctrl_synonym	vacant	1	0.473759
+E1 cont (no split)	neg_insert	hardly	2	0.157457
+E1 cont (no split)	ctrl_insert	very	230	0.0380166
+E1 cont (no split)	antonym	blunt	2	0.307595
+E1 cont (no split)	ctrl_synonym	pointed	5	0.287736
+E1 cont (no split)	neg_insert	never	25	0.0729408
+E1 cont (no split)	ctrl_insert	very	230	0.0309978
+E1 cont (no split)	antonym	loose	9	0.238077
+E1 cont (no split)	ctrl_synonym	snug	0	0.135461
+E1 cont (no split)	neg_insert	rarely	111	0.108742
+E1 cont (no split)	ctrl_insert	also	2126	0.0167958
+E1 cont (no split)	antonym	sick	60	0.274456
+E1 cont (no split)	ctrl_synonym	well	387	0.181959
+E1 residual	neg_insert	not	2510	0.0136666
+E1 residual	ctrl_insert	usually	702	0.0352936
+E1 residual	antonym	low	502	0.0729564
+E1 residual	ctrl_synonym	elevated	165	0.108112
+E1 residual	neg_insert	never	25	0.115956
+E1 residual	ctrl_insert	often	945	0.0216679
+E1 residual	antonym	painless	14	0.244761
+E1 residual	ctrl_synonym	sore	42	0.212497
+E1 residual	neg_insert	not	2510	0.0192075
+E1 residual	ctrl_insert	typically	537	0.0564583
+E1 residual	antonym	severe	778	0.144519
+E1 residual	ctrl_synonym	slight	18	0.29938
+E1 residual	neg_insert	rarely	111	0.0983802
+E1 residual	ctrl_insert	still	190	0.0805259
+E1 residual	antonym	mild	255	0.113036
+E1 residual	ctrl_synonym	serious	166	0.131463
+E1 residual	neg_insert	not	2510	0.00717698
+E1 residual	ctrl_insert	quite	12	0.111924
+E1 residual	antonym	small	422	0.0742669
+E1 residual	ctrl_synonym	big	6	0.181967
+E1 residual	neg_insert	not	2510	0.0149111
+E1 residual	ctrl_insert	generally	235	0.0675409
+E1 residual	antonym	malignant	31	0.332648
+E1 residual	ctrl_synonym	harmless	4	0.426503
+E1 residual	neg_insert	not	2510	0.0235862
+E1 residual	ctrl_insert	very	230	0.101487
+E1 residual	antonym	common	1163	0.176215
+E1 residual	ctrl_synonym	unusual	28	0.35619
+E1 residual	neg_insert	not	2510	0.0144197
+E1 residual	ctrl_insert	highly	107	0.105265
+E1 residual	antonym	inaccurate	6	0.459339
+E1 residual	ctrl_synonym	precise	12	0.421984
+E1 residual	neg_insert	not	2510	0.0146252
+E1 residual	ctrl_insert	also	2126	0.0160974
+E1 residual	antonym	minor	38	0.225601
+E1 residual	ctrl_synonym	grave	1	0.367899
+E1 residual	neg_insert	never	25	0.133463
+E1 residual	ctrl_insert	really	2	0.222713
+E1 residual	antonym	occasional	14	0.375312
+E1 residual	ctrl_synonym	continuous	39	0.349941
+E1 residual	neg_insert	not	2510	0.0115024
+E1 residual	ctrl_insert	generally	235	0.0599927
+E1 residual	antonym	dangerous	29	0.274653
+E1 residual	ctrl_synonym	harmless	4	0.348869
+E1 residual	neg_insert	not	2510	0.0125393
+E1 residual	ctrl_insert	highly	107	0.0933656
+E1 residual	antonym	ineffective	42	0.179015
+E1 residual	ctrl_synonym	potent	16	0.232215
+E1 residual	neg_insert	not	2510	0.0184402
+E1 residual	ctrl_insert	also	2126	0.0210168
+E1 residual	antonym	rare	220	0.144157
+E1 residual	ctrl_synonym	frequent	139	0.165365
+E1 residual	neg_insert	never	25	0.132177
+E1 residual	ctrl_insert	usually	702	0.0320702
+E1 residual	antonym	safe	99	0.38227
+E1 residual	ctrl_synonym	dangerous	29	0.431949
+E1 residual	neg_insert	hardly	2	0.161872
+E1 residual	ctrl_insert	still	190	0.0479375
+E1 residual	antonym	invisible	3	0.292932
+E1 residual	ctrl_synonym	noticeable	12	0.240388
+E1 residual	neg_insert	not	2510	0.00629137
+E1 residual	ctrl_insert	still	190	0.0392135
+E1 residual	antonym	intact	14	0.228453
+E1 residual	ctrl_synonym	fractured	1	0.29882
+E1 residual	neg_insert	never	25	0.101169
+E1 residual	ctrl_insert	usually	702	0.0230499
+E1 residual	antonym	asleep	35	0.272338
+E1 residual	ctrl_synonym	conscious	4	0.357566
+E1 residual	neg_insert	rarely	111	0.0660952
+E1 residual	ctrl_insert	often	945	0.0210026
+E1 residual	antonym	flushed	2	0.393936
+E1 residual	ctrl_synonym	pallid	0	0.192576
+E1 residual	neg_insert	not	2510	0.00571327
+E1 residual	ctrl_insert	usually	702	0.0170652
+E1 residual	antonym	soft	32	0.154772
+E1 residual	ctrl_synonym	firm	12	0.173912
+E1 residual	neg_insert	seldom	2	0.223681
+E1 residual	ctrl_insert	often	945	0.025426
+E1 residual	antonym	light	122	0.251764
+E1 residual	ctrl_synonym	profuse	0	0.151161
+E1 residual	neg_insert	rarely	111	0.0536555
+E1 residual	ctrl_insert	typically	537	0.0244075
+E1 residual	antonym	slow	90	0.147444
+E1 residual	ctrl_synonym	rapid	157	0.139447
+E1 residual	neg_insert	seldom	2	0.211541
+E1 residual	ctrl_insert	normally	91	0.0888713
+E1 residual	antonym	irregular	59	0.192981
+E1 residual	ctrl_synonym	steady	6	0.286521
+E1 residual	neg_insert	never	25	0.129481
+E1 residual	ctrl_insert	often	945	0.0245751
+E1 residual	antonym	acute	461	0.0792844
+E1 residual	ctrl_synonym	persistent	95	0.12465
+E1 residual	neg_insert	rarely	111	0.0893887
+E1 residual	ctrl_insert	commonly	420	0.0500195
+E1 residual	antonym	acquired	61	0.342503
+E1 residual	ctrl_synonym	inherited	37	0.332115
+E1 residual	neg_insert	never	25	0.0941783
+E1 residual	ctrl_insert	very	230	0.0411255
+E1 residual	antonym	harmless	4	0.318948
+E1 residual	ctrl_synonym	lethal	9	0.290764
+E1 residual	neg_insert	seldom	2	0.196103
+E1 residual	ctrl_insert	typically	537	0.031729
+E1 residual	antonym	gradual	30	0.214575
+E1 residual	ctrl_synonym	abrupt	7	0.267688
+E1 residual	neg_insert	hardly	2	0.202256
+E1 residual	ctrl_insert	also	2126	0.0103124
+E1 residual	antonym	localized	41	0.222365
+E1 residual	ctrl_synonym	extensive	25	0.237381
+E1 residual	neg_insert	never	25	0.198036
+E1 residual	ctrl_insert	often	945	0.0417871
+E1 residual	antonym	cheap	0	0.315903
+E1 residual	ctrl_synonym	costly	16	0.564825
+E1 residual	neg_insert	seldom	2	0.186283
+E1 residual	ctrl_insert	typically	537	0.0302958
+E1 residual	antonym	fast	45	0.173528
+E1 residual	ctrl_synonym	gradual	30	0.190319
+E1 residual	neg_insert	hardly	2	0.275297
+E1 residual	ctrl_insert	still	190	0.0832815
+E1 residual	antonym	doubtful	1	0.39639
+E1 residual	ctrl_synonym	definite	7	0.308854
+E1 residual	neg_insert	never	25	0.094002
+E1 residual	ctrl_insert	usually	702	0.0213667
+E1 residual	antonym	high	700	0.0470239
+E1 residual	ctrl_synonym	reduced	300	0.0656853
+E1 residual	neg_insert	rarely	111	0.0898848
+E1 residual	ctrl_insert	usually	702	0.0361
+E1 residual	antonym	large	231	0.126659
+E1 residual	ctrl_synonym	tiny	17	0.230268
+E1 residual	neg_insert	never	25	0.0602009
+E1 residual	ctrl_insert	very	230	0.0248875
+E1 residual	antonym	bitter	0	0.158189
+E1 residual	ctrl_synonym	sugary	1	0.278193
+E1 residual	neg_insert	seldom	2	0.251129
+E1 residual	ctrl_insert	also	2126	0.016949
+E1 residual	antonym	rare	220	0.185434
+E1 residual	ctrl_synonym	regular	101	0.210129
+E1 residual	neg_insert	hardly	2	0.203448
+E1 residual	ctrl_insert	still	190	0.057484
+E1 residual	antonym	congested	1	0.316617
+E1 residual	ctrl_synonym	normal	396	0.131746
+E1 residual	neg_insert	never	25	0.135108
+E1 residual	ctrl_insert	still	190	0.0673579
+E1 residual	antonym	diseased	7	0.26262
+E1 residual	ctrl_synonym	sound	43	0.208119
+E1 residual	neg_insert	rarely	111	0.0701354
+E1 residual	ctrl_insert	usually	702	0.0272445
+E1 residual	antonym	full	65	0.331931
+E1 residual	ctrl_synonym	vacant	1	0.473339
+E1 residual	neg_insert	hardly	2	0.158367
+E1 residual	ctrl_insert	very	230	0.0389706
+E1 residual	antonym	blunt	2	0.309685
+E1 residual	ctrl_synonym	pointed	5	0.290302
+E1 residual	neg_insert	never	25	0.0737122
+E1 residual	ctrl_insert	very	230	0.0316561
+E1 residual	antonym	loose	9	0.242007
+E1 residual	ctrl_synonym	snug	0	0.137731
+E1 residual	neg_insert	rarely	111	0.11212
+E1 residual	ctrl_insert	also	2126	0.0176468
+E1 residual	antonym	sick	60	0.285437
+E1 residual	ctrl_synonym	well	387	0.18948
+E1 all	neg_insert	not	2510	0.0134275
+E1 all	ctrl_insert	usually	702	0.0383308
+E1 all	antonym	low	502	0.0797108
+E1 all	ctrl_synonym	elevated	165	0.11977
+E1 all	neg_insert	never	25	0.12473
+E1 all	ctrl_insert	often	945	0.0235421
+E1 all	antonym	painless	14	0.269635
+E1 all	ctrl_synonym	sore	42	0.232167
+E1 all	neg_insert	not	2510	0.0184717
+E1 all	ctrl_insert	typically	537	0.060559
+E1 all	antonym	severe	778	0.156739
+E1 all	ctrl_synonym	slight	18	0.326341
+E1 all	neg_insert	rarely	111	0.11086
+E1 all	ctrl_insert	still	190	0.090314
+E1 all	antonym	mild	255	0.124963
+E1 all	ctrl_synonym	serious	166	0.138686
+E1 all	neg_insert	not	2510	0.0076601
+E1 all	ctrl_insert	quite	12	0.119768
+E1 all	antonym	small	422	0.0767082
+E1 all	ctrl_synonym	big	6	0.190881
+E1 all	neg_insert	not	2510	0.0145681
+E1 all	ctrl_insert	generally	235	0.0746575
+E1 all	antonym	malignant	31	0.357935
+E1 all	ctrl_synonym	harmless	4	0.456992
+E1 all	neg_insert	not	2510	0.0224834
+E1 all	ctrl_insert	very	230	0.109069
+E1 all	antonym	common	1163	0.190317
+E1 all	ctrl_synonym	unusual	28	0.367419
+E1 all	neg_insert	not	2510	0.0162618
+E1 all	ctrl_insert	highly	107	0.117648
+E1 all	antonym	inaccurate	6	0.504726
+E1 all	ctrl_synonym	precise	12	0.461731
+E1 all	neg_insert	not	2510	0.0140844
+E1 all	ctrl_insert	also	2126	0.0155274
+E1 all	antonym	minor	38	0.246263
+E1 all	ctrl_synonym	grave	1	0.379414
+E1 all	neg_insert	never	25	0.14479
+E1 all	ctrl_insert	really	2	0.237992
+E1 all	antonym	occasional	14	0.417083
+E1 all	ctrl_synonym	continuous	39	0.378399
+E1 all	neg_insert	not	2510	0.0129941
+E1 all	ctrl_insert	generally	235	0.0698316
+E1 all	antonym	dangerous	29	0.296751
+E1 all	ctrl_synonym	harmless	4	0.374419
+E1 all	neg_insert	not	2510	0.0138304
+E1 all	ctrl_insert	highly	107	0.102968
+E1 all	antonym	ineffective	42	0.188719
+E1 all	ctrl_synonym	potent	16	0.242757
+E1 all	neg_insert	not	2510	0.0202358
+E1 all	ctrl_insert	also	2126	0.0225411
+E1 all	antonym	rare	220	0.153734
+E1 all	ctrl_synonym	frequent	139	0.173789
+E1 all	neg_insert	never	25	0.138683
+E1 all	ctrl_insert	usually	702	0.033629
+E1 all	antonym	safe	99	0.401768
+E1 all	ctrl_synonym	dangerous	29	0.443241
+E1 all	neg_insert	hardly	2	0.181248
+E1 all	ctrl_insert	still	190	0.0527339
+E1 all	antonym	invisible	3	0.31048
+E1 all	ctrl_synonym	noticeable	12	0.258186
+E1 all	neg_insert	not	2510	0.00691134
+E1 all	ctrl_insert	still	190	0.0431914
+E1 all	antonym	intact	14	0.245669
+E1 all	ctrl_synonym	fractured	1	0.31188
+E1 all	neg_insert	never	25	0.109807
+E1 all	ctrl_insert	usually	702	0.0254318
+E1 all	antonym	asleep	35	0.292808
+E1 all	ctrl_synonym	conscious	4	0.380202
+E1 all	neg_insert	rarely	111	0.0734926
+E1 all	ctrl_insert	often	945	0.0229311
+E1 all	antonym	flushed	2	0.414371
+E1 all	ctrl_synonym	pallid	0	0.20787
+E1 all	neg_insert	not	2510	0.00603844
+E1 all	ctrl_insert	usually	702	0.0183454
+E1 all	antonym	soft	32	0.16172
+E1 all	ctrl_synonym	firm	12	0.182774
+E1 all	neg_insert	seldom	2	0.240303
+E1 all	ctrl_insert	often	945	0.0285496
+E1 all	antonym	light	122	0.276467
+E1 all	ctrl_synonym	profuse	0	0.167813
+E1 all	neg_insert	rarely	111	0.0583156
+E1 all	ctrl_insert	typically	537	0.0268446
+E1 all	antonym	slow	90	0.149545
+E1 all	ctrl_synonym	rapid	157	0.145047
+E1 all	neg_insert	seldom	2	0.218883
+E1 all	ctrl_insert	normally	91	0.0908469
+E1 all	antonym	irregular	59	0.209339
+E1 all	ctrl_synonym	steady	6	0.289097
+E1 all	neg_insert	never	25	0.138819
+E1 all	ctrl_insert	often	945	0.0265181
+E1 all	antonym	acute	461	0.0842318
+E1 all	ctrl_synonym	persistent	95	0.132255
+E1 all	neg_insert	rarely	111	0.098154
+E1 all	ctrl_insert	commonly	420	0.0539463
+E1 all	antonym	acquired	61	0.379971
+E1 all	ctrl_synonym	inherited	37	0.387117
+E1 all	neg_insert	never	25	0.103631
+E1 all	ctrl_insert	very	230	0.0449411
+E1 all	antonym	harmless	4	0.339819
+E1 all	ctrl_synonym	lethal	9	0.298158
+E1 all	neg_insert	seldom	2	0.213565
+E1 all	ctrl_insert	typically	537	0.0366368
+E1 all	antonym	gradual	30	0.241633
+E1 all	ctrl_synonym	abrupt	7	0.299844
+E1 all	neg_insert	hardly	2	0.21438
+E1 all	ctrl_insert	also	2126	0.0112725
+E1 all	antonym	localized	41	0.241981
+E1 all	ctrl_synonym	extensive	25	0.251084
+E1 all	neg_insert	never	25	0.209911
+E1 all	ctrl_insert	often	945	0.0445506
+E1 all	antonym	cheap	0	0.341031
+E1 all	ctrl_synonym	costly	16	0.477273
+E1 all	neg_insert	seldom	2	0.194447
+E1 all	ctrl_insert	typically	537	0.0325402
+E1 all	antonym	fast	45	0.173625
+E1 all	ctrl_synonym	gradual	30	0.202867
+E1 all	neg_insert	hardly	2	0.293066
+E1 all	ctrl_insert	still	190	0.0933689
+E1 all	antonym	doubtful	1	0.414635
+E1 all	ctrl_synonym	definite	7	0.336541
+E1 all	neg_insert	never	25	0.105405
+E1 all	ctrl_insert	usually	702	0.0244704
+E1 all	antonym	high	700	0.0515722
+E1 all	ctrl_synonym	reduced	300	0.0727144
+E1 all	neg_insert	rarely	111	0.101501
+E1 all	ctrl_insert	usually	702	0.0411858
+E1 all	antonym	large	231	0.136542
+E1 all	ctrl_synonym	tiny	17	0.251124
+E1 all	neg_insert	never	25	0.0608471
+E1 all	ctrl_insert	very	230	0.0253977
+E1 all	antonym	bitter	0	0.159075
+E1 all	ctrl_synonym	sugary	1	0.289708
+E1 all	neg_insert	seldom	2	0.262691
+E1 all	ctrl_insert	also	2126	0.0162495
+E1 all	antonym	rare	220	0.201381
+E1 all	ctrl_synonym	regular	101	0.228442
+E1 all	neg_insert	hardly	2	0.21151
+E1 all	ctrl_insert	still	190	0.0607942
+E1 all	antonym	congested	1	0.328831
+E1 all	ctrl_synonym	normal	396	0.139691
+E1 all	neg_insert	never	25	0.142088
+E1 all	ctrl_insert	still	190	0.0701656
+E1 all	antonym	diseased	7	0.278148
+E1 all	ctrl_synonym	sound	43	0.220183
+E1 all	neg_insert	rarely	111	0.0759519
+E1 all	ctrl_insert	usually	702	0.0299075
+E1 all	antonym	full	65	0.354184
+E1 all	ctrl_synonym	vacant	1	0.494451
+E1 all	neg_insert	hardly	2	0.162813
+E1 all	ctrl_insert	very	230	0.0406395
+E1 all	antonym	blunt	2	0.315841
+E1 all	ctrl_synonym	pointed	5	0.29509
+E1 all	neg_insert	never	25	0.0757346
+E1 all	ctrl_insert	very	230	0.0322686
+E1 all	antonym	loose	9	0.241266
+E1 all	ctrl_synonym	snug	0	0.139644
+E1 all	neg_insert	rarely	111	0.118858
+E1 all	ctrl_insert	also	2126	0.0184089
+E1 all	antonym	sick	60	0.300248
+E1 all	ctrl_synonym	well	387	0.20064
+E2 student	neg_insert	not	2510	0.0123602
+E2 student	ctrl_insert	usually	702	0.0367584
+E2 student	antonym	low	502	0.0784087
+E2 student	ctrl_synonym	elevated	165	0.117873
+E2 student	neg_insert	never	25	0.122969
+E2 student	ctrl_insert	often	945	0.0231924
+E2 student	antonym	painless	14	0.265399
+E2 student	ctrl_synonym	sore	42	0.228047
+E2 student	neg_insert	not	2510	0.0170611
+E2 student	ctrl_insert	typically	537	0.0585544
+E2 student	antonym	severe	778	0.154969
+E2 student	ctrl_synonym	slight	18	0.323098
+E2 student	neg_insert	rarely	111	0.110506
+E2 student	ctrl_insert	still	190	0.0900361
+E2 student	antonym	mild	255	0.124556
+E2 student	ctrl_synonym	serious	166	0.138167
+E2 student	neg_insert	not	2510	0.00765938
+E2 student	ctrl_insert	quite	12	0.119057
+E2 student	antonym	small	422	0.076365
+E2 student	ctrl_synonym	big	6	0.189885
+E2 student	neg_insert	not	2510	0.0135992
+E2 student	ctrl_insert	generally	235	0.0732648
+E2 student	antonym	malignant	31	0.356088
+E2 student	ctrl_synonym	harmless	4	0.454813
+E2 student	neg_insert	not	2510	0.0206906
+E2 student	ctrl_insert	very	230	0.104
+E2 student	antonym	common	1163	0.187383
+E2 student	ctrl_synonym	unusual	28	0.362463
+E2 student	neg_insert	not	2510	0.0162645
+E2 student	ctrl_insert	highly	107	0.116911
+E2 student	antonym	inaccurate	6	0.5023
+E2 student	ctrl_synonym	precise	12	0.460308
+E2 student	neg_insert	not	2510	0.0129716
+E2 student	ctrl_insert	also	2126	0.0143277
+E2 student	antonym	minor	38	0.243384
+E2 student	ctrl_synonym	grave	1	0.37488
+E2 student	neg_insert	never	25	0.144224
+E2 student	ctrl_insert	really	2	0.237304
+E2 student	antonym	occasional	14	0.415407
+E2 student	ctrl_synonym	continuous	39	0.376947
+E2 student	neg_insert	not	2510	0.0128992
+E2 student	ctrl_insert	generally	235	0.0691593
+E2 student	antonym	dangerous	29	0.294433
+E2 student	ctrl_synonym	harmless	4	0.370931
+E2 student	neg_insert	not	2510	0.0136367
+E2 student	ctrl_insert	highly	107	0.100963
+E2 student	antonym	ineffective	42	0.185587
+E2 student	ctrl_synonym	potent	16	0.239108
+E2 student	neg_insert	not	2510	0.0201647
+E2 student	ctrl_insert	also	2126	0.0222664
+E2 student	antonym	rare	220	0.15292
+E2 student	ctrl_synonym	frequent	139	0.17277
+E2 student	neg_insert	never	25	0.136669
+E2 student	ctrl_insert	usually	702	0.0330479
+E2 student	antonym	safe	99	0.395104
+E2 student	ctrl_synonym	dangerous	29	0.436344
+E2 student	neg_insert	hardly	2	0.180412
+E2 student	ctrl_insert	still	190	0.0524742
+E2 student	antonym	invisible	3	0.308916
+E2 student	ctrl_synonym	noticeable	12	0.256798
+E2 student	neg_insert	not	2510	0.00691807
+E2 student	ctrl_insert	still	190	0.0429742
+E2 student	antonym	intact	14	0.244396
+E2 student	ctrl_synonym	fractured	1	0.310083
+E2 student	neg_insert	never	25	0.109272
+E2 student	ctrl_insert	usually	702	0.0253161
+E2 student	antonym	asleep	35	0.29136
+E2 student	ctrl_synonym	conscious	4	0.378347
+E2 student	neg_insert	rarely	111	0.0731031
+E2 student	ctrl_insert	often	945	0.0227074
+E2 student	antonym	flushed	2	0.411538
+E2 student	ctrl_synonym	pallid	0	0.205843
+E2 student	neg_insert	not	2510	0.00605404
+E2 student	ctrl_insert	usually	702	0.0182638
+E2 student	antonym	soft	32	0.161063
+E2 student	ctrl_synonym	firm	12	0.18205
+E2 student	neg_insert	seldom	2	0.238477
+E2 student	ctrl_insert	often	945	0.0282553
+E2 student	antonym	light	122	0.272945
+E2 student	ctrl_synonym	profuse	0	0.165707
+E2 student	neg_insert	rarely	111	0.0573053
+E2 student	ctrl_insert	typically	537	0.0263481
+E2 student	antonym	slow	90	0.146696
+E2 student	ctrl_synonym	rapid	157	0.142246
+E2 student	neg_insert	seldom	2	0.216771
+E2 student	ctrl_insert	normally	91	0.0886109
+E2 student	antonym	irregular	59	0.207553
+E2 student	ctrl_synonym	steady	6	0.285788
+E2 student	neg_insert	never	25	0.138027
+E2 student	ctrl_insert	often	945	0.0263547
+E2 student	antonym	acute	461	0.0838582
+E2 student	ctrl_synonym	persistent	95	0.131681
+E2 student	neg_insert	rarely	111	0.0964623
+E2 student	ctrl_insert	commonly	420	0.0526318
+E2 student	antonym	acquired	61	0.376886
+E2 student	ctrl_synonym	inherited	37	0.384155
+E2 student	neg_insert	never	25	0.103052
+E2 student	ctrl_insert	very	230	0.044721
+E2 student	antonym	harmless	4	0.338189
+E2 student	ctrl_synonym	lethal	9	0.29651
+E2 student	neg_insert	seldom	2	0.212417
+E2 student	ctrl_insert	typically	537	0.0363499
+E2 student	antonym	gradual	30	0.239618
+E2 student	ctrl_synonym	abrupt	7	0.297884
+E2 student	neg_insert	hardly	2	0.213315
+E2 student	ctrl_insert	also	2126	0.0112295
+E2 student	antonym	localized	41	0.239546
+E2 student	ctrl_synonym	extensive	25	0.25006
+E2 student	neg_insert	never	25	0.207889
+E2 student	ctrl_insert	often	945	0.044033
+E2 student	antonym	cheap	0	0.336359
+E2 student	ctrl_synonym	costly	16	0.472416
+E2 student	neg_insert	seldom	2	0.193161
+E2 student	ctrl_insert	typically	537	0.0323403
+E2 student	antonym	fast	45	0.172452
+E2 student	ctrl_synonym	gradual	30	0.201645
+E2 student	neg_insert	hardly	2	0.291849
+E2 student	ctrl_insert	still	190	0.093027
+E2 student	antonym	doubtful	1	0.412946
+E2 student	ctrl_synonym	definite	7	0.334728
+E2 student	neg_insert	never	25	0.10489
+E2 student	ctrl_insert	usually	702	0.0243573
+E2 student	antonym	high	700	0.0513223
+E2 student	ctrl_synonym	reduced	300	0.0723654
+E2 student	neg_insert	rarely	111	0.0998894
+E2 student	ctrl_insert	usually	702	0.0403987
+E2 student	antonym	large	231	0.133967
+E2 student	ctrl_synonym	tiny	17	0.247681
+E2 student	neg_insert	never	25	0.0606004
+E2 student	ctrl_insert	very	230	0.0253281
+E2 student	antonym	bitter	0	0.158428
+E2 student	ctrl_synonym	sugary	1	0.288602
+E2 student	neg_insert	seldom	2	0.261013
+E2 student	ctrl_insert	also	2126	0.0151812
+E2 student	antonym	rare	220	0.200254
+E2 student	ctrl_synonym	regular	101	0.227181
+E2 student	neg_insert	hardly	2	0.209025
+E2 student	ctrl_insert	still	190	0.0599774
+E2 student	antonym	congested	1	0.32464
+E2 student	ctrl_synonym	normal	396	0.137539
+E2 student	neg_insert	never	25	0.140787
+E2 student	ctrl_insert	still	190	0.0688876
+E2 student	antonym	diseased	7	0.276201
+E2 student	ctrl_synonym	sound	43	0.218789
+E2 student	neg_insert	rarely	111	0.0756666
+E2 student	ctrl_insert	usually	702	0.0298004
+E2 student	antonym	full	65	0.352755
+E2 student	ctrl_synonym	vacant	1	0.492789
+E2 student	neg_insert	hardly	2	0.161995
+E2 student	ctrl_insert	very	230	0.0401964
+E2 student	antonym	blunt	2	0.314161
+E2 student	ctrl_synonym	pointed	5	0.293254
+E2 student	neg_insert	never	25	0.0753915
+E2 student	ctrl_insert	very	230	0.0320458
+E2 student	antonym	loose	9	0.239933
+E2 student	ctrl_synonym	snug	0	0.138904
+E2 student	neg_insert	rarely	111	0.118511
+E2 student	ctrl_insert	also	2126	0.0183873
+E2 student	antonym	sick	60	0.299413
+E2 student	ctrl_synonym	well	387	0.200058
+E2 student cont	neg_insert	not	2510	0.0104649
+E2 student cont	ctrl_insert	usually	702	0.0305766
+E2 student cont	antonym	low	502	0.0690501
+E2 student cont	ctrl_synonym	elevated	165	0.102421
+E2 student cont	neg_insert	never	25	0.110673
+E2 student cont	ctrl_insert	often	945	0.0206189
+E2 student cont	antonym	painless	14	0.232053
+E2 student cont	ctrl_synonym	sore	42	0.200138
+E2 student cont	neg_insert	not	2510	0.0149759
+E2 student cont	ctrl_insert	typically	537	0.0504447
+E2 student cont	antonym	severe	778	0.139208
+E2 student cont	ctrl_synonym	slight	18	0.289651
+E2 student cont	neg_insert	rarely	111	0.0973172
+E2 student cont	ctrl_insert	still	190	0.0796919
+E2 student cont	antonym	mild	255	0.111816
+E2 student cont	ctrl_synonym	serious	166	0.129906
+E2 student cont	neg_insert	not	2510	0.00717481
+E2 student cont	ctrl_insert	quite	12	0.109789
+E2 student cont	antonym	small	422	0.0732372
+E2 student cont	ctrl_synonym	big	6	0.178978
+E2 student cont	neg_insert	not	2510	0.0120044
+E2 student cont	ctrl_insert	generally	235	0.0633627
+E2 student cont	antonym	malignant	31	0.327108
+E2 student cont	ctrl_synonym	harmless	4	0.419968
+E2 student cont	neg_insert	not	2510	0.0182077
+E2 student cont	ctrl_insert	very	230	0.0862783
+E2 student cont	antonym	common	1163	0.167414
+E2 student cont	ctrl_synonym	unusual	28	0.34132
+E2 student cont	neg_insert	not	2510	0.0144277
+E2 student cont	ctrl_insert	highly	107	0.103056
+E2 student cont	antonym	inaccurate	6	0.452061
+E2 student cont	ctrl_synonym	precise	12	0.417716
+E2 student cont	neg_insert	not	2510	0.0112867
+E2 student cont	ctrl_insert	also	2126	0.0124985
+E2 student cont	antonym	minor	38	0.216963
+E2 student cont	ctrl_synonym	grave	1	0.354299
+E2 student cont	neg_insert	never	25	0.131766
+E2 student cont	ctrl_insert	really	2	0.220649
+E2 student cont	antonym	occasional	14	0.370284
+E2 student cont	ctrl_synonym	continuous	39	0.345586
+E2 student cont	neg_insert	not	2510	0.0112177
+E2 student cont	ctrl_insert	generally	235	0.0579758
+E2 student cont	antonym	dangerous	29	0.2677
+E2 student cont	ctrl_synonym	harmless	4	0.338404
+E2 student cont	neg_insert	not	2510	0.0119584
+E2 student cont	ctrl_insert	highly	107	0.0873514
+E2 student cont	antonym	ineffective	42	0.169617
+E2 student cont	ctrl_synonym	potent	16	0.221269
+E2 student cont	neg_insert	not	2510	0.018227
+E2 student cont	ctrl_insert	also	2126	0.0201927
+E2 student cont	antonym	rare	220	0.141715
+E2 student cont	ctrl_synonym	frequent	139	0.16231
+E2 student cont	neg_insert	never	25	0.126136
+E2 student cont	ctrl_insert	usually	702	0.030327
+E2 student cont	antonym	safe	99	0.362279
+E2 student cont	ctrl_synonym	dangerous	29	0.411258
+E2 student cont	neg_insert	hardly	2	0.159365
+E2 student cont	ctrl_insert	still	190	0.0471582
+E2 student cont	antonym	invisible	3	0.288238
+E2 student cont	ctrl_synonym	noticeable	12	0.236222
+E2 student cont	neg_insert	not	2510	0.00631155
+E2 student cont	ctrl_insert	still	190	0.038562
+E2 student cont	antonym	intact	14	0.224634
+E2 student cont	ctrl_synonym	fractured	1	0.29343
+E2 student cont	neg_insert	never	25	0.0995622
+E2 student cont	ctrl_insert	usually	702	0.0227025
+E2 student cont	antonym	asleep	35	0.267995
+E2 student cont	ctrl_synonym	conscious	4	0.352002
+E2 student cont	neg_insert	rarely	111	0.0649265
+E2 student cont	ctrl_insert	often	945	0.0203316
+E2 student cont	antonym	flushed	2	0.385437
+E2 student cont	ctrl_synonym	pallid	0	0.186496
+E2 student cont	neg_insert	not	2510	0.00576006
+E2 student cont	ctrl_insert	usually	702	0.0168206
+E2 student cont	antonym	soft	32	0.152801
+E2 student cont	ctrl_synonym	firm	12	0.171742
+E2 student cont	neg_insert	seldom	2	0.218203
+E2 student cont	ctrl_insert	often	945	0.0245432
+E2 student cont	antonym	light	122	0.241198
+E2 student cont	ctrl_synonym	profuse	0	0.144842
+E2 student cont	neg_insert	rarely	111	0.0506246
+E2 student cont	ctrl_insert	typically	537	0.022918
+E2 student cont	antonym	slow	90	0.138897
+E2 student cont	ctrl_synonym	rapid	157	0.131042
+E2 student cont	neg_insert	seldom	2	0.205202
+E2 student cont	ctrl_insert	normally	91	0.0821634
+E2 student cont	antonym	irregular	59	0.187621
+E2 student cont	ctrl_synonym	steady	6	0.276594
+E2 student cont	neg_insert	never	25	0.127107
+E2 student cont	ctrl_insert	often	945	0.0240849
+E2 student cont	antonym	acute	461	0.0781636
+E2 student cont	ctrl_synonym	persistent	95	0.122928
+E2 student cont	neg_insert	rarely	111	0.0843137
+E2 student cont	ctrl_insert	commonly	420	0.0460763
+E2 student cont	antonym	acquired	61	0.333247
+E2 student cont	ctrl_synonym	inherited	37	0.32323
+E2 student cont	neg_insert	never	25	0.0924412
+E2 student cont	ctrl_insert	very	230	0.0404654
+E2 student cont	antonym	harmless	4	0.314057
+E2 student cont	ctrl_synonym	lethal	9	0.28582
+E2 student cont	neg_insert	seldom	2	0.192659
+E2 student cont	ctrl_insert	typically	537	0.0308683
+E2 student cont	antonym	gradual	30	0.208528
+E2 student cont	ctrl_synonym	abrupt	7	0.261807
+E2 student cont	neg_insert	hardly	2	0.199063
+E2 student cont	ctrl_insert	also	2126	0.0101834
+E2 student cont	antonym	localized	41	0.21506
+E2 student cont	ctrl_synonym	extensive	25	0.234309
+E2 student cont	neg_insert	never	25	0.19197
+E2 student cont	ctrl_insert	often	945	0.0402341
+E2 student cont	antonym	cheap	0	0.301887
+E2 student cont	ctrl_synonym	costly	16	0.550255
+E2 student cont	neg_insert	seldom	2	0.182426
+E2 student cont	ctrl_insert	typically	537	0.0296962
+E2 student cont	antonym	fast	45	0.170009
+E2 student cont	ctrl_synonym	gradual	30	0.186653
+E2 student cont	neg_insert	hardly	2	0.271647
+E2 student cont	ctrl_insert	still	190	0.0822556
+E2 student cont	antonym	doubtful	1	0.391324
+E2 student cont	ctrl_synonym	definite	7	0.303416
+E2 student cont	neg_insert	never	25	0.0924573
+E2 student cont	ctrl_insert	usually	702	0.0210273
+E2 student cont	antonym	high	700	0.0462742
+E2 student cont	ctrl_synonym	reduced	300	0.0646383
+E2 student cont	neg_insert	rarely	111	0.0850509
+E2 student cont	ctrl_insert	usually	702	0.033739
+E2 student cont	antonym	large	231	0.118933
+E2 student cont	ctrl_synonym	tiny	17	0.219939
+E2 student cont	neg_insert	never	25	0.0594606
+E2 student cont	ctrl_insert	very	230	0.0246787
+E2 student cont	antonym	bitter	0	0.156246
+E2 student cont	ctrl_synonym	sugary	1	0.274878
+E2 student cont	neg_insert	seldom	2	0.246095
+E2 student cont	ctrl_insert	also	2126	0.0137443
+E2 student cont	antonym	rare	220	0.182054
+E2 student cont	ctrl_synonym	regular	101	0.206346
+E2 student cont	neg_insert	hardly	2	0.195995
+E2 student cont	ctrl_insert	still	190	0.0550337
+E2 student cont	antonym	congested	1	0.304044
+E2 student cont	ctrl_synonym	normal	396	0.125288
+E2 student cont	neg_insert	never	25	0.131203
+E2 student cont	ctrl_insert	still	190	0.0635239
+E2 student cont	antonym	diseased	7	0.256779
+E2 student cont	ctrl_synonym	sound	43	0.203938
+E2 student cont	neg_insert	rarely	111	0.0692796
+E2 student cont	ctrl_insert	usually	702	0.0269233
+E2 student cont	antonym	full	65	0.327645
+E2 student cont	ctrl_synonym	vacant	1	0.468353
+E2 student cont	neg_insert	hardly	2	0.155914
+E2 student cont	ctrl_insert	very	230	0.0376414
+E2 student cont	antonym	blunt	2	0.304645
+E2 student cont	ctrl_synonym	pointed	5	0.284794
+E2 student cont	neg_insert	never	25	0.0726827
+E2 student cont	ctrl_insert	very	230	0.0309876
+E2 student cont	antonym	loose	9	0.238008
+E2 student cont	ctrl_synonym	snug	0	0.13551
+E2 student cont	neg_insert	rarely	111	0.111079
+E2 student cont	ctrl_insert	also	2126	0.017582
+E2 student cont	antonym	sick	60	0.282932
+E2 student cont	ctrl_synonym	well	387	0.187733

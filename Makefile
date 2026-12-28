@@ -81,6 +81,10 @@ diag_wordvec: $(OBJECTS) bin/diag_wordvec.cpp.o
 	@echo "Linking $@"
 	@$(CXX) $^ -o $@ $(LDFLAGS)
 
+eval_contrast: $(OBJECTS) bin/eval_contrast.cpp.o
+	@echo "Linking $@"
+	@$(CXX) $^ -o $@ $(LDFLAGS)
+
 eval_efficiency: $(OBJECTS) bin/eval_efficiency.cpp.o
 	@echo "Linking $@"
 	@$(CXX) $^ -o $@ $(LDFLAGS)
@@ -126,7 +130,7 @@ clean:
 	@rm -f \
 		bin/*.o \
 		bin/*.d \
-		$(MAIN_TARGET) eval_nextword eval_generation eval_retrieval eval_clusters eval_concept_retrieval eval_efficiency eval_explain demo_brainlevels eval_senses whai_search diag_routing diag_wordvec \
+		$(MAIN_TARGET) eval_nextword eval_generation eval_retrieval eval_clusters eval_concept_retrieval eval_efficiency eval_explain demo_brainlevels eval_senses whai_search diag_routing diag_wordvec eval_contrast \
 		$(MAIN_TARGET:%=%.exe) \
 		$(TEST_TARGETS) \
 		$(TEST_TARGETS:%=%.exe)

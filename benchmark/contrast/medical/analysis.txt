@@ -1,0 +1,32 @@
+=== neg_insert vs ctrl_insert
+representation         plain real  shuffled  matched real  shuffled (n pairs)  adjusted real  shuffled
+E0 ppmi                     0.659     0.658         0.479     0.479       144          0.615     0.621
+E0 clusters                 0.661     0.500         0.479     0.500       144          0.633     0.500
+N1 sym bootstrap            0.671     0.671         0.500     0.472       144          0.677     0.669
+N2 sym bootstrap            0.688     0.648         0.556     0.458       144          0.611     0.558
+E1 asym                     0.659     0.661         0.472     0.493       144          0.620     0.625
+E1 frame                    0.653     0.653         0.479     0.472       144          0.603     0.606
+E1 cont (no split)          0.661     0.660         0.465     0.465       144          0.636     0.639
+E1 residual                 0.661     0.660         0.472     0.472       144          0.628     0.631
+E1 all                      0.659     0.659         0.486     0.486       144          0.616     0.624
+E2 student                  0.659     0.659         0.479     0.479       144          0.616     0.622
+E2 student cont             0.661     0.659         0.472     0.479       144          0.626     0.629
+changed tokens: neg_insert: hardly(2), never(25), not(2510), rarely(111), seldom(2)
+                ctrl_insert: also(2126), commonly(420), generally(235), highly(107), normally(91), often(945), quite(12), really(2), still(190), typically(537), usually(702), very(230)
+
+=== antonym vs ctrl_synonym
+representation         plain real  shuffled  matched real  shuffled (n pairs)  adjusted real  shuffled
+E0 ppmi                     0.456     0.459         0.481     0.478       320          0.510     0.512
+E0 clusters                 0.443     0.500         0.431     0.500       320          0.496     0.500
+N1 sym bootstrap            0.455     0.444         0.484     0.475       320          0.497     0.494
+N2 sym bootstrap            0.477     0.466         0.503     0.497       320          0.620     0.616
+E1 asym                     0.456     0.455         0.478     0.475       320          0.518     0.511
+E1 frame                    0.463     0.463         0.487     0.478       320          0.516     0.513
+E1 cont (no split)          0.451     0.451         0.481     0.478       320          0.506     0.505
+E1 residual                 0.454     0.456         0.481     0.481       320          0.502     0.511
+E1 all                      0.456     0.459         0.472     0.481       320          0.512     0.514
+E2 student                  0.458     0.459         0.475     0.478       320          0.512     0.512
+E2 student cont             0.453     0.454         0.484     0.481       320          0.499     0.511
+changed tokens: antonym: acquired(61), acute(461), asleep(35), bitter(0), blunt(2), cheap(0), common(1163), congested(1), dangerous(29), diseased(7), doubtful(1), fast(45), flushed(2), full(65), gradual(30), harmless(4), high(700), inaccurate(6), ineffective(42), intact(14), invisible(3), irregular(59), large(231), light(122), localized(41), loose(9), low(502), malignant(31), mild(255), minor(38), occasional(14), painless(14), rare(220), safe(99), severe(778), sick(60), slow(90), small(422), soft(32)
+                ctrl_synonym: abrupt(7), big(6), conscious(4), continuous(39), costly(16), dangerous(29), definite(7), elevated(165), extensive(25), firm(12), fractured(1), frequent(139), gradual(30), grave(1), harmless(4), inherited(37), lethal(9), normal(396), noticeable(12), pallid(0), persistent(95), pointed(5), potent(16), precise(12), profuse(0), rapid(157), reduced(300), regular(101), serious(166), slight(18), snug(0), sore(42), sound(43), steady(6), sugary(1), tiny(17), unusual(28), vacant(1), well(387)
+
