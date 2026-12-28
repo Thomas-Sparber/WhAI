@@ -206,6 +206,8 @@ before any training. The best real corpus (case reports, +0.0003) is about 17 ti
    with `tools_measure_coupling.py` before training. Below +0.005, WhAI should report the statement with its source
    and not claim a polarity.
 
+A spec sketch for this step: [spec-mcp-server.md](spec-mcp-server.md).
+
 ## Reproduce
 
 ```bash
